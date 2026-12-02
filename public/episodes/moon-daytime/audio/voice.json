@@ -1,0 +1,79 @@
+{
+  "voice": "ko-KR-SunHiNeural",
+  "rate": "+12%",
+  "engine": "edge-tts",
+  "clips": {
+    "hook_0": {
+      "file": "hook_0.mp3",
+      "say": "달은 밤에만 뜨는 거 아니었어?",
+      "hash": "3dc0aaa85a26",
+      "sec": 2.64
+    },
+    "basics_0": {
+      "file": "basics_0.mp3",
+      "say": "다들 알죠? 달은 햇빛을 반사해서 빛나요.",
+      "hash": "f47573ac4293",
+      "sec": 4.416
+    },
+    "twist_0": {
+      "file": "twist_0.mp3",
+      "say": "그런데 낮에도 달이 보일 때가 있죠.",
+      "hash": "69d42b8f6670",
+      "sec": 2.976
+    },
+    "twist_1": {
+      "file": "twist_1.mp3",
+      "say": "낮에는 별이 안 보이는데, 달은 왜 보이는 걸까요?",
+      "hash": "9b2a41215351",
+      "sec": 4.2
+    },
+    "explain_0": {
+      "file": "explain_0.mp3",
+      "say": "먼저, 달은 밤에만 뜨지 않아요.",
+      "hash": "2930603fb026",
+      "sec": 3.12
+    },
+    "explain_1": {
+      "file": "explain_1.mp3",
+      "say": "달이 지구 둘레를 돌아서 날마다 약 오십 분씩 늦게 뜨거든요.",
+      "hash": "fc89e948bebc",
+      "sec": 4.608
+    },
+    "explain_2": {
+      "file": "explain_2.mp3",
+      "say": "그래서 한 달 평균으로 보면 낮에도 거의 밤만큼 떠 있어요.",
+      "hash": "76380b3abd19",
+      "sec": 4.56
+    },
+    "explain_3": {
+      "file": "explain_3.mp3",
+      "say": "낮에는 햇빛이 공기에 흩어져 하늘 전체가 밝아져요.",
+      "hash": "b31bcd29e937",
+      "sec": 4.08
+    },
+    "explain_4": {
+      "file": "explain_4.mp3",
+      "say": "흐린 별빛은 그 빛에 묻히지만, 달은 훨씬 밝아서 보여요.",
+      "hash": "f006238861ea",
+      "sec": 4.704
+    },
+    "answer_0": {
+      "file": "answer_0.mp3",
+      "say": "정리하면, 달은 낮에도 떠 있고 하늘보다 밝아서 보여요.",
+      "hash": "d7971ba312eb",
+      "sec": 4.44
+    },
+    "answer_1": {
+      "file": "answer_1.mp3",
+      "say": "낮달은 반달 무렵에 가장 잘 보여요.",
+      "hash": "dda9f8057db7",
+      "sec": 3.288
+    },
+    "ending_0": {
+      "file": "ending_0.mp3",
+      "say": "오늘도 교과서 너머로!",
+      "hash": "75f7610d2579",
+      "sec": 2.304
+    }
+  }
+}

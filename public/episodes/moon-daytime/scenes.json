@@ -1,0 +1,120 @@
+{
+  "hook": {
+    "bg": "assets/bg_day.png",
+    "objects": [
+      {"type": "sprite", "src": "assets/moon_half.png", "x": 200, "y": 110, "scale": 3, "loop": "float",
+       "keys": [{"t": 0, "opacity": 0}, {"t": 0.2, "opacity": 1}]},
+      {"type": "hero", "pose": "idle", "x": 95, "y": 240, "scale": 3, "keys": []},
+      {"type": "sprite", "src": "brand/icon_question.png", "x": 95, "y": 180, "loop": "float",
+       "keys": [{"t": 0.1, "scale": 0}, {"t": 0.3, "scale": 3}, {"t": 0.4, "scale": 2}]}
+    ]
+  },
+  "basics": {
+    "bg": "assets/bg_space.png",
+    "objects": [
+      {"type": "sprite", "src": "assets/sun.png", "x": 45, "y": 150, "scale": 2, "loop": "pulse", "keys": []},
+      {"type": "sprite", "src": "assets/moon_dark.png", "x": 195, "y": 150, "scale": 4, "keys": []},
+      {"type": "line", "x1": 70, "y1": 138, "x2": 165, "y2": 138, "color": "y",
+       "keys": [{"line": 0, "off": 1.5, "p": 0}, {"line": 0, "off": 2.4, "p": 1}]},
+      {"type": "line", "x1": 70, "y1": 162, "x2": 165, "y2": 162, "color": "y",
+       "keys": [{"line": 0, "off": 1.7, "p": 0}, {"line": 0, "off": 2.6, "p": 1}]},
+      {"type": "sprite", "src": "assets/moon_full.png", "x": 195, "y": 150, "scale": 4,
+       "keys": [{"line": 0, "off": 2.4, "opacity": 0}, {"line": 0, "off": 3.0, "opacity": 1}]},
+      {"type": "line", "x1": 180, "y1": 205, "x2": 120, "y2": 240, "color": "Y",
+       "keys": [{"line": 0, "off": 3.0, "p": 0}, {"line": 0, "off": 3.8, "p": 1}]},
+      {"type": "hero", "pose": "idle", "x": 100, "y": 255, "scale": 2, "keys": []},
+      {"type": "text", "text": "햇빛 반사!", "x": 195, "y": 70, "size": 12, "color": "y",
+       "keys": [{"line": 0, "off": 3.0, "opacity": 0, "scale": 0.5}, {"line": 0, "off": 3.4, "opacity": 1, "scale": 1}]}
+    ]
+  },
+  "twist": {
+    "bg": "assets/bg_day.png",
+    "objects": [
+      {"type": "sprite", "src": "assets/sun.png", "x": 225, "y": 75, "scale": 2, "loop": "pulse", "keys": []},
+      {"type": "sprite", "src": "assets/moon_half.png", "x": 70, "y": 115, "scale": 2, "loop": "float",
+       "keys": [{"line": 0, "off": 0.6, "opacity": 0}, {"line": 0, "off": 1.4, "opacity": 1}]},
+      {"type": "hero", "pose": "walk", "y": 240, "scale": 3,
+       "keys": [{"t": 0, "x": -20, "opacity": 1}, {"line": 0, "off": 2.6, "x": 150}, {"line": 1, "off": 0, "opacity": 1}, {"line": 1, "off": 0.05, "opacity": 0}]},
+      {"type": "hero", "pose": "idle", "x": 150, "y": 240, "scale": 3,
+       "keys": [{"line": 1, "off": 0, "opacity": 0}, {"line": 1, "off": 0.05, "opacity": 1}]},
+      {"type": "sprite", "src": "assets/star.png", "x": 40, "y": 190, "scale": 2, "loop": "twinkle",
+       "keys": [{"line": 1, "off": 0, "opacity": 0}, {"line": 1, "off": 0.5, "opacity": 1}, {"line": 1, "off": 1.8, "opacity": 0}]},
+      {"type": "sprite", "src": "assets/star.png", "x": 130, "y": 70, "scale": 2, "loop": "twinkle",
+       "keys": [{"line": 1, "off": 0.1, "opacity": 0}, {"line": 1, "off": 0.6, "opacity": 1}, {"line": 1, "off": 1.9, "opacity": 0}]},
+      {"type": "sprite", "src": "assets/star.png", "x": 175, "y": 150, "scale": 2, "loop": "twinkle",
+       "keys": [{"line": 1, "off": 0.2, "opacity": 0}, {"line": 1, "off": 0.7, "opacity": 1}, {"line": 1, "off": 2.0, "opacity": 0}]},
+      {"type": "sprite", "src": "brand/icon_question.png", "x": 150, "y": 182, "loop": "float",
+       "keys": [{"line": 1, "off": 2.2, "scale": 0}, {"line": 1, "off": 2.5, "scale": 3}, {"line": 1, "off": 2.7, "scale": 2}]}
+    ],
+    "sfx": [{"src": "brand/audio/blip.wav", "line": 1, "off": 2.2, "volume": 0.3}]
+  },
+  "explain": {
+    "bg": "assets/bg_space.png",
+    "objects": [
+      {"type": "sprite", "src": "assets/sun.png", "x": 30, "y": 165, "scale": 2, "loop": "pulse",
+       "keys": [{"line": 3, "off": 0, "opacity": 1}, {"line": 3, "off": 0.5, "opacity": 0}]},
+      {"type": "line", "x1": 55, "y1": 150, "x2": 105, "y2": 150, "color": "y",
+       "keys": [{"t": 0, "p": 0}, {"line": 0, "off": 0.6, "p": 1}, {"line": 3, "off": 0, "opacity": 1}, {"line": 3, "off": 0.5, "opacity": 0}]},
+      {"type": "line", "x1": 55, "y1": 180, "x2": 105, "y2": 180, "color": "y",
+       "keys": [{"t": 0, "p": 0}, {"line": 0, "off": 0.8, "p": 1}, {"line": 3, "off": 0, "opacity": 1}, {"line": 3, "off": 0.5, "opacity": 0}]},
+      {"type": "sprite", "src": "assets/earth.png", "x": 150, "y": 165, "scale": 2,
+       "keys": [{"line": 3, "off": 0, "opacity": 1}, {"line": 3, "off": 0.5, "opacity": 0}]},
+      {"type": "text", "text": "낮", "x": 128, "y": 165, "size": 11, "color": "y",
+       "keys": [{"line": 0, "off": 1.0, "opacity": 0}, {"line": 0, "off": 1.4, "opacity": 1}, {"line": 3, "off": 0, "opacity": 1}, {"line": 3, "off": 0.5, "opacity": 0}]},
+      {"type": "text", "text": "밤", "x": 172, "y": 165, "size": 11, "color": "c",
+       "keys": [{"line": 0, "off": 1.0, "opacity": 0}, {"line": 0, "off": 1.4, "opacity": 1}, {"line": 3, "off": 0, "opacity": 1}, {"line": 3, "off": 0.5, "opacity": 0}]},
+      {"type": "sprite", "src": "assets/moon_small.png", "scale": 2, "orbit": {"cx": 150, "cy": 165, "r": 72, "sec": 9, "start": 3.14},
+       "keys": [{"line": 3, "off": 0, "opacity": 1}, {"line": 3, "off": 0.5, "opacity": 0}]},
+      {"type": "text", "text": "매일 +50분", "x": 150, "y": 70, "size": 14, "color": "y",
+       "keys": [{"line": 1, "off": 2.6, "opacity": 0, "scale": 0.5}, {"line": 1, "off": 3.0, "opacity": 1, "scale": 1}, {"line": 2, "off": 0, "opacity": 1}, {"line": 2, "off": 0.4, "opacity": 0}]},
+      {"type": "text", "text": "한 달 평균\n낮 ≈ 밤", "x": 150, "y": 268, "size": 12, "color": "W",
+       "keys": [{"line": 2, "off": 1.5, "opacity": 0}, {"line": 2, "off": 2.0, "opacity": 1}, {"line": 3, "off": 0, "opacity": 1}, {"line": 3, "off": 0.5, "opacity": 0}]},
+
+      {"type": "sprite", "src": "assets/bg_day.png", "x": 135, "y": 240,
+       "keys": [{"line": 3, "off": 0, "opacity": 0}, {"line": 3, "off": 1.2, "opacity": 1}]},
+      {"type": "sprite", "src": "assets/sun.png", "x": 225, "y": 75, "scale": 2, "loop": "pulse",
+       "keys": [{"line": 3, "off": 0.6, "opacity": 0}, {"line": 3, "off": 1.2, "opacity": 1}]},
+      {"type": "line", "x1": 205, "y1": 90, "x2": 150, "y2": 120, "color": "W",
+       "keys": [{"line": 3, "off": 1.4, "p": 0}, {"line": 3, "off": 2.0, "p": 1}]},
+      {"type": "line", "x1": 150, "y1": 120, "x2": 110, "y2": 90, "color": "W",
+       "keys": [{"line": 3, "off": 2.0, "p": 0}, {"line": 3, "off": 2.5, "p": 1}]},
+      {"type": "line", "x1": 150, "y1": 120, "x2": 120, "y2": 170, "color": "W",
+       "keys": [{"line": 3, "off": 2.0, "p": 0}, {"line": 3, "off": 2.5, "p": 1}]},
+      {"type": "line", "x1": 150, "y1": 120, "x2": 190, "y2": 160, "color": "W",
+       "keys": [{"line": 3, "off": 2.0, "p": 0}, {"line": 3, "off": 2.5, "p": 1}]},
+      {"type": "text", "text": "햇빛이 흩어져\n하늘이 밝아짐", "x": 135, "y": 215, "size": 11, "color": "W",
+       "keys": [{"line": 3, "off": 2.3, "opacity": 0}, {"line": 3, "off": 2.7, "opacity": 1}, {"line": 4, "off": 0, "opacity": 1}, {"line": 4, "off": 0.4, "opacity": 0}]},
+      {"type": "sprite", "src": "assets/star.png", "x": 40, "y": 190, "scale": 2,
+       "keys": [{"line": 4, "off": 0, "opacity": 0}, {"line": 4, "off": 0.3, "opacity": 0.9}, {"line": 4, "off": 1.8, "opacity": 0}]},
+      {"type": "sprite", "src": "assets/star.png", "x": 120, "y": 230, "scale": 2,
+       "keys": [{"line": 4, "off": 0.1, "opacity": 0}, {"line": 4, "off": 0.4, "opacity": 0.9}, {"line": 4, "off": 1.9, "opacity": 0}]},
+      {"type": "sprite", "src": "assets/star.png", "x": 190, "y": 200, "scale": 2,
+       "keys": [{"line": 4, "off": 0.2, "opacity": 0}, {"line": 4, "off": 0.5, "opacity": 0.9}, {"line": 4, "off": 2.0, "opacity": 0}]},
+      {"type": "sprite", "src": "assets/moon_half.png", "x": 80, "y": 135, "scale": 3, "loop": "pulse",
+       "keys": [{"line": 4, "off": 2.0, "opacity": 0}, {"line": 4, "off": 2.5, "opacity": 1}]},
+      {"type": "text", "text": "달은 밝다!", "x": 80, "y": 88, "size": 12, "color": "y",
+       "keys": [{"line": 4, "off": 2.8, "opacity": 0, "scale": 0.5}, {"line": 4, "off": 3.1, "opacity": 1, "scale": 1}]}
+    ]
+  },
+  "answer": {
+    "bg": "assets/bg_day.png",
+    "objects": [
+      {"type": "sprite", "src": "assets/moon_half.png", "x": 195, "y": 105, "scale": 3, "loop": "float", "keys": []},
+      {"type": "hero", "pose": "idle", "x": 70, "y": 240, "scale": 3,
+       "keys": [{"line": 1, "off": 0, "opacity": 1}, {"line": 1, "off": 0.05, "opacity": 0}]},
+      {"type": "hero", "pose": "cheer", "x": 70, "y": 240, "scale": 3, "loop": "bob",
+       "keys": [{"line": 1, "off": 0, "opacity": 0}, {"line": 1, "off": 0.05, "opacity": 1}]},
+      {"type": "text", "text": "+ 낮에도 떠 있다", "x": 160, "y": 178, "size": 11, "color": "W",
+       "keys": [{"line": 0, "off": 0.8, "opacity": 0}, {"line": 0, "off": 1.1, "opacity": 1}]},
+      {"type": "text", "text": "+ 하늘보다 밝다", "x": 160, "y": 198, "size": 11, "color": "W",
+       "keys": [{"line": 0, "off": 2.6, "opacity": 0}, {"line": 0, "off": 2.9, "opacity": 1}]},
+      {"type": "text", "text": "BEST: 반달 무렵", "x": 135, "y": 62, "size": 13, "color": "y",
+       "keys": [{"line": 1, "off": 0.4, "opacity": 0, "scale": 0.5}, {"line": 1, "off": 0.8, "opacity": 1, "scale": 1}]}
+    ],
+    "sfx": [{"src": "brand/audio/ding.wav", "line": 1, "off": 0.4, "volume": 0.3}]
+  },
+  "ending": {
+    "bg": "assets/bg_space.png",
+    "objects": []
+  }
+}
