@@ -1,0 +1,79 @@
+{
+  "voice": "ko-KR-SunHiNeural",
+  "rate": "+12%",
+  "engine": "edge-tts",
+  "clips": {
+    "hook_0": {
+      "file": "hook_0.mp3",
+      "say": "왜 십이월 십일이 인권의 날일까요?",
+      "hash": "b7c4c0b73e83",
+      "sec": 2.904
+    },
+    "basics_0": {
+      "file": "basics_0.mp3",
+      "say": "사회 시간에 배운 인권, 누구나 누리는 권리예요.",
+      "hash": "2c7520e12594",
+      "sec": 4.032
+    },
+    "twist_0": {
+      "file": "twist_0.mp3",
+      "say": "그런데 여러 나라가 함께 만든 인권 약속이 있어요.",
+      "hash": "5c080056b898",
+      "sec": 3.816
+    },
+    "twist_1": {
+      "file": "twist_1.mp3",
+      "say": "그 약속과 십이월 십일은 무슨 관계일까요?",
+      "hash": "b56fd07450e6",
+      "sec": 3.384
+    },
+    "explain_0": {
+      "file": "explain_0.mp3",
+      "say": "제이차 세계대전 때 끔찍한 일이 많이 벌어졌어요.",
+      "hash": "99609b3df045",
+      "sec": 3.912
+    },
+    "explain_1": {
+      "file": "explain_1.mp3",
+      "say": "그 반성으로 여러 나라 대표가 함께 선언을 썼어요.",
+      "hash": "9f8130a26d7f",
+      "sec": 3.936
+    },
+    "explain_2": {
+      "file": "explain_2.mp3",
+      "say": "의장은 미국의 엘리너 루스벨트였어요.",
+      "hash": "e23a21758390",
+      "sec": 3.408
+    },
+    "explain_3": {
+      "file": "explain_3.mp3",
+      "say": "천구백사십팔 년 십이월 십일 유엔 총회에서 채택됐어요.",
+      "hash": "0b6df7b41fc3",
+      "sec": 4.368
+    },
+    "explain_4": {
+      "file": "explain_4.mp3",
+      "say": "서른 개 조항으로 된 세계인권선언이에요.",
+      "hash": "f1910fa56dd2",
+      "sec": 3.408
+    },
+    "answer_0": {
+      "file": "answer_0.mp3",
+      "say": "천구백오십 년 유엔은 이날을 인권의 날로 기념하자고 했어요.",
+      "hash": "bcb5557592ca",
+      "sec": 4.536
+    },
+    "answer_1": {
+      "file": "answer_1.mp3",
+      "say": "이 선언은 세계에서 가장 많이 번역된 문서예요.",
+      "hash": "c42fc8c6cdec",
+      "sec": 3.912
+    },
+    "ending_0": {
+      "file": "ending_0.mp3",
+      "say": "오늘도 교과서 너머로!",
+      "hash": "75f7610d2579",
+      "sec": 2.304
+    }
+  }
+}

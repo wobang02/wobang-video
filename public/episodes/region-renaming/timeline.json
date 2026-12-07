@@ -1,0 +1,2870 @@
+{
+  "episode": "region-renaming",
+  "fps": 30,
+  "durationInFrames": 1602,
+  "knowledge": "강원·전북은 자치권이 큰\n'특별자치도'로 이름이 바뀌었다",
+  "topic": "강원도와 전라북도의 이름이 바뀌었다?",
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "dur": 94,
+      "bg": "episodes/region-renaming/assets/bg_sea.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/map_base.png",
+          "x": 80,
+          "y": 168,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/region_gangwon_hi.png",
+          "x": 80,
+          "y": 168,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": -7
+            },
+            {
+              "opacity": 0.15,
+              "f": 9
+            },
+            {
+              "opacity": 1,
+              "f": 17
+            },
+            {
+              "opacity": 0.15,
+              "f": 24
+            },
+            {
+              "opacity": 1,
+              "f": 31
+            },
+            {
+              "opacity": 0.15,
+              "f": 39
+            },
+            {
+              "opacity": 1,
+              "f": 47
+            },
+            {
+              "opacity": 0.15,
+              "f": 54
+            },
+            {
+              "opacity": 1,
+              "f": 61
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 102,
+          "y1": 98,
+          "x2": 156,
+          "y2": 89,
+          "color": "W",
+          "keys": [
+            {
+              "p": 0,
+              "f": -3
+            },
+            {
+              "p": 1,
+              "f": 12
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/sign.png",
+          "x": 198,
+          "y": 95,
+          "scale": 1,
+          "keys": [
+            {
+              "x": 198,
+              "f": 30
+            },
+            {
+              "x": 201,
+              "f": 33
+            },
+            {
+              "x": 195,
+              "f": 35
+            },
+            {
+              "x": 201,
+              "f": 38
+            },
+            {
+              "x": 195,
+              "f": 41
+            },
+            {
+              "x": 201,
+              "f": 43
+            },
+            {
+              "x": 195,
+              "f": 46
+            },
+            {
+              "x": 198,
+              "f": 49
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "강원",
+          "x": 188,
+          "y": 89,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "x": 188,
+              "f": 30
+            },
+            {
+              "x": 191,
+              "f": 33
+            },
+            {
+              "x": 185,
+              "f": 35
+            },
+            {
+              "x": 191,
+              "f": 38
+            },
+            {
+              "x": 185,
+              "f": 41
+            },
+            {
+              "x": 191,
+              "f": 43
+            },
+            {
+              "x": 185,
+              "f": 46
+            },
+            {
+              "x": 188,
+              "f": 49
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/block_do.png",
+          "x": 210,
+          "y": 89,
+          "scale": 1,
+          "keys": [
+            {
+              "x": 210,
+              "f": 30
+            },
+            {
+              "x": 213,
+              "f": 33
+            },
+            {
+              "x": 207,
+              "f": 35
+            },
+            {
+              "x": 213,
+              "f": 38
+            },
+            {
+              "x": 207,
+              "f": 41
+            },
+            {
+              "x": 213,
+              "f": 43
+            },
+            {
+              "x": 207,
+              "f": 46
+            },
+            {
+              "x": 210,
+              "f": 49
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "도",
+          "x": 210,
+          "y": 89,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "x": 210,
+              "f": 30
+            },
+            {
+              "x": 213,
+              "f": 33
+            },
+            {
+              "x": 207,
+              "f": 35
+            },
+            {
+              "x": 213,
+              "f": 38
+            },
+            {
+              "x": 207,
+              "f": 41
+            },
+            {
+              "x": 213,
+              "f": 43
+            },
+            {
+              "x": 207,
+              "f": 46
+            },
+            {
+              "x": 210,
+              "f": 49
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 230,
+          "y": 262,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 230,
+          "y": 224,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0,
+              "f": 51
+            },
+            {
+              "opacity": 1,
+              "scale": 2.6,
+              "f": 55
+            },
+            {
+              "scale": 2,
+              "f": 59
+            }
+          ],
+          "loop": "float"
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 59,
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "id": "basics",
+      "from": 94,
+      "dur": 206,
+      "bg": "episodes/region-renaming/assets/bg_classroom.png",
+      "objects": [
+        {
+          "type": "text",
+          "text": "지방 자치",
+          "x": 135,
+          "y": 90,
+          "size": 18,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0,
+              "f": 37
+            },
+            {
+              "opacity": 1,
+              "scale": 1.3,
+              "f": 42
+            },
+            {
+              "scale": 1,
+              "f": 46
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/house_red.png",
+          "x": 95,
+          "y": 142,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0,
+              "f": 16
+            },
+            {
+              "opacity": 1,
+              "scale": 2.6,
+              "f": 21
+            },
+            {
+              "scale": 2,
+              "f": 25
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/house_blue.png",
+          "x": 135,
+          "y": 142,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0,
+              "f": 20
+            },
+            {
+              "opacity": 1,
+              "scale": 2.6,
+              "f": 26
+            },
+            {
+              "scale": 2,
+              "f": 30
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/house_teal.png",
+          "x": 175,
+          "y": 142,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0,
+              "f": 25
+            },
+            {
+              "opacity": 1,
+              "scale": 2.6,
+              "f": 30
+            },
+            {
+              "scale": 2,
+              "f": 34
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/villager_b.png",
+          "x": 70,
+          "y": 178,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 28
+            },
+            {
+              "opacity": 1,
+              "f": 36
+            },
+            {
+              "opacity": 1,
+              "f": 79
+            },
+            {
+              "opacity": 0,
+              "f": 80
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/villager_b_up.png",
+          "x": 70,
+          "y": 178,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 79
+            },
+            {
+              "opacity": 1,
+              "f": 80
+            }
+          ],
+          "loop": "bob"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/villager_o.png",
+          "x": 97,
+          "y": 178,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 30
+            },
+            {
+              "opacity": 1,
+              "f": 38
+            },
+            {
+              "opacity": 1,
+              "f": 83
+            },
+            {
+              "opacity": 0,
+              "f": 84
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/villager_o_up.png",
+          "x": 97,
+          "y": 178,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 83
+            },
+            {
+              "opacity": 1,
+              "f": 84
+            }
+          ],
+          "loop": "bob"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/villager_G.png",
+          "x": 124,
+          "y": 178,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 33
+            },
+            {
+              "opacity": 1,
+              "f": 40
+            },
+            {
+              "opacity": 1,
+              "f": 86
+            },
+            {
+              "opacity": 0,
+              "f": 88
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/villager_G_up.png",
+          "x": 124,
+          "y": 178,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 86
+            },
+            {
+              "opacity": 1,
+              "f": 88
+            }
+          ],
+          "loop": "bob"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/villager_b.png",
+          "x": 151,
+          "y": 178,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 35
+            },
+            {
+              "opacity": 1,
+              "f": 43
+            },
+            {
+              "opacity": 1,
+              "f": 90
+            },
+            {
+              "opacity": 0,
+              "f": 91
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/villager_b_up.png",
+          "x": 151,
+          "y": 178,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 90
+            },
+            {
+              "opacity": 1,
+              "f": 91
+            }
+          ],
+          "loop": "bob"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/villager_o.png",
+          "x": 178,
+          "y": 178,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 38
+            },
+            {
+              "opacity": 1,
+              "f": 45
+            },
+            {
+              "opacity": 1,
+              "f": 93
+            },
+            {
+              "opacity": 0,
+              "f": 95
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/villager_o_up.png",
+          "x": 178,
+          "y": 178,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 93
+            },
+            {
+              "opacity": 1,
+              "f": 95
+            }
+          ],
+          "loop": "bob"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/villager_G.png",
+          "x": 205,
+          "y": 178,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 40
+            },
+            {
+              "opacity": 1,
+              "f": 48
+            },
+            {
+              "opacity": 1,
+              "f": 97
+            },
+            {
+              "opacity": 0,
+              "f": 98
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/villager_G_up.png",
+          "x": 205,
+          "y": 178,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 97
+            },
+            {
+              "opacity": 1,
+              "f": 98
+            }
+          ],
+          "loop": "bob"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/check.png",
+          "x": 135,
+          "y": 114,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0,
+              "f": 103
+            },
+            {
+              "opacity": 1,
+              "scale": 3.9000000000000004,
+              "f": 108
+            },
+            {
+              "scale": 3,
+              "f": 112
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 232,
+          "y": 250,
+          "scale": 2,
+          "keys": []
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "id": "twist",
+      "from": 300,
+      "dur": 260,
+      "bg": "episodes/region-renaming/assets/bg_sea.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/map_base.png",
+          "x": 80,
+          "y": 168,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/region_gangwon_hi.png",
+          "x": 80,
+          "y": 168,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 10
+            },
+            {
+              "opacity": 0.15,
+              "f": 79
+            },
+            {
+              "opacity": 1,
+              "f": 85
+            },
+            {
+              "opacity": 0.15,
+              "f": 91
+            },
+            {
+              "opacity": 1,
+              "f": 97
+            },
+            {
+              "opacity": 0.15,
+              "f": 103
+            },
+            {
+              "opacity": 1,
+              "f": 109
+            },
+            {
+              "opacity": 0.15,
+              "f": 115
+            },
+            {
+              "opacity": 1,
+              "f": 121
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 102,
+          "y1": 98,
+          "x2": 156,
+          "y2": 89,
+          "color": "W",
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/sign.png",
+          "x": 198,
+          "y": 95,
+          "scale": 1,
+          "keys": [
+            {
+              "x": 198,
+              "f": 82
+            },
+            {
+              "x": 202,
+              "f": 85
+            },
+            {
+              "x": 194,
+              "f": 87
+            },
+            {
+              "x": 202,
+              "f": 90
+            },
+            {
+              "x": 194,
+              "f": 93
+            },
+            {
+              "x": 202,
+              "f": 96
+            },
+            {
+              "x": 194,
+              "f": 98
+            },
+            {
+              "x": 202,
+              "f": 101
+            },
+            {
+              "x": 194,
+              "f": 104
+            },
+            {
+              "x": 198,
+              "f": 106
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "강원",
+          "x": 188,
+          "y": 89,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "x": 188,
+              "f": 82
+            },
+            {
+              "x": 192,
+              "f": 85
+            },
+            {
+              "x": 184,
+              "f": 87
+            },
+            {
+              "x": 192,
+              "f": 90
+            },
+            {
+              "x": 184,
+              "f": 93
+            },
+            {
+              "x": 192,
+              "f": 96
+            },
+            {
+              "x": 184,
+              "f": 98
+            },
+            {
+              "x": 192,
+              "f": 101
+            },
+            {
+              "x": 184,
+              "f": 104
+            },
+            {
+              "x": 188,
+              "f": 106
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/block_do.png",
+          "x": 210,
+          "y": 89,
+          "scale": 1,
+          "keys": [
+            {
+              "x": 210,
+              "f": 82
+            },
+            {
+              "x": 214,
+              "f": 85
+            },
+            {
+              "x": 206,
+              "f": 87
+            },
+            {
+              "x": 214,
+              "f": 90
+            },
+            {
+              "x": 206,
+              "f": 93
+            },
+            {
+              "x": 214,
+              "f": 96
+            },
+            {
+              "x": 206,
+              "f": 98
+            },
+            {
+              "x": 214,
+              "f": 101
+            },
+            {
+              "x": 206,
+              "f": 104
+            },
+            {
+              "x": 210,
+              "f": 106
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "도",
+          "x": 210,
+          "y": 89,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "x": 210,
+              "f": 82
+            },
+            {
+              "x": 214,
+              "f": 85
+            },
+            {
+              "x": 206,
+              "f": 87
+            },
+            {
+              "x": 214,
+              "f": 90
+            },
+            {
+              "x": 206,
+              "f": 93
+            },
+            {
+              "x": 214,
+              "f": 96
+            },
+            {
+              "x": 206,
+              "f": 98
+            },
+            {
+              "x": 214,
+              "f": 101
+            },
+            {
+              "x": 206,
+              "f": 104
+            },
+            {
+              "x": 210,
+              "f": 106
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/year_card.png",
+          "x": 205,
+          "y": 150,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 90,
+              "opacity": 0,
+              "f": 24
+            },
+            {
+              "opacity": 1,
+              "f": 28
+            },
+            {
+              "y": 150,
+              "f": 37
+            },
+            {
+              "opacity": 1,
+              "f": 143
+            },
+            {
+              "opacity": 0,
+              "f": 152
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2023",
+          "x": 205,
+          "y": 151,
+          "size": 12,
+          "color": "R",
+          "keys": [
+            {
+              "y": 91,
+              "opacity": 0,
+              "f": 24
+            },
+            {
+              "opacity": 1,
+              "f": 28
+            },
+            {
+              "y": 151,
+              "f": 37
+            },
+            {
+              "opacity": 1,
+              "f": 143
+            },
+            {
+              "opacity": 0,
+              "f": 152
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/plate_small.png",
+          "x": 205,
+          "y": 150,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0,
+              "f": 149
+            },
+            {
+              "opacity": 1,
+              "scale": 1.3,
+              "f": 154
+            },
+            {
+              "scale": 1,
+              "f": 158
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "628년",
+          "x": 205,
+          "y": 150,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0,
+              "f": 149
+            },
+            {
+              "opacity": 1,
+              "scale": 1.3,
+              "f": 154
+            },
+            {
+              "scale": 1,
+              "f": 158
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 230,
+          "y": 262,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 220,
+          "y": 224,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0,
+              "f": 217
+            },
+            {
+              "opacity": 1,
+              "scale": 2.6,
+              "f": 221
+            },
+            {
+              "scale": 2,
+              "f": 224
+            }
+          ],
+          "loop": "float"
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 242,
+          "y": 218,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0,
+              "f": 221
+            },
+            {
+              "opacity": 1,
+              "scale": 2.6,
+              "f": 225
+            },
+            {
+              "scale": 2,
+              "f": 229
+            }
+          ],
+          "loop": "float"
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 524,
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "id": "explain",
+      "from": 560,
+      "dur": 625,
+      "bg": "episodes/region-renaming/assets/bg_sea.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/map_base.png",
+          "x": 80,
+          "y": 168,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/region_gangwon_hi.png",
+          "x": 80,
+          "y": 168,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 10
+            },
+            {
+              "opacity": 1,
+              "f": 55
+            },
+            {
+              "opacity": 0,
+              "f": 64
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/region_gangwon.png",
+          "x": 80,
+          "y": 168,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 55
+            },
+            {
+              "opacity": 1,
+              "f": 64
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/region_jeonbuk_hi.png",
+          "x": 80,
+          "y": 168,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 361
+            },
+            {
+              "opacity": 0.15,
+              "f": 364
+            },
+            {
+              "opacity": 1,
+              "f": 369
+            },
+            {
+              "opacity": 0.15,
+              "f": 375
+            },
+            {
+              "opacity": 1,
+              "f": 380
+            },
+            {
+              "opacity": 0.15,
+              "f": 386
+            },
+            {
+              "opacity": 1,
+              "f": 391
+            },
+            {
+              "opacity": 1,
+              "f": 424
+            },
+            {
+              "opacity": 0,
+              "f": 433
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/region_jeonbuk.png",
+          "x": 80,
+          "y": 168,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 424
+            },
+            {
+              "opacity": 1,
+              "f": 433
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/region_jeju_hi.png",
+          "x": 80,
+          "y": 168,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 503
+            },
+            {
+              "opacity": 1,
+              "f": 509
+            },
+            {
+              "opacity": 1,
+              "f": 518
+            },
+            {
+              "opacity": 0,
+              "f": 527
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/region_jeju.png",
+          "x": 80,
+          "y": 168,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 518
+            },
+            {
+              "opacity": 1,
+              "f": 527
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 102,
+          "y1": 98,
+          "x2": 156,
+          "y2": 89,
+          "color": "W",
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/sign.png",
+          "x": 198,
+          "y": 95,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 40
+            },
+            {
+              "opacity": 0,
+              "f": 49
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/sign_wide.png",
+          "x": 198,
+          "y": 95,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 40
+            },
+            {
+              "opacity": 1,
+              "f": 49
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "강원",
+          "x": 188,
+          "y": 89,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 40
+            },
+            {
+              "opacity": 0,
+              "f": 49
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "강원",
+          "x": 162,
+          "y": 89,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 40
+            },
+            {
+              "opacity": 1,
+              "f": 49
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/block_do.png",
+          "x": 210,
+          "y": 89,
+          "scale": 1,
+          "keys": [
+            {
+              "x": 210,
+              "y": 89,
+              "rot": 0,
+              "opacity": 1,
+              "f": 31
+            },
+            {
+              "x": 260,
+              "y": 19,
+              "rot": 220,
+              "opacity": 0,
+              "f": 49
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "도",
+          "x": 210,
+          "y": 89,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "x": 210,
+              "y": 89,
+              "rot": 0,
+              "opacity": 1,
+              "f": 31
+            },
+            {
+              "x": 260,
+              "y": 19,
+              "rot": 220,
+              "opacity": 0,
+              "f": 49
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/block_special.png",
+          "x": 210,
+          "y": 89,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 44,
+              "opacity": 0,
+              "f": 46
+            },
+            {
+              "opacity": 1,
+              "f": 49
+            },
+            {
+              "y": 89,
+              "scale": 1,
+              "f": 58
+            },
+            {
+              "scale": 1.25,
+              "f": 61
+            },
+            {
+              "scale": 1,
+              "f": 67
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "특별자치도",
+          "x": 210,
+          "y": 89,
+          "size": 10,
+          "color": "W",
+          "keys": [
+            {
+              "y": 44,
+              "opacity": 0,
+              "f": 46
+            },
+            {
+              "opacity": 1,
+              "f": 49
+            },
+            {
+              "y": 89,
+              "scale": 1,
+              "f": 58
+            },
+            {
+              "scale": 1.25,
+              "f": 61
+            },
+            {
+              "scale": 1,
+              "f": 67
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/key.png",
+          "x": 92,
+          "y": 106,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 92,
+              "opacity": 0,
+              "f": 150
+            },
+            {
+              "opacity": 1,
+              "f": 153
+            },
+            {
+              "y": 106,
+              "f": 158
+            },
+            {
+              "opacity": 1,
+              "f": 337
+            },
+            {
+              "opacity": 0,
+              "f": 346
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "+1",
+          "x": 118,
+          "y": 106,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 106,
+              "f": 153
+            },
+            {
+              "opacity": 1,
+              "f": 158
+            },
+            {
+              "y": 100,
+              "f": 171
+            },
+            {
+              "opacity": 0,
+              "f": 177
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/key.png",
+          "x": 92,
+          "y": 90,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 76,
+              "opacity": 0,
+              "f": 168
+            },
+            {
+              "opacity": 1,
+              "f": 171
+            },
+            {
+              "y": 90,
+              "f": 176
+            },
+            {
+              "opacity": 1,
+              "f": 337
+            },
+            {
+              "opacity": 0,
+              "f": 346
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "+1",
+          "x": 118,
+          "y": 90,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 90,
+              "f": 171
+            },
+            {
+              "opacity": 1,
+              "f": 176
+            },
+            {
+              "y": 84,
+              "f": 189
+            },
+            {
+              "opacity": 0,
+              "f": 195
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/key.png",
+          "x": 92,
+          "y": 74,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 60,
+              "opacity": 0,
+              "f": 186
+            },
+            {
+              "opacity": 1,
+              "f": 189
+            },
+            {
+              "y": 74,
+              "f": 194
+            },
+            {
+              "opacity": 1,
+              "f": 337
+            },
+            {
+              "opacity": 0,
+              "f": 346
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "+1",
+          "x": 118,
+          "y": 74,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 74,
+              "f": 189
+            },
+            {
+              "opacity": 1,
+              "f": 194
+            },
+            {
+              "y": 68,
+              "f": 207
+            },
+            {
+              "opacity": 0,
+              "f": 213
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/assembly.png",
+          "x": 205,
+          "y": 250,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 262,
+              "f": 235
+            },
+            {
+              "opacity": 1,
+              "y": 250,
+              "f": 247
+            },
+            {
+              "opacity": 1,
+              "f": 337
+            },
+            {
+              "opacity": 0,
+              "f": 346
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/scroll_closed.png",
+          "x": 205,
+          "y": 150,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 225,
+              "f": 253
+            },
+            {
+              "opacity": 1,
+              "f": 256
+            },
+            {
+              "y": 150,
+              "f": 265
+            },
+            {
+              "opacity": 1,
+              "f": 267
+            },
+            {
+              "opacity": 0,
+              "f": 269
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/scroll_open.png",
+          "x": 205,
+          "y": 150,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.3,
+              "f": 265
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 271
+            },
+            {
+              "opacity": 1,
+              "f": 337
+            },
+            {
+              "opacity": 0,
+              "f": 346
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/seal.png",
+          "x": 205,
+          "y": 156,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 3,
+              "f": 274
+            },
+            {
+              "opacity": 1,
+              "f": 277
+            },
+            {
+              "scale": 1,
+              "f": 281
+            },
+            {
+              "opacity": 1,
+              "f": 337
+            },
+            {
+              "opacity": 0,
+              "f": 346
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "특별법",
+          "x": 205,
+          "y": 156,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 3,
+              "f": 274
+            },
+            {
+              "opacity": 1,
+              "f": 277
+            },
+            {
+              "scale": 1,
+              "f": 281
+            },
+            {
+              "opacity": 1,
+              "f": 337
+            },
+            {
+              "opacity": 0,
+              "f": 346
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 110,
+          "y1": 90,
+          "x2": 172,
+          "y2": 140,
+          "color": "y",
+          "keys": [
+            {
+              "p": 0,
+              "f": 289
+            },
+            {
+              "p": 1,
+              "f": 307
+            },
+            {
+              "opacity": 1,
+              "f": 337
+            },
+            {
+              "opacity": 0,
+              "f": 346
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/year_card.png",
+          "x": 205,
+          "y": 150,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 90,
+              "opacity": 0,
+              "f": 343
+            },
+            {
+              "opacity": 1,
+              "f": 347
+            },
+            {
+              "y": 150,
+              "f": 357
+            },
+            {
+              "opacity": 1,
+              "f": 479
+            },
+            {
+              "opacity": 0,
+              "f": 488
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2024",
+          "x": 205,
+          "y": 151,
+          "size": 12,
+          "color": "R",
+          "keys": [
+            {
+              "y": 91,
+              "opacity": 0,
+              "f": 343
+            },
+            {
+              "opacity": 1,
+              "f": 347
+            },
+            {
+              "y": 151,
+              "f": 357
+            },
+            {
+              "opacity": 1,
+              "f": 479
+            },
+            {
+              "opacity": 0,
+              "f": 488
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 70,
+          "y1": 178,
+          "x2": 165,
+          "y2": 209,
+          "color": "W",
+          "keys": [
+            {
+              "p": 0,
+              "f": 361
+            },
+            {
+              "p": 1,
+              "f": 373
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/sign.png",
+          "x": 198,
+          "y": 215,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 361
+            },
+            {
+              "opacity": 1,
+              "f": 370
+            },
+            {
+              "opacity": 1,
+              "f": 406
+            },
+            {
+              "opacity": 0,
+              "f": 415
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/sign_wide.png",
+          "x": 198,
+          "y": 215,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 406
+            },
+            {
+              "opacity": 1,
+              "f": 415
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "전라북",
+          "x": 188,
+          "y": 209,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 361
+            },
+            {
+              "opacity": 1,
+              "f": 370
+            },
+            {
+              "opacity": 1,
+              "f": 406
+            },
+            {
+              "opacity": 0,
+              "f": 415
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "전북",
+          "x": 162,
+          "y": 209,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 406
+            },
+            {
+              "opacity": 1,
+              "f": 415
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/block_do.png",
+          "x": 216,
+          "y": 209,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 361
+            },
+            {
+              "opacity": 1,
+              "f": 370
+            },
+            {
+              "x": 216,
+              "y": 209,
+              "rot": 0,
+              "opacity": 1,
+              "f": 397
+            },
+            {
+              "x": 266,
+              "y": 139,
+              "rot": 220,
+              "opacity": 0,
+              "f": 415
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "도",
+          "x": 216,
+          "y": 209,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 361
+            },
+            {
+              "opacity": 1,
+              "f": 370
+            },
+            {
+              "x": 216,
+              "y": 209,
+              "rot": 0,
+              "opacity": 1,
+              "f": 397
+            },
+            {
+              "x": 266,
+              "y": 139,
+              "rot": 220,
+              "opacity": 0,
+              "f": 415
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/block_special.png",
+          "x": 210,
+          "y": 209,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 164,
+              "opacity": 0,
+              "f": 412
+            },
+            {
+              "opacity": 1,
+              "f": 415
+            },
+            {
+              "y": 209,
+              "scale": 1,
+              "f": 424
+            },
+            {
+              "scale": 1.25,
+              "f": 427
+            },
+            {
+              "scale": 1,
+              "f": 433
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "특별자치도",
+          "x": 210,
+          "y": 209,
+          "size": 10,
+          "color": "W",
+          "keys": [
+            {
+              "y": 164,
+              "opacity": 0,
+              "f": 412
+            },
+            {
+              "opacity": 1,
+              "f": 415
+            },
+            {
+              "y": 209,
+              "scale": 1,
+              "f": 424
+            },
+            {
+              "scale": 1.25,
+              "f": 427
+            },
+            {
+              "scale": 1,
+              "f": 433
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/star_badge.png",
+          "x": 38,
+          "y": 256,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0,
+              "rot": -180,
+              "f": 509
+            },
+            {
+              "opacity": 1,
+              "f": 513
+            },
+            {
+              "scale": 2.4,
+              "rot": 0,
+              "f": 518
+            },
+            {
+              "scale": 2,
+              "f": 521
+            },
+            {
+              "scale": 2,
+              "f": 583
+            },
+            {
+              "scale": 2.6,
+              "f": 589
+            },
+            {
+              "scale": 2,
+              "f": 595
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/star_badge.png",
+          "x": 92,
+          "y": 98,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0,
+              "rot": -180,
+              "f": 530
+            },
+            {
+              "opacity": 1,
+              "f": 535
+            },
+            {
+              "scale": 2.4,
+              "rot": 0,
+              "f": 539
+            },
+            {
+              "scale": 2,
+              "f": 542
+            },
+            {
+              "scale": 2,
+              "f": 583
+            },
+            {
+              "scale": 2.6,
+              "f": 589
+            },
+            {
+              "scale": 2,
+              "f": 595
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/star_badge.png",
+          "x": 60,
+          "y": 178,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0,
+              "rot": -180,
+              "f": 551
+            },
+            {
+              "opacity": 1,
+              "f": 555
+            },
+            {
+              "scale": 2.4,
+              "rot": 0,
+              "f": 560
+            },
+            {
+              "scale": 2,
+              "f": 563
+            },
+            {
+              "scale": 2,
+              "f": 583
+            },
+            {
+              "scale": 2.6,
+              "f": 589
+            },
+            {
+              "scale": 2,
+              "f": 595
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/plate_wide.png",
+          "x": 205,
+          "y": 262,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0,
+              "f": 584
+            },
+            {
+              "opacity": 1,
+              "scale": 1.3,
+              "f": 589
+            },
+            {
+              "scale": 1,
+              "f": 593
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "특별자치도 ×3",
+          "x": 205,
+          "y": 262,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0,
+              "f": 584
+            },
+            {
+              "opacity": 1,
+              "scale": 1.3,
+              "f": 589
+            },
+            {
+              "scale": 1,
+              "f": 593
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 754,
+          "volume": 0.15
+        },
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 889,
+          "volume": 0.2
+        },
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 1149,
+          "volume": 0.15
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "from": 1185,
+      "dur": 297,
+      "bg": "episodes/region-renaming/assets/bg_sea.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/map_base.png",
+          "x": 80,
+          "y": 168,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 147
+            },
+            {
+              "opacity": 1,
+              "f": 159
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/region_gangwon.png",
+          "x": 80,
+          "y": 168,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 147
+            },
+            {
+              "opacity": 1,
+              "f": 159
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/region_jeonbuk.png",
+          "x": 80,
+          "y": 168,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 147
+            },
+            {
+              "opacity": 1,
+              "f": 159
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/region_jeju.png",
+          "x": 80,
+          "y": 168,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 147
+            },
+            {
+              "opacity": 1,
+              "f": 159
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/region_jeonnam_gwangju_hi.png",
+          "x": 80,
+          "y": 168,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 186
+            },
+            {
+              "opacity": 0.15,
+              "f": 189
+            },
+            {
+              "opacity": 1,
+              "f": 195
+            },
+            {
+              "opacity": 0.15,
+              "f": 201
+            },
+            {
+              "opacity": 1,
+              "f": 207
+            },
+            {
+              "opacity": 1,
+              "f": 219
+            },
+            {
+              "opacity": 0,
+              "f": 231
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/region_jeonnam_gwangju.png",
+          "x": 80,
+          "y": 168,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 219
+            },
+            {
+              "opacity": 1,
+              "f": 234
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/gwangju_dot.png",
+          "x": 80,
+          "y": 168,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 147
+            },
+            {
+              "opacity": 1,
+              "f": 159
+            },
+            {
+              "opacity": 1,
+              "f": 216
+            },
+            {
+              "opacity": 1,
+              "f": 219
+            },
+            {
+              "opacity": 0,
+              "f": 234
+            }
+          ],
+          "loop": "pulse"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/year_card.png",
+          "x": 205,
+          "y": 150,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 90,
+              "opacity": 0,
+              "f": 153
+            },
+            {
+              "opacity": 1,
+              "f": 157
+            },
+            {
+              "y": 150,
+              "f": 167
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2026.7.1",
+          "x": 205,
+          "y": 151,
+          "size": 11,
+          "color": "R",
+          "keys": [
+            {
+              "y": 91,
+              "opacity": 0,
+              "f": 153
+            },
+            {
+              "opacity": 1,
+              "f": 157
+            },
+            {
+              "y": 151,
+              "f": 167
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 66,
+          "y1": 208,
+          "x2": 160,
+          "y2": 209,
+          "color": "W",
+          "keys": [
+            {
+              "p": 0,
+              "f": 234
+            },
+            {
+              "p": 1,
+              "f": 249
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/sign_wide.png",
+          "x": 198,
+          "y": 215,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 252
+            },
+            {
+              "opacity": 1,
+              "scale": 1.1,
+              "f": 258
+            },
+            {
+              "scale": 1,
+              "f": 261
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "전남광주통합특별시",
+          "x": 198,
+          "y": 209,
+          "size": 10,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 252
+            },
+            {
+              "opacity": 1,
+              "scale": 1.1,
+              "f": 258
+            },
+            {
+              "scale": 1,
+              "f": 261
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/checklist.png",
+          "x": 135,
+          "y": 130,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 13
+            },
+            {
+              "opacity": 1,
+              "f": 22
+            },
+            {
+              "opacity": 1,
+              "f": 147
+            },
+            {
+              "opacity": 0,
+              "f": 156
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "특별자치도가 됨",
+          "x": 134,
+          "y": 120,
+          "size": 12,
+          "color": "B",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 28
+            },
+            {
+              "opacity": 1,
+              "f": 37
+            },
+            {
+              "opacity": 1,
+              "f": 147
+            },
+            {
+              "opacity": 0,
+              "f": 156
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "이름도 바뀜",
+          "x": 120,
+          "y": 140,
+          "size": 12,
+          "color": "B",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 76
+            },
+            {
+              "opacity": 1,
+              "f": 85
+            },
+            {
+              "opacity": 1,
+              "f": 147
+            },
+            {
+              "opacity": 0,
+              "f": 156
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/check.png",
+          "x": 74,
+          "y": 118,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0,
+              "f": 40
+            },
+            {
+              "opacity": 1,
+              "scale": 2.6,
+              "f": 45
+            },
+            {
+              "scale": 2,
+              "f": 49
+            },
+            {
+              "opacity": 1,
+              "f": 147
+            },
+            {
+              "opacity": 0,
+              "f": 156
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/region-renaming/assets/check.png",
+          "x": 74,
+          "y": 138,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0,
+              "f": 97
+            },
+            {
+              "opacity": 1,
+              "scale": 2.6,
+              "f": 102
+            },
+            {
+              "scale": 2,
+              "f": 106
+            },
+            {
+              "opacity": 1,
+              "f": 147
+            },
+            {
+              "opacity": 0,
+              "f": 156
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "cheer",
+          "x": 135,
+          "y": 215,
+          "scale": 2,
+          "loop": "bob",
+          "keys": [
+            {
+              "x": 135,
+              "y": 215,
+              "f": 10
+            },
+            {
+              "x": 135,
+              "y": 215,
+              "f": 147
+            },
+            {
+              "x": 230,
+              "y": 262,
+              "f": 162
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 1446,
+          "volume": 0.15
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "from": 1482,
+      "dur": 120,
+      "bg": "episodes/region-renaming/assets/bg_sea.png",
+      "objects": [],
+      "sfx": []
+    }
+  ],
+  "lines": [
+    {
+      "scene": "hook",
+      "from": 3,
+      "dur": 88,
+      "text": "강원도가\n이름을 바꿨다고요?",
+      "hl": [
+        "이름을 바꿨다고요"
+      ],
+      "audio": "episodes/region-renaming/audio/hook_0.mp3",
+      "speechDur": 77
+    },
+    {
+      "scene": "basics",
+      "from": 104,
+      "dur": 193,
+      "text": "사회에서 배운 '지방 자치',\n지역 일을 스스로 정하는 거죠.",
+      "hl": [
+        "지방 자치",
+        "스스로"
+      ],
+      "audio": "episodes/region-renaming/audio/basics_0.mp3",
+      "speechDur": 127
+    },
+    {
+      "scene": "twist",
+      "from": 310,
+      "dur": 133,
+      "text": "그런데 2023년,\n강원도 이름이 바뀌었어요.",
+      "hl": [
+        "이름이 바뀌었어요"
+      ],
+      "audio": "episodes/region-renaming/audio/twist_0.mp3",
+      "speechDur": 125
+    },
+    {
+      "scene": "twist",
+      "from": 443,
+      "dur": 114,
+      "text": "628년 쓴 이름을\n왜 바꿨을까요?",
+      "hl": [
+        "628년",
+        "왜"
+      ],
+      "audio": "episodes/region-renaming/audio/twist_1.mp3",
+      "speechDur": 103
+    },
+    {
+      "scene": "explain",
+      "from": 570,
+      "dur": 92,
+      "text": "새 이름은\n'강원특별자치도'예요.",
+      "hl": [
+        "강원특별자치도"
+      ],
+      "audio": "episodes/region-renaming/audio/explain_0.mp3",
+      "speechDur": 84
+    },
+    {
+      "scene": "explain",
+      "from": 662,
+      "dur": 121,
+      "text": "특별자치도는 스스로 정할\n권한이 더 많아요.",
+      "hl": [
+        "권한"
+      ],
+      "audio": "episodes/region-renaming/audio/explain_1.mp3",
+      "speechDur": 114
+    },
+    {
+      "scene": "explain",
+      "from": 783,
+      "dur": 114,
+      "text": "그 권한은 국회가 만든\n특별법으로 보장돼요.",
+      "hl": [
+        "특별법"
+      ],
+      "audio": "episodes/region-renaming/audio/explain_2.mp3",
+      "speechDur": 107
+    },
+    {
+      "scene": "explain",
+      "from": 897,
+      "dur": 142,
+      "text": "2024년엔 전라북도도\n'전북특별자치도'가 됐어요.",
+      "hl": [
+        "전북특별자치도"
+      ],
+      "audio": "episodes/region-renaming/audio/explain_3.mp3",
+      "speechDur": 134
+    },
+    {
+      "scene": "explain",
+      "from": 1039,
+      "dur": 143,
+      "text": "특별자치도는 제주, 강원,\n전북 세 곳이에요.",
+      "hl": [
+        "세 곳"
+      ],
+      "audio": "episodes/region-renaming/audio/explain_4.mp3",
+      "speechDur": 132
+    },
+    {
+      "scene": "answer",
+      "from": 1195,
+      "dur": 137,
+      "text": "정리하면, 특별자치도가 되면서\n이름도 바뀐 거예요.",
+      "hl": [
+        "특별자치도"
+      ],
+      "audio": "episodes/region-renaming/audio/answer_0.mp3",
+      "speechDur": 129
+    },
+    {
+      "scene": "answer",
+      "from": 1332,
+      "dur": 147,
+      "text": "2026년엔 전남과 광주가\n통합특별시로 합쳐졌어요.",
+      "hl": [
+        "통합특별시"
+      ],
+      "audio": "episodes/region-renaming/audio/answer_1.mp3",
+      "speechDur": 137
+    },
+    {
+      "scene": "ending",
+      "from": 1512,
+      "dur": 87,
+      "text": "오늘도 교과서 너머로!",
+      "hl": [],
+      "audio": "episodes/region-renaming/audio/ending_0.mp3",
+      "speechDur": 69
+    }
+  ]
+}

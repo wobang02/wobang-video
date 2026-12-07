@@ -3,8 +3,9 @@
 All art is drawn at 1x on the 270x480 logical canvas; the engine scales x4 with
 nearest-neighbour, so never resize images here.
 """
+import urllib.request
 from pathlib import Path
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageFont
 
 W, H = 270, 480  # logical canvas
 
@@ -83,6 +84,32 @@ def disc(img, cx, cy, r, color, outline=None):
                 elif outline and dd <= (r + 1) ** 2:
                     px[x, y] = rgba(outline)
     return img
+
+
+# Pillow here has no WOFF2 support, so stills use the TTF build of the same OFL font/version.
+FONT = Path(__file__).resolve().parent.parent / "public" / "brand" / "fonts" / "Galmuri11-Bold.ttf"
+FONT_URL = "https://cdn.jsdelivr.net/npm/galmuri@2.40.3/dist/Galmuri11-Bold.ttf"
+
+
+def font(size):
+    """Galmuri11 Bold; size should be a multiple of 12 for crisp pixels."""
+    if not FONT.exists():
+        urllib.request.urlretrieve(FONT_URL, FONT)
+    return ImageFont.truetype(str(FONT), size)
+
+
+def text(img, xy, s, size, fill, anchor="la"):
+    """Crisp pixel text (no anti-aliasing) with a 1px navy outline. Returns its bbox."""
+    d = ImageDraw.Draw(img)
+    d.fontmode = "1"
+    f = font(size)
+    x, y = xy
+    for dx in (-1, 0, 1):
+        for dy in (-1, 0, 1):
+            if dx or dy:
+                d.text((x + dx, y + dy), s, font=f, fill=rgba("K"), anchor=anchor)
+    d.text((x, y), s, font=f, fill=rgba(fill), anchor=anchor)
+    return d.textbbox((x, y), s, font=f, anchor=anchor)
 
 
 def save(img, path):

@@ -1,0 +1,85 @@
+{
+  "voice": "ko-KR-SunHiNeural",
+  "rate": "+12%",
+  "engine": "edge-tts",
+  "clips": {
+    "hook_0": {
+      "file": "hook_0.mp3",
+      "say": "바나나는 왜 휘어 있을까요?",
+      "hash": "bf38e7dedb1d",
+      "sec": 2.616
+    },
+    "basics_0": {
+      "file": "basics_0.mp3",
+      "say": "식물을 키워 보면 줄기는 위로 자라요.",
+      "hash": "e96ab1150843",
+      "sec": 3.168
+    },
+    "basics_1": {
+      "file": "basics_1.mp3",
+      "say": "뿌리는 반대로 땅속 아래로 뻗고요.",
+      "hash": "d7034606bef5",
+      "sec": 3.048
+    },
+    "twist_0": {
+      "file": "twist_0.mp3",
+      "say": "그런데 바나나 송이는 거꾸로 매달려 있어요.",
+      "hash": "4a263f5a0877",
+      "sec": 3.384
+    },
+    "twist_1": {
+      "file": "twist_1.mp3",
+      "say": "그럼 열매 끝은 왜 위로 휘어 있을까요?",
+      "hash": "426654a56f1f",
+      "sec": 3.384
+    },
+    "explain_0": {
+      "file": "explain_0.mp3",
+      "say": "바나나꽃 송이는 줄기 끝에서 나온 뒤 아래로 굽어요.",
+      "hash": "4173635525cd",
+      "sec": 4.008
+    },
+    "explain_1": {
+      "file": "explain_1.mp3",
+      "say": "덮개 잎이 들리면 작은 바나나들이 드러나요.",
+      "hash": "04de91c7e032",
+      "sec": 3.504
+    },
+    "explain_2": {
+      "file": "explain_2.mp3",
+      "say": "이 열매는 중력 반대쪽, 위로 자라는 성질이 있어요.",
+      "hash": "5f9ae47045af",
+      "sec": 4.392
+    },
+    "explain_3": {
+      "file": "explain_3.mp3",
+      "say": "그래서 송이는 아래로 매달려도 끝은 위로 휘어 올라가요.",
+      "hash": "6c41ffcee394",
+      "sec": 3.96
+    },
+    "explain_4": {
+      "file": "explain_4.mp3",
+      "say": "누운 줄기가 다시 위로 고개를 드는 것처럼요.",
+      "hash": "976215b959ad",
+      "sec": 3.504
+    },
+    "answer_0": {
+      "file": "answer_0.mp3",
+      "say": "우리가 흔히 먹는 바나나는 중력 반대쪽으로 자라서 휘어요.",
+      "hash": "002635b7fb09",
+      "sec": 4.32
+    },
+    "answer_1": {
+      "file": "answer_1.mp3",
+      "say": "다만 품종마다 휘는 모양은 조금씩 달라요.",
+      "hash": "5d6a7a35cd76",
+      "sec": 3.504
+    },
+    "ending_0": {
+      "file": "ending_0.mp3",
+      "say": "오늘도 교과서 너머로!",
+      "hash": "75f7610d2579",
+      "sec": 2.304
+    }
+  }
+}

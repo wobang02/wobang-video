@@ -1,0 +1,13 @@
+{
+  "bg": "assets/bg_first.png",
+  "dim": 80,
+  "sprites": [
+    {"src": "assets/base_w_big.png", "x": 116, "y": 172, "scale": 1},
+    {"src": "assets/base_r_big.png", "x": 153, "y": 172, "scale": 1},
+    {"src": "brand/hero_cheer.png", "x": 135, "y": 290, "scale": 4}
+  ],
+  "title": ["1루 베이스가", "왜 2장?"],
+  "highlight": ["2장"],
+  "title_y": 62,
+  "size": 36
+}

@@ -1,0 +1,13 @@
+{
+  "bg": "assets/bg_hall.png",
+  "dim": 120,
+  "sprites": [
+    {"src": "assets/calendar.png", "x": 90, "y": 270, "scale": 3},
+    {"src": "assets/ring_red.png", "x": 89, "y": 284, "scale": 2},
+    {"src": "brand/hero_cheer.png", "x": 200, "y": 300, "scale": 5}
+  ],
+  "title": ["인권의 날은", "왜 12월 10일?"],
+  "highlight": ["12월 10일"],
+  "title_y": 90,
+  "size": 36
+}

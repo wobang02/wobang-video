@@ -7,14 +7,14 @@ import sys
 import qa
 import timeline
 import tts
-from common import ROOT, RENDERS, ep_dir
+from common import ROOT, RENDERS, ep_dir, render_path
 
 STEPS = ["tts", "timeline", "render", "qa"]
 
 
 def render(slug):
     RENDERS.mkdir(exist_ok=True)
-    out = RENDERS / f"{slug}.mp4"
+    out = render_path(slug)
     cmd = ["npx", "remotion", "render", "src/index.ts", "Short", str(out),
            f"--props=public/episodes/{slug}/timeline.json", "--codec=h264", "--audio-codec=aac", "--pixel-format=yuv420p", "--image-format=png",
            "--crf=18", "--overwrite", "--log=error"]

@@ -1,0 +1,79 @@
+{
+  "voice": "ko-KR-SunHiNeural",
+  "rate": "+12%",
+  "engine": "edge-tts",
+  "clips": {
+    "hook_0": {
+      "file": "hook_0.mp3",
+      "say": "우리나라 둘레를 걸어서 갈 수 있을까요?",
+      "hash": "0c05e357d0eb",
+      "sec": 3.072
+    },
+    "basics_0": {
+      "file": "basics_0.mp3",
+      "say": "우리 국토는 삼면이 바다예요.",
+      "hash": "5d96385cc7c1",
+      "sec": 2.616
+    },
+    "twist_0": {
+      "file": "twist_0.mp3",
+      "say": "바닷가와 접경지역을 잇는 코리아둘레길이 있대요.",
+      "hash": "d648bdd94d4f",
+      "sec": 3.72
+    },
+    "twist_1": {
+      "file": "twist_1.mp3",
+      "say": "어떻게 이어져 있을까요?",
+      "hash": "2c558d57b5ca",
+      "sec": 2.28
+    },
+    "explain_0": {
+      "file": "explain_0.mp3",
+      "say": "동해엔 해파랑길, 남해엔 남파랑길.",
+      "hash": "928501ce021c",
+      "sec": 3.528
+    },
+    "explain_1": {
+      "file": "explain_1.mp3",
+      "say": "서해엔 서해랑길, 북쪽엔 디엠지 평화의 길!",
+      "hash": "b880d162acff",
+      "sec": 3.864
+    },
+    "explain_2": {
+      "file": "explain_2.mp3",
+      "say": "이천구 년에 시작해 이천이십사 년 구월에 다 이어졌어요.",
+      "hash": "ea58b52d41a6",
+      "sec": 4.44
+    },
+    "explain_3": {
+      "file": "explain_3.mp3",
+      "say": "모두 이백팔십사 개 코스, 약 사천오백 킬로미터예요.",
+      "hash": "26d71be348da",
+      "sec": 4.488
+    },
+    "explain_4": {
+      "file": "explain_4.mp3",
+      "say": "길 정보는 두루누비에서 봐요.",
+      "hash": "fa26e0e28112",
+      "sec": 2.736
+    },
+    "answer_0": {
+      "file": "answer_0.mp3",
+      "say": "대한민국을 재발견하며 함께 걷는 길이래요.",
+      "hash": "51d5ea3914c2",
+      "sec": 3.408
+    },
+    "answer_1": {
+      "file": "answer_1.mp3",
+      "say": "두루누비에 적힌 가치는 평화, 만남, 치유, 상생!",
+      "hash": "a9bc578c9fa4",
+      "sec": 4.92
+    },
+    "ending_0": {
+      "file": "ending_0.mp3",
+      "say": "오늘도 교과서 너머로!",
+      "hash": "75f7610d2579",
+      "sec": 2.304
+    }
+  }
+}

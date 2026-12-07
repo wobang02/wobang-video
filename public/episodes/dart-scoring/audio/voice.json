@@ -1,0 +1,85 @@
+{
+  "voice": "ko-KR-SunHiNeural",
+  "rate": "+12%",
+  "engine": "edge-tts",
+  "clips": {
+    "hook_0": {
+      "file": "hook_0.mp3",
+      "say": "다트 한 개 최고점, 가운데일까요?",
+      "hash": "99bc15c743b5",
+      "sec": 3.216
+    },
+    "basics_0": {
+      "file": "basics_0.mp3",
+      "say": "다트판엔 일부터 이십까지 숫자가 둘러 있어요.",
+      "hash": "b54bee2c284a",
+      "sec": 3.576
+    },
+    "basics_1": {
+      "file": "basics_1.mp3",
+      "say": "점수는 곱셈으로 계산해요.",
+      "hash": "146860d9211d",
+      "sec": 2.616
+    },
+    "twist_0": {
+      "file": "twist_0.mp3",
+      "say": "한가운데 불스아이는 오십 점이에요.",
+      "hash": "0ac86f676a09",
+      "sec": 3.072
+    },
+    "twist_1": {
+      "file": "twist_1.mp3",
+      "say": "그런데 이보다 높은 칸이 있어요.",
+      "hash": "f414ef1edd59",
+      "sec": 2.76
+    },
+    "explain_0": {
+      "file": "explain_0.mp3",
+      "say": "넓은 칸은 싱글, 적힌 숫자 그대로예요.",
+      "hash": "a27d042db936",
+      "sec": 3.624
+    },
+    "explain_1": {
+      "file": "explain_1.mp3",
+      "say": "맨 바깥 좁은 링은 더블, 숫자의 두 배예요.",
+      "hash": "a2dd93155c49",
+      "sec": 3.648
+    },
+    "explain_2": {
+      "file": "explain_2.mp3",
+      "say": "안쪽 좁은 링은 트리플, 숫자의 세 배예요.",
+      "hash": "6a6a1329a316",
+      "sec": 3.696
+    },
+    "explain_3": {
+      "file": "explain_3.mp3",
+      "say": "초록 고리는 싱글 불 이십오 점, 빨간 점은 더블 불 오십 점.",
+      "hash": "a50913784702",
+      "sec": 5.04
+    },
+    "explain_4": {
+      "file": "explain_4.mp3",
+      "say": "이십 양옆엔 일과 오, 빗나가면 손해가 커요.",
+      "hash": "d977cdc0b722",
+      "sec": 4.056
+    },
+    "answer_0": {
+      "file": "answer_0.mp3",
+      "say": "그래서 한 개 최고점은 트리플 이십, 육십 점이에요!",
+      "hash": "16b5092829ab",
+      "sec": 3.984
+    },
+    "answer_1": {
+      "file": "answer_1.mp3",
+      "say": "세 개 다 넣으면 백팔십 점, 규칙상 최고예요.",
+      "hash": "95206a67f736",
+      "sec": 4.2
+    },
+    "ending_0": {
+      "file": "ending_0.mp3",
+      "say": "오늘도 교과서 너머로!",
+      "hash": "75f7610d2579",
+      "sec": 2.304
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "voice": "ko-KR-SunHiNeural",
+  "rate": "+12%",
+  "engine": "edge-tts",
+  "clips": {
+    "hook_0": {
+      "file": "hook_0.mp3",
+      "say": "성격에 맞는 직업이 따로 있을까요?",
+      "hash": "ec915b93b71d",
+      "sec": 2.856
+    },
+    "basics_0": {
+      "file": "basics_0.mp3",
+      "say": "심리학자 홀랜드는 흥미를 여섯 가지로 나눴어요.",
+      "hash": "c61faac0c66e",
+      "sec": 3.744
+    },
+    "twist_0": {
+      "file": "twist_0.mp3",
+      "say": "같은 일 하는 사람끼리 성격이 비슷한 편이라 봤죠.",
+      "hash": "76965e1d930e",
+      "sec": 3.864
+    },
+    "twist_1": {
+      "file": "twist_1.mp3",
+      "say": "그럼 내게 맞는 직업도 딱 하나일까요?",
+      "hash": "d5ac3e168206",
+      "sec": 3.216
+    },
+    "explain_0": {
+      "file": "explain_0.mp3",
+      "say": "현실형부터 관습형까지 육각형에 놓아 볼게요.",
+      "hash": "8b5b13c57418",
+      "sec": 3.696
+    },
+    "explain_1": {
+      "file": "explain_1.mp3",
+      "say": "만들기, 탐구, 표현, 돕기, 이끌기, 정리!",
+      "hash": "3570e2a22a1c",
+      "sec": 5.232
+    },
+    "explain_2": {
+      "file": "explain_2.mp3",
+      "say": "이웃은 서로 비슷하고, 맞은편은 가장 덜 비슷해요.",
+      "hash": "df9c998fa521",
+      "sec": 4.44
+    },
+    "explain_3": {
+      "file": "explain_3.mp3",
+      "say": "사람은 대부분 두세 유형의 조합, 홀랜드 코드로 봐요.",
+      "hash": "6931a0db0bd3",
+      "sec": 4.368
+    },
+    "answer_0": {
+      "file": "answer_0.mp3",
+      "say": "맞는 일을 하면 더 만족하는 경향이 있지만, 전부는 아니에요.",
+      "hash": "f5f5877bf38a",
+      "sec": 4.68
+    },
+    "answer_1": {
+      "file": "answer_1.mp3",
+      "say": "검사는 정답이 아니라 나를 알아보는 도구예요.",
+      "hash": "914e9ca7659e",
+      "sec": 3.6
+    },
+    "ending_0": {
+      "file": "ending_0.mp3",
+      "say": "오늘도 교과서 너머로!",
+      "hash": "75f7610d2579",
+      "sec": 2.304
+    }
+  }
+}

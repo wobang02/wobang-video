@@ -1,0 +1,12 @@
+{
+  "bg": "assets/bg_day.png",
+  "dim": 70,
+  "sprites": [
+    {"src": "assets/moon_full.png", "x": 90, "y": 232, "scale": 4},
+    {"src": "brand/hero_idle.png", "x": 200, "y": 330, "scale": 5}
+  ],
+  "title": ["달은 왜", "낮에도 보일까?"],
+  "highlight": ["낮에도"],
+  "title_y": 66,
+  "size": 36
+}

@@ -1,0 +1,79 @@
+{
+  "voice": "ko-KR-SunHiNeural",
+  "rate": "+12%",
+  "engine": "edge-tts",
+  "clips": {
+    "hook_0": {
+      "file": "hook_0.mp3",
+      "say": "안 나누고 삼의 배수를 알 수 있을까요?",
+      "hash": "77667a397074",
+      "sec": 3.24
+    },
+    "basics_0": {
+      "file": "basics_0.mp3",
+      "say": "이의 배수와 오의 배수는 일의 자리만 보면 돼요.",
+      "hash": "1ca2a06f99a1",
+      "sec": 3.696
+    },
+    "twist_0": {
+      "file": "twist_0.mp3",
+      "say": "그런데 삼의 배수는 자리 숫자를 더하죠.",
+      "hash": "e612dd20f50c",
+      "sec": 3.36
+    },
+    "twist_1": {
+      "file": "twist_1.mp3",
+      "say": "왜 일의 자리가 아니라 합을 볼까요?",
+      "hash": "a5b7997bdf4d",
+      "sec": 2.76
+    },
+    "explain_0": {
+      "file": "explain_0.mp3",
+      "say": "비밀은 십은 구 더하기 일이라는 데 있어요.",
+      "hash": "013d2353fd77",
+      "sec": 3.408
+    },
+    "explain_1": {
+      "file": "explain_1.mp3",
+      "say": "칠백삼십팔을 자리별로 나눠 볼게요.",
+      "hash": "ccafc8bfcd5b",
+      "sec": 3.144
+    },
+    "explain_2": {
+      "file": "explain_2.mp3",
+      "say": "백은 구십구 더하기 일, 십은 구 더하기 일이에요.",
+      "hash": "c41789b94c33",
+      "sec": 3.936
+    },
+    "explain_3": {
+      "file": "explain_3.mp3",
+      "say": "구십구와 구는 삼으로도 구로도 나누어떨어져요.",
+      "hash": "36921165db58",
+      "sec": 3.84
+    },
+    "explain_4": {
+      "file": "explain_4.mp3",
+      "say": "남는 건 칠 더하기 삼 더하기 팔, 자리 숫자의 합이에요.",
+      "hash": "bc0d39b692a9",
+      "sec": 4.56
+    },
+    "answer_0": {
+      "file": "answer_0.mp3",
+      "say": "합이 십팔이니까 칠백삼십팔은 삼과 구의 배수예요.",
+      "hash": "56df57825b79",
+      "sec": 4.104
+    },
+    "answer_1": {
+      "file": "answer_1.mp3",
+      "say": "사의 배수는 끝 두 자리만 보면 돼요.",
+      "hash": "f4a2204798f2",
+      "sec": 3.24
+    },
+    "ending_0": {
+      "file": "ending_0.mp3",
+      "say": "오늘도 교과서 너머로!",
+      "hash": "75f7610d2579",
+      "sec": 2.304
+    }
+  }
+}

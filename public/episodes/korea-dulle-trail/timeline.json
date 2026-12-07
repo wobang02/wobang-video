@@ -1,0 +1,2745 @@
+{
+  "episode": "korea-dulle-trail",
+  "fps": 30,
+  "durationInFrames": 1567,
+  "knowledge": "코리아둘레길은 4개 길을 이은\n약 4,500km 걷기여행길이다",
+  "topic": "우리나라 가장자리를 걸어서 이을 수 있을까?",
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "dur": 109,
+      "bg": "episodes/korea-dulle-trail/assets/bg_sea.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/map_land.png",
+          "x": 135,
+          "y": 165,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 9
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/ring_white.png",
+          "x": 135,
+          "y": 165,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 12
+            },
+            {
+              "opacity": 1,
+              "f": 15
+            },
+            {
+              "opacity": 0.1,
+              "f": 18
+            },
+            {
+              "opacity": 1,
+              "f": 21
+            },
+            {
+              "opacity": 0.1,
+              "f": 24
+            },
+            {
+              "opacity": 1,
+              "f": 27
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/ring_glow.png",
+          "x": 135,
+          "y": 165,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 30
+            },
+            {
+              "opacity": 1,
+              "f": 33
+            },
+            {
+              "opacity": 1,
+              "f": 43
+            },
+            {
+              "opacity": 0,
+              "f": 51
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 215,
+          "y": 262,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 215,
+          "y": 224,
+          "loop": "float",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 96
+            },
+            {
+              "scale": 3,
+              "f": 101
+            },
+            {
+              "scale": 2,
+              "f": 105
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 97,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "basics",
+      "from": 109,
+      "dur": 191,
+      "bg": "episodes/korea-dulle-trail/assets/bg_sea.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/map_land.png",
+          "x": 135,
+          "y": 165,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/wave.png",
+          "x": 228,
+          "scale": 2,
+          "loop": "float",
+          "keys": [
+            {
+              "y": 140,
+              "opacity": 0,
+              "f": 31
+            },
+            {
+              "y": 130,
+              "opacity": 1,
+              "f": 40
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/wave.png",
+          "x": 236,
+          "scale": 2,
+          "loop": "float",
+          "keys": [
+            {
+              "y": 195,
+              "opacity": 0,
+              "f": 31
+            },
+            {
+              "y": 185,
+              "opacity": 1,
+              "f": 40
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "동해",
+          "x": 232,
+          "y": 105,
+          "size": 14,
+          "color": "W",
+          "loop": "pulse",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 34
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 43
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/wave.png",
+          "x": 150,
+          "scale": 2,
+          "loop": "float",
+          "keys": [
+            {
+              "y": 260,
+              "opacity": 0,
+              "f": 46
+            },
+            {
+              "y": 250,
+              "opacity": 1,
+              "f": 55
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/wave.png",
+          "x": 205,
+          "scale": 2,
+          "loop": "float",
+          "keys": [
+            {
+              "y": 248,
+              "opacity": 0,
+              "f": 46
+            },
+            {
+              "y": 238,
+              "opacity": 1,
+              "f": 55
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "남해",
+          "x": 180,
+          "y": 272,
+          "size": 14,
+          "color": "W",
+          "loop": "pulse",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 49
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 58
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/wave.png",
+          "x": 38,
+          "scale": 2,
+          "loop": "float",
+          "keys": [
+            {
+              "y": 150,
+              "opacity": 0,
+              "f": 61
+            },
+            {
+              "y": 140,
+              "opacity": 1,
+              "f": 70
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/wave.png",
+          "x": 46,
+          "scale": 2,
+          "loop": "float",
+          "keys": [
+            {
+              "y": 205,
+              "opacity": 0,
+              "f": 61
+            },
+            {
+              "y": 195,
+              "opacity": 1,
+              "f": 70
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "서해",
+          "x": 40,
+          "y": 112,
+          "size": 14,
+          "color": "W",
+          "loop": "pulse",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 64
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 73
+            }
+          ]
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "id": "twist",
+      "from": 300,
+      "dur": 240,
+      "bg": "episodes/korea-dulle-trail/assets/bg_sea.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/map_land.png",
+          "x": 135,
+          "y": 165,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/seg_grey_haeparang.png",
+          "x": 135,
+          "y": 165,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 22
+            },
+            {
+              "opacity": 1,
+              "f": 28
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/seg_grey_namparang.png",
+          "x": 135,
+          "y": 165,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 31
+            },
+            {
+              "opacity": 1,
+              "f": 37
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/seg_grey_seohaerang.png",
+          "x": 135,
+          "y": 165,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 40
+            },
+            {
+              "opacity": 1,
+              "f": 46
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/seg_grey_dmz.png",
+          "x": 135,
+          "y": 165,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 49
+            },
+            {
+              "opacity": 1,
+              "f": 55
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "코리아둘레길",
+          "x": 135,
+          "y": 54,
+          "size": 15,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 58
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 67
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 206,
+          "y": 128,
+          "loop": "float",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 190
+            },
+            {
+              "scale": 3,
+              "f": 194
+            },
+            {
+              "scale": 2,
+              "f": 199
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 150,
+          "y": 240,
+          "loop": "float",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 194
+            },
+            {
+              "scale": 3,
+              "f": 199
+            },
+            {
+              "scale": 2,
+              "f": 203
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 68,
+          "y": 160,
+          "loop": "float",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 199
+            },
+            {
+              "scale": 3,
+              "f": 203
+            },
+            {
+              "scale": 2,
+              "f": 208
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 122,
+          "y": 84,
+          "loop": "float",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 204
+            },
+            {
+              "scale": 3,
+              "f": 208
+            },
+            {
+              "scale": 2,
+              "f": 212
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "walk",
+          "y": 262,
+          "scale": 2,
+          "keys": [
+            {
+              "x": -20,
+              "opacity": 1,
+              "f": 130
+            },
+            {
+              "x": 45,
+              "f": 172
+            },
+            {
+              "opacity": 0,
+              "f": 174
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 45,
+          "y": 262,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "rot": 0,
+              "f": 172
+            },
+            {
+              "opacity": 1,
+              "f": 174
+            },
+            {
+              "rot": -12,
+              "f": 187
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 491,
+          "volume": 0.15
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 496,
+          "volume": 0.15
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 500,
+          "volume": 0.2
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 505,
+          "volume": 0.2
+        }
+      ]
+    },
+    {
+      "id": "explain",
+      "from": 540,
+      "dur": 626,
+      "bg": "episodes/korea-dulle-trail/assets/bg_sea.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/map_land.png",
+          "keys": [
+            {
+              "x": 135,
+              "y": 165,
+              "scale": 2,
+              "f": 10
+            },
+            {
+              "x": 135,
+              "scale": 2,
+              "f": 241
+            },
+            {
+              "x": 62,
+              "scale": 1,
+              "f": 256
+            },
+            {
+              "x": 62,
+              "scale": 1,
+              "f": 385
+            },
+            {
+              "x": 135,
+              "scale": 2,
+              "f": 400
+            },
+            {
+              "opacity": 1,
+              "f": 527
+            },
+            {
+              "opacity": 0,
+              "f": 539
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/seg_grey_haeparang.png",
+          "keys": [
+            {
+              "x": 135,
+              "y": 165,
+              "scale": 2,
+              "f": 10
+            },
+            {
+              "x": 135,
+              "scale": 2,
+              "f": 241
+            },
+            {
+              "x": 62,
+              "scale": 1,
+              "f": 256
+            },
+            {
+              "x": 62,
+              "scale": 1,
+              "f": 385
+            },
+            {
+              "x": 135,
+              "scale": 2,
+              "f": 400
+            },
+            {
+              "opacity": 1,
+              "f": 527
+            },
+            {
+              "opacity": 0,
+              "f": 539
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/seg_grey_namparang.png",
+          "keys": [
+            {
+              "x": 135,
+              "y": 165,
+              "scale": 2,
+              "f": 10
+            },
+            {
+              "x": 135,
+              "scale": 2,
+              "f": 241
+            },
+            {
+              "x": 62,
+              "scale": 1,
+              "f": 256
+            },
+            {
+              "x": 62,
+              "scale": 1,
+              "f": 385
+            },
+            {
+              "x": 135,
+              "scale": 2,
+              "f": 400
+            },
+            {
+              "opacity": 1,
+              "f": 527
+            },
+            {
+              "opacity": 0,
+              "f": 539
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/seg_grey_seohaerang.png",
+          "keys": [
+            {
+              "x": 135,
+              "y": 165,
+              "scale": 2,
+              "f": 10
+            },
+            {
+              "x": 135,
+              "scale": 2,
+              "f": 241
+            },
+            {
+              "x": 62,
+              "scale": 1,
+              "f": 256
+            },
+            {
+              "x": 62,
+              "scale": 1,
+              "f": 385
+            },
+            {
+              "x": 135,
+              "scale": 2,
+              "f": 400
+            },
+            {
+              "opacity": 1,
+              "f": 527
+            },
+            {
+              "opacity": 0,
+              "f": 539
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/seg_grey_dmz.png",
+          "keys": [
+            {
+              "x": 135,
+              "y": 165,
+              "scale": 2,
+              "f": 10
+            },
+            {
+              "x": 135,
+              "scale": 2,
+              "f": 241
+            },
+            {
+              "x": 62,
+              "scale": 1,
+              "f": 256
+            },
+            {
+              "x": 62,
+              "scale": 1,
+              "f": 385
+            },
+            {
+              "x": 135,
+              "scale": 2,
+              "f": 400
+            },
+            {
+              "opacity": 1,
+              "f": 527
+            },
+            {
+              "opacity": 0,
+              "f": 539
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/route_haeparang.png",
+          "keys": [
+            {
+              "x": 135,
+              "y": 165,
+              "scale": 2,
+              "f": 10
+            },
+            {
+              "opacity": 0,
+              "f": 16
+            },
+            {
+              "opacity": 1,
+              "f": 20
+            },
+            {
+              "opacity": 0.3,
+              "f": 25
+            },
+            {
+              "opacity": 1,
+              "f": 30
+            },
+            {
+              "x": 135,
+              "scale": 2,
+              "f": 241
+            },
+            {
+              "x": 62,
+              "scale": 1,
+              "f": 256
+            },
+            {
+              "x": 62,
+              "scale": 1,
+              "f": 385
+            },
+            {
+              "x": 135,
+              "scale": 2,
+              "f": 400
+            },
+            {
+              "opacity": 1,
+              "f": 527
+            },
+            {
+              "opacity": 0,
+              "f": 539
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/route_namparang.png",
+          "keys": [
+            {
+              "x": 135,
+              "y": 165,
+              "scale": 2,
+              "f": 10
+            },
+            {
+              "opacity": 0,
+              "f": 61
+            },
+            {
+              "opacity": 1,
+              "f": 65
+            },
+            {
+              "opacity": 0.3,
+              "f": 70
+            },
+            {
+              "opacity": 1,
+              "f": 74
+            },
+            {
+              "x": 135,
+              "scale": 2,
+              "f": 241
+            },
+            {
+              "x": 62,
+              "scale": 1,
+              "f": 256
+            },
+            {
+              "x": 62,
+              "scale": 1,
+              "f": 385
+            },
+            {
+              "x": 135,
+              "scale": 2,
+              "f": 400
+            },
+            {
+              "opacity": 1,
+              "f": 527
+            },
+            {
+              "opacity": 0,
+              "f": 539
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/route_seohaerang.png",
+          "keys": [
+            {
+              "x": 135,
+              "y": 165,
+              "scale": 2,
+              "f": 10
+            },
+            {
+              "opacity": 0,
+              "f": 130
+            },
+            {
+              "opacity": 1,
+              "f": 134
+            },
+            {
+              "opacity": 0.3,
+              "f": 139
+            },
+            {
+              "opacity": 1,
+              "f": 144
+            },
+            {
+              "x": 135,
+              "scale": 2,
+              "f": 241
+            },
+            {
+              "x": 62,
+              "scale": 1,
+              "f": 256
+            },
+            {
+              "x": 62,
+              "scale": 1,
+              "f": 385
+            },
+            {
+              "x": 135,
+              "scale": 2,
+              "f": 400
+            },
+            {
+              "opacity": 1,
+              "f": 527
+            },
+            {
+              "opacity": 0,
+              "f": 539
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/route_dmz.png",
+          "keys": [
+            {
+              "x": 135,
+              "y": 165,
+              "scale": 2,
+              "f": 10
+            },
+            {
+              "opacity": 0,
+              "f": 178
+            },
+            {
+              "opacity": 1,
+              "f": 182
+            },
+            {
+              "opacity": 0.3,
+              "f": 187
+            },
+            {
+              "opacity": 1,
+              "f": 192
+            },
+            {
+              "x": 135,
+              "scale": 2,
+              "f": 241
+            },
+            {
+              "x": 62,
+              "scale": 1,
+              "f": 256
+            },
+            {
+              "x": 62,
+              "scale": 1,
+              "f": 385
+            },
+            {
+              "x": 135,
+              "scale": 2,
+              "f": 400
+            },
+            {
+              "opacity": 1,
+              "f": 527
+            },
+            {
+              "opacity": 0,
+              "f": 539
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "walk",
+          "scale": 1,
+          "keys": [
+            {
+              "x": 153,
+              "y": 62,
+              "opacity": 0,
+              "f": 16
+            },
+            {
+              "opacity": 1,
+              "f": 22
+            },
+            {
+              "x": 180,
+              "y": 112,
+              "f": 58
+            },
+            {
+              "x": 186,
+              "y": 170,
+              "f": 100
+            },
+            {
+              "opacity": 1,
+              "f": 118
+            },
+            {
+              "opacity": 0,
+              "f": 127
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/plate_small.png",
+          "x": 230,
+          "y": 116,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 25
+            },
+            {
+              "opacity": 1,
+              "f": 34
+            },
+            {
+              "opacity": 1,
+              "f": 239
+            },
+            {
+              "opacity": 0,
+              "f": 247
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "해파랑길",
+          "x": 230,
+          "y": 116,
+          "size": 12,
+          "color": "b",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 25
+            },
+            {
+              "opacity": 1,
+              "f": 34
+            },
+            {
+              "opacity": 1,
+              "f": 239
+            },
+            {
+              "opacity": 0,
+              "f": 247
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/plate_small.png",
+          "x": 192,
+          "y": 246,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 70
+            },
+            {
+              "opacity": 1,
+              "f": 79
+            },
+            {
+              "opacity": 1,
+              "f": 239
+            },
+            {
+              "opacity": 0,
+              "f": 247
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "남파랑길",
+          "x": 192,
+          "y": 246,
+          "size": 11,
+          "color": "c",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 70
+            },
+            {
+              "opacity": 1,
+              "f": 79
+            },
+            {
+              "opacity": 1,
+              "f": 239
+            },
+            {
+              "opacity": 0,
+              "f": 247
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "서해랑길",
+          "x": 38,
+          "y": 176,
+          "size": 12,
+          "color": "o",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 139
+            },
+            {
+              "opacity": 1,
+              "f": 148
+            },
+            {
+              "opacity": 1,
+              "f": 239
+            },
+            {
+              "opacity": 0,
+              "f": 247
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/plate_wide.png",
+          "x": 76,
+          "y": 58,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 184
+            },
+            {
+              "opacity": 1,
+              "f": 193
+            },
+            {
+              "opacity": 1,
+              "f": 239
+            },
+            {
+              "opacity": 0,
+              "f": 247
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "DMZ 평화의 길",
+          "x": 76,
+          "y": 58,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 184
+            },
+            {
+              "opacity": 1,
+              "f": 193
+            },
+            {
+              "opacity": 1,
+              "f": 239
+            },
+            {
+              "opacity": 0,
+              "f": 247
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/observatory.png",
+          "x": 172,
+          "y": 74,
+          "loop": "pulse",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 214
+            },
+            {
+              "scale": 3,
+              "f": 218
+            },
+            {
+              "scale": 2,
+              "f": 223
+            },
+            {
+              "opacity": 1,
+              "f": 239
+            },
+            {
+              "opacity": 0,
+              "f": 247
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 188,
+          "y": 64,
+          "scale": 2,
+          "loop": "twinkle",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 220
+            },
+            {
+              "opacity": 1,
+              "f": 223
+            },
+            {
+              "opacity": 1,
+              "f": 239
+            },
+            {
+              "opacity": 0,
+              "f": 247
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/plate_wide.png",
+          "x": 208,
+          "y": 50,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 220
+            },
+            {
+              "opacity": 1,
+              "f": 229
+            },
+            {
+              "opacity": 1,
+              "f": 239
+            },
+            {
+              "opacity": 0,
+              "f": 247
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "고성 통일전망대",
+          "x": 208,
+          "y": 50,
+          "size": 14,
+          "color": "Y",
+          "font": "sans",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 220
+            },
+            {
+              "opacity": 1,
+              "f": 229
+            },
+            {
+              "opacity": 1,
+              "f": 239
+            },
+            {
+              "opacity": 0,
+              "f": 247
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/cell_off.png",
+          "x": 185,
+          "y": 72,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 250
+            },
+            {
+              "opacity": 1,
+              "f": 257
+            },
+            {
+              "opacity": 1,
+              "f": 380
+            },
+            {
+              "opacity": 0,
+              "f": 390
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/cell_on.png",
+          "x": 185,
+          "y": 72,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 253
+            },
+            {
+              "opacity": 1,
+              "f": 257
+            },
+            {
+              "opacity": 1,
+              "f": 380
+            },
+            {
+              "opacity": 0,
+              "f": 390
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2009\n조성 시작",
+          "x": 185,
+          "y": 72,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 250
+            },
+            {
+              "opacity": 1,
+              "f": 257
+            },
+            {
+              "opacity": 1,
+              "f": 380
+            },
+            {
+              "opacity": 0,
+              "f": 390
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/cell_off.png",
+          "x": 185,
+          "y": 118,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 252
+            },
+            {
+              "opacity": 1,
+              "f": 259
+            },
+            {
+              "opacity": 1,
+              "f": 380
+            },
+            {
+              "opacity": 0,
+              "f": 390
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/cell_on.png",
+          "x": 185,
+          "y": 118,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 277
+            },
+            {
+              "opacity": 1,
+              "f": 281
+            },
+            {
+              "opacity": 1,
+              "f": 380
+            },
+            {
+              "opacity": 0,
+              "f": 390
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2016\n해파랑",
+          "x": 185,
+          "y": 118,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 252
+            },
+            {
+              "opacity": 1,
+              "f": 259
+            },
+            {
+              "opacity": 1,
+              "f": 380
+            },
+            {
+              "opacity": 0,
+              "f": 390
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/cell_off.png",
+          "x": 185,
+          "y": 164,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 253
+            },
+            {
+              "opacity": 1,
+              "f": 260
+            },
+            {
+              "opacity": 1,
+              "f": 380
+            },
+            {
+              "opacity": 0,
+              "f": 390
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/cell_on.png",
+          "x": 185,
+          "y": 164,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 286
+            },
+            {
+              "opacity": 1,
+              "f": 291
+            },
+            {
+              "opacity": 1,
+              "f": 380
+            },
+            {
+              "opacity": 0,
+              "f": 390
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2020\n남파랑",
+          "x": 185,
+          "y": 164,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 253
+            },
+            {
+              "opacity": 1,
+              "f": 260
+            },
+            {
+              "opacity": 1,
+              "f": 380
+            },
+            {
+              "opacity": 0,
+              "f": 390
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/cell_off.png",
+          "x": 185,
+          "y": 210,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 255
+            },
+            {
+              "opacity": 1,
+              "f": 262
+            },
+            {
+              "opacity": 1,
+              "f": 380
+            },
+            {
+              "opacity": 0,
+              "f": 390
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/cell_on.png",
+          "x": 185,
+          "y": 210,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 295
+            },
+            {
+              "opacity": 1,
+              "f": 299
+            },
+            {
+              "opacity": 1,
+              "f": 380
+            },
+            {
+              "opacity": 0,
+              "f": 390
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2022\n서해랑",
+          "x": 185,
+          "y": 210,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 255
+            },
+            {
+              "opacity": 1,
+              "f": 262
+            },
+            {
+              "opacity": 1,
+              "f": 380
+            },
+            {
+              "opacity": 0,
+              "f": 390
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/cell_off.png",
+          "x": 185,
+          "y": 256,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 256
+            },
+            {
+              "opacity": 1,
+              "f": 263
+            },
+            {
+              "opacity": 1,
+              "f": 380
+            },
+            {
+              "opacity": 0,
+              "f": 390
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/cell_hi.png",
+          "x": 185,
+          "y": 256,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 310
+            },
+            {
+              "opacity": 1,
+              "f": 315
+            },
+            {
+              "opacity": 1,
+              "f": 380
+            },
+            {
+              "opacity": 0,
+              "f": 390
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2024.9\n전 구간 개통",
+          "x": 185,
+          "y": 256,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 256
+            },
+            {
+              "opacity": 1,
+              "f": 263
+            },
+            {
+              "opacity": 1,
+              "f": 380
+            },
+            {
+              "opacity": 0,
+              "f": 390
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/arrow.png",
+          "x": 131,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 72,
+              "f": 253
+            },
+            {
+              "opacity": 1,
+              "f": 257
+            },
+            {
+              "y": 118,
+              "f": 277
+            },
+            {
+              "y": 164,
+              "f": 286
+            },
+            {
+              "y": 210,
+              "f": 295
+            },
+            {
+              "y": 256,
+              "f": 310
+            },
+            {
+              "opacity": 1,
+              "f": 380
+            },
+            {
+              "opacity": 0,
+              "f": 390
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/ring_glow.png",
+          "keys": [
+            {
+              "x": 135,
+              "y": 165,
+              "scale": 2,
+              "f": 10
+            },
+            {
+              "x": 135,
+              "scale": 2,
+              "f": 241
+            },
+            {
+              "x": 62,
+              "scale": 1,
+              "f": 256
+            },
+            {
+              "x": 62,
+              "scale": 1,
+              "f": 385
+            },
+            {
+              "x": 135,
+              "scale": 2,
+              "f": 400
+            },
+            {
+              "opacity": 0,
+              "f": 463
+            },
+            {
+              "opacity": 1,
+              "f": 466
+            },
+            {
+              "opacity": 0.3,
+              "f": 472
+            },
+            {
+              "opacity": 1,
+              "f": 478
+            },
+            {
+              "opacity": 0.3,
+              "f": 484
+            },
+            {
+              "opacity": 1,
+              "f": 490
+            },
+            {
+              "opacity": 1,
+              "f": 527
+            },
+            {
+              "opacity": 0,
+              "f": 539
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "284 코스",
+          "x": 210,
+          "y": 236,
+          "size": 13,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 403
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 412
+            },
+            {
+              "opacity": 1,
+              "f": 527
+            },
+            {
+              "opacity": 0,
+              "f": 536
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "약 4,500km",
+          "x": 205,
+          "y": 262,
+          "size": 16,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 463
+            },
+            {
+              "opacity": 1,
+              "f": 466
+            },
+            {
+              "scale": 1.3,
+              "f": 470
+            },
+            {
+              "scale": 1,
+              "f": 476
+            },
+            {
+              "opacity": 1,
+              "f": 527
+            },
+            {
+              "opacity": 0,
+              "f": 536
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/phone.png",
+          "x": 135,
+          "y": 168,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 530
+            },
+            {
+              "scale": 2.4,
+              "f": 538
+            },
+            {
+              "scale": 2,
+              "f": 542
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "두루누비",
+          "x": 135,
+          "y": 68,
+          "size": 16,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 551
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 560
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "= 정보 누리집·앱",
+          "x": 135,
+          "y": 88,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 560
+            },
+            {
+              "opacity": 1,
+              "f": 569
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/stamp_mark.png",
+          "x": 150,
+          "y": 212,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 584
+            },
+            {
+              "opacity": 1,
+              "f": 586
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/stamp.png",
+          "x": 150,
+          "scale": 3,
+          "keys": [
+            {
+              "y": 130,
+              "opacity": 0,
+              "f": 569
+            },
+            {
+              "opacity": 1,
+              "f": 574
+            },
+            {
+              "y": 200,
+              "f": 584
+            },
+            {
+              "y": 160,
+              "f": 593
+            },
+            {
+              "opacity": 1,
+              "f": 602
+            },
+            {
+              "opacity": 0,
+              "f": 608
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 62,
+          "y": 244,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 539
+            },
+            {
+              "opacity": 1,
+              "f": 548
+            },
+            {
+              "opacity": 1,
+              "f": 586
+            },
+            {
+              "opacity": 0,
+              "f": 587
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "cheer",
+          "x": 62,
+          "y": 244,
+          "scale": 2,
+          "loop": "bob",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 586
+            },
+            {
+              "opacity": 1,
+              "f": 587
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 781,
+          "volume": 0.15
+        },
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 1006,
+          "volume": 0.15
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "from": 1166,
+      "dur": 281,
+      "bg": "episodes/korea-dulle-trail/assets/bg_dusk.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/map_land.png",
+          "keys": [
+            {
+              "x": 135,
+              "y": 188,
+              "scale": 2,
+              "f": 10
+            },
+            {
+              "x": 135,
+              "y": 188,
+              "scale": 2,
+              "f": 117
+            },
+            {
+              "y": 134,
+              "scale": 1,
+              "f": 132
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/route_haeparang.png",
+          "keys": [
+            {
+              "x": 135,
+              "y": 188,
+              "scale": 2,
+              "f": 10
+            },
+            {
+              "x": 135,
+              "y": 188,
+              "scale": 2,
+              "f": 117
+            },
+            {
+              "y": 134,
+              "scale": 1,
+              "f": 132
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/route_namparang.png",
+          "keys": [
+            {
+              "x": 135,
+              "y": 188,
+              "scale": 2,
+              "f": 10
+            },
+            {
+              "x": 135,
+              "y": 188,
+              "scale": 2,
+              "f": 117
+            },
+            {
+              "y": 134,
+              "scale": 1,
+              "f": 132
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/route_seohaerang.png",
+          "keys": [
+            {
+              "x": 135,
+              "y": 188,
+              "scale": 2,
+              "f": 10
+            },
+            {
+              "x": 135,
+              "y": 188,
+              "scale": 2,
+              "f": 117
+            },
+            {
+              "y": 134,
+              "scale": 1,
+              "f": 132
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/route_dmz.png",
+          "keys": [
+            {
+              "x": 135,
+              "y": 188,
+              "scale": 2,
+              "f": 10
+            },
+            {
+              "x": 135,
+              "y": 188,
+              "scale": 2,
+              "f": 117
+            },
+            {
+              "y": 134,
+              "scale": 1,
+              "f": 132
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "비전: 대한민국을 재발견하며",
+          "x": 135,
+          "y": 48,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 16
+            },
+            {
+              "opacity": 1,
+              "f": 25
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "함께 걷는 길",
+          "x": 135,
+          "y": 62,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 16
+            },
+            {
+              "opacity": 1,
+              "f": 25
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "함께 걷는 길",
+          "x": 135,
+          "y": 62,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 70
+            },
+            {
+              "opacity": 1,
+              "f": 79
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "walk",
+          "scale": 2,
+          "loop": "bob",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 1
+            },
+            {
+              "x": 157,
+              "y": 92,
+              "f": 1
+            },
+            {
+              "opacity": 1,
+              "f": 6
+            },
+            {
+              "x": 178,
+              "y": 136,
+              "f": 26
+            },
+            {
+              "x": 185,
+              "y": 192,
+              "f": 52
+            },
+            {
+              "x": 157,
+              "y": 214,
+              "f": 78
+            },
+            {
+              "x": 108,
+              "y": 228,
+              "f": 103
+            },
+            {
+              "opacity": 1,
+              "f": 111
+            },
+            {
+              "opacity": 0,
+              "f": 120
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/walker_R.png",
+          "scale": 2,
+          "loop": "bob",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 26
+            },
+            {
+              "x": 157,
+              "y": 96,
+              "f": 26
+            },
+            {
+              "opacity": 1,
+              "f": 31
+            },
+            {
+              "x": 178,
+              "y": 140,
+              "f": 52
+            },
+            {
+              "x": 185,
+              "y": 196,
+              "f": 78
+            },
+            {
+              "x": 157,
+              "y": 218,
+              "f": 103
+            },
+            {
+              "opacity": 1,
+              "f": 111
+            },
+            {
+              "opacity": 0,
+              "f": 120
+            },
+            {
+              "x": 108,
+              "y": 232,
+              "f": 128
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/walker_G.png",
+          "scale": 2,
+          "loop": "bob",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 52
+            },
+            {
+              "x": 157,
+              "y": 96,
+              "f": 52
+            },
+            {
+              "opacity": 1,
+              "f": 56
+            },
+            {
+              "x": 178,
+              "y": 140,
+              "f": 78
+            },
+            {
+              "x": 185,
+              "y": 196,
+              "f": 103
+            },
+            {
+              "opacity": 1,
+              "f": 111
+            },
+            {
+              "opacity": 0,
+              "f": 120
+            },
+            {
+              "x": 157,
+              "y": 218,
+              "f": 128
+            },
+            {
+              "x": 108,
+              "y": 232,
+              "f": 154
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/walker_c.png",
+          "scale": 2,
+          "loop": "bob",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 78
+            },
+            {
+              "x": 157,
+              "y": 96,
+              "f": 78
+            },
+            {
+              "opacity": 1,
+              "f": 82
+            },
+            {
+              "x": 178,
+              "y": 140,
+              "f": 103
+            },
+            {
+              "opacity": 1,
+              "f": 111
+            },
+            {
+              "opacity": 0,
+              "f": 120
+            },
+            {
+              "x": 185,
+              "y": 196,
+              "f": 128
+            },
+            {
+              "x": 157,
+              "y": 218,
+              "f": 154
+            },
+            {
+              "x": 108,
+              "y": 232,
+              "f": 180
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "cheer",
+          "x": 222,
+          "y": 140,
+          "scale": 2,
+          "loop": "bob",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 129
+            },
+            {
+              "opacity": 1,
+              "f": 138
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "두루누비 공식 소개",
+          "x": 135,
+          "y": 204,
+          "size": 12,
+          "color": "w",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 168
+            },
+            {
+              "opacity": 1,
+              "f": 177
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/card_peace.png",
+          "x": 36,
+          "y": 252,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 189
+            },
+            {
+              "scale": 2.2,
+              "f": 193
+            },
+            {
+              "scale": 2,
+              "f": 198
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "평화",
+          "x": 36,
+          "y": 278,
+          "size": 12,
+          "color": "B",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 195
+            },
+            {
+              "opacity": 1,
+              "f": 198
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/card_meet.png",
+          "x": 102,
+          "y": 252,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 210
+            },
+            {
+              "scale": 2.2,
+              "f": 214
+            },
+            {
+              "scale": 2,
+              "f": 219
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "만남",
+          "x": 102,
+          "y": 278,
+          "size": 12,
+          "color": "B",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 216
+            },
+            {
+              "opacity": 1,
+              "f": 219
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/card_heal.png",
+          "x": 168,
+          "y": 252,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 231
+            },
+            {
+              "scale": 2.2,
+              "f": 236
+            },
+            {
+              "scale": 2,
+              "f": 240
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "치유",
+          "x": 168,
+          "y": 278,
+          "size": 12,
+          "color": "B",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 237
+            },
+            {
+              "opacity": 1,
+              "f": 240
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-dulle-trail/assets/card_together.png",
+          "x": 234,
+          "y": 252,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 258
+            },
+            {
+              "scale": 2.2,
+              "f": 262
+            },
+            {
+              "scale": 2,
+              "f": 267
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "상생",
+          "x": 234,
+          "y": 278,
+          "size": 12,
+          "color": "B",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 264
+            },
+            {
+              "opacity": 1,
+              "f": 267
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 1434,
+          "volume": 0.2
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "from": 1447,
+      "dur": 120,
+      "bg": "episodes/korea-dulle-trail/assets/bg_dusk.png",
+      "objects": [],
+      "sfx": []
+    }
+  ],
+  "lines": [
+    {
+      "scene": "hook",
+      "from": 3,
+      "dur": 103,
+      "text": "우리나라 둘레를\n걸어서 갈 수 있을까요?",
+      "hl": [
+        "둘레"
+      ],
+      "audio": "episodes/korea-dulle-trail/audio/hook_0.mp3",
+      "speechDur": 92
+    },
+    {
+      "scene": "basics",
+      "from": 119,
+      "dur": 178,
+      "text": "우리 국토는\n삼면이 바다예요.",
+      "hl": [
+        "삼면이 바다"
+      ],
+      "audio": "episodes/korea-dulle-trail/audio/basics_0.mp3",
+      "speechDur": 78
+    },
+    {
+      "scene": "twist",
+      "from": 310,
+      "dur": 120,
+      "text": "바닷가와 접경지역을 잇는\n코리아둘레길이 있대요.",
+      "hl": [
+        "코리아둘레길"
+      ],
+      "audio": "episodes/korea-dulle-trail/audio/twist_0.mp3",
+      "speechDur": 112
+    },
+    {
+      "scene": "twist",
+      "from": 430,
+      "dur": 107,
+      "text": "어떻게 이어져 있을까요?",
+      "hl": [
+        "어떻게"
+      ],
+      "audio": "episodes/korea-dulle-trail/audio/twist_1.mp3",
+      "speechDur": 68
+    },
+    {
+      "scene": "explain",
+      "from": 550,
+      "dur": 114,
+      "text": "동해엔 해파랑길,\n남해엔 남파랑길.",
+      "hl": [
+        "해파랑길",
+        "남파랑길"
+      ],
+      "audio": "episodes/korea-dulle-trail/audio/explain_0.mp3",
+      "speechDur": 106
+    },
+    {
+      "scene": "explain",
+      "from": 664,
+      "dur": 123,
+      "text": "서해엔 서해랑길,\n북쪽엔 DMZ 평화의 길!",
+      "hl": [
+        "서해랑길",
+        "DMZ 평화의 길"
+      ],
+      "audio": "episodes/korea-dulle-trail/audio/explain_1.mp3",
+      "speechDur": 116
+    },
+    {
+      "scene": "explain",
+      "from": 787,
+      "dur": 141,
+      "text": "2009년에 시작해\n2024년 9월 다 이어졌어요.",
+      "hl": [
+        "2024년 9월"
+      ],
+      "audio": "episodes/korea-dulle-trail/audio/explain_2.mp3",
+      "speechDur": 133
+    },
+    {
+      "scene": "explain",
+      "from": 928,
+      "dur": 142,
+      "text": "모두 284개 코스,\n약 4,500km예요.",
+      "hl": [
+        "약 4,500km"
+      ],
+      "audio": "episodes/korea-dulle-trail/audio/explain_3.mp3",
+      "speechDur": 135
+    },
+    {
+      "scene": "explain",
+      "from": 1070,
+      "dur": 93,
+      "text": "길 정보는\n두루누비에서 봐요.",
+      "hl": [
+        "두루누비"
+      ],
+      "audio": "episodes/korea-dulle-trail/audio/explain_4.mp3",
+      "speechDur": 82
+    },
+    {
+      "scene": "answer",
+      "from": 1176,
+      "dur": 110,
+      "text": "대한민국을 재발견하며\n함께 걷는 길이래요.",
+      "hl": [
+        "함께 걷는 길"
+      ],
+      "audio": "episodes/korea-dulle-trail/audio/answer_0.mp3",
+      "speechDur": 102
+    },
+    {
+      "scene": "answer",
+      "from": 1286,
+      "dur": 158,
+      "text": "두루누비에 적힌 가치는\n평화·만남·치유·상생!",
+      "hl": [
+        "평화·만남·치유·상생"
+      ],
+      "audio": "episodes/korea-dulle-trail/audio/answer_1.mp3",
+      "speechDur": 148
+    },
+    {
+      "scene": "ending",
+      "from": 1477,
+      "dur": 87,
+      "text": "오늘도 교과서 너머로!",
+      "hl": [],
+      "audio": "episodes/korea-dulle-trail/audio/ending_0.mp3",
+      "speechDur": 69
+    }
+  ]
+}

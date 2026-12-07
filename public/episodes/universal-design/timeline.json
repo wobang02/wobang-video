@@ -1,0 +1,2220 @@
+{
+  "episode": "universal-design",
+  "fps": 30,
+  "durationInFrames": 1500,
+  "knowledge": "처음부터 모두가 쓰게 만드는 것이\n유니버설 디자인이다",
+  "topic": "모두를 위한 디자인이 있다?",
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "dur": 95,
+      "bg": "episodes/universal-design/assets/bg_street.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/entrance_stairs.png",
+          "x": 135,
+          "y": 186,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 140,
+          "y": 246,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/person_stroller.png",
+          "y": 244,
+          "scale": 2,
+          "keys": [
+            {
+              "x": -40,
+              "f": 5
+            },
+            {
+              "x": 92,
+              "f": 48
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/person_wheelchair.png",
+          "y": 242,
+          "scale": 2,
+          "keys": [
+            {
+              "x": -30,
+              "f": 0
+            },
+            {
+              "x": 34,
+              "f": 38
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/person_elder_l.png",
+          "y": 248,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 300,
+              "f": 5
+            },
+            {
+              "x": 185,
+              "f": 40
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/person_child_l.png",
+          "y": 253,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 300,
+              "f": 0
+            },
+            {
+              "x": 222,
+              "f": 46
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 140,
+          "y": 208,
+          "loop": "float",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 43
+            },
+            {
+              "scale": 3,
+              "f": 57
+            },
+            {
+              "scale": 2,
+              "f": 66
+            }
+          ]
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "id": "basics",
+      "from": 95,
+      "dur": 205,
+      "bg": "episodes/universal-design/assets/bg_classroom.png",
+      "objects": [
+        {
+          "type": "text",
+          "text": "미술 시간: 디자인",
+          "x": 135,
+          "y": 106,
+          "size": 15,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.6,
+              "f": 13
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 25
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/sketchbook.png",
+          "x": 140,
+          "y": 230,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/cup_sketch_1.png",
+          "x": 176,
+          "y": 228,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 25
+            },
+            {
+              "opacity": 1,
+              "f": 28
+            },
+            {
+              "opacity": 1,
+              "f": 43
+            },
+            {
+              "opacity": 0,
+              "f": 44
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/cup_sketch_2.png",
+          "x": 176,
+          "y": 228,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 43
+            },
+            {
+              "opacity": 1,
+              "f": 44
+            },
+            {
+              "opacity": 1,
+              "f": 61
+            },
+            {
+              "opacity": 0,
+              "f": 62
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/cup_sketch_3.png",
+          "x": 176,
+          "y": 228,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 61
+            },
+            {
+              "opacity": 1,
+              "f": 62
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/pencil.png",
+          "scale": 2,
+          "keys": [
+            {
+              "x": 230,
+              "y": 170,
+              "opacity": 0,
+              "f": 16
+            },
+            {
+              "x": 184,
+              "y": 196,
+              "opacity": 1,
+              "f": 25
+            },
+            {
+              "x": 206,
+              "y": 214,
+              "f": 37
+            },
+            {
+              "x": 182,
+              "y": 230,
+              "f": 49
+            },
+            {
+              "x": 214,
+              "y": 204,
+              "f": 61
+            },
+            {
+              "x": 200,
+              "y": 226,
+              "f": 70
+            },
+            {
+              "x": 230,
+              "y": 190,
+              "opacity": 1,
+              "f": 79
+            },
+            {
+              "opacity": 0,
+              "f": 88
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/person_elder_l.png",
+          "y": 250,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 300,
+              "f": 61
+            },
+            {
+              "x": 243,
+              "f": 79
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 243,
+          "y": 208,
+          "loop": "float",
+          "keys": [
+            {
+              "scale": 0,
+              "opacity": 1,
+              "f": 79
+            },
+            {
+              "scale": 3,
+              "f": 85
+            },
+            {
+              "scale": 2,
+              "f": 88
+            },
+            {
+              "opacity": 1,
+              "f": 109
+            },
+            {
+              "opacity": 0,
+              "f": 110
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/exclaim.png",
+          "x": 243,
+          "y": 208,
+          "loop": "float",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 109
+            },
+            {
+              "scale": 3,
+              "f": 114
+            },
+            {
+              "scale": 2,
+              "f": 116
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/plate_wide.png",
+          "x": 135,
+          "y": 166,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 76
+            },
+            {
+              "opacity": 1,
+              "f": 85
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "쓰는 사람 생각하기",
+          "x": 135,
+          "y": 166,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.6,
+              "f": 76
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 85
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 36,
+          "y": 248,
+          "scale": 2,
+          "keys": []
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "id": "twist",
+      "from": 300,
+      "dur": 253,
+      "bg": "episodes/universal-design/assets/bg_street.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/entrance_stairs.png",
+          "x": 135,
+          "y": 186,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/lift.png",
+          "x": 193,
+          "y": 230,
+          "keys": [
+            {
+              "scale": 2,
+              "f": 28
+            },
+            {
+              "scale": 2.3,
+              "f": 34
+            },
+            {
+              "scale": 2,
+              "f": 40
+            },
+            {
+              "scale": 2.3,
+              "f": 46
+            },
+            {
+              "scale": 2,
+              "f": 52
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/barrier.png",
+          "x": 214,
+          "y": 258,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0,
+              "f": 122
+            },
+            {
+              "opacity": 1,
+              "scale": 2,
+              "f": 131
+            },
+            {
+              "opacity": 1,
+              "f": 155
+            },
+            {
+              "opacity": 0,
+              "f": 170
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 22,
+          "y": 246,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/person_stroller.png",
+          "y": 244,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 92,
+              "f": 52
+            },
+            {
+              "x": 80,
+              "f": 82
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/person_elder_l.png",
+          "y": 248,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 185,
+              "f": 52
+            },
+            {
+              "x": 148,
+              "f": 88
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/person_child_l.png",
+          "y": 253,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 222,
+              "f": 55
+            },
+            {
+              "x": 118,
+              "f": 94
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/person_wheelchair.png",
+          "y": 242,
+          "scale": 2,
+          "keys": [
+            {
+              "x": -30,
+              "opacity": 1,
+              "f": 52
+            },
+            {
+              "x": 243,
+              "opacity": 1,
+              "f": 94
+            },
+            {
+              "opacity": 0,
+              "f": 96
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/person_wheelchair_l.png",
+          "y": 242,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "x": 243,
+              "f": 94
+            },
+            {
+              "opacity": 1,
+              "f": 96
+            },
+            {
+              "x": 243,
+              "f": 167
+            },
+            {
+              "x": 200,
+              "f": 197
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 22,
+          "y": 208,
+          "loop": "float",
+          "keys": [
+            {
+              "scale": 0,
+              "opacity": 1,
+              "f": 76
+            },
+            {
+              "scale": 3,
+              "f": 82
+            },
+            {
+              "scale": 2,
+              "f": 85
+            },
+            {
+              "opacity": 1,
+              "f": 113
+            },
+            {
+              "opacity": 0,
+              "f": 122
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/plate_small.png",
+          "x": 135,
+          "y": 58,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.6,
+              "f": 173
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 185
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "배리어프리",
+          "x": 135,
+          "y": 58,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.6,
+              "f": 173
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 185
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/plate_wide.png",
+          "x": 135,
+          "y": 81,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 125
+            },
+            {
+              "opacity": 1,
+              "f": 137
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "특정한 사람의 장벽 없애기",
+          "x": 135,
+          "y": 81,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 125
+            },
+            {
+              "opacity": 1,
+              "f": 137
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 542,
+          "volume": 0.15
+        }
+      ]
+    },
+    {
+      "id": "explain",
+      "from": 553,
+      "dur": 587,
+      "bg": "episodes/universal-design/assets/bg_blueprint.png",
+      "objects": [
+        {
+          "type": "line",
+          "x1": 8,
+          "y1": 270,
+          "x2": 262,
+          "y2": 270,
+          "color": "W",
+          "keys": [
+            {
+              "p": 0,
+              "f": 0
+            },
+            {
+              "p": 1,
+              "f": 22
+            },
+            {
+              "opacity": 1,
+              "f": 133
+            },
+            {
+              "opacity": 0,
+              "f": 142
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/blueprint_ramp.png",
+          "x": 135,
+          "y": 186,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 13
+            },
+            {
+              "opacity": 1,
+              "f": 37
+            },
+            {
+              "opacity": 1,
+              "f": 133
+            },
+            {
+              "opacity": 0,
+              "f": 142
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 17,
+          "y1": 266,
+          "x2": 60,
+          "y2": 250,
+          "color": "y",
+          "keys": [
+            {
+              "p": 0,
+              "f": 37
+            },
+            {
+              "p": 1,
+              "f": 55
+            },
+            {
+              "opacity": 1,
+              "f": 133
+            },
+            {
+              "opacity": 0,
+              "f": 142
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 253,
+          "y1": 266,
+          "x2": 210,
+          "y2": 250,
+          "color": "y",
+          "keys": [
+            {
+              "p": 0,
+              "f": 37
+            },
+            {
+              "p": 1,
+              "f": 55
+            },
+            {
+              "opacity": 1,
+              "f": 133
+            },
+            {
+              "opacity": 0,
+              "f": 142
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/plate_small.png",
+          "x": 135,
+          "y": 70,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.6,
+              "f": 37
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 49
+            },
+            {
+              "opacity": 1,
+              "f": 133
+            },
+            {
+              "opacity": 0,
+              "f": 142
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "처음부터 모두",
+          "x": 135,
+          "y": 70,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.6,
+              "f": 37
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 49
+            },
+            {
+              "opacity": 1,
+              "f": 133
+            },
+            {
+              "opacity": 0,
+              "f": 142
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/person_child.png",
+          "y": 253,
+          "scale": 2,
+          "keys": [
+            {
+              "x": -20,
+              "opacity": 1,
+              "f": 55
+            },
+            {
+              "opacity": 1,
+              "f": 91
+            },
+            {
+              "x": 135,
+              "f": 100
+            },
+            {
+              "opacity": 0,
+              "f": 103
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/person_elder.png",
+          "y": 248,
+          "scale": 2,
+          "keys": [
+            {
+              "x": -50,
+              "opacity": 1,
+              "f": 58
+            },
+            {
+              "opacity": 1,
+              "f": 100
+            },
+            {
+              "x": 135,
+              "f": 109
+            },
+            {
+              "opacity": 0,
+              "f": 112
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/person_stroller.png",
+          "y": 244,
+          "scale": 2,
+          "keys": [
+            {
+              "x": -90,
+              "opacity": 1,
+              "f": 61
+            },
+            {
+              "opacity": 1,
+              "f": 109
+            },
+            {
+              "x": 135,
+              "f": 118
+            },
+            {
+              "opacity": 0,
+              "f": 121
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/person_wheelchair.png",
+          "y": 242,
+          "scale": 2,
+          "keys": [
+            {
+              "x": -140,
+              "opacity": 1,
+              "f": 64
+            },
+            {
+              "opacity": 1,
+              "f": 118
+            },
+            {
+              "x": 135,
+              "f": 127
+            },
+            {
+              "opacity": 0,
+              "f": 130
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/person_architect.png",
+          "y": 160,
+          "scale": 3,
+          "keys": [
+            {
+              "x": -50,
+              "f": 133
+            },
+            {
+              "x": 135,
+              "f": 169
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/plate_small.png",
+          "x": 135,
+          "y": 222,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.6,
+              "f": 175
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 187
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "론 메이스",
+          "x": 135,
+          "y": 222,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.6,
+              "f": 175
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 187
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "\"유니버설 디자인\"",
+          "x": 135,
+          "y": 84,
+          "size": 14,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 202
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 214
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/bg_doors.png",
+          "x": 135,
+          "y": 240,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 250
+            },
+            {
+              "opacity": 1,
+              "f": 261
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/knob.png",
+          "x": 70,
+          "y": 170,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 250
+            },
+            {
+              "opacity": 1,
+              "f": 261
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/hand_grip.png",
+          "x": 70,
+          "y": 170,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "rot": 0,
+              "f": 270
+            },
+            {
+              "opacity": 1,
+              "f": 279
+            },
+            {
+              "rot": -25,
+              "f": 288
+            },
+            {
+              "rot": 25,
+              "f": 298
+            },
+            {
+              "rot": -25,
+              "f": 309
+            },
+            {
+              "rot": 25,
+              "f": 319
+            },
+            {
+              "rot": 0,
+              "f": 327
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/sweat.png",
+          "x": 96,
+          "y": 148,
+          "scale": 2,
+          "loop": "float",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 288
+            },
+            {
+              "opacity": 1,
+              "f": 294
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/sweat.png",
+          "x": 44,
+          "y": 152,
+          "scale": 2,
+          "loop": "float",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 297
+            },
+            {
+              "opacity": 1,
+              "f": 303
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/lever.png",
+          "x": 170,
+          "y": 170,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "rot": 0,
+              "f": 250
+            },
+            {
+              "opacity": 1,
+              "f": 261
+            },
+            {
+              "rot": 0,
+              "f": 363
+            },
+            {
+              "rot": 25,
+              "f": 379
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/elbow_arm.png",
+          "x": 238,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 90,
+              "opacity": 0,
+              "f": 312
+            },
+            {
+              "y": 112,
+              "opacity": 1,
+              "f": 327
+            },
+            {
+              "y": 137,
+              "f": 363
+            },
+            {
+              "y": 151,
+              "f": 379
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/check.png",
+          "x": 150,
+          "y": 128,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 379
+            },
+            {
+              "scale": 4,
+              "f": 384
+            },
+            {
+              "scale": 3,
+              "f": 387
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/plate_small.png",
+          "x": 70,
+          "y": 208,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 264
+            },
+            {
+              "opacity": 1,
+              "f": 273
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "둥근 손잡이",
+          "x": 70,
+          "y": 208,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 264
+            },
+            {
+              "opacity": 1,
+              "f": 273
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/plate_small.png",
+          "x": 200,
+          "y": 208,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 264
+            },
+            {
+              "opacity": 1,
+              "f": 273
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "레버 손잡이",
+          "x": 200,
+          "y": 208,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 264
+            },
+            {
+              "opacity": 1,
+              "f": 273
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/bg_bathroom.png",
+          "x": 135,
+          "y": 240,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 389
+            },
+            {
+              "opacity": 1,
+              "f": 400
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/shampoo_grooved.png",
+          "x": 80,
+          "y": 168,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 389
+            },
+            {
+              "opacity": 1,
+              "f": 400
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/shampoo_smooth.png",
+          "x": 190,
+          "y": 168,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 389
+            },
+            {
+              "opacity": 1,
+              "f": 400
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/dim.png",
+          "x": 135,
+          "y": 240,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 421
+            },
+            {
+              "opacity": 1,
+              "f": 433
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/groove_glow.png",
+          "x": 80,
+          "y": 168,
+          "scale": 2,
+          "loop": "twinkle",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 445
+            },
+            {
+              "opacity": 1,
+              "f": 454
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/finger.png",
+          "scale": 2,
+          "keys": [
+            {
+              "x": 170,
+              "y": 140,
+              "opacity": 0,
+              "f": 427
+            },
+            {
+              "x": 132,
+              "y": 140,
+              "opacity": 1,
+              "f": 436
+            },
+            {
+              "y": 176,
+              "f": 451
+            },
+            {
+              "x": 132,
+              "f": 457
+            },
+            {
+              "x": 242,
+              "y": 140,
+              "f": 472
+            },
+            {
+              "y": 176,
+              "opacity": 1,
+              "f": 487
+            },
+            {
+              "opacity": 0,
+              "f": 496
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/plate_small.png",
+          "x": 80,
+          "y": 92,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.6,
+              "f": 451
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 460
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "샴푸",
+          "x": 80,
+          "y": 92,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.6,
+              "f": 451
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 460
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/plate_small.png",
+          "x": 190,
+          "y": 92,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.6,
+              "f": 475
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 484
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "린스",
+          "x": 190,
+          "y": 92,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.6,
+              "f": 475
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 484
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/plate_wide.png",
+          "x": 135,
+          "y": 62,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 487
+            },
+            {
+              "opacity": 1,
+              "f": 496
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1991 일본에서 처음",
+          "x": 135,
+          "y": 62,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 487
+            },
+            {
+              "opacity": 1,
+              "f": 496
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/bg_blueprint.png",
+          "x": 135,
+          "y": 240,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 511
+            },
+            {
+              "opacity": 1,
+              "f": 520
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/plate_wide.png",
+          "x": 135,
+          "y": 66,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 517
+            },
+            {
+              "opacity": 1,
+              "f": 526
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "유니버설 디자인",
+          "x": 135,
+          "y": 66,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 517
+            },
+            {
+              "opacity": 1,
+              "f": 526
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/badge_ramp.png",
+          "x": 70,
+          "y": 122,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 517
+            },
+            {
+              "scale": 2,
+              "f": 523
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/badge_lever.png",
+          "x": 135,
+          "y": 122,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 521
+            },
+            {
+              "scale": 2,
+              "f": 527
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/badge_groove.png",
+          "x": 200,
+          "y": 122,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 526
+            },
+            {
+              "scale": 2,
+              "f": 532
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/person_wheelchair.png",
+          "x": 40,
+          "y": 242,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 523
+            },
+            {
+              "opacity": 1,
+              "f": 535
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/person_stroller.png",
+          "x": 100,
+          "y": 244,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 523
+            },
+            {
+              "opacity": 1,
+              "f": 535
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/person_elder.png",
+          "x": 152,
+          "y": 248,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 523
+            },
+            {
+              "opacity": 1,
+              "f": 535
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/person_child.png",
+          "x": 188,
+          "y": 253,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 523
+            },
+            {
+              "opacity": 1,
+              "f": 535
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/check.png",
+          "x": 40,
+          "y": 202,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 541
+            },
+            {
+              "scale": 3,
+              "f": 545
+            },
+            {
+              "scale": 2,
+              "f": 549
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/check.png",
+          "x": 100,
+          "y": 206,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 541
+            },
+            {
+              "scale": 3,
+              "f": 545
+            },
+            {
+              "scale": 2,
+              "f": 549
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/check.png",
+          "x": 152,
+          "y": 214,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 541
+            },
+            {
+              "scale": 3,
+              "f": 545
+            },
+            {
+              "scale": 2,
+              "f": 549
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/check.png",
+          "x": 188,
+          "y": 226,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 541
+            },
+            {
+              "scale": 3,
+              "f": 545
+            },
+            {
+              "scale": 2,
+              "f": 549
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "scale": 2,
+          "keys": [
+            {
+              "x": 240,
+              "y": 246,
+              "opacity": 1,
+              "f": 0
+            },
+            {
+              "x": 240,
+              "y": 246,
+              "opacity": 1,
+              "f": 388
+            },
+            {
+              "opacity": 0,
+              "x": 240,
+              "y": 246,
+              "f": 394
+            },
+            {
+              "x": 24,
+              "y": 256,
+              "f": 395
+            },
+            {
+              "opacity": 0,
+              "f": 397
+            },
+            {
+              "opacity": 1,
+              "f": 403
+            },
+            {
+              "opacity": 1,
+              "x": 24,
+              "y": 256,
+              "f": 511
+            },
+            {
+              "opacity": 0,
+              "f": 515
+            },
+            {
+              "x": 235,
+              "y": 246,
+              "f": 517
+            },
+            {
+              "opacity": 0,
+              "f": 520
+            },
+            {
+              "opacity": 1,
+              "f": 529
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 932,
+          "volume": 0.15
+        },
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 1094,
+          "volume": 0.15
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "from": 1140,
+      "dur": 240,
+      "bg": "episodes/universal-design/assets/bg_street.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/entrance_ramp.png",
+          "x": 135,
+          "y": 186,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/checklist.png",
+          "x": 135,
+          "y": 74,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 19
+            },
+            {
+              "opacity": 1,
+              "f": 31
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/plate_wide.png",
+          "x": 145,
+          "y": 60,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 58
+            },
+            {
+              "opacity": 1,
+              "f": 67
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "이름: 유니버설 디자인",
+          "x": 145,
+          "y": 60,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 58
+            },
+            {
+              "opacity": 1,
+              "f": 67
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/check.png",
+          "x": 49,
+          "y": 59,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 67
+            },
+            {
+              "scale": 3,
+              "f": 71
+            },
+            {
+              "scale": 2,
+              "f": 74
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/plate_wide.png",
+          "x": 145,
+          "y": 84,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 136
+            },
+            {
+              "opacity": 1,
+              "f": 145
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "처음부터 모두를 위해 설계",
+          "x": 145,
+          "y": 84,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 136
+            },
+            {
+              "opacity": 1,
+              "f": 145
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/check.png",
+          "x": 49,
+          "y": 83,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 145
+            },
+            {
+              "scale": 3,
+              "f": 150
+            },
+            {
+              "scale": 2,
+              "f": 152
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/person_child.png",
+          "y": 253,
+          "scale": 2,
+          "keys": [
+            {
+              "x": -20,
+              "opacity": 1,
+              "f": 10
+            },
+            {
+              "opacity": 1,
+              "f": 49
+            },
+            {
+              "x": 135,
+              "f": 58
+            },
+            {
+              "opacity": 0,
+              "f": 61
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/person_elder.png",
+          "y": 248,
+          "scale": 2,
+          "keys": [
+            {
+              "x": -50,
+              "opacity": 1,
+              "f": 13
+            },
+            {
+              "opacity": 1,
+              "f": 58
+            },
+            {
+              "x": 135,
+              "f": 67
+            },
+            {
+              "opacity": 0,
+              "f": 70
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/person_stroller.png",
+          "y": 244,
+          "scale": 2,
+          "keys": [
+            {
+              "x": -90,
+              "opacity": 1,
+              "f": 16
+            },
+            {
+              "opacity": 1,
+              "f": 67
+            },
+            {
+              "x": 135,
+              "f": 76
+            },
+            {
+              "opacity": 0,
+              "f": 79
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/universal-design/assets/person_wheelchair.png",
+          "y": 242,
+          "scale": 2,
+          "keys": [
+            {
+              "x": -140,
+              "opacity": 1,
+              "f": 19
+            },
+            {
+              "opacity": 1,
+              "f": 76
+            },
+            {
+              "x": 135,
+              "f": 85
+            },
+            {
+              "opacity": 0,
+              "f": 88
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "walk",
+          "y": 246,
+          "scale": 2,
+          "keys": [
+            {
+              "x": -30,
+              "opacity": 1,
+              "f": 28
+            },
+            {
+              "x": 205,
+              "f": 100
+            },
+            {
+              "opacity": 1,
+              "f": 112
+            },
+            {
+              "opacity": 0,
+              "f": 114
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "cheer",
+          "x": 205,
+          "y": 246,
+          "scale": 2,
+          "loop": "bob",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 112
+            },
+            {
+              "opacity": 1,
+              "f": 114
+            }
+          ]
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "id": "ending",
+      "from": 1380,
+      "dur": 120,
+      "bg": "episodes/universal-design/assets/bg_street.png",
+      "objects": [],
+      "sfx": []
+    }
+  ],
+  "lines": [
+    {
+      "scene": "hook",
+      "from": 3,
+      "dur": 89,
+      "text": "모두를 위한\n디자인이 있을까요?",
+      "hl": [
+        "모두를 위한"
+      ],
+      "audio": "episodes/universal-design/audio/hook_0.mp3",
+      "speechDur": 78
+    },
+    {
+      "scene": "basics",
+      "from": 105,
+      "dur": 192,
+      "text": "미술 시간에 배우는 디자인,\n쓰는 사람을 먼저 생각하죠.",
+      "hl": [
+        "쓰는 사람"
+      ],
+      "audio": "episodes/universal-design/audio/basics_0.mp3",
+      "speechDur": 135
+    },
+    {
+      "scene": "twist",
+      "from": 310,
+      "dur": 103,
+      "text": "혹시 장애인 전용\n시설을 말하는 걸까요?",
+      "hl": [
+        "장애인 전용"
+      ],
+      "audio": "episodes/universal-design/audio/twist_0.mp3",
+      "speechDur": 95
+    },
+    {
+      "scene": "twist",
+      "from": 413,
+      "dur": 137,
+      "text": "특정한 사람의 장벽을 없애는 건\n배리어프리에 가까워요.",
+      "hl": [
+        "배리어프리"
+      ],
+      "audio": "episodes/universal-design/audio/twist_1.mp3",
+      "speechDur": 126
+    },
+    {
+      "scene": "explain",
+      "from": 563,
+      "dur": 123,
+      "text": "유니버설 디자인은 처음부터\n누구나 쓰게 만들어요.",
+      "hl": [
+        "유니버설 디자인",
+        "처음부터"
+      ],
+      "audio": "episodes/universal-design/audio/explain_0.mp3",
+      "speechDur": 116
+    },
+    {
+      "scene": "explain",
+      "from": 686,
+      "dur": 125,
+      "text": "휠체어를 탄 건축가\n론 메이스가 붙인 이름이에요.",
+      "hl": [
+        "론 메이스"
+      ],
+      "audio": "episodes/universal-design/audio/explain_1.mp3",
+      "speechDur": 117
+    },
+    {
+      "scene": "explain",
+      "from": 811,
+      "dur": 127,
+      "text": "레버 손잡이는 꽉 쥐지 않고\n팔꿈치로도 열려요.",
+      "hl": [
+        "레버 손잡이"
+      ],
+      "audio": "episodes/universal-design/audio/explain_2.mp3",
+      "speechDur": 120
+    },
+    {
+      "scene": "explain",
+      "from": 938,
+      "dur": 199,
+      "text": "샴푸 통 옆의 홈은\n눈 감고도 린스와 구별되게 해요.",
+      "hl": [
+        "홈"
+      ],
+      "audio": "episodes/universal-design/audio/explain_3.mp3",
+      "speechDur": 122
+    },
+    {
+      "scene": "answer",
+      "from": 1150,
+      "dur": 102,
+      "text": "모두를 위한 디자인,\n정말 있어요!",
+      "hl": [
+        "정말 있어요"
+      ],
+      "audio": "episodes/universal-design/audio/answer_0.mp3",
+      "speechDur": 94
+    },
+    {
+      "scene": "answer",
+      "from": 1252,
+      "dur": 125,
+      "text": "핵심은 처음부터\n모두를 생각하는 거예요.",
+      "hl": [
+        "처음부터"
+      ],
+      "audio": "episodes/universal-design/audio/answer_1.mp3",
+      "speechDur": 100
+    },
+    {
+      "scene": "ending",
+      "from": 1410,
+      "dur": 87,
+      "text": "오늘도 교과서 너머로!",
+      "hl": [],
+      "audio": "episodes/universal-design/audio/ending_0.mp3",
+      "speechDur": 69
+    }
+  ]
+}

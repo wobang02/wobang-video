@@ -1,0 +1,2314 @@
+{
+  "episode": "dokdo-sea-lion",
+  "fps": 30,
+  "durationInFrames": 1545,
+  "knowledge": "독도 강치는 바다사자다\n지나친 포획으로 멸종 동물이 됐다",
+  "topic": "독도에 바다사자가 살았을까?",
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "dur": 106,
+      "bg": "episodes/dokdo-sea-lion/assets/bg_sea.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/dokdo.png",
+          "x": 135,
+          "y": 116,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/wave.png",
+          "x": 30,
+          "y": 196,
+          "scale": 2,
+          "keys": [],
+          "loop": "float"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/wave.png",
+          "x": 230,
+          "y": 204,
+          "scale": 2,
+          "keys": [],
+          "loop": "float"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/wave.png",
+          "x": 150,
+          "y": 246,
+          "scale": 2,
+          "keys": [],
+          "loop": "float"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/wave.png",
+          "x": 60,
+          "y": 272,
+          "scale": 2,
+          "keys": [],
+          "loop": "float"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/wave.png",
+          "x": 240,
+          "y": 280,
+          "scale": 2,
+          "keys": [],
+          "loop": "float"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/sealion_head.png",
+          "x": 205,
+          "y": 210,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 226,
+              "opacity": 0,
+              "f": 18
+            },
+            {
+              "y": 208,
+              "opacity": 1,
+              "f": 27
+            },
+            {
+              "y": 208,
+              "opacity": 1,
+              "f": 69
+            },
+            {
+              "y": 228,
+              "opacity": 0,
+              "f": 81
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/splash.png",
+          "x": 205,
+          "y": 222,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 18
+            },
+            {
+              "opacity": 1,
+              "f": 24
+            },
+            {
+              "opacity": 0,
+              "f": 33
+            },
+            {
+              "opacity": 0,
+              "f": 72
+            },
+            {
+              "opacity": 1,
+              "f": 78
+            },
+            {
+              "opacity": 0,
+              "f": 87
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/rock.png",
+          "x": 60,
+          "y": 268,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 60,
+          "y": 230,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 60,
+          "y": 192,
+          "scale": 2,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 91
+            },
+            {
+              "scale": 3,
+              "f": 96
+            },
+            {
+              "scale": 2,
+              "f": 100
+            }
+          ],
+          "loop": "float"
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 95,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "basics",
+      "from": 106,
+      "dur": 194,
+      "bg": "episodes/dokdo-sea-lion/assets/bg_map.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/chalkboard.png",
+          "x": 175,
+          "y": 92,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 10
+            },
+            {
+              "scale": 0,
+              "f": 14
+            },
+            {
+              "opacity": 1,
+              "f": 16
+            },
+            {
+              "scale": 3,
+              "f": 19
+            },
+            {
+              "scale": 2,
+              "f": 23
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "사회 시간",
+          "x": 175,
+          "y": 84,
+          "size": 14,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 19
+            },
+            {
+              "opacity": 1,
+              "f": 25
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "동해",
+          "x": 125,
+          "y": 236,
+          "size": 18,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 49
+            },
+            {
+              "opacity": 1,
+              "f": 55
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "울릉도",
+          "x": 112,
+          "y": 156,
+          "size": 14,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 64
+            },
+            {
+              "opacity": 1,
+              "f": 70
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 161,
+          "y1": 158,
+          "x2": 222,
+          "y2": 179,
+          "color": "y",
+          "keys": [
+            {
+              "p": 0,
+              "f": 76
+            },
+            {
+              "p": 1,
+              "f": 94
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_star.png",
+          "x": 230,
+          "y": 180,
+          "scale": 2,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 92
+            },
+            {
+              "scale": 3,
+              "f": 97
+            },
+            {
+              "scale": 2,
+              "f": 101
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "text",
+          "text": "독도",
+          "x": 230,
+          "y": 204,
+          "size": 16,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 91
+            },
+            {
+              "scale": 0,
+              "f": 94
+            },
+            {
+              "opacity": 1,
+              "f": 97
+            },
+            {
+              "scale": 1.4,
+              "f": 100
+            },
+            {
+              "scale": 1,
+              "f": 104
+            }
+          ]
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "id": "twist",
+      "from": 300,
+      "dur": 240,
+      "bg": "episodes/dokdo-sea-lion/assets/bg_sea.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/dokdo.png",
+          "x": 205,
+          "y": 116,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/wave.png",
+          "x": 160,
+          "y": 250,
+          "scale": 2,
+          "keys": [],
+          "loop": "float"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/wave.png",
+          "x": 240,
+          "y": 236,
+          "scale": 2,
+          "keys": [],
+          "loop": "float"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/wave.png",
+          "x": 20,
+          "y": 270,
+          "scale": 2,
+          "keys": [],
+          "loop": "float"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/gaje_big.png",
+          "x": 42,
+          "y": 192,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/gaje_small.png",
+          "x": 112,
+          "y": 206,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "큰가제바위",
+          "x": 42,
+          "y": 214,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 34
+            },
+            {
+              "opacity": 1,
+              "f": 40
+            },
+            {
+              "opacity": 1,
+              "f": 125
+            },
+            {
+              "opacity": 0,
+              "f": 131
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "작은가제바위",
+          "x": 116,
+          "y": 228,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 43
+            },
+            {
+              "opacity": 1,
+              "f": 49
+            },
+            {
+              "opacity": 1,
+              "f": 125
+            },
+            {
+              "opacity": 0,
+              "f": 131
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/bubble.png",
+          "x": 100,
+          "y": 268,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 70
+            },
+            {
+              "opacity": 1,
+              "f": 76
+            },
+            {
+              "opacity": 1,
+              "f": 125
+            },
+            {
+              "opacity": 0,
+              "f": 131
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "가제 = 강치를 부르던 말",
+          "x": 100,
+          "y": 266,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 73
+            },
+            {
+              "opacity": 1,
+              "f": 79
+            },
+            {
+              "opacity": 1,
+              "f": 125
+            },
+            {
+              "opacity": 0,
+              "f": 131
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/rock.png",
+          "x": 205,
+          "y": 282,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 128
+            },
+            {
+              "opacity": 1,
+              "f": 134
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 205,
+          "y": 244,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 131
+            },
+            {
+              "opacity": 1,
+              "f": 137
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/telescope.png",
+          "x": 188,
+          "y": 238,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 137
+            },
+            {
+              "opacity": 1,
+              "f": 143
+            },
+            {
+              "rot": 170,
+              "f": 149
+            },
+            {
+              "rot": 195,
+              "f": 173
+            },
+            {
+              "rot": 170,
+              "f": 197
+            },
+            {
+              "rot": 190,
+              "f": 221
+            }
+          ],
+          "rot": 180
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 42,
+          "y": 162,
+          "scale": 2,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 218
+            },
+            {
+              "scale": 3,
+              "f": 223
+            },
+            {
+              "scale": 2,
+              "f": 226
+            }
+          ],
+          "loop": "float"
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 523,
+          "volume": 0.2
+        }
+      ]
+    },
+    {
+      "id": "explain",
+      "from": 540,
+      "dur": 626,
+      "bg": "episodes/dokdo-sea-lion/assets/bg_sea.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/rock.png",
+          "x": 135,
+          "y": 250,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 7
+            },
+            {
+              "opacity": 1,
+              "f": 13
+            },
+            {
+              "opacity": 1,
+              "f": 103
+            },
+            {
+              "opacity": 0,
+              "f": 109
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/sealion.png",
+          "x": 135,
+          "y": 202,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 13
+            },
+            {
+              "y": 214,
+              "f": 13
+            },
+            {
+              "opacity": 1,
+              "f": 19
+            },
+            {
+              "y": 202,
+              "f": 22
+            },
+            {
+              "opacity": 1,
+              "f": 103
+            },
+            {
+              "opacity": 0,
+              "f": 109
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/plate_wide.png",
+          "x": 135,
+          "y": 104,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 28
+            },
+            {
+              "opacity": 1,
+              "f": 34
+            },
+            {
+              "opacity": 1,
+              "f": 103
+            },
+            {
+              "opacity": 0,
+              "f": 109
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "강치 = 바다사자",
+          "x": 135,
+          "y": 104,
+          "size": 14,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 31
+            },
+            {
+              "opacity": 1,
+              "f": 37
+            },
+            {
+              "opacity": 1,
+              "f": 103
+            },
+            {
+              "opacity": 0,
+              "f": 109
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/rock.png",
+          "x": 75,
+          "y": 250,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 109
+            },
+            {
+              "opacity": 1,
+              "f": 115
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/rock.png",
+          "x": 200,
+          "y": 256,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 109
+            },
+            {
+              "opacity": 1,
+              "f": 115
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/sealion.png",
+          "x": 60,
+          "y": 214,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 115
+            },
+            {
+              "opacity": 1,
+              "f": 121
+            },
+            {
+              "opacity": 1,
+              "f": 288
+            },
+            {
+              "opacity": 0.2,
+              "f": 291
+            },
+            {
+              "opacity": 1,
+              "f": 294
+            },
+            {
+              "opacity": 0,
+              "f": 297
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/sealion_pup.png",
+          "x": 110,
+          "y": 224,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 142
+            },
+            {
+              "opacity": 1,
+              "f": 148
+            },
+            {
+              "opacity": 1,
+              "f": 306
+            },
+            {
+              "opacity": 0.2,
+              "f": 309
+            },
+            {
+              "opacity": 1,
+              "f": 312
+            },
+            {
+              "opacity": 0,
+              "f": 315
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/sealion.png",
+          "x": 185,
+          "y": 220,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 124
+            },
+            {
+              "opacity": 1,
+              "f": 130
+            },
+            {
+              "opacity": 1,
+              "f": 324
+            },
+            {
+              "opacity": 0.2,
+              "f": 327
+            },
+            {
+              "opacity": 1,
+              "f": 330
+            },
+            {
+              "opacity": 0,
+              "f": 333
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/sealion_pup.png",
+          "x": 232,
+          "y": 230,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 151
+            },
+            {
+              "opacity": 1,
+              "f": 157
+            },
+            {
+              "opacity": 1,
+              "f": 342
+            },
+            {
+              "opacity": 0.2,
+              "f": 345
+            },
+            {
+              "opacity": 1,
+              "f": 348
+            },
+            {
+              "opacity": 0,
+              "f": 351
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/minimap.png",
+          "x": 54,
+          "y": 104,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 118
+            },
+            {
+              "opacity": 1,
+              "f": 124
+            },
+            {
+              "opacity": 1,
+              "f": 240
+            },
+            {
+              "opacity": 0,
+              "f": 246
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/minimap_dots.png",
+          "x": 54,
+          "y": 104,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 133
+            },
+            {
+              "opacity": 1,
+              "f": 139
+            },
+            {
+              "opacity": 1,
+              "f": 240
+            },
+            {
+              "opacity": 0,
+              "f": 246
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "text",
+          "text": "다른 바다에도",
+          "x": 54,
+          "y": 158,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 136
+            },
+            {
+              "opacity": 1,
+              "f": 142
+            },
+            {
+              "opacity": 1,
+              "f": 240
+            },
+            {
+              "opacity": 0,
+              "f": 246
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/plate_mid.png",
+          "x": 190,
+          "y": 78,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 115
+            },
+            {
+              "opacity": 1,
+              "f": 121
+            },
+            {
+              "opacity": 1,
+              "f": 240
+            },
+            {
+              "opacity": 0,
+              "f": 246
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "울릉도·독도",
+          "x": 190,
+          "y": 78,
+          "size": 14,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 118
+            },
+            {
+              "opacity": 1,
+              "f": 124
+            },
+            {
+              "opacity": 1,
+              "f": 240
+            },
+            {
+              "opacity": 0,
+              "f": 246
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "새끼 낳던 곳",
+          "x": 190,
+          "y": 102,
+          "size": 14,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 145
+            },
+            {
+              "opacity": 1,
+              "f": 151
+            },
+            {
+              "opacity": 1,
+              "f": 240
+            },
+            {
+              "opacity": 0,
+              "f": 246
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "~로 알려져 있어요",
+          "x": 190,
+          "y": 122,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 172
+            },
+            {
+              "opacity": 1,
+              "f": 178
+            },
+            {
+              "opacity": 1,
+              "f": 240
+            },
+            {
+              "opacity": 0,
+              "f": 246
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/boat.png",
+          "x": -30,
+          "y": 178,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 249
+            },
+            {
+              "x": -30,
+              "f": 255
+            },
+            {
+              "opacity": 1,
+              "f": 255
+            },
+            {
+              "x": 80,
+              "f": 327
+            },
+            {
+              "opacity": 1,
+              "f": 387
+            },
+            {
+              "opacity": 0,
+              "f": 393
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/boat.png",
+          "x": 300,
+          "y": 184,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 261
+            },
+            {
+              "x": 300,
+              "f": 267
+            },
+            {
+              "opacity": 1,
+              "f": 267
+            },
+            {
+              "x": 225,
+              "f": 339
+            },
+            {
+              "opacity": 1,
+              "f": 387
+            },
+            {
+              "opacity": 0,
+              "f": 393
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "20세기 초\n대량 포획",
+          "x": 118,
+          "y": 104,
+          "size": 16,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 267
+            },
+            {
+              "opacity": 1,
+              "f": 273
+            },
+            {
+              "opacity": 1,
+              "f": 387
+            },
+            {
+              "opacity": 0,
+              "f": 393
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/plate_wide.png",
+          "x": 135,
+          "y": 104,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 390
+            },
+            {
+              "opacity": 1,
+              "f": 396
+            },
+            {
+              "opacity": 1,
+              "f": 490
+            },
+            {
+              "opacity": 0,
+              "f": 496
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1만 마리 넘게",
+          "x": 135,
+          "y": 104,
+          "size": 16,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 393
+            },
+            {
+              "opacity": 1,
+              "f": 399
+            },
+            {
+              "opacity": 1,
+              "f": 490
+            },
+            {
+              "opacity": 0,
+              "f": 496
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/icon_sealion_off.png",
+          "x": 67,
+          "y": 160,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 390
+            },
+            {
+              "opacity": 1,
+              "f": 396
+            },
+            {
+              "opacity": 1,
+              "f": 490
+            },
+            {
+              "opacity": 0,
+              "f": 496
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/icon_sealion_off.png",
+          "x": 101,
+          "y": 160,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 390
+            },
+            {
+              "opacity": 1,
+              "f": 396
+            },
+            {
+              "opacity": 1,
+              "f": 490
+            },
+            {
+              "opacity": 0,
+              "f": 496
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/icon_sealion_off.png",
+          "x": 135,
+          "y": 160,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 390
+            },
+            {
+              "opacity": 1,
+              "f": 396
+            },
+            {
+              "opacity": 1,
+              "f": 490
+            },
+            {
+              "opacity": 0,
+              "f": 496
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/icon_sealion_off.png",
+          "x": 169,
+          "y": 160,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 390
+            },
+            {
+              "opacity": 1,
+              "f": 396
+            },
+            {
+              "opacity": 1,
+              "f": 490
+            },
+            {
+              "opacity": 0,
+              "f": 496
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/icon_sealion_off.png",
+          "x": 203,
+          "y": 160,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 390
+            },
+            {
+              "opacity": 1,
+              "f": 396
+            },
+            {
+              "opacity": 1,
+              "f": 490
+            },
+            {
+              "opacity": 0,
+              "f": 496
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/icon_sealion_off.png",
+          "x": 67,
+          "y": 188,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 390
+            },
+            {
+              "opacity": 1,
+              "f": 396
+            },
+            {
+              "opacity": 1,
+              "f": 490
+            },
+            {
+              "opacity": 0,
+              "f": 496
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/icon_sealion_off.png",
+          "x": 101,
+          "y": 188,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 390
+            },
+            {
+              "opacity": 1,
+              "f": 396
+            },
+            {
+              "opacity": 1,
+              "f": 490
+            },
+            {
+              "opacity": 0,
+              "f": 496
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/icon_sealion_off.png",
+          "x": 135,
+          "y": 188,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 390
+            },
+            {
+              "opacity": 1,
+              "f": 396
+            },
+            {
+              "opacity": 1,
+              "f": 490
+            },
+            {
+              "opacity": 0,
+              "f": 496
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/icon_sealion_off.png",
+          "x": 169,
+          "y": 188,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 390
+            },
+            {
+              "opacity": 1,
+              "f": 396
+            },
+            {
+              "opacity": 1,
+              "f": 490
+            },
+            {
+              "opacity": 0,
+              "f": 496
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/icon_sealion_off.png",
+          "x": 203,
+          "y": 188,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 390
+            },
+            {
+              "opacity": 1,
+              "f": 396
+            },
+            {
+              "opacity": 1,
+              "f": 490
+            },
+            {
+              "opacity": 0,
+              "f": 496
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/icon_sealion.png",
+          "x": 67,
+          "y": 160,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 390
+            },
+            {
+              "opacity": 1,
+              "f": 396
+            },
+            {
+              "opacity": 1,
+              "f": 411
+            },
+            {
+              "opacity": 0,
+              "f": 414
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/icon_sealion.png",
+          "x": 101,
+          "y": 160,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 390
+            },
+            {
+              "opacity": 1,
+              "f": 396
+            },
+            {
+              "opacity": 1,
+              "f": 419
+            },
+            {
+              "opacity": 0,
+              "f": 421
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/icon_sealion.png",
+          "x": 135,
+          "y": 160,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 390
+            },
+            {
+              "opacity": 1,
+              "f": 396
+            },
+            {
+              "opacity": 1,
+              "f": 426
+            },
+            {
+              "opacity": 0,
+              "f": 429
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/icon_sealion.png",
+          "x": 169,
+          "y": 160,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 390
+            },
+            {
+              "opacity": 1,
+              "f": 396
+            },
+            {
+              "opacity": 1,
+              "f": 433
+            },
+            {
+              "opacity": 0,
+              "f": 437
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/icon_sealion.png",
+          "x": 203,
+          "y": 160,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 390
+            },
+            {
+              "opacity": 1,
+              "f": 396
+            },
+            {
+              "opacity": 1,
+              "f": 441
+            },
+            {
+              "opacity": 0,
+              "f": 444
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/icon_sealion.png",
+          "x": 67,
+          "y": 188,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 390
+            },
+            {
+              "opacity": 1,
+              "f": 396
+            },
+            {
+              "opacity": 1,
+              "f": 449
+            },
+            {
+              "opacity": 0,
+              "f": 451
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/icon_sealion.png",
+          "x": 101,
+          "y": 188,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 390
+            },
+            {
+              "opacity": 1,
+              "f": 396
+            },
+            {
+              "opacity": 1,
+              "f": 456
+            },
+            {
+              "opacity": 0,
+              "f": 459
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/icon_sealion.png",
+          "x": 135,
+          "y": 188,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 390
+            },
+            {
+              "opacity": 1,
+              "f": 396
+            },
+            {
+              "opacity": 1,
+              "f": 463
+            },
+            {
+              "opacity": 0,
+              "f": 467
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/icon_sealion.png",
+          "x": 169,
+          "y": 188,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 390
+            },
+            {
+              "opacity": 1,
+              "f": 396
+            },
+            {
+              "opacity": 1,
+              "f": 471
+            },
+            {
+              "opacity": 0,
+              "f": 474
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/icon_sealion.png",
+          "x": 203,
+          "y": 188,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 390
+            },
+            {
+              "opacity": 1,
+              "f": 396
+            },
+            {
+              "opacity": 1,
+              "f": 479
+            },
+            {
+              "opacity": 0,
+              "f": 481
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/sealion.png",
+          "x": 75,
+          "y": 214,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 499
+            },
+            {
+              "opacity": 1,
+              "f": 505
+            },
+            {
+              "opacity": 1,
+              "f": 589
+            },
+            {
+              "opacity": 0.25,
+              "f": 616
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/memo_off.png",
+          "x": 135,
+          "y": 120,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 505
+            },
+            {
+              "opacity": 1,
+              "f": 511
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/memo_on.png",
+          "x": 135,
+          "y": 120,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 565
+            },
+            {
+              "opacity": 1,
+              "f": 571
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1951",
+          "x": 135,
+          "y": 106,
+          "size": 24,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 511
+            },
+            {
+              "opacity": 1,
+              "f": 517
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "마지막 확인 기록",
+          "x": 135,
+          "y": 136,
+          "size": 14,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 520
+            },
+            {
+              "opacity": 1,
+              "f": 526
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/frame_sepia.png",
+          "x": 135,
+          "y": 240,
+          "scale": 1,
+          "keys": []
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "id": "answer",
+      "from": 1166,
+      "dur": 259,
+      "bg": "episodes/dokdo-sea-lion/assets/bg_sea.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/dokdo.png",
+          "x": 135,
+          "y": 116,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/wave.png",
+          "x": 30,
+          "y": 196,
+          "scale": 2,
+          "keys": [],
+          "loop": "float"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/wave.png",
+          "x": 230,
+          "y": 204,
+          "scale": 2,
+          "keys": [],
+          "loop": "float"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/wave.png",
+          "x": 150,
+          "y": 246,
+          "scale": 2,
+          "keys": [],
+          "loop": "float"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/wave.png",
+          "x": 60,
+          "y": 272,
+          "scale": 2,
+          "keys": [],
+          "loop": "float"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/wave.png",
+          "x": 240,
+          "y": 280,
+          "scale": 2,
+          "keys": [],
+          "loop": "float"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/stamp_extinct.png",
+          "x": 135,
+          "y": 205,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 6
+            },
+            {
+              "opacity": 0,
+              "f": 13
+            },
+            {
+              "opacity": 0,
+              "f": 50
+            },
+            {
+              "scale": 4,
+              "f": 51
+            },
+            {
+              "opacity": 1,
+              "f": 56
+            },
+            {
+              "scale": 2,
+              "f": 57
+            },
+            {
+              "scale": 2.2,
+              "f": 62
+            },
+            {
+              "scale": 2,
+              "f": 65
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "EXTINCT",
+          "x": 135,
+          "y": 191,
+          "size": 22,
+          "color": "R",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 53
+            },
+            {
+              "opacity": 1,
+              "f": 59
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "멸종",
+          "x": 135,
+          "y": 219,
+          "size": 22,
+          "color": "R",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 53
+            },
+            {
+              "opacity": 1,
+              "f": 59
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "국제자연보전연맹(IUCN)\n1990년대 분류",
+          "x": 135,
+          "y": 270,
+          "size": 13,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 74
+            },
+            {
+              "opacity": 1,
+              "f": 80
+            }
+          ],
+          "font": "sans"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/bg_museum.png",
+          "x": 135,
+          "y": 240,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 127
+            },
+            {
+              "opacity": 1,
+              "f": 133
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 42,
+          "y": 250,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 136
+            },
+            {
+              "opacity": 1,
+              "f": 142
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/skel_spine.png",
+          "x": 135,
+          "y": 190,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 280,
+              "opacity": 0,
+              "f": 139
+            },
+            {
+              "opacity": 1,
+              "f": 142
+            },
+            {
+              "y": 190,
+              "f": 156
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/skel_fore.png",
+          "x": 135,
+          "y": 190,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 280,
+              "opacity": 0,
+              "f": 157
+            },
+            {
+              "opacity": 1,
+              "f": 160
+            },
+            {
+              "y": 190,
+              "f": 174
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/skel_hind.png",
+          "x": 135,
+          "y": 190,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 280,
+              "opacity": 0,
+              "f": 175
+            },
+            {
+              "opacity": 1,
+              "f": 178
+            },
+            {
+              "y": 190,
+              "f": 191
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/skel_skull.png",
+          "x": 135,
+          "y": 190,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 280,
+              "opacity": 0,
+              "f": 199
+            },
+            {
+              "opacity": 1,
+              "f": 202
+            },
+            {
+              "y": 190,
+              "f": 215
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_star.png",
+          "x": 196,
+          "y": 136,
+          "scale": 2,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 211
+            },
+            {
+              "scale": 3,
+              "f": 216
+            },
+            {
+              "scale": 2,
+              "f": 219
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_star.png",
+          "x": 82,
+          "y": 150,
+          "scale": 2,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 214
+            },
+            {
+              "scale": 3,
+              "f": 218
+            },
+            {
+              "scale": 2,
+              "f": 222
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dokdo-sea-lion/assets/plate_wide.png",
+          "x": 135,
+          "y": 80,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 178
+            },
+            {
+              "opacity": 1,
+              "f": 184
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3D 프린팅 골격 복원",
+          "x": 135,
+          "y": 80,
+          "size": 13,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 181
+            },
+            {
+              "opacity": 1,
+              "f": 187
+            }
+          ],
+          "font": "sans"
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 1382,
+          "volume": 0.2
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "from": 1425,
+      "dur": 120,
+      "bg": "episodes/dokdo-sea-lion/assets/bg_sea.png",
+      "objects": [],
+      "sfx": []
+    }
+  ],
+  "lines": [
+    {
+      "scene": "hook",
+      "from": 3,
+      "dur": 100,
+      "text": "독도에 바다사자가\n살았다는 거 알아요?",
+      "hl": [
+        "바다사자"
+      ],
+      "audio": "episodes/dokdo-sea-lion/audio/hook_0.mp3",
+      "speechDur": 89
+    },
+    {
+      "scene": "basics",
+      "from": 116,
+      "dur": 181,
+      "text": "사회 시간에 배운\n동해의 섬, 독도!",
+      "hl": [
+        "독도"
+      ],
+      "audio": "episodes/dokdo-sea-lion/audio/basics_0.mp3",
+      "speechDur": 99
+    },
+    {
+      "scene": "twist",
+      "from": 310,
+      "dur": 121,
+      "text": "'가제바위'는 강치 이름에서\n왔다고 알려져 있어요.",
+      "hl": [
+        "가제바위"
+      ],
+      "audio": "episodes/dokdo-sea-lion/audio/twist_0.mp3",
+      "speechDur": 113
+    },
+    {
+      "scene": "twist",
+      "from": 431,
+      "dur": 106,
+      "text": "그런데 강치는 지금\n어디 있을까요?",
+      "hl": [
+        "어디"
+      ],
+      "audio": "episodes/dokdo-sea-lion/audio/twist_1.mp3",
+      "speechDur": 89
+    },
+    {
+      "scene": "explain",
+      "from": 550,
+      "dur": 102,
+      "text": "강치는 바다사자를\n부르는 우리말이에요.",
+      "hl": [
+        "바다사자"
+      ],
+      "audio": "episodes/dokdo-sea-lion/audio/explain_0.mp3",
+      "speechDur": 94
+    },
+    {
+      "scene": "explain",
+      "from": 652,
+      "dur": 137,
+      "text": "울릉도·독도는 강치가\n새끼 낳던 곳으로 알려져요.",
+      "hl": [
+        "새끼"
+      ],
+      "audio": "episodes/dokdo-sea-lion/audio/explain_1.mp3",
+      "speechDur": 130
+    },
+    {
+      "scene": "explain",
+      "from": 789,
+      "dur": 144,
+      "text": "20세기 초 일본 어업회사와\n어부들이 대량으로 잡았어요.",
+      "hl": [
+        "대량"
+      ],
+      "audio": "episodes/dokdo-sea-lion/audio/explain_2.mp3",
+      "speechDur": 136
+    },
+    {
+      "scene": "explain",
+      "from": 933,
+      "dur": 106,
+      "text": "1만 마리 넘게 잡혀\n수가 크게 줄었어요.",
+      "hl": [
+        "1만 마리"
+      ],
+      "audio": "episodes/dokdo-sea-lion/audio/explain_3.mp3",
+      "speechDur": 99
+    },
+    {
+      "scene": "explain",
+      "from": 1039,
+      "dur": 124,
+      "text": "독도의 마지막 확인 기록은\n1951년이에요.",
+      "hl": [
+        "1951년"
+      ],
+      "audio": "episodes/dokdo-sea-lion/audio/explain_4.mp3",
+      "speechDur": 114
+    },
+    {
+      "scene": "answer",
+      "from": 1177,
+      "dur": 119,
+      "text": "1990년대엔\n멸종 동물로 분류됐어요.",
+      "hl": [
+        "멸종"
+      ],
+      "audio": "episodes/dokdo-sea-lion/audio/answer_0.mp3",
+      "speechDur": 112
+    },
+    {
+      "scene": "answer",
+      "from": 1296,
+      "dur": 126,
+      "text": "2026년엔 남은 뼈로\n골격을 복원했어요.",
+      "hl": [
+        "골격"
+      ],
+      "audio": "episodes/dokdo-sea-lion/audio/answer_1.mp3",
+      "speechDur": 115
+    },
+    {
+      "scene": "ending",
+      "from": 1455,
+      "dur": 87,
+      "text": "오늘도 교과서 너머로!",
+      "hl": [],
+      "audio": "episodes/dokdo-sea-lion/audio/ending_0.mp3",
+      "speechDur": 69
+    }
+  ]
+}

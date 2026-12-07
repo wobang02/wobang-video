@@ -1,0 +1,51 @@
+{
+  "bg": "assets/bg_street.png",
+  "dim": 90,
+  "sprites": [
+    {
+      "src": "assets/entrance_ramp.png",
+      "x": 135,
+      "y": 250,
+      "scale": 2
+    },
+    {
+      "src": "assets/person_wheelchair.png",
+      "x": 40,
+      "y": 330,
+      "scale": 3
+    },
+    {
+      "src": "assets/person_stroller_l.png",
+      "x": 222,
+      "y": 334,
+      "scale": 3
+    },
+    {
+      "src": "assets/person_child.png",
+      "x": 82,
+      "y": 384,
+      "scale": 2
+    },
+    {
+      "src": "assets/person_elder_l.png",
+      "x": 190,
+      "y": 380,
+      "scale": 2
+    },
+    {
+      "src": "brand/hero_cheer.png",
+      "x": 135,
+      "y": 366,
+      "scale": 4
+    }
+  ],
+  "title": [
+    "모두를 위한",
+    "디자인?"
+  ],
+  "highlight": [
+    "모두"
+  ],
+  "title_y": 72,
+  "size": 36
+}

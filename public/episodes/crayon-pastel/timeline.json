@@ -1,0 +1,3461 @@
+{
+  "episode": "crayon-pastel",
+  "fps": 30,
+  "durationInFrames": 1559,
+  "knowledge": "크레파스 = 크레용 + 파스텔의 이름,\n재료는 왁스·오일로 새로 만든 것",
+  "topic": "크레파스는 두 가지 미술도구를 합친 말이다?",
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "dur": 108,
+      "bg": "episodes/crayon-pastel/assets/bg_artroom.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/crepas_box_closed.png",
+          "x": 105,
+          "y": 190,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 0
+            },
+            {
+              "opacity": 0,
+              "f": 5
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/crepas_box_open.png",
+          "x": 105,
+          "y": 190,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 2,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "scale": 2.2,
+              "f": 5
+            },
+            {
+              "scale": 2,
+              "f": 11
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 40,
+          "y": 118,
+          "scale": 2,
+          "loop": "twinkle",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 9
+            },
+            {
+              "opacity": 1,
+              "f": 15
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 170,
+          "y": 112,
+          "scale": 2,
+          "loop": "twinkle",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 12
+            },
+            {
+              "opacity": 1,
+              "f": 18
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "크레파스",
+          "x": 104,
+          "y": 220,
+          "size": 16,
+          "color": "R",
+          "keys": [
+            {
+              "scale": 1,
+              "f": 12
+            },
+            {
+              "scale": 1.3,
+              "f": 18
+            },
+            {
+              "scale": 1,
+              "f": 25
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 222,
+          "y": 232,
+          "scale": 3,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 222,
+          "y": 172,
+          "scale": 0,
+          "loop": "float",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 71
+            },
+            {
+              "scale": 3.4,
+              "f": 77
+            },
+            {
+              "scale": 3,
+              "f": 81
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 0,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 72,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "basics",
+      "from": 108,
+      "dur": 265,
+      "bg": "episodes/crayon-pastel/assets/bg_paper.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/stroke_crayon_1.png",
+          "x": 72,
+          "y": 180,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 6
+            },
+            {
+              "opacity": 1,
+              "f": 20
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/stroke_crayon_2.png",
+          "x": 72,
+          "y": 180,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 21
+            },
+            {
+              "opacity": 1,
+              "f": 36
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/stroke_crayon_3.png",
+          "x": 72,
+          "y": 180,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 38
+            },
+            {
+              "opacity": 1,
+              "f": 52
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/crayon_gloss.png",
+          "x": 72,
+          "y": 180,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 56
+            },
+            {
+              "opacity": 1,
+              "f": 58
+            },
+            {
+              "opacity": 1,
+              "f": 66
+            },
+            {
+              "opacity": 0,
+              "f": 67
+            },
+            {
+              "opacity": 1,
+              "f": 73
+            },
+            {
+              "opacity": 1,
+              "f": 80
+            },
+            {
+              "opacity": 0,
+              "f": 82
+            },
+            {
+              "opacity": 1,
+              "f": 88
+            },
+            {
+              "opacity": 1,
+              "f": 96
+            },
+            {
+              "opacity": 0,
+              "f": 97
+            },
+            {
+              "opacity": 1,
+              "f": 103
+            },
+            {
+              "opacity": 1,
+              "f": 110
+            },
+            {
+              "opacity": 0,
+              "f": 112
+            },
+            {
+              "opacity": 1,
+              "f": 118
+            },
+            {
+              "opacity": 1,
+              "f": 126
+            },
+            {
+              "opacity": 0,
+              "f": 127
+            },
+            {
+              "opacity": 1,
+              "f": 133
+            },
+            {
+              "opacity": 1,
+              "f": 140
+            },
+            {
+              "opacity": 0,
+              "f": 142
+            },
+            {
+              "opacity": 1,
+              "f": 148
+            },
+            {
+              "opacity": 1,
+              "f": 156
+            },
+            {
+              "opacity": 0,
+              "f": 157
+            },
+            {
+              "opacity": 1,
+              "f": 163
+            },
+            {
+              "opacity": 1,
+              "f": 170
+            },
+            {
+              "opacity": 0,
+              "f": 172
+            },
+            {
+              "opacity": 1,
+              "f": 178
+            },
+            {
+              "opacity": 1,
+              "f": 186
+            },
+            {
+              "opacity": 0,
+              "f": 187
+            },
+            {
+              "opacity": 1,
+              "f": 193
+            },
+            {
+              "opacity": 1,
+              "f": 200
+            },
+            {
+              "opacity": 0,
+              "f": 202
+            },
+            {
+              "opacity": 1,
+              "f": 208
+            },
+            {
+              "opacity": 1,
+              "f": 216
+            },
+            {
+              "opacity": 0,
+              "f": 217
+            },
+            {
+              "opacity": 1,
+              "f": 223
+            },
+            {
+              "opacity": 1,
+              "f": 230
+            },
+            {
+              "opacity": 0,
+              "f": 232
+            },
+            {
+              "opacity": 1,
+              "f": 238
+            },
+            {
+              "opacity": 1,
+              "f": 246
+            },
+            {
+              "opacity": 0,
+              "f": 247
+            },
+            {
+              "opacity": 1,
+              "f": 253
+            },
+            {
+              "opacity": 1,
+              "f": 260
+            },
+            {
+              "opacity": 0,
+              "f": 262
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/crayon_red.png",
+          "x": 0,
+          "y": 0,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 23,
+              "y": 60,
+              "opacity": 0,
+              "f": -4
+            },
+            {
+              "opacity": 1,
+              "f": 2
+            },
+            {
+              "x": 23,
+              "y": 90,
+              "f": 4
+            },
+            {
+              "x": 57,
+              "y": 180,
+              "f": 16
+            },
+            {
+              "x": 73,
+              "y": 100,
+              "f": 26
+            },
+            {
+              "x": 93,
+              "y": 180,
+              "f": 36
+            },
+            {
+              "x": 111,
+              "y": 96,
+              "f": 47
+            },
+            {
+              "x": 121,
+              "y": 136,
+              "f": 52
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 123,
+          "y": 182,
+          "scale": 0,
+          "loop": "twinkle",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 52
+            },
+            {
+              "scale": 3,
+              "f": 58
+            },
+            {
+              "scale": 2,
+              "f": 64
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/hand.png",
+          "x": 0,
+          "y": 152,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 190,
+              "opacity": 0,
+              "f": 94
+            },
+            {
+              "opacity": 1,
+              "f": 100
+            },
+            {
+              "x": 147,
+              "f": 110
+            },
+            {
+              "x": 160,
+              "f": 118
+            },
+            {
+              "opacity": 1,
+              "f": 127
+            },
+            {
+              "opacity": 0,
+              "f": 133
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "톡!",
+          "x": 141,
+          "y": 128,
+          "size": 12,
+          "color": "R",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 109
+            },
+            {
+              "opacity": 1,
+              "f": 110
+            },
+            {
+              "opacity": 1,
+              "f": 124
+            },
+            {
+              "opacity": 0,
+              "f": 128
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/plate_wide.png",
+          "x": 135,
+          "y": 256,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 61
+            },
+            {
+              "opacity": 1,
+              "f": 67
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "크레용 = 왁스 + 색 가루",
+          "x": 135,
+          "y": 256,
+          "size": 10,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 61
+            },
+            {
+              "opacity": 1,
+              "f": 67
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/smudge_1.png",
+          "x": 197,
+          "y": 180,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 130
+            },
+            {
+              "opacity": 1,
+              "f": 167
+            },
+            {
+              "opacity": 1,
+              "f": 206
+            },
+            {
+              "opacity": 0,
+              "f": 210
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/smudge_2.png",
+          "x": 197,
+          "y": 180,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 201
+            },
+            {
+              "opacity": 1,
+              "f": 206
+            },
+            {
+              "opacity": 1,
+              "f": 222
+            },
+            {
+              "opacity": 0,
+              "f": 227
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/smudge_3.png",
+          "x": 197,
+          "y": 180,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 222
+            },
+            {
+              "opacity": 1,
+              "f": 227
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/pastel_pink.png",
+          "x": 0,
+          "y": 0,
+          "scale": 3,
+          "keys": [
+            {
+              "x": 151,
+              "y": 108,
+              "opacity": 0,
+              "f": 124
+            },
+            {
+              "opacity": 1,
+              "f": 128
+            },
+            {
+              "x": 151,
+              "y": 138,
+              "f": 128
+            },
+            {
+              "x": 173,
+              "y": 147,
+              "f": 138
+            },
+            {
+              "opacity": 1,
+              "f": 146
+            },
+            {
+              "x": 195,
+              "y": 138,
+              "f": 148
+            },
+            {
+              "opacity": 0,
+              "f": 149
+            },
+            {
+              "x": 217,
+              "y": 129,
+              "f": 157
+            },
+            {
+              "x": 242,
+              "y": 140,
+              "f": 167
+            },
+            {
+              "x": 234,
+              "y": 105,
+              "f": 179
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/pastel_pink_chipped.png",
+          "x": 0,
+          "y": 0,
+          "scale": 3,
+          "keys": [
+            {
+              "x": 151,
+              "y": 138,
+              "f": 128
+            },
+            {
+              "x": 173,
+              "y": 147,
+              "f": 138
+            },
+            {
+              "opacity": 0,
+              "f": 146
+            },
+            {
+              "x": 195,
+              "y": 138,
+              "f": 148
+            },
+            {
+              "opacity": 1,
+              "f": 149
+            },
+            {
+              "x": 217,
+              "y": 129,
+              "f": 157
+            },
+            {
+              "x": 242,
+              "y": 140,
+              "f": 167
+            },
+            {
+              "x": 234,
+              "y": 105,
+              "f": 179
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/hand.png",
+          "x": 0,
+          "y": 182,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 250,
+              "opacity": 0,
+              "f": 185
+            },
+            {
+              "opacity": 1,
+              "f": 190
+            },
+            {
+              "x": 175,
+              "f": 197
+            },
+            {
+              "x": 225,
+              "f": 206
+            },
+            {
+              "x": 170,
+              "f": 215
+            },
+            {
+              "x": 220,
+              "f": 224
+            },
+            {
+              "opacity": 1,
+              "f": 230
+            },
+            {
+              "opacity": 0,
+              "f": 234
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/dust_pink.png",
+          "x": 0,
+          "y": 0,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 137
+            },
+            {
+              "x": 160,
+              "y": 168,
+              "opacity": 1,
+              "f": 140
+            },
+            {
+              "x": 163,
+              "y": 216,
+              "f": 188
+            },
+            {
+              "opacity": 0,
+              "f": 197
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/dust_pink.png",
+          "x": 0,
+          "y": 0,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 142
+            },
+            {
+              "x": 168,
+              "y": 174,
+              "opacity": 1,
+              "f": 144
+            },
+            {
+              "x": 165,
+              "y": 222,
+              "f": 192
+            },
+            {
+              "opacity": 0,
+              "f": 201
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/dust_pink.png",
+          "x": 0,
+          "y": 0,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 148
+            },
+            {
+              "x": 182,
+              "y": 176,
+              "opacity": 1,
+              "f": 150
+            },
+            {
+              "x": 185,
+              "y": 224,
+              "f": 198
+            },
+            {
+              "opacity": 0,
+              "f": 208
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/dust_pink.png",
+          "x": 0,
+          "y": 0,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 152
+            },
+            {
+              "x": 190,
+              "y": 182,
+              "opacity": 1,
+              "f": 155
+            },
+            {
+              "x": 187,
+              "y": 230,
+              "f": 203
+            },
+            {
+              "opacity": 0,
+              "f": 212
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/dust_pink.png",
+          "x": 0,
+          "y": 0,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 158
+            },
+            {
+              "x": 205,
+              "y": 170,
+              "opacity": 1,
+              "f": 161
+            },
+            {
+              "x": 208,
+              "y": 218,
+              "f": 209
+            },
+            {
+              "opacity": 0,
+              "f": 218
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/dust_pink.png",
+          "x": 0,
+          "y": 0,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 162
+            },
+            {
+              "x": 214,
+              "y": 166,
+              "opacity": 1,
+              "f": 166
+            },
+            {
+              "x": 211,
+              "y": 214,
+              "f": 214
+            },
+            {
+              "opacity": 0,
+              "f": 222
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/dust_pink.png",
+          "x": 0,
+          "y": 0,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 167
+            },
+            {
+              "x": 226,
+              "y": 172,
+              "opacity": 1,
+              "f": 170
+            },
+            {
+              "x": 229,
+              "y": 220,
+              "f": 218
+            },
+            {
+              "opacity": 0,
+              "f": 227
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/dust_pink.png",
+          "x": 0,
+          "y": 0,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 172
+            },
+            {
+              "x": 236,
+              "y": 180,
+              "opacity": 1,
+              "f": 174
+            },
+            {
+              "x": 233,
+              "y": 228,
+              "f": 222
+            },
+            {
+              "opacity": 0,
+              "f": 232
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/dust_pink.png",
+          "x": 0,
+          "y": 0,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 232,
+              "y": 140,
+              "opacity": 0,
+              "f": 214
+            },
+            {
+              "opacity": 1,
+              "f": 215
+            },
+            {
+              "y": 232,
+              "f": 230
+            },
+            {
+              "opacity": 1,
+              "f": 250
+            },
+            {
+              "opacity": 0,
+              "f": 256
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/dust_pink.png",
+          "x": 0,
+          "y": 0,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 247,
+              "y": 140,
+              "opacity": 0,
+              "f": 221
+            },
+            {
+              "opacity": 1,
+              "f": 222
+            },
+            {
+              "y": 232,
+              "f": 238
+            },
+            {
+              "opacity": 1,
+              "f": 257
+            },
+            {
+              "opacity": 0,
+              "f": 263
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/plate_wide.png",
+          "x": 135,
+          "y": 274,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 176
+            },
+            {
+              "opacity": 1,
+              "f": 182
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "파스텔 = 색 가루 + 약간의 접착제",
+          "x": 135,
+          "y": 274,
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 176
+            },
+            {
+              "opacity": 1,
+              "f": 182
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 109,
+          "volume": 0.3
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 218,
+          "volume": 0.2
+        },
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 233,
+          "volume": 0.3
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 338,
+          "volume": 0.2
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 346,
+          "volume": 0.2
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "from": 373,
+      "dur": 221,
+      "bg": "episodes/crayon-pastel/assets/bg_board.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/crayon_red.png",
+          "x": 0,
+          "y": 200,
+          "scale": 2,
+          "rot": -90,
+          "keys": [
+            {
+              "x": 30,
+              "opacity": 0,
+              "f": 2
+            },
+            {
+              "x": 66,
+              "opacity": 1,
+              "f": 11
+            },
+            {
+              "x": 66,
+              "f": 102
+            },
+            {
+              "x": 88,
+              "f": 138
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/pastel_pink.png",
+          "x": 0,
+          "y": 200,
+          "scale": 3,
+          "rot": 90,
+          "keys": [
+            {
+              "x": 245,
+              "opacity": 0,
+              "f": 2
+            },
+            {
+              "x": 206,
+              "opacity": 1,
+              "f": 11
+            },
+            {
+              "x": 206,
+              "f": 102
+            },
+            {
+              "x": 180,
+              "f": 138
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/block_2_white.png",
+          "x": 44,
+          "y": 110,
+          "scale": 2,
+          "loop": "float",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0,
+              "f": 5
+            },
+            {
+              "opacity": 1,
+              "scale": 2,
+              "f": 14
+            },
+            {
+              "opacity": 1,
+              "f": 33
+            },
+            {
+              "opacity": 0,
+              "f": 37
+            },
+            {
+              "y": 110,
+              "f": 49
+            },
+            {
+              "y": 80,
+              "f": 63
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/block_2_yellow.png",
+          "x": 44,
+          "y": 110,
+          "scale": 2,
+          "loop": "float",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 33
+            },
+            {
+              "opacity": 1,
+              "f": 37
+            },
+            {
+              "y": 110,
+              "f": 49
+            },
+            {
+              "y": 80,
+              "f": 63
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "크레",
+          "x": 44,
+          "y": 110,
+          "size": 24,
+          "color": "B",
+          "loop": "float",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 5
+            },
+            {
+              "opacity": 1,
+              "f": 14
+            },
+            {
+              "y": 110,
+              "f": 49
+            },
+            {
+              "y": 80,
+              "f": 63
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/block_1_white.png",
+          "x": 103,
+          "y": 110,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0,
+              "f": 5
+            },
+            {
+              "opacity": 1,
+              "scale": 2,
+              "f": 14
+            },
+            {
+              "opacity": 1,
+              "f": 33
+            },
+            {
+              "opacity": 0,
+              "f": 37
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/block_1_gray.png",
+          "x": 103,
+          "y": 110,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 33
+            },
+            {
+              "opacity": 1,
+              "f": 37
+            },
+            {
+              "opacity": 1,
+              "f": 105
+            },
+            {
+              "opacity": 0,
+              "f": 114
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "용",
+          "x": 103,
+          "y": 110,
+          "size": 24,
+          "color": "B",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 5
+            },
+            {
+              "opacity": 1,
+              "f": 14
+            },
+            {
+              "opacity": 1,
+              "f": 105
+            },
+            {
+              "opacity": 0,
+              "f": 114
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/block_2_white.png",
+          "x": 180,
+          "y": 110,
+          "scale": 2,
+          "loop": "float",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0,
+              "f": 15
+            },
+            {
+              "opacity": 1,
+              "scale": 2,
+              "f": 24
+            },
+            {
+              "opacity": 1,
+              "f": 69
+            },
+            {
+              "opacity": 0,
+              "f": 72
+            },
+            {
+              "y": 110,
+              "f": 85
+            },
+            {
+              "y": 80,
+              "f": 99
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/block_2_yellow.png",
+          "x": 180,
+          "y": 110,
+          "scale": 2,
+          "loop": "float",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 69
+            },
+            {
+              "opacity": 1,
+              "f": 72
+            },
+            {
+              "y": 110,
+              "f": 85
+            },
+            {
+              "y": 80,
+              "f": 99
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "파스",
+          "x": 180,
+          "y": 110,
+          "size": 24,
+          "color": "B",
+          "loop": "float",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 15
+            },
+            {
+              "opacity": 1,
+              "f": 24
+            },
+            {
+              "y": 110,
+              "f": 85
+            },
+            {
+              "y": 80,
+              "f": 99
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/block_1_white.png",
+          "x": 239,
+          "y": 110,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0,
+              "f": 15
+            },
+            {
+              "opacity": 1,
+              "scale": 2,
+              "f": 24
+            },
+            {
+              "opacity": 1,
+              "f": 69
+            },
+            {
+              "opacity": 0,
+              "f": 72
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/block_1_gray.png",
+          "x": 239,
+          "y": 110,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 69
+            },
+            {
+              "opacity": 1,
+              "f": 72
+            },
+            {
+              "opacity": 1,
+              "f": 105
+            },
+            {
+              "opacity": 0,
+              "f": 114
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "텔",
+          "x": 239,
+          "y": 110,
+          "size": 24,
+          "color": "B",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 15
+            },
+            {
+              "opacity": 1,
+              "f": 24
+            },
+            {
+              "opacity": 1,
+              "f": 105
+            },
+            {
+              "opacity": 0,
+              "f": 114
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 135,
+          "y": 152,
+          "scale": 0,
+          "loop": "pulse",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 141
+            },
+            {
+              "scale": 4.6,
+              "f": 147
+            },
+            {
+              "scale": 4,
+              "f": 153
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 135,
+          "y": 262,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "rot": 0,
+              "f": 108
+            },
+            {
+              "opacity": 1,
+              "f": 120
+            },
+            {
+              "rot": -14,
+              "f": 144
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 416,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 456,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 473,
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "id": "explain",
+      "from": 594,
+      "dur": 554,
+      "bg": "episodes/crayon-pastel/assets/bg_board.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/crayon_red.png",
+          "x": 88,
+          "y": 200,
+          "scale": 2,
+          "rot": -90,
+          "keys": [
+            {
+              "x": 88,
+              "f": 41
+            },
+            {
+              "x": 50,
+              "f": 59
+            },
+            {
+              "opacity": 1,
+              "f": 136
+            },
+            {
+              "opacity": 0,
+              "f": 145
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/pastel_pink.png",
+          "x": 180,
+          "y": 200,
+          "scale": 3,
+          "rot": 90,
+          "keys": [
+            {
+              "x": 180,
+              "f": 41
+            },
+            {
+              "x": 222,
+              "f": 59
+            },
+            {
+              "opacity": 1,
+              "f": 136
+            },
+            {
+              "opacity": 0,
+              "f": 145
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/red_x.png",
+          "x": 135,
+          "y": 200,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 6,
+              "f": 31
+            },
+            {
+              "opacity": 1,
+              "scale": 3,
+              "f": 35
+            },
+            {
+              "opacity": 1,
+              "f": 136
+            },
+            {
+              "opacity": 0,
+              "f": 145
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/block_2_yellow.png",
+          "x": 0,
+          "y": 0,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 44,
+              "y": 80,
+              "scale": 2,
+              "f": 89
+            },
+            {
+              "x": 99,
+              "y": 118,
+              "f": 110
+            },
+            {
+              "x": 99,
+              "y": 118,
+              "scale": 2,
+              "f": 136
+            },
+            {
+              "x": 117,
+              "y": 62,
+              "scale": 1,
+              "f": 151
+            },
+            {
+              "opacity": 1,
+              "f": 273
+            },
+            {
+              "opacity": 0,
+              "f": 282
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "크레",
+          "x": 0,
+          "y": 0,
+          "size": 24,
+          "color": "B",
+          "keys": [
+            {
+              "x": 44,
+              "y": 80,
+              "scale": 1.0,
+              "f": 89
+            },
+            {
+              "x": 99,
+              "y": 118,
+              "f": 110
+            },
+            {
+              "x": 99,
+              "y": 118,
+              "scale": 1.0,
+              "f": 136
+            },
+            {
+              "x": 117,
+              "y": 62,
+              "scale": 0.5,
+              "f": 151
+            },
+            {
+              "opacity": 1,
+              "f": 273
+            },
+            {
+              "opacity": 0,
+              "f": 282
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/block_2_yellow.png",
+          "x": 0,
+          "y": 0,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 180,
+              "y": 80,
+              "scale": 2,
+              "f": 89
+            },
+            {
+              "x": 171,
+              "y": 118,
+              "f": 110
+            },
+            {
+              "x": 171,
+              "y": 118,
+              "scale": 2,
+              "f": 136
+            },
+            {
+              "x": 153,
+              "y": 62,
+              "scale": 1,
+              "f": 151
+            },
+            {
+              "opacity": 1,
+              "f": 273
+            },
+            {
+              "opacity": 0,
+              "f": 282
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "파스",
+          "x": 0,
+          "y": 0,
+          "size": 24,
+          "color": "B",
+          "keys": [
+            {
+              "x": 180,
+              "y": 80,
+              "scale": 1.0,
+              "f": 89
+            },
+            {
+              "x": 171,
+              "y": 118,
+              "f": 110
+            },
+            {
+              "x": 171,
+              "y": 118,
+              "scale": 1.0,
+              "f": 136
+            },
+            {
+              "x": 153,
+              "y": 62,
+              "scale": 0.5,
+              "f": 151
+            },
+            {
+              "opacity": 1,
+              "f": 273
+            },
+            {
+              "opacity": 0,
+              "f": 282
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/glow_frame.png",
+          "x": 135,
+          "y": 118,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 112
+            },
+            {
+              "opacity": 1,
+              "f": 114
+            },
+            {
+              "opacity": 1,
+              "f": 120
+            },
+            {
+              "opacity": 0,
+              "f": 121
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 64,
+          "y": 96,
+          "scale": 2,
+          "loop": "twinkle",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 113
+            },
+            {
+              "opacity": 1,
+              "f": 116
+            },
+            {
+              "opacity": 1,
+              "f": 136
+            },
+            {
+              "opacity": 0,
+              "f": 142
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 206,
+          "y": 140,
+          "scale": 2,
+          "loop": "twinkle",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 115
+            },
+            {
+              "opacity": 1,
+              "f": 117
+            },
+            {
+              "opacity": 1,
+              "f": 136
+            },
+            {
+              "opacity": 0,
+              "f": 142
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/plate_wide.png",
+          "x": 135,
+          "y": 160,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 110
+            },
+            {
+              "opacity": 1,
+              "f": 116
+            },
+            {
+              "opacity": 1,
+              "f": 139
+            },
+            {
+              "opacity": 0,
+              "f": 145
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "이름 = 크레용 + 파스텔",
+          "x": 135,
+          "y": 160,
+          "size": 10,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 110
+            },
+            {
+              "opacity": 1,
+              "f": 116
+            },
+            {
+              "opacity": 1,
+              "f": 139
+            },
+            {
+              "opacity": 0,
+              "f": 145
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/bowl_powder.png",
+          "x": 50,
+          "y": 0,
+          "scale": 2,
+          "keys": [
+            {
+              "y": -30,
+              "opacity": 1,
+              "f": 172
+            },
+            {
+              "y": 108,
+              "f": 181
+            },
+            {
+              "opacity": 1,
+              "f": 273
+            },
+            {
+              "opacity": 0,
+              "f": 282
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/bowl_wax.png",
+          "x": 135,
+          "y": 0,
+          "scale": 2,
+          "keys": [
+            {
+              "y": -30,
+              "opacity": 1,
+              "f": 196
+            },
+            {
+              "y": 108,
+              "f": 205
+            },
+            {
+              "opacity": 1,
+              "f": 273
+            },
+            {
+              "opacity": 0,
+              "f": 282
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/bowl_oil.png",
+          "x": 220,
+          "y": 0,
+          "scale": 2,
+          "keys": [
+            {
+              "y": -30,
+              "opacity": 1,
+              "f": 214
+            },
+            {
+              "y": 108,
+              "f": 223
+            },
+            {
+              "opacity": 1,
+              "f": 273
+            },
+            {
+              "opacity": 0,
+              "f": 282
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/oil_drop.png",
+          "x": 220,
+          "y": 0,
+          "scale": 2,
+          "loop": "pulse",
+          "keys": [
+            {
+              "y": 98,
+              "opacity": 0,
+              "f": 232
+            },
+            {
+              "opacity": 1,
+              "f": 235
+            },
+            {
+              "y": 140,
+              "f": 247
+            },
+            {
+              "opacity": 0,
+              "f": 253
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 60,
+          "y1": 136,
+          "x2": 122,
+          "y2": 178,
+          "color": "K",
+          "keys": [
+            {
+              "p": 0,
+              "f": 251
+            },
+            {
+              "p": 1,
+              "f": 255
+            },
+            {
+              "opacity": 1,
+              "f": 273
+            },
+            {
+              "opacity": 0,
+              "f": 282
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 135,
+          "y1": 136,
+          "x2": 135,
+          "y2": 168,
+          "color": "K",
+          "keys": [
+            {
+              "p": 0,
+              "f": 257
+            },
+            {
+              "p": 1,
+              "f": 261
+            },
+            {
+              "opacity": 1,
+              "f": 273
+            },
+            {
+              "opacity": 0,
+              "f": 282
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 210,
+          "y1": 136,
+          "x2": 148,
+          "y2": 178,
+          "color": "K",
+          "keys": [
+            {
+              "p": 0,
+              "f": 263
+            },
+            {
+              "p": 1,
+              "f": 267
+            },
+            {
+              "opacity": 1,
+              "f": 273
+            },
+            {
+              "opacity": 0,
+              "f": 282
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/crepas_yellow.png",
+          "x": 135,
+          "y": 218,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 2,
+              "f": 253
+            },
+            {
+              "opacity": 0.35,
+              "f": 256
+            },
+            {
+              "opacity": 0.35,
+              "f": 261
+            },
+            {
+              "opacity": 0.7,
+              "f": 262
+            },
+            {
+              "opacity": 0.7,
+              "f": 267
+            },
+            {
+              "opacity": 1,
+              "scale": 2.4,
+              "f": 268
+            },
+            {
+              "opacity": 1,
+              "f": 273
+            },
+            {
+              "scale": 2,
+              "f": 274
+            },
+            {
+              "opacity": 0,
+              "f": 282
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 156,
+          "y": 186,
+          "scale": 2,
+          "loop": "twinkle",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 268
+            },
+            {
+              "opacity": 1,
+              "f": 271
+            },
+            {
+              "opacity": 1,
+              "f": 273
+            },
+            {
+              "opacity": 0,
+              "f": 282
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/plate_wide.png",
+          "x": 135,
+          "y": 276,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 169
+            },
+            {
+              "opacity": 1,
+              "f": 175
+            },
+            {
+              "opacity": 1,
+              "f": 276
+            },
+            {
+              "opacity": 0,
+              "f": 282
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "크레파스 = 가루 + 왁스 + 오일",
+          "x": 135,
+          "y": 276,
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 169
+            },
+            {
+              "opacity": 1,
+              "f": 175
+            },
+            {
+              "opacity": 1,
+              "f": 276
+            },
+            {
+              "opacity": 0,
+              "f": 282
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/graph_crayon.png",
+          "x": 80,
+          "y": 0,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 130,
+              "opacity": 0,
+              "f": 282
+            },
+            {
+              "y": 110,
+              "opacity": 1,
+              "f": 294
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/plate_small.png",
+          "x": 80,
+          "y": 186,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 291
+            },
+            {
+              "opacity": 1,
+              "f": 297
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "크레용",
+          "x": 80,
+          "y": 186,
+          "size": 10,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 291
+            },
+            {
+              "opacity": 1,
+              "f": 297
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/graph_crepas.png",
+          "x": 190,
+          "y": 0,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 130,
+              "opacity": 0,
+              "f": 282
+            },
+            {
+              "y": 110,
+              "opacity": 1,
+              "f": 294
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/plate_small.png",
+          "x": 190,
+          "y": 186,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 291
+            },
+            {
+              "opacity": 1,
+              "f": 297
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "크레파스",
+          "x": 190,
+          "y": 186,
+          "size": 10,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 291
+            },
+            {
+              "opacity": 1,
+              "f": 297
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 176,
+          "y": 60,
+          "scale": 2,
+          "loop": "twinkle",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 306
+            },
+            {
+              "opacity": 1,
+              "f": 311
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 206,
+          "y": 80,
+          "scale": 2,
+          "loop": "twinkle",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 311
+            },
+            {
+              "opacity": 1,
+              "f": 315
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 178,
+          "y": 100,
+          "scale": 2,
+          "loop": "twinkle",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 315
+            },
+            {
+              "opacity": 1,
+              "f": 319
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/crayon_red.png",
+          "x": 80,
+          "y": 244,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 244,
+              "f": 294
+            },
+            {
+              "opacity": 1,
+              "f": 300
+            },
+            {
+              "y": 244,
+              "f": 360
+            },
+            {
+              "y": 247,
+              "f": 365
+            },
+            {
+              "y": 244,
+              "f": 371
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/crepas_yellow.png",
+          "x": 190,
+          "y": 246,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 246,
+              "f": 294
+            },
+            {
+              "opacity": 1,
+              "f": 300
+            },
+            {
+              "y": 246,
+              "f": 373
+            },
+            {
+              "y": 250,
+              "opacity": 1,
+              "f": 378
+            },
+            {
+              "opacity": 0,
+              "f": 380
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/crepas_yellow_flat.png",
+          "x": 190,
+          "y": 250,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 378
+            },
+            {
+              "opacity": 1,
+              "f": 380
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "말랑!",
+          "x": 228,
+          "y": 222,
+          "size": 10,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 379
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 385
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/bg_paper.png",
+          "x": 135,
+          "y": 240,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 389
+            },
+            {
+              "opacity": 1,
+              "f": 398
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/fill_yellow_1.png",
+          "x": 135,
+          "y": 165,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 400
+            },
+            {
+              "opacity": 1,
+              "f": 418
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/fill_yellow_2.png",
+          "x": 135,
+          "y": 165,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 418
+            },
+            {
+              "opacity": 1,
+              "f": 436
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/fill_yellow_3.png",
+          "x": 135,
+          "y": 165,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 436
+            },
+            {
+              "opacity": 1,
+              "f": 454
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/crepas_yellow.png",
+          "x": 0,
+          "y": 0,
+          "scale": 2,
+          "rot": 180,
+          "keys": [
+            {
+              "x": 14,
+              "y": 66,
+              "opacity": 0,
+              "f": 394
+            },
+            {
+              "opacity": 1,
+              "f": 398
+            },
+            {
+              "x": 39,
+              "y": 66,
+              "f": 400
+            },
+            {
+              "x": 72,
+              "y": 130,
+              "f": 408
+            },
+            {
+              "x": 105,
+              "y": 66,
+              "f": 418
+            },
+            {
+              "x": 138,
+              "y": 130,
+              "f": 426
+            },
+            {
+              "x": 171,
+              "y": 66,
+              "f": 436
+            },
+            {
+              "x": 201,
+              "y": 130,
+              "f": 444
+            },
+            {
+              "x": 231,
+              "y": 98,
+              "opacity": 1,
+              "f": 454
+            },
+            {
+              "x": 262,
+              "opacity": 0,
+              "f": 462
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/fill_blue_1.png",
+          "x": 135,
+          "y": 165,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 506
+            },
+            {
+              "opacity": 1,
+              "f": 515
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/fill_blue_2.png",
+          "x": 135,
+          "y": 165,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 515
+            },
+            {
+              "opacity": 1,
+              "f": 524
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/fill_blue_3.png",
+          "x": 135,
+          "y": 165,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 524
+            },
+            {
+              "opacity": 1,
+              "f": 533
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/crepas_blue.png",
+          "x": 0,
+          "y": 0,
+          "scale": 2,
+          "rot": 180,
+          "keys": [
+            {
+              "x": 14,
+              "y": 110,
+              "opacity": 0,
+              "f": 500
+            },
+            {
+              "opacity": 1,
+              "f": 504
+            },
+            {
+              "x": 39,
+              "y": 110,
+              "f": 506
+            },
+            {
+              "x": 72,
+              "y": 164,
+              "f": 510
+            },
+            {
+              "x": 105,
+              "y": 110,
+              "f": 515
+            },
+            {
+              "x": 138,
+              "y": 164,
+              "f": 520
+            },
+            {
+              "x": 171,
+              "y": 110,
+              "f": 524
+            },
+            {
+              "x": 201,
+              "y": 164,
+              "f": 528
+            },
+            {
+              "x": 231,
+              "y": 137,
+              "opacity": 1,
+              "f": 533
+            },
+            {
+              "x": 262,
+              "opacity": 0,
+              "f": 542
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 70,
+          "y": 158,
+          "scale": 2,
+          "loop": "twinkle",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 530
+            },
+            {
+              "opacity": 1,
+              "f": 533
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 150,
+          "y": 166,
+          "scale": 2,
+          "loop": "twinkle",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 533
+            },
+            {
+              "opacity": 1,
+              "f": 536
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 215,
+          "y": 154,
+          "scale": 2,
+          "loop": "twinkle",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 536
+            },
+            {
+              "opacity": 1,
+              "f": 539
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/plate_wide.png",
+          "x": 135,
+          "y": 262,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 449
+            },
+            {
+              "opacity": 1,
+              "f": 455
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "넓은 면을 꾸덕하게",
+          "x": 135,
+          "y": 262,
+          "size": 10,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 449
+            },
+            {
+              "opacity": 1,
+              "f": 455
+            },
+            {
+              "opacity": 1,
+              "f": 522
+            },
+            {
+              "opacity": 0,
+              "f": 528
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "노랑 + 파랑 = 초록",
+          "x": 135,
+          "y": 262,
+          "size": 10,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.6,
+              "f": 528
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 535
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 629,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 709,
+          "volume": 0.15
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 849,
+          "volume": 0.2
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 855,
+          "volume": 0.2
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 861,
+          "volume": 0.2
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 973,
+          "volume": 0.2
+        },
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 992,
+          "volume": 0.3
+        },
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 1110,
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "from": 1148,
+      "dur": 291,
+      "bg": "episodes/crayon-pastel/assets/bg_artroom.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/compare_card.png",
+          "x": 135,
+          "y": 0,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 180,
+              "opacity": 0,
+              "f": 0
+            },
+            {
+              "y": 150,
+              "opacity": 1,
+              "f": 19
+            },
+            {
+              "opacity": 1,
+              "f": 138
+            },
+            {
+              "opacity": 0,
+              "f": 147
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "크레용",
+          "x": 52,
+          "y": 0,
+          "size": 10,
+          "color": "W",
+          "keys": [
+            {
+              "y": 117,
+              "opacity": 0,
+              "f": 0
+            },
+            {
+              "y": 87,
+              "opacity": 1,
+              "f": 19
+            },
+            {
+              "opacity": 1,
+              "f": 138
+            },
+            {
+              "opacity": 0,
+              "f": 147
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "크레파스",
+          "x": 134,
+          "y": 0,
+          "size": 10,
+          "color": "W",
+          "keys": [
+            {
+              "y": 117,
+              "opacity": 0,
+              "f": 0
+            },
+            {
+              "y": 87,
+              "opacity": 1,
+              "f": 19
+            },
+            {
+              "opacity": 1,
+              "f": 138
+            },
+            {
+              "opacity": 0,
+              "f": 147
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "파스텔",
+          "x": 216,
+          "y": 0,
+          "size": 10,
+          "color": "W",
+          "keys": [
+            {
+              "y": 117,
+              "opacity": 0,
+              "f": 0
+            },
+            {
+              "y": 87,
+              "opacity": 1,
+              "f": 19
+            },
+            {
+              "opacity": 1,
+              "f": 138
+            },
+            {
+              "opacity": 0,
+              "f": 147
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/card_hl.png",
+          "x": 135,
+          "y": 150,
+          "scale": 1,
+          "loop": "pulse",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 112
+            },
+            {
+              "opacity": 1,
+              "f": 115
+            },
+            {
+              "opacity": 1,
+              "f": 138
+            },
+            {
+              "opacity": 0,
+              "f": 147
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/plate_wide.png",
+          "x": 135,
+          "y": 58,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 34
+            },
+            {
+              "opacity": 1,
+              "f": 40
+            },
+            {
+              "opacity": 1,
+              "f": 141
+            },
+            {
+              "opacity": 0,
+              "f": 147
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "크레 + 파스 = 이름",
+          "x": 135,
+          "y": 58,
+          "size": 10,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 34
+            },
+            {
+              "opacity": 1,
+              "f": 40
+            },
+            {
+              "opacity": 1,
+              "f": 141
+            },
+            {
+              "opacity": 0,
+              "f": 147
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/plate_small.png",
+          "x": 135,
+          "y": 240,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 76
+            },
+            {
+              "opacity": 1,
+              "f": 82
+            },
+            {
+              "opacity": 1,
+              "f": 141
+            },
+            {
+              "opacity": 0,
+              "f": 147
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "재료는 새것 ★",
+          "x": 135,
+          "y": 240,
+          "size": 10,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 76
+            },
+            {
+              "opacity": 1,
+              "f": 82
+            },
+            {
+              "opacity": 1,
+              "f": 141
+            },
+            {
+              "opacity": 0,
+              "f": 147
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/crepas_box_open.png",
+          "x": 0,
+          "y": 215,
+          "scale": 2,
+          "keys": [
+            {
+              "x": -100,
+              "f": 144
+            },
+            {
+              "x": 120,
+              "f": 162
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "크레파스",
+          "x": 0,
+          "y": 245,
+          "size": 16,
+          "color": "R",
+          "keys": [
+            {
+              "x": -101,
+              "f": 144
+            },
+            {
+              "x": 119,
+              "f": 162
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/year_board.png",
+          "x": 120,
+          "y": 0,
+          "scale": 2,
+          "keys": [
+            {
+              "y": -40,
+              "f": 173
+            },
+            {
+              "y": 92,
+              "scale": 2.2,
+              "f": 183
+            },
+            {
+              "scale": 2,
+              "f": 187
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1925",
+          "x": 119,
+          "y": 0,
+          "size": 22,
+          "color": "y",
+          "keys": [
+            {
+              "y": -42,
+              "f": 173
+            },
+            {
+              "y": 90,
+              "scale": 1.1,
+              "f": 183
+            },
+            {
+              "scale": 1,
+              "f": 187
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/crayon-pastel/assets/plate_small.png",
+          "x": 120,
+          "y": 137,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 198
+            },
+            {
+              "opacity": 1,
+              "f": 204
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "일본에서 처음",
+          "x": 120,
+          "y": 137,
+          "size": 10,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 198
+            },
+            {
+              "opacity": 1,
+              "f": 204
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "cheer",
+          "x": 240,
+          "y": 258,
+          "scale": 2,
+          "loop": "bob",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 153
+            },
+            {
+              "opacity": 1,
+              "f": 159
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 1263,
+          "volume": 0.15
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 1333,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "from": 1439,
+      "dur": 120,
+      "bg": "episodes/crayon-pastel/assets/bg_artroom.png",
+      "objects": [],
+      "sfx": []
+    }
+  ],
+  "lines": [
+    {
+      "scene": "hook",
+      "from": 3,
+      "dur": 102,
+      "text": "크레파스가 두 도구를\n합친 말이라고요?",
+      "hl": [
+        "합친 말"
+      ],
+      "audio": "episodes/crayon-pastel/audio/hook_0.mp3",
+      "speechDur": 91
+    },
+    {
+      "scene": "basics",
+      "from": 118,
+      "dur": 130,
+      "text": "미술 시간에 쓰는 크레용은\n왁스로 굳혀서 단단해요.",
+      "hl": [
+        "단단해요"
+      ],
+      "audio": "episodes/crayon-pastel/audio/basics_0.mp3",
+      "speechDur": 122
+    },
+    {
+      "scene": "basics",
+      "from": 248,
+      "dur": 122,
+      "text": "파스텔은 색 가루를\n살짝 뭉쳐서 잘 번져요.",
+      "hl": [
+        "색 가루"
+      ],
+      "audio": "episodes/crayon-pastel/audio/basics_1.mp3",
+      "speechDur": 112
+    },
+    {
+      "scene": "twist",
+      "from": 384,
+      "dur": 103,
+      "text": "크레용의 '크레',\n파스텔의 '파스' 같죠?",
+      "hl": [
+        "크레",
+        "파스"
+      ],
+      "audio": "episodes/crayon-pastel/audio/twist_0.mp3",
+      "speechDur": 96
+    },
+    {
+      "scene": "twist",
+      "from": 487,
+      "dur": 104,
+      "text": "그럼 두 재료를\n섞어서 만든 걸까요?",
+      "hl": [
+        "섞어서"
+      ],
+      "audio": "episodes/crayon-pastel/audio/twist_1.mp3",
+      "speechDur": 94
+    },
+    {
+      "scene": "explain",
+      "from": 605,
+      "dur": 134,
+      "text": "아니에요. 합친 건\n재료가 아니라 이름이에요.",
+      "hl": [
+        "이름"
+      ],
+      "audio": "episodes/crayon-pastel/audio/explain_0.mp3",
+      "speechDur": 127
+    },
+    {
+      "scene": "explain",
+      "from": 739,
+      "dur": 140,
+      "text": "크레파스는 색을 내는 가루에\n왁스와 오일을 섞어 만들어요.",
+      "hl": [
+        "왁스와 오일"
+      ],
+      "audio": "episodes/crayon-pastel/audio/explain_1.mp3",
+      "speechDur": 132
+    },
+    {
+      "scene": "explain",
+      "from": 879,
+      "dur": 125,
+      "text": "크레용보다 오일이 많아서\n더 무르고 잘 펴 발려요.",
+      "hl": [
+        "오일이 많아서"
+      ],
+      "audio": "episodes/crayon-pastel/audio/explain_2.mp3",
+      "speechDur": 117
+    },
+    {
+      "scene": "explain",
+      "from": 1004,
+      "dur": 141,
+      "text": "그래서 넓은 면을 칠하고\n종이 위에서 색을 섞기 좋아요.",
+      "hl": [
+        "색을 섞기"
+      ],
+      "audio": "episodes/crayon-pastel/audio/explain_3.mp3",
+      "speechDur": 130
+    },
+    {
+      "scene": "answer",
+      "from": 1158,
+      "dur": 137,
+      "text": "정리하면, 이름은 합쳤고\n재료는 새로 만들었어요.",
+      "hl": [
+        "이름은 합쳤고",
+        "새로"
+      ],
+      "audio": "episodes/crayon-pastel/audio/answer_0.mp3",
+      "speechDur": 129
+    },
+    {
+      "scene": "answer",
+      "from": 1295,
+      "dur": 141,
+      "text": "1925년 일본의 한 회사가\n처음 만든 재료예요.",
+      "hl": [
+        "1925년"
+      ],
+      "audio": "episodes/crayon-pastel/audio/answer_1.mp3",
+      "speechDur": 131
+    },
+    {
+      "scene": "ending",
+      "from": 1469,
+      "dur": 87,
+      "text": "오늘도 교과서 너머로!",
+      "hl": [],
+      "audio": "episodes/crayon-pastel/audio/ending_0.mp3",
+      "speechDur": 69
+    }
+  ]
+}

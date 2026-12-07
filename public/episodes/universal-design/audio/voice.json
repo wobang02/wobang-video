@@ -1,0 +1,73 @@
+{
+  "voice": "ko-KR-SunHiNeural",
+  "rate": "+12%",
+  "engine": "edge-tts",
+  "clips": {
+    "hook_0": {
+      "file": "hook_0.mp3",
+      "say": "모두를 위한 디자인이 있을까요?",
+      "hash": "423ef471b53b",
+      "sec": 2.616
+    },
+    "basics_0": {
+      "file": "basics_0.mp3",
+      "say": "미술 시간에 배우는 디자인, 쓰는 사람을 먼저 생각하죠.",
+      "hash": "ef22588a12b2",
+      "sec": 4.488
+    },
+    "twist_0": {
+      "file": "twist_0.mp3",
+      "say": "혹시 장애인 전용 시설을 말하는 걸까요?",
+      "hash": "9e827ce2c8f1",
+      "sec": 3.168
+    },
+    "twist_1": {
+      "file": "twist_1.mp3",
+      "say": "특정한 사람의 장벽을 없애는 건 배리어프리에 가까워요.",
+      "hash": "6c9ccc849dcc",
+      "sec": 4.2
+    },
+    "explain_0": {
+      "file": "explain_0.mp3",
+      "say": "유니버설 디자인은 처음부터 누구나 쓰게 만들어요.",
+      "hash": "c44d367aa78a",
+      "sec": 3.864
+    },
+    "explain_1": {
+      "file": "explain_1.mp3",
+      "say": "휠체어를 탄 건축가 론 메이스가 붙인 이름이에요.",
+      "hash": "fc4570f32f47",
+      "sec": 3.912
+    },
+    "explain_2": {
+      "file": "explain_2.mp3",
+      "say": "레버 손잡이는 꽉 쥐지 않고 팔꿈치로도 열려요.",
+      "hash": "cae8a5a5d3e8",
+      "sec": 3.984
+    },
+    "explain_3": {
+      "file": "explain_3.mp3",
+      "say": "샴푸 통 옆의 홈은 눈 감고도 린스와 구별되게 해요.",
+      "hash": "bc1d80c07fb7",
+      "sec": 4.08
+    },
+    "answer_0": {
+      "file": "answer_0.mp3",
+      "say": "모두를 위한 디자인, 정말 있어요!",
+      "hash": "0fa5b533b307",
+      "sec": 3.144
+    },
+    "answer_1": {
+      "file": "answer_1.mp3",
+      "say": "핵심은 처음부터 모두를 생각하는 거예요.",
+      "hash": "19f5aef0b891",
+      "sec": 3.336
+    },
+    "ending_0": {
+      "file": "ending_0.mp3",
+      "say": "오늘도 교과서 너머로!",
+      "hash": "75f7610d2579",
+      "sec": 2.304
+    }
+  }
+}

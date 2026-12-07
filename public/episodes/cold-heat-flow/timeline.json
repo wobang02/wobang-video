@@ -1,0 +1,3277 @@
+{
+  "episode": "cold-heat-flow",
+  "fps": 30,
+  "durationInFrames": 1548,
+  "knowledge": "차갑게 느껴지는 건\n열이 빠져나가기 때문이다",
+  "topic": "열처럼 차가운 기운도 이동한다?",
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "dur": 106,
+      "bg": "episodes/cold-heat-flow/assets/bg_playground.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/pullup_bar.png",
+          "x": 185,
+          "y": 206,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/snowflake.png",
+          "x": 150,
+          "y": 128,
+          "scale": 3,
+          "loop": "twinkle",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 6
+            },
+            {
+              "opacity": 1,
+              "f": 18
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/swap_arrows.png",
+          "x": 183,
+          "y": 128,
+          "scale": 2,
+          "loop": "twinkle",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 21
+            },
+            {
+              "opacity": 1,
+              "f": 33
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/flame.png",
+          "x": 216,
+          "y": 128,
+          "scale": 3,
+          "loop": "pulse",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 12
+            },
+            {
+              "opacity": 1,
+              "f": 24
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 70,
+          "y": 214,
+          "scale": 3,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 70,
+          "y": 156,
+          "scale": 1,
+          "loop": "float",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 39
+            },
+            {
+              "scale": 3,
+              "f": 47
+            },
+            {
+              "scale": 2,
+              "f": 51
+            }
+          ]
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "id": "basics",
+      "from": 106,
+      "dur": 224,
+      "bg": "episodes/cold-heat-flow/assets/bg_classroom.png",
+      "objects": [
+        {
+          "type": "text",
+          "text": "5학년 '온도와 열'",
+          "x": 135,
+          "y": 86,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 22
+            },
+            {
+              "opacity": 1,
+              "f": 34
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/thermo_hot.png",
+          "x": 58,
+          "y": 140,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 40
+            },
+            {
+              "opacity": 1,
+              "f": 52
+            },
+            {
+              "opacity": 1,
+              "f": 119
+            },
+            {
+              "opacity": 0,
+              "f": 179
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/thermo_mid_red.png",
+          "x": 58,
+          "y": 140,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 119
+            },
+            {
+              "opacity": 1,
+              "f": 179
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/thermo_cold.png",
+          "x": 212,
+          "y": 140,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 40
+            },
+            {
+              "opacity": 1,
+              "f": 52
+            },
+            {
+              "opacity": 1,
+              "f": 119
+            },
+            {
+              "opacity": 0,
+              "f": 179
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/thermo_mid_blue.png",
+          "x": 212,
+          "y": 140,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 119
+            },
+            {
+              "opacity": 1,
+              "f": 179
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/cup_hot.png",
+          "x": 108,
+          "y": 167,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 40
+            },
+            {
+              "opacity": 1,
+              "f": 52
+            },
+            {
+              "x": 80,
+              "f": 89
+            },
+            {
+              "x": 108,
+              "f": 107
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/cup_cold.png",
+          "x": 162,
+          "y": 167,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 40
+            },
+            {
+              "opacity": 1,
+              "f": 52
+            },
+            {
+              "x": 190,
+              "f": 89
+            },
+            {
+              "x": 162,
+              "f": 107
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/heat_dot.png",
+          "x": 104,
+          "y": 168,
+          "scale": 2,
+          "opacity": 0,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 110
+            },
+            {
+              "x": 104,
+              "y": 168,
+              "f": 110
+            },
+            {
+              "opacity": 1,
+              "f": 113
+            },
+            {
+              "opacity": 1,
+              "f": 133
+            },
+            {
+              "x": 168,
+              "y": 165,
+              "f": 137
+            },
+            {
+              "opacity": 0,
+              "f": 137
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/heat_dot.png",
+          "x": 104,
+          "y": 175,
+          "scale": 2,
+          "opacity": 0,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 118
+            },
+            {
+              "x": 104,
+              "y": 175,
+              "f": 118
+            },
+            {
+              "opacity": 1,
+              "f": 121
+            },
+            {
+              "opacity": 1,
+              "f": 141
+            },
+            {
+              "x": 168,
+              "y": 172,
+              "f": 145
+            },
+            {
+              "opacity": 0,
+              "f": 145
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/heat_dot.png",
+          "x": 104,
+          "y": 182,
+          "scale": 2,
+          "opacity": 0,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 126
+            },
+            {
+              "x": 104,
+              "y": 182,
+              "f": 126
+            },
+            {
+              "opacity": 1,
+              "f": 129
+            },
+            {
+              "opacity": 1,
+              "f": 149
+            },
+            {
+              "x": 168,
+              "y": 179,
+              "f": 153
+            },
+            {
+              "opacity": 0,
+              "f": 153
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/heat_dot.png",
+          "x": 104,
+          "y": 168,
+          "scale": 2,
+          "opacity": 0,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 134
+            },
+            {
+              "x": 104,
+              "y": 168,
+              "f": 134
+            },
+            {
+              "opacity": 1,
+              "f": 137
+            },
+            {
+              "opacity": 1,
+              "f": 157
+            },
+            {
+              "x": 168,
+              "y": 165,
+              "f": 161
+            },
+            {
+              "opacity": 0,
+              "f": 161
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/heat_dot.png",
+          "x": 104,
+          "y": 175,
+          "scale": 2,
+          "opacity": 0,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 142
+            },
+            {
+              "x": 104,
+              "y": 175,
+              "f": 142
+            },
+            {
+              "opacity": 1,
+              "f": 145
+            },
+            {
+              "opacity": 1,
+              "f": 165
+            },
+            {
+              "x": 168,
+              "y": 172,
+              "f": 169
+            },
+            {
+              "opacity": 0,
+              "f": 169
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/heat_dot.png",
+          "x": 104,
+          "y": 182,
+          "scale": 2,
+          "opacity": 0,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 150
+            },
+            {
+              "x": 104,
+              "y": 182,
+              "f": 150
+            },
+            {
+              "opacity": 1,
+              "f": 153
+            },
+            {
+              "opacity": 1,
+              "f": 173
+            },
+            {
+              "x": 168,
+              "y": 179,
+              "f": 177
+            },
+            {
+              "opacity": 0,
+              "f": 177
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/heat_dot.png",
+          "x": 104,
+          "y": 168,
+          "scale": 2,
+          "opacity": 0,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 159
+            },
+            {
+              "x": 104,
+              "y": 168,
+              "f": 159
+            },
+            {
+              "opacity": 1,
+              "f": 162
+            },
+            {
+              "opacity": 1,
+              "f": 181
+            },
+            {
+              "x": 168,
+              "y": 165,
+              "f": 186
+            },
+            {
+              "opacity": 0,
+              "f": 186
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/heat_dot.png",
+          "x": 104,
+          "y": 175,
+          "scale": 2,
+          "opacity": 0,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 167
+            },
+            {
+              "x": 104,
+              "y": 175,
+              "f": 167
+            },
+            {
+              "opacity": 1,
+              "f": 170
+            },
+            {
+              "opacity": 1,
+              "f": 189
+            },
+            {
+              "x": 168,
+              "y": 172,
+              "f": 194
+            },
+            {
+              "opacity": 0,
+              "f": 194
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/heat_dot.png",
+          "x": 104,
+          "y": 182,
+          "scale": 2,
+          "opacity": 0,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 175
+            },
+            {
+              "x": 104,
+              "y": 182,
+              "f": 175
+            },
+            {
+              "opacity": 1,
+              "f": 178
+            },
+            {
+              "opacity": 1,
+              "f": 197
+            },
+            {
+              "x": 168,
+              "y": 179,
+              "f": 202
+            },
+            {
+              "opacity": 0,
+              "f": 202
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "저절로",
+          "x": 135,
+          "y": 126,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 101
+            },
+            {
+              "opacity": 1,
+              "f": 113
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/plate_wide.png",
+          "x": 145,
+          "y": 228,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 149
+            },
+            {
+              "opacity": 1,
+              "f": 161
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "높은 온도 → 낮은 온도",
+          "x": 145,
+          "y": 228,
+          "size": 10,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 149
+            },
+            {
+              "opacity": 1,
+              "f": 161
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 32,
+          "y": 258,
+          "scale": 2,
+          "keys": []
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "id": "twist",
+      "from": 330,
+      "dur": 246,
+      "bg": "episodes/cold-heat-flow/assets/bg_playground.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/pullup_bar.png",
+          "x": 200,
+          "y": 206,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/rod_metal.png",
+          "x": 150,
+          "y": 105,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 17
+            },
+            {
+              "opacity": 1,
+              "f": 29
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/hand.png",
+          "x": 112,
+          "y": 108,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 29
+            },
+            {
+              "y": 70,
+              "f": 29
+            },
+            {
+              "opacity": 1,
+              "f": 35
+            },
+            {
+              "y": 108,
+              "f": 47
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/snowflake_dotted.png",
+          "x": 215,
+          "y": 102,
+          "scale": 3,
+          "opacity": 0,
+          "keys": [
+            {
+              "x": 215,
+              "y": 102,
+              "opacity": 0,
+              "f": 68
+            },
+            {
+              "opacity": 0.75,
+              "f": 83
+            },
+            {
+              "x": 150,
+              "y": 82,
+              "f": 116
+            },
+            {
+              "opacity": 0.75,
+              "f": 218
+            },
+            {
+              "opacity": 0,
+              "f": 230
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 55,
+          "y": 214,
+          "scale": 3,
+          "keys": [
+            {
+              "x": 55,
+              "f": 77
+            },
+            {
+              "x": 57,
+              "f": 80
+            },
+            {
+              "x": 53,
+              "f": 83
+            },
+            {
+              "x": 57,
+              "f": 86
+            },
+            {
+              "x": 53,
+              "f": 89
+            },
+            {
+              "x": 57,
+              "f": 92
+            },
+            {
+              "x": 53,
+              "f": 95
+            },
+            {
+              "x": 57,
+              "f": 98
+            },
+            {
+              "x": 53,
+              "f": 101
+            },
+            {
+              "x": 57,
+              "f": 104
+            },
+            {
+              "x": 53,
+              "f": 107
+            },
+            {
+              "x": 57,
+              "f": 110
+            },
+            {
+              "x": 53,
+              "f": 113
+            },
+            {
+              "x": 57,
+              "f": 116
+            },
+            {
+              "x": 53,
+              "f": 119
+            },
+            {
+              "x": 55,
+              "f": 125
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/plate_wide.png",
+          "x": 150,
+          "y": 150,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 149
+            },
+            {
+              "opacity": 1,
+              "f": 158
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "차가움도 이동?",
+          "x": 150,
+          "y": 150,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 149
+            },
+            {
+              "opacity": 1,
+              "f": 158
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 40,
+          "y": 160,
+          "scale": 1,
+          "loop": "float",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 233
+            },
+            {
+              "scale": 3,
+              "f": 240
+            },
+            {
+              "scale": 2,
+              "f": 245
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 72,
+          "y": 152,
+          "scale": 1,
+          "loop": "float",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 236
+            },
+            {
+              "scale": 3,
+              "f": 244
+            },
+            {
+              "scale": 2,
+              "f": 248
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 563,
+          "volume": 0.15
+        }
+      ]
+    },
+    {
+      "id": "explain",
+      "from": 576,
+      "dur": 617,
+      "bg": "episodes/cold-heat-flow/assets/bg_panel.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/snowflake_dotted.png",
+          "x": 135,
+          "y": 115,
+          "scale": 4,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 10
+            },
+            {
+              "opacity": 1,
+              "f": 19
+            },
+            {
+              "opacity": 1,
+              "f": 58
+            },
+            {
+              "opacity": 0,
+              "f": 67
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/red_x.png",
+          "x": 135,
+          "y": 115,
+          "scale": 1,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 31
+            },
+            {
+              "scale": 4,
+              "f": 38
+            },
+            {
+              "scale": 3,
+              "f": 43
+            },
+            {
+              "opacity": 1,
+              "f": 58
+            },
+            {
+              "opacity": 0,
+              "f": 67
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/heat_icon.png",
+          "x": 135,
+          "y": 115,
+          "scale": 1,
+          "loop": "pulse",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 67
+            },
+            {
+              "scale": 4,
+              "f": 74
+            },
+            {
+              "scale": 3,
+              "f": 79
+            },
+            {
+              "opacity": 1,
+              "f": 123
+            },
+            {
+              "opacity": 0,
+              "f": 132
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/plate_wide.png",
+          "x": 135,
+          "y": 165,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 82
+            },
+            {
+              "opacity": 1,
+              "f": 91
+            },
+            {
+              "opacity": 1,
+              "f": 123
+            },
+            {
+              "opacity": 0,
+              "f": 132
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "옮겨 가는 것 = 열",
+          "x": 135,
+          "y": 165,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 82
+            },
+            {
+              "opacity": 1,
+              "f": 91
+            },
+            {
+              "opacity": 1,
+              "f": 123
+            },
+            {
+              "opacity": 0,
+              "f": 132
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/rod_metal.png",
+          "x": 150,
+          "y": 130,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 130,
+              "f": 123
+            },
+            {
+              "opacity": 0,
+              "f": 126
+            },
+            {
+              "opacity": 1,
+              "f": 135
+            },
+            {
+              "y": 130,
+              "f": 222
+            },
+            {
+              "y": 100,
+              "f": 237
+            },
+            {
+              "opacity": 1,
+              "f": 358
+            },
+            {
+              "opacity": 0,
+              "f": 364
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/hand.png",
+          "x": 85,
+          "y": 133,
+          "scale": 3,
+          "keys": [
+            {
+              "y": 133,
+              "f": 123
+            },
+            {
+              "opacity": 0,
+              "f": 126
+            },
+            {
+              "opacity": 1,
+              "f": 135
+            },
+            {
+              "opacity": 1,
+              "f": 171
+            },
+            {
+              "opacity": 0,
+              "f": 201
+            },
+            {
+              "opacity": 0,
+              "f": 222
+            },
+            {
+              "y": 133,
+              "f": 222
+            },
+            {
+              "opacity": 1,
+              "f": 231
+            },
+            {
+              "y": 103,
+              "f": 237
+            },
+            {
+              "opacity": 1,
+              "f": 267
+            },
+            {
+              "opacity": 0,
+              "f": 291
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/hand_pale.png",
+          "x": 85,
+          "y": 133,
+          "scale": 3,
+          "opacity": 0,
+          "keys": [
+            {
+              "y": 133,
+              "f": 123
+            },
+            {
+              "opacity": 0,
+              "f": 171
+            },
+            {
+              "opacity": 1,
+              "f": 201
+            },
+            {
+              "opacity": 1,
+              "f": 222
+            },
+            {
+              "y": 133,
+              "f": 222
+            },
+            {
+              "opacity": 0,
+              "f": 231
+            },
+            {
+              "y": 103,
+              "f": 237
+            },
+            {
+              "opacity": 0,
+              "f": 267
+            },
+            {
+              "opacity": 1,
+              "f": 291
+            },
+            {
+              "opacity": 1,
+              "f": 358
+            },
+            {
+              "opacity": 0,
+              "f": 364
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/heat_dot.png",
+          "x": 110,
+          "y": 127,
+          "scale": 2,
+          "opacity": 0,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 138
+            },
+            {
+              "x": 110,
+              "y": 127,
+              "f": 138
+            },
+            {
+              "opacity": 1,
+              "f": 141
+            },
+            {
+              "opacity": 1,
+              "f": 157
+            },
+            {
+              "x": 240,
+              "y": 127,
+              "f": 162
+            },
+            {
+              "opacity": 0,
+              "f": 162
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/heat_dot.png",
+          "x": 110,
+          "y": 132,
+          "scale": 2,
+          "opacity": 0,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 147
+            },
+            {
+              "x": 110,
+              "y": 132,
+              "f": 147
+            },
+            {
+              "opacity": 1,
+              "f": 150
+            },
+            {
+              "opacity": 1,
+              "f": 167
+            },
+            {
+              "x": 240,
+              "y": 132,
+              "f": 171
+            },
+            {
+              "opacity": 0,
+              "f": 171
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/heat_dot.png",
+          "x": 110,
+          "y": 127,
+          "scale": 2,
+          "opacity": 0,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 156
+            },
+            {
+              "x": 110,
+              "y": 127,
+              "f": 156
+            },
+            {
+              "opacity": 1,
+              "f": 159
+            },
+            {
+              "opacity": 1,
+              "f": 175
+            },
+            {
+              "x": 240,
+              "y": 127,
+              "f": 180
+            },
+            {
+              "opacity": 0,
+              "f": 180
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/heat_dot.png",
+          "x": 110,
+          "y": 132,
+          "scale": 2,
+          "opacity": 0,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 165
+            },
+            {
+              "x": 110,
+              "y": 132,
+              "f": 165
+            },
+            {
+              "opacity": 1,
+              "f": 168
+            },
+            {
+              "opacity": 1,
+              "f": 184
+            },
+            {
+              "x": 240,
+              "y": 132,
+              "f": 189
+            },
+            {
+              "opacity": 0,
+              "f": 189
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/heat_dot.png",
+          "x": 110,
+          "y": 127,
+          "scale": 2,
+          "opacity": 0,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 174
+            },
+            {
+              "x": 110,
+              "y": 127,
+              "f": 174
+            },
+            {
+              "opacity": 1,
+              "f": 177
+            },
+            {
+              "opacity": 1,
+              "f": 193
+            },
+            {
+              "x": 240,
+              "y": 127,
+              "f": 198
+            },
+            {
+              "opacity": 0,
+              "f": 198
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/heat_dot.png",
+          "x": 110,
+          "y": 132,
+          "scale": 2,
+          "opacity": 0,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 183
+            },
+            {
+              "x": 110,
+              "y": 132,
+              "f": 183
+            },
+            {
+              "opacity": 1,
+              "f": 186
+            },
+            {
+              "opacity": 1,
+              "f": 203
+            },
+            {
+              "x": 240,
+              "y": 132,
+              "f": 207
+            },
+            {
+              "opacity": 0,
+              "f": 207
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/heat_dot.png",
+          "x": 110,
+          "y": 127,
+          "scale": 2,
+          "opacity": 0,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 192
+            },
+            {
+              "x": 110,
+              "y": 127,
+              "f": 192
+            },
+            {
+              "opacity": 1,
+              "f": 195
+            },
+            {
+              "opacity": 1,
+              "f": 211
+            },
+            {
+              "x": 240,
+              "y": 127,
+              "f": 216
+            },
+            {
+              "opacity": 0,
+              "f": 216
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/heat_dot.png",
+          "x": 110,
+          "y": 132,
+          "scale": 2,
+          "opacity": 0,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 201
+            },
+            {
+              "x": 110,
+              "y": 132,
+              "f": 201
+            },
+            {
+              "opacity": 1,
+              "f": 204
+            },
+            {
+              "opacity": 1,
+              "f": 221
+            },
+            {
+              "x": 240,
+              "y": 132,
+              "f": 225
+            },
+            {
+              "opacity": 0,
+              "f": 225
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/heat_arrow.png",
+          "x": 175,
+          "y": 102,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 138
+            },
+            {
+              "opacity": 1,
+              "f": 147
+            },
+            {
+              "opacity": 1,
+              "f": 222
+            },
+            {
+              "opacity": 0,
+              "f": 231
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/plate_wide.png",
+          "x": 150,
+          "y": 172,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 153
+            },
+            {
+              "opacity": 1,
+              "f": 162
+            },
+            {
+              "opacity": 1,
+              "f": 222
+            },
+            {
+              "opacity": 0,
+              "f": 231
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "손의 열 → 금속",
+          "x": 150,
+          "y": 172,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 153
+            },
+            {
+              "opacity": 1,
+              "f": 162
+            },
+            {
+              "opacity": 1,
+              "f": 222
+            },
+            {
+              "opacity": 0,
+              "f": 231
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "금속",
+          "x": 150,
+          "y": 80,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 231
+            },
+            {
+              "opacity": 1,
+              "f": 240
+            },
+            {
+              "opacity": 1,
+              "f": 358
+            },
+            {
+              "opacity": 0,
+              "f": 364
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "나무",
+          "x": 150,
+          "y": 185,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 231
+            },
+            {
+              "opacity": 1,
+              "f": 240
+            },
+            {
+              "opacity": 1,
+              "f": 358
+            },
+            {
+              "opacity": 0,
+              "f": 364
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/thermo_mid_red.png",
+          "x": 258,
+          "y": 100,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 231
+            },
+            {
+              "opacity": 1,
+              "f": 240
+            },
+            {
+              "opacity": 1,
+              "f": 358
+            },
+            {
+              "opacity": 0,
+              "f": 364
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/thermo_mid_red.png",
+          "x": 258,
+          "y": 205,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 231
+            },
+            {
+              "opacity": 1,
+              "f": 240
+            },
+            {
+              "opacity": 1,
+              "f": 358
+            },
+            {
+              "opacity": 0,
+              "f": 364
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/rod_wood.png",
+          "x": 150,
+          "y": 205,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 228
+            },
+            {
+              "opacity": 1,
+              "f": 237
+            },
+            {
+              "opacity": 1,
+              "f": 358
+            },
+            {
+              "opacity": 0,
+              "f": 364
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/hand.png",
+          "x": 85,
+          "y": 208,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 228
+            },
+            {
+              "opacity": 1,
+              "f": 237
+            },
+            {
+              "opacity": 1,
+              "f": 358
+            },
+            {
+              "opacity": 0,
+              "f": 364
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/heat_dot.png",
+          "x": 110,
+          "y": 97,
+          "scale": 2,
+          "opacity": 0,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 240
+            },
+            {
+              "x": 110,
+              "y": 97,
+              "f": 240
+            },
+            {
+              "opacity": 1,
+              "f": 243
+            },
+            {
+              "opacity": 1,
+              "f": 252
+            },
+            {
+              "x": 242,
+              "y": 97,
+              "f": 256
+            },
+            {
+              "opacity": 0,
+              "f": 256
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/heat_dot.png",
+          "x": 110,
+          "y": 102,
+          "scale": 2,
+          "opacity": 0,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 249
+            },
+            {
+              "x": 110,
+              "y": 102,
+              "f": 249
+            },
+            {
+              "opacity": 1,
+              "f": 252
+            },
+            {
+              "opacity": 1,
+              "f": 261
+            },
+            {
+              "x": 242,
+              "y": 102,
+              "f": 266
+            },
+            {
+              "opacity": 0,
+              "f": 266
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/heat_dot.png",
+          "x": 110,
+          "y": 97,
+          "scale": 2,
+          "opacity": 0,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 258
+            },
+            {
+              "x": 110,
+              "y": 97,
+              "f": 258
+            },
+            {
+              "opacity": 1,
+              "f": 261
+            },
+            {
+              "opacity": 1,
+              "f": 270
+            },
+            {
+              "x": 242,
+              "y": 97,
+              "f": 274
+            },
+            {
+              "opacity": 0,
+              "f": 274
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/heat_dot.png",
+          "x": 110,
+          "y": 102,
+          "scale": 2,
+          "opacity": 0,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 267
+            },
+            {
+              "x": 110,
+              "y": 102,
+              "f": 267
+            },
+            {
+              "opacity": 1,
+              "f": 270
+            },
+            {
+              "opacity": 1,
+              "f": 279
+            },
+            {
+              "x": 242,
+              "y": 102,
+              "f": 283
+            },
+            {
+              "opacity": 0,
+              "f": 283
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/heat_dot.png",
+          "x": 110,
+          "y": 97,
+          "scale": 2,
+          "opacity": 0,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 276
+            },
+            {
+              "x": 110,
+              "y": 97,
+              "f": 276
+            },
+            {
+              "opacity": 1,
+              "f": 279
+            },
+            {
+              "opacity": 1,
+              "f": 288
+            },
+            {
+              "x": 242,
+              "y": 97,
+              "f": 292
+            },
+            {
+              "opacity": 0,
+              "f": 292
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/heat_dot.png",
+          "x": 110,
+          "y": 102,
+          "scale": 2,
+          "opacity": 0,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 285
+            },
+            {
+              "x": 110,
+              "y": 102,
+              "f": 285
+            },
+            {
+              "opacity": 1,
+              "f": 288
+            },
+            {
+              "opacity": 1,
+              "f": 297
+            },
+            {
+              "x": 242,
+              "y": 102,
+              "f": 302
+            },
+            {
+              "opacity": 0,
+              "f": 302
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/heat_dot.png",
+          "x": 110,
+          "y": 97,
+          "scale": 2,
+          "opacity": 0,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 294
+            },
+            {
+              "x": 110,
+              "y": 97,
+              "f": 294
+            },
+            {
+              "opacity": 1,
+              "f": 297
+            },
+            {
+              "opacity": 1,
+              "f": 306
+            },
+            {
+              "x": 242,
+              "y": 97,
+              "f": 310
+            },
+            {
+              "opacity": 0,
+              "f": 310
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/heat_dot.png",
+          "x": 110,
+          "y": 102,
+          "scale": 2,
+          "opacity": 0,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 303
+            },
+            {
+              "x": 110,
+              "y": 102,
+              "f": 303
+            },
+            {
+              "opacity": 1,
+              "f": 306
+            },
+            {
+              "opacity": 1,
+              "f": 315
+            },
+            {
+              "x": 242,
+              "y": 102,
+              "f": 320
+            },
+            {
+              "opacity": 0,
+              "f": 320
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/heat_dot.png",
+          "x": 110,
+          "y": 97,
+          "scale": 2,
+          "opacity": 0,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 312
+            },
+            {
+              "x": 110,
+              "y": 97,
+              "f": 312
+            },
+            {
+              "opacity": 1,
+              "f": 315
+            },
+            {
+              "opacity": 1,
+              "f": 324
+            },
+            {
+              "x": 242,
+              "y": 97,
+              "f": 328
+            },
+            {
+              "opacity": 0,
+              "f": 328
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/heat_dot.png",
+          "x": 110,
+          "y": 102,
+          "scale": 2,
+          "opacity": 0,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 321
+            },
+            {
+              "x": 110,
+              "y": 102,
+              "f": 321
+            },
+            {
+              "opacity": 1,
+              "f": 324
+            },
+            {
+              "opacity": 1,
+              "f": 333
+            },
+            {
+              "x": 242,
+              "y": 102,
+              "f": 338
+            },
+            {
+              "opacity": 0,
+              "f": 338
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/heat_dot.png",
+          "x": 110,
+          "y": 203,
+          "scale": 2,
+          "opacity": 0,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 246
+            },
+            {
+              "x": 110,
+              "y": 203,
+              "f": 246
+            },
+            {
+              "opacity": 1,
+              "f": 249
+            },
+            {
+              "opacity": 1,
+              "f": 308
+            },
+            {
+              "x": 175,
+              "y": 203,
+              "f": 312
+            },
+            {
+              "opacity": 0,
+              "f": 312
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/heat_dot.png",
+          "x": 110,
+          "y": 203,
+          "scale": 2,
+          "opacity": 0,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 291
+            },
+            {
+              "x": 110,
+              "y": 203,
+              "f": 291
+            },
+            {
+              "opacity": 1,
+              "f": 294
+            },
+            {
+              "opacity": 1,
+              "f": 352
+            },
+            {
+              "x": 175,
+              "y": 203,
+              "f": 357
+            },
+            {
+              "opacity": 0,
+              "f": 357
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/plate_wide.png",
+          "x": 150,
+          "y": 152,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 258
+            },
+            {
+              "opacity": 1,
+              "f": 267
+            },
+            {
+              "opacity": 1,
+              "f": 358
+            },
+            {
+              "opacity": 0,
+              "f": 364
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "금속: 열을 잘 전함(전도)",
+          "x": 150,
+          "y": 152,
+          "size": 10,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 258
+            },
+            {
+              "opacity": 1,
+              "f": 267
+            },
+            {
+              "opacity": 1,
+              "f": 358
+            },
+            {
+              "opacity": 0,
+              "f": 364
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/check.png",
+          "x": 182,
+          "y": 80,
+          "scale": 1,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 340
+            },
+            {
+              "scale": 3,
+              "f": 348
+            },
+            {
+              "scale": 2,
+              "f": 352
+            },
+            {
+              "opacity": 1,
+              "f": 358
+            },
+            {
+              "opacity": 0,
+              "f": 364
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/bg_kitchen.png",
+          "x": 135,
+          "y": 240,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 349
+            },
+            {
+              "opacity": 1,
+              "f": 361
+            },
+            {
+              "opacity": 1,
+              "f": 481
+            },
+            {
+              "opacity": 0,
+              "f": 493
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/fridge.png",
+          "x": 165,
+          "y": 172,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 355
+            },
+            {
+              "opacity": 1,
+              "f": 367
+            },
+            {
+              "opacity": 1,
+              "f": 481
+            },
+            {
+              "opacity": 0,
+              "f": 493
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/heat_dot.png",
+          "x": 140,
+          "y": 190,
+          "scale": 2,
+          "opacity": 0,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 373
+            },
+            {
+              "x": 140,
+              "y": 190,
+              "f": 373
+            },
+            {
+              "opacity": 1,
+              "f": 376
+            },
+            {
+              "x": 217,
+              "y": 210,
+              "f": 391
+            },
+            {
+              "x": 217,
+              "y": 110,
+              "f": 412
+            },
+            {
+              "opacity": 1,
+              "f": 419
+            },
+            {
+              "x": 258,
+              "y": 85,
+              "f": 424
+            },
+            {
+              "opacity": 0,
+              "f": 424
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/heat_dot.png",
+          "x": 165,
+          "y": 215,
+          "scale": 2,
+          "opacity": 0,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 385
+            },
+            {
+              "x": 165,
+              "y": 215,
+              "f": 385
+            },
+            {
+              "opacity": 1,
+              "f": 388
+            },
+            {
+              "x": 217,
+              "y": 210,
+              "f": 403
+            },
+            {
+              "x": 217,
+              "y": 110,
+              "f": 424
+            },
+            {
+              "opacity": 1,
+              "f": 431
+            },
+            {
+              "x": 258,
+              "y": 85,
+              "f": 436
+            },
+            {
+              "opacity": 0,
+              "f": 436
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/heat_dot.png",
+          "x": 150,
+          "y": 235,
+          "scale": 2,
+          "opacity": 0,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 397
+            },
+            {
+              "x": 150,
+              "y": 235,
+              "f": 397
+            },
+            {
+              "opacity": 1,
+              "f": 400
+            },
+            {
+              "x": 217,
+              "y": 210,
+              "f": 415
+            },
+            {
+              "x": 217,
+              "y": 110,
+              "f": 436
+            },
+            {
+              "opacity": 1,
+              "f": 443
+            },
+            {
+              "x": 258,
+              "y": 85,
+              "f": 448
+            },
+            {
+              "opacity": 0,
+              "f": 448
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/heat_dot.png",
+          "x": 175,
+          "y": 195,
+          "scale": 2,
+          "opacity": 0,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 409
+            },
+            {
+              "x": 175,
+              "y": 195,
+              "f": 409
+            },
+            {
+              "opacity": 1,
+              "f": 412
+            },
+            {
+              "x": 217,
+              "y": 210,
+              "f": 427
+            },
+            {
+              "x": 217,
+              "y": 110,
+              "f": 448
+            },
+            {
+              "opacity": 1,
+              "f": 455
+            },
+            {
+              "x": 258,
+              "y": 85,
+              "f": 460
+            },
+            {
+              "opacity": 0,
+              "f": 460
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/heat_dot.png",
+          "x": 135,
+          "y": 220,
+          "scale": 2,
+          "opacity": 0,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 421
+            },
+            {
+              "x": 135,
+              "y": 220,
+              "f": 421
+            },
+            {
+              "opacity": 1,
+              "f": 424
+            },
+            {
+              "x": 217,
+              "y": 210,
+              "f": 439
+            },
+            {
+              "x": 217,
+              "y": 110,
+              "f": 460
+            },
+            {
+              "opacity": 1,
+              "f": 467
+            },
+            {
+              "x": 258,
+              "y": 85,
+              "f": 472
+            },
+            {
+              "opacity": 0,
+              "f": 472
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/heat_dot.png",
+          "x": 160,
+          "y": 205,
+          "scale": 2,
+          "opacity": 0,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 433
+            },
+            {
+              "x": 160,
+              "y": 205,
+              "f": 433
+            },
+            {
+              "opacity": 1,
+              "f": 436
+            },
+            {
+              "x": 217,
+              "y": 210,
+              "f": 451
+            },
+            {
+              "x": 217,
+              "y": 110,
+              "f": 472
+            },
+            {
+              "opacity": 1,
+              "f": 479
+            },
+            {
+              "x": 258,
+              "y": 85,
+              "f": 484
+            },
+            {
+              "opacity": 0,
+              "f": 484
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/heat_dot.png",
+          "x": 170,
+          "y": 228,
+          "scale": 2,
+          "opacity": 0,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 445
+            },
+            {
+              "x": 170,
+              "y": 228,
+              "f": 445
+            },
+            {
+              "opacity": 1,
+              "f": 448
+            },
+            {
+              "x": 217,
+              "y": 210,
+              "f": 463
+            },
+            {
+              "x": 217,
+              "y": 110,
+              "f": 484
+            },
+            {
+              "opacity": 1,
+              "f": 491
+            },
+            {
+              "x": 258,
+              "y": 85,
+              "f": 496
+            },
+            {
+              "opacity": 0,
+              "f": 496
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/plate_wide.png",
+          "x": 135,
+          "y": 52,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 409
+            },
+            {
+              "opacity": 1,
+              "f": 418
+            },
+            {
+              "opacity": 1,
+              "f": 481
+            },
+            {
+              "opacity": 0,
+              "f": 493
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "안의 열 → 밖으로",
+          "x": 135,
+          "y": 52,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 409
+            },
+            {
+              "opacity": 1,
+              "f": 418
+            },
+            {
+              "opacity": 1,
+              "f": 481
+            },
+            {
+              "opacity": 0,
+              "f": 493
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/hill.png",
+          "x": 150,
+          "y": 175,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 484
+            },
+            {
+              "opacity": 1,
+              "f": 496
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "차가운 곳",
+          "x": 72,
+          "y": 246,
+          "size": 10,
+          "color": "c",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 490
+            },
+            {
+              "opacity": 1,
+              "f": 499
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "따뜻한 곳",
+          "x": 222,
+          "y": 120,
+          "size": 10,
+          "color": "o",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 490
+            },
+            {
+              "opacity": 1,
+              "f": 499
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 92,
+          "y1": 212,
+          "x2": 210,
+          "y2": 127,
+          "color": "y",
+          "keys": [
+            {
+              "p": 0,
+              "f": 562
+            },
+            {
+              "p": 1,
+              "f": 589
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/heat_dot.png",
+          "x": 70,
+          "y": 216,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 493
+            },
+            {
+              "opacity": 1,
+              "f": 499
+            },
+            {
+              "x": 70,
+              "y": 216,
+              "f": 499
+            },
+            {
+              "x": 118,
+              "y": 196,
+              "f": 511
+            },
+            {
+              "x": 70,
+              "y": 216,
+              "f": 523
+            },
+            {
+              "x": 70,
+              "y": 216,
+              "f": 529
+            },
+            {
+              "x": 112,
+              "y": 200,
+              "f": 539
+            },
+            {
+              "x": 70,
+              "y": 216,
+              "f": 550
+            },
+            {
+              "x": 90,
+              "y": 216,
+              "f": 562
+            },
+            {
+              "x": 210,
+              "y": 130,
+              "f": 589
+            },
+            {
+              "x": 230,
+              "y": 130,
+              "f": 598
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/plug.png",
+          "x": 108,
+          "y": 90,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 547
+            },
+            {
+              "opacity": 1,
+              "f": 553
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/bolt.png",
+          "x": 140,
+          "y": 88,
+          "scale": 3,
+          "loop": "pulse",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 553
+            },
+            {
+              "scale": 4,
+              "f": 561
+            },
+            {
+              "scale": 3,
+              "f": 565
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/plate_wide.png",
+          "x": 135,
+          "y": 56,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 553
+            },
+            {
+              "opacity": 1,
+              "f": 562
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "거꾸로 = 전기 필요",
+          "x": 135,
+          "y": 56,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 553
+            },
+            {
+              "opacity": 1,
+              "f": 562
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 40,
+          "y": 258,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 40,
+              "f": 481
+            },
+            {
+              "x": 232,
+              "f": 493
+            },
+            {
+              "opacity": 1,
+              "f": 592
+            },
+            {
+              "opacity": 0,
+              "f": 593
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "cheer",
+          "x": 232,
+          "y": 258,
+          "scale": 2,
+          "loop": "bob",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 592
+            },
+            {
+              "opacity": 1,
+              "f": 593
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 918,
+          "volume": 0.15
+        },
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 1180,
+          "volume": 0.15
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "from": 1193,
+      "dur": 235,
+      "bg": "episodes/cold-heat-flow/assets/bg_playground.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/checklist.png",
+          "x": 135,
+          "y": 85,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 10
+            },
+            {
+              "opacity": 1,
+              "f": 19
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/plate_wide.png",
+          "x": 142,
+          "y": 76,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 25
+            },
+            {
+              "opacity": 1,
+              "f": 34
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "저절로: 따뜻한 쪽 → 찬 쪽",
+          "x": 142,
+          "y": 76,
+          "size": 10,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 25
+            },
+            {
+              "opacity": 1,
+              "f": 34
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/check.png",
+          "x": 50,
+          "y": 75,
+          "scale": 1,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 82
+            },
+            {
+              "scale": 3,
+              "f": 90
+            },
+            {
+              "scale": 2,
+              "f": 94
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/plate_wide.png",
+          "x": 142,
+          "y": 100,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 135
+            },
+            {
+              "opacity": 1,
+              "f": 144
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "차갑다 = 열이 빠져나감",
+          "x": 142,
+          "y": 100,
+          "size": 10,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 135
+            },
+            {
+              "opacity": 1,
+              "f": 144
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/check.png",
+          "x": 50,
+          "y": 99,
+          "scale": 1,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 189
+            },
+            {
+              "scale": 3,
+              "f": 196
+            },
+            {
+              "scale": 2,
+              "f": 201
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/pullup_bar.png",
+          "x": 195,
+          "y": 206,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/cold-heat-flow/assets/heat_arrow.png",
+          "x": 150,
+          "y": 140,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 138
+            },
+            {
+              "opacity": 1,
+              "f": 150
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 100,
+          "y": 214,
+          "scale": 3,
+          "keys": [
+            {
+              "y": 214,
+              "f": 150
+            },
+            {
+              "y": 218,
+              "f": 156
+            },
+            {
+              "y": 214,
+              "f": 162
+            },
+            {
+              "y": 218,
+              "f": 168
+            },
+            {
+              "y": 214,
+              "f": 174
+            },
+            {
+              "opacity": 1,
+              "f": 186
+            },
+            {
+              "opacity": 0,
+              "f": 188
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "cheer",
+          "x": 100,
+          "y": 214,
+          "scale": 3,
+          "loop": "bob",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 186
+            },
+            {
+              "opacity": 1,
+              "f": 188
+            }
+          ]
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "id": "ending",
+      "from": 1428,
+      "dur": 120,
+      "bg": "episodes/cold-heat-flow/assets/bg_panel.png",
+      "objects": [],
+      "sfx": []
+    }
+  ],
+  "lines": [
+    {
+      "scene": "hook",
+      "from": 3,
+      "dur": 100,
+      "text": "차가운 기운도\n열처럼 이동할까요?",
+      "hl": [
+        "차가운 기운"
+      ],
+      "audio": "episodes/cold-heat-flow/audio/hook_0.mp3",
+      "speechDur": 89
+    },
+    {
+      "scene": "basics",
+      "from": 116,
+      "dur": 79,
+      "text": "5학년 과학에서 배웠죠?",
+      "hl": [
+        "5학년 과학"
+      ],
+      "audio": "episodes/cold-heat-flow/audio/basics_0.mp3",
+      "speechDur": 71
+    },
+    {
+      "scene": "basics",
+      "from": 195,
+      "dur": 132,
+      "text": "열은 저절로 온도가 높은 쪽에서\n낮은 쪽으로 이동해요.",
+      "hl": [
+        "저절로",
+        "낮은 쪽"
+      ],
+      "audio": "episodes/cold-heat-flow/audio/basics_1.mp3",
+      "speechDur": 122
+    },
+    {
+      "scene": "twist",
+      "from": 341,
+      "dur": 129,
+      "text": "그런데 찬 금속을 만지면\n냉기가 손에 오는 것 같죠?",
+      "hl": [
+        "냉기"
+      ],
+      "audio": "episodes/cold-heat-flow/audio/twist_0.mp3",
+      "speechDur": 122
+    },
+    {
+      "scene": "twist",
+      "from": 470,
+      "dur": 103,
+      "text": "차가움도 열처럼\n옮겨 다니는 걸까요?",
+      "hl": [
+        "차가움"
+      ],
+      "audio": "episodes/cold-heat-flow/audio/twist_1.mp3",
+      "speechDur": 92
+    },
+    {
+      "scene": "explain",
+      "from": 586,
+      "dur": 113,
+      "text": "사실 옮겨 가는 건\n차가움이 아니라 열이에요.",
+      "hl": [
+        "열"
+      ],
+      "audio": "episodes/cold-heat-flow/audio/explain_0.mp3",
+      "speechDur": 106
+    },
+    {
+      "scene": "explain",
+      "from": 699,
+      "dur": 99,
+      "text": "손의 열이 금속으로\n빠져나가는 거예요.",
+      "hl": [
+        "빠져나가는"
+      ],
+      "audio": "episodes/cold-heat-flow/audio/explain_1.mp3",
+      "speechDur": 91
+    },
+    {
+      "scene": "explain",
+      "from": 798,
+      "dur": 127,
+      "text": "금속은 열을 잘 전해서\n손의 열을 빨리 가져가요.",
+      "hl": [
+        "잘 전해서"
+      ],
+      "audio": "episodes/cold-heat-flow/audio/explain_2.mp3",
+      "speechDur": 120
+    },
+    {
+      "scene": "explain",
+      "from": 925,
+      "dur": 132,
+      "text": "냉장고도 차가움을 넣지 않고\n안의 열을 밖으로 꺼내요.",
+      "hl": [
+        "안의 열"
+      ],
+      "audio": "episodes/cold-heat-flow/audio/explain_3.mp3",
+      "speechDur": 125
+    },
+    {
+      "scene": "explain",
+      "from": 1057,
+      "dur": 133,
+      "text": "열은 저절로는 거꾸로 못 가서\n전기를 써서 옮겨요.",
+      "hl": [
+        "저절로는",
+        "전기"
+      ],
+      "audio": "episodes/cold-heat-flow/audio/explain_4.mp3",
+      "speechDur": 122
+    },
+    {
+      "scene": "answer",
+      "from": 1203,
+      "dur": 110,
+      "text": "저절로 옮겨 가는 건\n따뜻한 쪽의 열이에요.",
+      "hl": [
+        "따뜻한 쪽의 열"
+      ],
+      "audio": "episodes/cold-heat-flow/audio/answer_0.mp3",
+      "speechDur": 102
+    },
+    {
+      "scene": "answer",
+      "from": 1313,
+      "dur": 112,
+      "text": "차갑게 느껴지는 건\n열이 빠져나가서예요.",
+      "hl": [
+        "빠져나가서"
+      ],
+      "audio": "episodes/cold-heat-flow/audio/answer_1.mp3",
+      "speechDur": 102
+    },
+    {
+      "scene": "ending",
+      "from": 1458,
+      "dur": 87,
+      "text": "오늘도 교과서 너머로!",
+      "hl": [],
+      "audio": "episodes/cold-heat-flow/audio/ending_0.mp3",
+      "speechDur": 69
+    }
+  ]
+}

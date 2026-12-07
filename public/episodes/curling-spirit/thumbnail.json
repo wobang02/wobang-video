@@ -1,0 +1,13 @@
+{
+  "bg": "assets/bg_sheet.png",
+  "dim": 120,
+  "sprites": [
+    {"src": "assets/book_closed.png", "x": 82, "y": 300, "scale": 3},
+    {"src": "assets/stone_red.png", "x": 150, "y": 384, "scale": 3},
+    {"src": "brand/hero_idle.png", "x": 200, "y": 318, "scale": 5}
+  ],
+  "title": ["컬링 규칙서", "첫 장엔?"],
+  "highlight": ["첫 장"],
+  "title_y": 70,
+  "size": 36
+}

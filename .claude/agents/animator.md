@@ -11,6 +11,12 @@ tools: Read, Write, Edit, Glob, Grep, Bash
 2. `python tools/produce.py <slug> --from timeline` 실행. 순서는 timeline → render → qa.
 3. `public/episodes/<slug>/qa/*.png` 스틸을 직접 열어 확인한다. 겹침, 잘림, 읽기 어려운 글자가 없어야 한다. 기술 QA가 FAIL이면 고친다.
 
+## 렌더 파일 번호
+- `renders/` 영상 이름 앞에는 제작 순번이 붙는다: `renders/NN-<slug>.mp4`. NN은 `uploads/NN-<slug>/`의 번호와 같다.
+- 첫 렌더는 `renders/<slug>.mp4`로 나오고, 승인 후 `python tools/package.py <slug>`가 업로드 번호를 정하면서 렌더 파일 이름도 같은 번호로 바꾼다. 반려·중단된 에피소드는 번호를 받지 않는다.
+- 이미 번호가 붙은 에피소드를 다시 렌더하면 produce.py가 `NN-<slug>.mp4`를 그대로 덮어쓴다. 다시 렌더한 뒤에는 `package.py`를 다시 돌려 업로드 폴더의 영상도 바꾼다.
+- 번호를 손으로 붙이거나 바꾸지 않는다. 보고할 때는 실제 렌더 경로(번호 포함)를 적는다.
+
 ## scenes.json 형식
 장면 id(hook/basics/twist/explain/answer/ending)마다 `bg`, `objects`, `sfx`를 둔다.
 - 좌표는 270×480 논리 픽셀이고 x, y는 오브젝트의 중심이다.

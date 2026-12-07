@@ -1,0 +1,15 @@
+{
+  "bg": "assets/bg_field.png",
+  "dim": 90,
+  "sprites": [
+    {"src": "assets/bunch_ripe.png", "x": 58, "y": 318, "scale": 2},
+    {"src": "assets/banana.png", "x": 150, "y": 228, "scale": 5},
+    {"src": "assets/arrow_up.png", "x": 236, "y": 200, "scale": 3},
+    {"src": "assets/gravity_icon.png", "x": 236, "y": 268, "scale": 2},
+    {"src": "brand/hero_cheer.png", "x": 170, "y": 352, "scale": 4}
+  ],
+  "title": ["바나나는 왜", "휘어 있을까?"],
+  "highlight": ["휘어"],
+  "title_y": 74,
+  "size": 36
+}

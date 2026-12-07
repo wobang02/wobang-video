@@ -1,0 +1,79 @@
+{
+  "voice": "ko-KR-SunHiNeural",
+  "rate": "+12%",
+  "engine": "edge-tts",
+  "clips": {
+    "hook_0": {
+      "file": "hook_0.mp3",
+      "say": "독도에 바다사자가 살았다는 거 알아요?",
+      "hash": "3b7eaa579653",
+      "sec": 2.976
+    },
+    "basics_0": {
+      "file": "basics_0.mp3",
+      "say": "사회 시간에 배운 동해의 섬, 독도!",
+      "hash": "eb96177a9c3c",
+      "sec": 3.312
+    },
+    "twist_0": {
+      "file": "twist_0.mp3",
+      "say": "'가제바위'는 강치 이름에서 왔다고 알려져 있어요.",
+      "hash": "f1dd0e40cc23",
+      "sec": 3.768
+    },
+    "twist_1": {
+      "file": "twist_1.mp3",
+      "say": "그런데 강치는 지금 어디 있을까요?",
+      "hash": "3c4961dc268c",
+      "sec": 2.976
+    },
+    "explain_0": {
+      "file": "explain_0.mp3",
+      "say": "강치는 바다사자를 부르는 우리말이에요.",
+      "hash": "bcaae6055415",
+      "sec": 3.144
+    },
+    "explain_1": {
+      "file": "explain_1.mp3",
+      "say": "울릉도, 독도는 강치가 새끼 낳던 곳으로 알려져요.",
+      "hash": "3a58d2431c5a",
+      "sec": 4.32
+    },
+    "explain_2": {
+      "file": "explain_2.mp3",
+      "say": "이십 세기 초 일본 어업회사와 어부들이 대량으로 잡았어요.",
+      "hash": "5087b0efddb5",
+      "sec": 4.536
+    },
+    "explain_3": {
+      "file": "explain_3.mp3",
+      "say": "만 마리 넘게 잡혀 수가 크게 줄었어요.",
+      "hash": "80bc5305e16a",
+      "sec": 3.288
+    },
+    "explain_4": {
+      "file": "explain_4.mp3",
+      "say": "독도의 마지막 확인 기록은 천구백오십일 년이에요.",
+      "hash": "ed95d1846013",
+      "sec": 3.792
+    },
+    "answer_0": {
+      "file": "answer_0.mp3",
+      "say": "천구백구십 년대엔 멸종 동물로 분류됐어요.",
+      "hash": "4dca1bd835a6",
+      "sec": 3.72
+    },
+    "answer_1": {
+      "file": "answer_1.mp3",
+      "say": "이천이십육 년엔 남은 뼈로 골격을 복원했어요.",
+      "hash": "93bc48c15ded",
+      "sec": 3.84
+    },
+    "ending_0": {
+      "file": "ending_0.mp3",
+      "say": "오늘도 교과서 너머로!",
+      "hash": "75f7610d2579",
+      "sec": 2.304
+    }
+  }
+}

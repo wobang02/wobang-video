@@ -1,0 +1,17 @@
+{
+  "bg": "assets/bg_sea.png",
+  "dim": 90,
+  "sprites": [
+    {"src": "assets/ring_glow.png", "x": 100, "y": 300, "scale": 2},
+    {"src": "assets/map_land.png", "x": 100, "y": 300, "scale": 2},
+    {"src": "assets/route_haeparang.png", "x": 100, "y": 300, "scale": 2},
+    {"src": "assets/route_namparang.png", "x": 100, "y": 300, "scale": 2},
+    {"src": "assets/route_seohaerang.png", "x": 100, "y": 300, "scale": 2},
+    {"src": "assets/route_dmz.png", "x": 100, "y": 300, "scale": 2},
+    {"src": "brand/hero_walk.png", "x": 212, "y": 352, "scale": 4}
+  ],
+  "title": ["우리나라 둘레", "걸어서 갈까?"],
+  "highlight": ["둘레"],
+  "title_y": 72,
+  "size": 36
+}

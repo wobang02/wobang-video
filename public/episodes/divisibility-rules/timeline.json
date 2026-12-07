@@ -1,0 +1,3741 @@
+{
+  "episode": "divisibility-rules",
+  "fps": 30,
+  "durationInFrames": 1532,
+  "knowledge": "10 = 9 + 1이라서 3·9의 배수는\n각 자리 숫자의 합으로 판정한다",
+  "topic": "3의 배수는 왜 자리 숫자를 더할까?",
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "dur": 114,
+      "bg": "episodes/divisibility-rules/assets/bg_chalkboard.png",
+      "objects": [
+        {
+          "type": "text",
+          "text": "7",
+          "x": 101,
+          "y": 112,
+          "size": 48,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 5
+            },
+            {
+              "y": 106,
+              "f": 5
+            },
+            {
+              "opacity": 1,
+              "f": 11
+            },
+            {
+              "y": 112,
+              "f": 11
+            },
+            {
+              "opacity": 1,
+              "f": 36
+            },
+            {
+              "opacity": 0.3,
+              "f": 41
+            },
+            {
+              "opacity": 1,
+              "f": 45
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3",
+          "x": 135,
+          "y": 112,
+          "size": 48,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 10
+            },
+            {
+              "y": 106,
+              "f": 10
+            },
+            {
+              "opacity": 1,
+              "f": 16
+            },
+            {
+              "y": 112,
+              "f": 16
+            },
+            {
+              "opacity": 1,
+              "f": 36
+            },
+            {
+              "opacity": 0.3,
+              "f": 41
+            },
+            {
+              "opacity": 1,
+              "f": 45
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "8",
+          "x": 169,
+          "y": 112,
+          "size": 48,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 15
+            },
+            {
+              "y": 106,
+              "f": 15
+            },
+            {
+              "opacity": 1,
+              "f": 21
+            },
+            {
+              "y": 112,
+              "f": 21
+            },
+            {
+              "opacity": 1,
+              "f": 36
+            },
+            {
+              "opacity": 0.3,
+              "f": 41
+            },
+            {
+              "opacity": 1,
+              "f": 45
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/chalk.png",
+          "x": 105,
+          "y": 136,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 100,
+              "opacity": 1,
+              "f": 3
+            },
+            {
+              "x": 170,
+              "opacity": 1,
+              "f": 21
+            },
+            {
+              "opacity": 0,
+              "f": 27
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "÷ 3",
+          "x": 135,
+          "y": 178,
+          "size": 32,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 18
+            },
+            {
+              "y": 184,
+              "f": 18
+            },
+            {
+              "opacity": 1,
+              "f": 24
+            },
+            {
+              "y": 178,
+              "f": 24
+            },
+            {
+              "opacity": 1,
+              "f": 102
+            },
+            {
+              "opacity": 0.45,
+              "f": 111
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/mark_x.png",
+          "x": 135,
+          "y": 178,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 5,
+              "f": 101
+            },
+            {
+              "opacity": 1,
+              "scale": 3,
+              "f": 105
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 225,
+          "y": 258,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 225,
+          "y": 222,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 39
+            },
+            {
+              "y": 228,
+              "f": 39
+            },
+            {
+              "opacity": 1,
+              "f": 45
+            },
+            {
+              "y": 222,
+              "f": 45
+            }
+          ],
+          "loop": "float"
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 102,
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "id": "basics",
+      "from": 114,
+      "dur": 186,
+      "bg": "episodes/divisibility-rules/assets/bg_chalkboard.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/plate_mid.png",
+          "x": 70,
+          "y": 64,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 4
+            },
+            {
+              "opacity": 1,
+              "f": 10
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "약수와 배수",
+          "x": 70,
+          "y": 64,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 4
+            },
+            {
+              "opacity": 1,
+              "f": 10
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/card_row4.png",
+          "x": 66.5,
+          "y": 96,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 6
+            },
+            {
+              "x": 36.5,
+              "f": 6
+            },
+            {
+              "opacity": 1,
+              "f": 12
+            },
+            {
+              "x": 66.5,
+              "f": 13
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2",
+          "x": 35,
+          "y": 96,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 6
+            },
+            {
+              "x": 5,
+              "f": 6
+            },
+            {
+              "opacity": 1,
+              "f": 12
+            },
+            {
+              "x": 35,
+              "f": 13
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "0",
+          "x": 56,
+          "y": 96,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 6
+            },
+            {
+              "x": 26,
+              "f": 6
+            },
+            {
+              "opacity": 1,
+              "f": 12
+            },
+            {
+              "x": 56,
+              "f": 13
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2",
+          "x": 77,
+          "y": 96,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 6
+            },
+            {
+              "x": 47,
+              "f": 6
+            },
+            {
+              "opacity": 1,
+              "f": 12
+            },
+            {
+              "x": 77,
+              "f": 13
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "6",
+          "x": 98,
+          "y": 96,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 6
+            },
+            {
+              "x": 68,
+              "f": 6
+            },
+            {
+              "opacity": 1,
+              "f": 12
+            },
+            {
+              "x": 98,
+              "f": 13
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "6",
+          "x": 98,
+          "y": 96,
+          "size": 24,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 70
+            },
+            {
+              "opacity": 1,
+              "f": 76
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/hl_cell1.png",
+          "x": 98,
+          "y": 96,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 70
+            },
+            {
+              "opacity": 1,
+              "f": 76
+            },
+            {
+              "scale": 1,
+              "f": 88
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/card_row4.png",
+          "x": 66.5,
+          "y": 136,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 13
+            },
+            {
+              "x": 36.5,
+              "f": 13
+            },
+            {
+              "opacity": 1,
+              "f": 19
+            },
+            {
+              "x": 66.5,
+              "f": 20
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2",
+          "x": 35,
+          "y": 136,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 13
+            },
+            {
+              "x": 5,
+              "f": 13
+            },
+            {
+              "opacity": 1,
+              "f": 19
+            },
+            {
+              "x": 35,
+              "f": 20
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "0",
+          "x": 56,
+          "y": 136,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 13
+            },
+            {
+              "x": 26,
+              "f": 13
+            },
+            {
+              "opacity": 1,
+              "f": 19
+            },
+            {
+              "x": 56,
+              "f": 20
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2",
+          "x": 77,
+          "y": 136,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 13
+            },
+            {
+              "x": 47,
+              "f": 13
+            },
+            {
+              "opacity": 1,
+              "f": 19
+            },
+            {
+              "x": 77,
+              "f": 20
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "5",
+          "x": 98,
+          "y": 136,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 13
+            },
+            {
+              "x": 68,
+              "f": 13
+            },
+            {
+              "opacity": 1,
+              "f": 19
+            },
+            {
+              "x": 98,
+              "f": 20
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "5",
+          "x": 98,
+          "y": 136,
+          "size": 24,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 73
+            },
+            {
+              "opacity": 1,
+              "f": 79
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/hl_cell1.png",
+          "x": 98,
+          "y": 136,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 73
+            },
+            {
+              "opacity": 1,
+              "f": 79
+            },
+            {
+              "scale": 1,
+              "f": 88
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/card_row3.png",
+          "x": 77.0,
+          "y": 182,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 20
+            },
+            {
+              "x": 47.0,
+              "f": 20
+            },
+            {
+              "opacity": 1,
+              "f": 26
+            },
+            {
+              "x": 77.0,
+              "f": 28
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3",
+          "x": 56,
+          "y": 182,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 20
+            },
+            {
+              "x": 26,
+              "f": 20
+            },
+            {
+              "opacity": 1,
+              "f": 26
+            },
+            {
+              "x": 56,
+              "f": 28
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "0",
+          "x": 77,
+          "y": 182,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 20
+            },
+            {
+              "x": 47,
+              "f": 20
+            },
+            {
+              "opacity": 1,
+              "f": 26
+            },
+            {
+              "x": 77,
+              "f": 28
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "0",
+          "x": 98,
+          "y": 182,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 20
+            },
+            {
+              "x": 68,
+              "f": 20
+            },
+            {
+              "opacity": 1,
+              "f": 26
+            },
+            {
+              "x": 98,
+              "f": 28
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "0",
+          "x": 98,
+          "y": 182,
+          "size": 24,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 76
+            },
+            {
+              "opacity": 1,
+              "f": 82
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/hl_cell1.png",
+          "x": 98,
+          "y": 182,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 76
+            },
+            {
+              "opacity": 1,
+              "f": 82
+            },
+            {
+              "scale": 1,
+              "f": 88
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2의 배수",
+          "x": 150,
+          "y": 96,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 2,
+              "f": 88
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 92
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/mark_o.png",
+          "x": 192,
+          "y": 96,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 2,
+              "f": 90
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 94
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "5의 배수",
+          "x": 150,
+          "y": 136,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 2,
+              "f": 104
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 109
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/mark_o.png",
+          "x": 192,
+          "y": 136,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 2,
+              "f": 106
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 110
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2의 배수",
+          "x": 150,
+          "y": 171,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 2,
+              "f": 118
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 122
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/mark_o.png",
+          "x": 192,
+          "y": 171,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 2,
+              "f": 120
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 124
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "5의 배수",
+          "x": 150,
+          "y": 194,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 2,
+              "f": 118
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 122
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/mark_o.png",
+          "x": 192,
+          "y": 194,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 2,
+              "f": 120
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 124
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2의 배수: 0 2 4 6 8",
+          "x": 84,
+          "y": 224,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 19
+            },
+            {
+              "opacity": 1,
+              "f": 25
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "5의 배수: 0 5",
+          "x": 66,
+          "y": 241,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 46
+            },
+            {
+              "opacity": 1,
+              "f": 52
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 225,
+          "y": 258,
+          "scale": 2,
+          "keys": []
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 238,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "from": 300,
+      "dur": 240,
+      "bg": "episodes/divisibility-rules/assets/bg_chalkboard.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/card_row3.png",
+          "x": 135,
+          "y": 96,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 1
+            },
+            {
+              "opacity": 1,
+              "f": 7
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "7",
+          "x": 93,
+          "y": 96,
+          "size": 48,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 1
+            },
+            {
+              "opacity": 1,
+              "f": 7
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3",
+          "x": 135,
+          "y": 96,
+          "size": 48,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 1
+            },
+            {
+              "opacity": 1,
+              "f": 7
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "8",
+          "x": 177,
+          "y": 96,
+          "size": 48,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 1
+            },
+            {
+              "opacity": 1,
+              "f": 7
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "7",
+          "x": 57,
+          "y": 166,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "x": 93,
+              "y": 96,
+              "scale": 2,
+              "f": 52
+            },
+            {
+              "opacity": 1,
+              "f": 58
+            },
+            {
+              "x": 57,
+              "y": 166,
+              "scale": 1,
+              "f": 66
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3",
+          "x": 105,
+          "y": 166,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "x": 135,
+              "y": 96,
+              "scale": 2,
+              "f": 56
+            },
+            {
+              "opacity": 1,
+              "f": 62
+            },
+            {
+              "x": 105,
+              "y": 166,
+              "scale": 1,
+              "f": 70
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "8",
+          "x": 153,
+          "y": 166,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "x": 177,
+              "y": 96,
+              "scale": 2,
+              "f": 61
+            },
+            {
+              "opacity": 1,
+              "f": 67
+            },
+            {
+              "x": 153,
+              "y": 166,
+              "scale": 1,
+              "f": 74
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "+",
+          "x": 81,
+          "y": 166,
+          "size": 24,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 71
+            },
+            {
+              "opacity": 1,
+              "f": 78
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "+",
+          "x": 129,
+          "y": 166,
+          "size": 24,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 74
+            },
+            {
+              "opacity": 1,
+              "f": 80
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "=",
+          "x": 177,
+          "y": 166,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 85
+            },
+            {
+              "opacity": 1,
+              "f": 91
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "18",
+          "x": 207,
+          "y": 166,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 88
+            },
+            {
+              "opacity": 1,
+              "f": 94
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "18",
+          "x": 207,
+          "y": 166,
+          "size": 24,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 155
+            },
+            {
+              "scale": 1,
+              "f": 155
+            },
+            {
+              "opacity": 1,
+              "f": 161
+            },
+            {
+              "scale": 2,
+              "f": 161
+            },
+            {
+              "scale": 1,
+              "f": 170
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/stamp_ok.png",
+          "x": 100,
+          "y": 208,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 2,
+              "f": 100
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 104
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3의 배수",
+          "x": 100,
+          "y": 208,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 2,
+              "f": 100
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 104
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/mark_o.png",
+          "x": 150,
+          "y": 208,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 2,
+              "f": 103
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 108
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/hl_cell1.png",
+          "x": 177,
+          "y": 96,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 137
+            },
+            {
+              "opacity": 1,
+              "f": 143
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/magnifier.png",
+          "x": 177,
+          "y": 96,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "x": 230,
+              "y": 150,
+              "f": 122
+            },
+            {
+              "opacity": 1,
+              "f": 128
+            },
+            {
+              "x": 190,
+              "y": 110,
+              "f": 140
+            },
+            {
+              "opacity": 1,
+              "f": 173
+            },
+            {
+              "opacity": 0,
+              "f": 179
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 196,
+          "y1": 128,
+          "x2": 207,
+          "y2": 152,
+          "color": "y",
+          "width": 2,
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 1,
+              "f": 158
+            },
+            {
+              "p": 1,
+              "f": 170
+            }
+          ],
+          "opacity": 1
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 236,
+          "y": 140,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 5,
+              "f": 203
+            },
+            {
+              "opacity": 1,
+              "scale": 3,
+              "f": 207
+            }
+          ],
+          "loop": "float"
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 225,
+          "y": 258,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 225,
+          "y": 222,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 128
+            },
+            {
+              "y": 228,
+              "f": 128
+            },
+            {
+              "opacity": 1,
+              "f": 134
+            },
+            {
+              "y": 222,
+              "f": 134
+            }
+          ],
+          "loop": "float"
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 505,
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "id": "explain",
+      "from": 540,
+      "dur": 621,
+      "bg": "episodes/divisibility-rules/assets/bg_chalkboard.png",
+      "objects": [
+        {
+          "type": "text",
+          "text": "10 =",
+          "x": 87,
+          "y": 88,
+          "size": 32,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 22
+            },
+            {
+              "opacity": 1,
+              "f": 28
+            },
+            {
+              "opacity": 1,
+              "f": 111
+            },
+            {
+              "opacity": 0,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "9 + 1",
+          "x": 175,
+          "y": 88,
+          "size": 32,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 40
+            },
+            {
+              "opacity": 1,
+              "f": 46
+            },
+            {
+              "opacity": 1,
+              "f": 111
+            },
+            {
+              "opacity": 0,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/rod10.png",
+          "x": 135,
+          "y": 146,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 16
+            },
+            {
+              "opacity": 1,
+              "f": 22
+            },
+            {
+              "opacity": 1,
+              "f": 46
+            },
+            {
+              "opacity": 0,
+              "f": 49
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "10",
+          "x": 135,
+          "y": 166,
+          "size": 16,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 16
+            },
+            {
+              "opacity": 1,
+              "f": 22
+            },
+            {
+              "opacity": 1,
+              "f": 46
+            },
+            {
+              "opacity": 0,
+              "f": 49
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/rod9.png",
+          "x": 130,
+          "y": 146,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 46
+            },
+            {
+              "opacity": 1,
+              "f": 49
+            },
+            {
+              "x": 130,
+              "f": 55
+            },
+            {
+              "x": 112,
+              "f": 67
+            },
+            {
+              "opacity": 1,
+              "f": 111
+            },
+            {
+              "opacity": 0,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/cube_y.png",
+          "x": 180,
+          "y": 146,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 46
+            },
+            {
+              "opacity": 1,
+              "f": 49
+            },
+            {
+              "x": 180,
+              "f": 55
+            },
+            {
+              "x": 200,
+              "f": 67
+            },
+            {
+              "opacity": 1,
+              "f": 111
+            },
+            {
+              "opacity": 0,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/spark_split.png",
+          "x": 175,
+          "y": 146,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 55
+            },
+            {
+              "opacity": 1,
+              "f": 58
+            },
+            {
+              "opacity": 0,
+              "f": 67
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "9",
+          "x": 112,
+          "y": 166,
+          "size": 16,
+          "color": "b",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 67
+            },
+            {
+              "opacity": 1,
+              "f": 73
+            },
+            {
+              "opacity": 1,
+              "f": 111
+            },
+            {
+              "opacity": 0,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1",
+          "x": 200,
+          "y": 166,
+          "size": 16,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 67
+            },
+            {
+              "opacity": 1,
+              "f": 73
+            },
+            {
+              "opacity": 1,
+              "f": 111
+            },
+            {
+              "opacity": 0,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "+",
+          "x": 177,
+          "y": 146,
+          "size": 24,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 70
+            },
+            {
+              "opacity": 1,
+              "f": 76
+            },
+            {
+              "opacity": 1,
+              "f": 111
+            },
+            {
+              "opacity": 0,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "738",
+          "x": 135,
+          "y": 72,
+          "size": 32,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 120
+            },
+            {
+              "opacity": 1,
+              "f": 126
+            },
+            {
+              "opacity": 1,
+              "f": 147
+            },
+            {
+              "opacity": 0.5,
+              "f": 153
+            },
+            {
+              "opacity": 1,
+              "f": 339
+            },
+            {
+              "opacity": 0,
+              "f": 345
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/place_100.png",
+          "x": 34,
+          "y": 116,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 138
+            },
+            {
+              "opacity": 1,
+              "f": 144
+            },
+            {
+              "opacity": 1,
+              "f": 339
+            },
+            {
+              "opacity": 0,
+              "f": 345
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "백",
+          "x": 34,
+          "y": 100,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 138
+            },
+            {
+              "opacity": 1,
+              "f": 144
+            },
+            {
+              "opacity": 1,
+              "f": 339
+            },
+            {
+              "opacity": 0,
+              "f": 345
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "7",
+          "x": 34,
+          "y": 121,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "x": 114,
+              "y": 72,
+              "f": 138
+            },
+            {
+              "opacity": 1,
+              "f": 141
+            },
+            {
+              "x": 34,
+              "y": 121,
+              "f": 152
+            },
+            {
+              "opacity": 1,
+              "f": 339
+            },
+            {
+              "opacity": 0,
+              "f": 345
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/place_10.png",
+          "x": 34,
+          "y": 166,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 144
+            },
+            {
+              "opacity": 1,
+              "f": 150
+            },
+            {
+              "opacity": 1,
+              "f": 339
+            },
+            {
+              "opacity": 0,
+              "f": 345
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "십",
+          "x": 34,
+          "y": 150,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 144
+            },
+            {
+              "opacity": 1,
+              "f": 150
+            },
+            {
+              "opacity": 1,
+              "f": 339
+            },
+            {
+              "opacity": 0,
+              "f": 345
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3",
+          "x": 34,
+          "y": 171,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "x": 135,
+              "y": 72,
+              "f": 144
+            },
+            {
+              "opacity": 1,
+              "f": 147
+            },
+            {
+              "x": 34,
+              "y": 171,
+              "f": 158
+            },
+            {
+              "opacity": 1,
+              "f": 339
+            },
+            {
+              "opacity": 0,
+              "f": 345
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/place_1.png",
+          "x": 34,
+          "y": 216,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 150
+            },
+            {
+              "opacity": 1,
+              "f": 156
+            },
+            {
+              "opacity": 1,
+              "f": 339
+            },
+            {
+              "opacity": 0,
+              "f": 345
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "일",
+          "x": 34,
+          "y": 200,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 150
+            },
+            {
+              "opacity": 1,
+              "f": 156
+            },
+            {
+              "opacity": 1,
+              "f": 339
+            },
+            {
+              "opacity": 0,
+              "f": 345
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "8",
+          "x": 34,
+          "y": 221,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "x": 156,
+              "y": 72,
+              "f": 150
+            },
+            {
+              "opacity": 1,
+              "f": 153
+            },
+            {
+              "x": 34,
+              "y": 221,
+              "f": 164
+            },
+            {
+              "opacity": 1,
+              "f": 339
+            },
+            {
+              "opacity": 0,
+              "f": 345
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "×",
+          "x": 64,
+          "y": 121,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 165
+            },
+            {
+              "opacity": 1,
+              "f": 171
+            },
+            {
+              "opacity": 1,
+              "f": 339
+            },
+            {
+              "opacity": 0,
+              "f": 345
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "100",
+          "x": 100,
+          "y": 121,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 165
+            },
+            {
+              "opacity": 1,
+              "f": 171
+            },
+            {
+              "opacity": 1,
+              "f": 231
+            },
+            {
+              "opacity": 0,
+              "f": 237
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "+",
+          "x": 189,
+          "y": 121,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 168
+            },
+            {
+              "opacity": 1,
+              "f": 174
+            },
+            {
+              "opacity": 1,
+              "f": 339
+            },
+            {
+              "opacity": 0,
+              "f": 345
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "×",
+          "x": 64,
+          "y": 171,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 174
+            },
+            {
+              "opacity": 1,
+              "f": 180
+            },
+            {
+              "opacity": 1,
+              "f": 339
+            },
+            {
+              "opacity": 0,
+              "f": 345
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "10",
+          "x": 92,
+          "y": 171,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 174
+            },
+            {
+              "opacity": 1,
+              "f": 180
+            },
+            {
+              "opacity": 1,
+              "f": 282
+            },
+            {
+              "opacity": 0,
+              "f": 288
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "+",
+          "x": 189,
+          "y": 171,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 177
+            },
+            {
+              "opacity": 1,
+              "f": 183
+            },
+            {
+              "opacity": 1,
+              "f": 339
+            },
+            {
+              "opacity": 0,
+              "f": 345
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/flat100.png",
+          "x": 228,
+          "y": 116,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 165
+            },
+            {
+              "opacity": 1,
+              "f": 171
+            },
+            {
+              "opacity": 1,
+              "f": 237
+            },
+            {
+              "opacity": 0,
+              "f": 240
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/rod10.png",
+          "x": 228,
+          "y": 171,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 174
+            },
+            {
+              "opacity": 1,
+              "f": 180
+            },
+            {
+              "opacity": 1,
+              "f": 288
+            },
+            {
+              "opacity": 0,
+              "f": 291
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "(",
+          "x": 81,
+          "y": 121,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 237
+            },
+            {
+              "opacity": 1,
+              "f": 243
+            },
+            {
+              "opacity": 1,
+              "f": 339
+            },
+            {
+              "opacity": 0,
+              "f": 345
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "99",
+          "x": 104,
+          "y": 121,
+          "size": 24,
+          "color": "b",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 237
+            },
+            {
+              "opacity": 1,
+              "f": 243
+            },
+            {
+              "opacity": 1,
+              "f": 339
+            },
+            {
+              "opacity": 0,
+              "f": 345
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "+",
+          "x": 133,
+          "y": 121,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 237
+            },
+            {
+              "opacity": 1,
+              "f": 243
+            },
+            {
+              "opacity": 1,
+              "f": 339
+            },
+            {
+              "opacity": 0,
+              "f": 345
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1",
+          "x": 154,
+          "y": 121,
+          "size": 24,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 237
+            },
+            {
+              "opacity": 1,
+              "f": 243
+            },
+            {
+              "opacity": 1,
+              "f": 339
+            },
+            {
+              "opacity": 0,
+              "f": 345
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": ")",
+          "x": 169,
+          "y": 121,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 237
+            },
+            {
+              "opacity": 1,
+              "f": 243
+            },
+            {
+              "opacity": 1,
+              "f": 339
+            },
+            {
+              "opacity": 0,
+              "f": 345
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "(",
+          "x": 81,
+          "y": 171,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 288
+            },
+            {
+              "opacity": 1,
+              "f": 294
+            },
+            {
+              "opacity": 1,
+              "f": 339
+            },
+            {
+              "opacity": 0,
+              "f": 345
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "9",
+          "x": 96,
+          "y": 171,
+          "size": 24,
+          "color": "b",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 288
+            },
+            {
+              "opacity": 1,
+              "f": 294
+            },
+            {
+              "opacity": 1,
+              "f": 339
+            },
+            {
+              "opacity": 0,
+              "f": 345
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "+",
+          "x": 117,
+          "y": 171,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 288
+            },
+            {
+              "opacity": 1,
+              "f": 294
+            },
+            {
+              "opacity": 1,
+              "f": 339
+            },
+            {
+              "opacity": 0,
+              "f": 345
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1",
+          "x": 138,
+          "y": 171,
+          "size": 24,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 288
+            },
+            {
+              "opacity": 1,
+              "f": 294
+            },
+            {
+              "opacity": 1,
+              "f": 339
+            },
+            {
+              "opacity": 0,
+              "f": 345
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": ")",
+          "x": 153,
+          "y": 171,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 288
+            },
+            {
+              "opacity": 1,
+              "f": 294
+            },
+            {
+              "opacity": 1,
+              "f": 339
+            },
+            {
+              "opacity": 0,
+              "f": 345
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/flat99.png",
+          "x": 228,
+          "y": 116,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 237
+            },
+            {
+              "opacity": 1,
+              "f": 240
+            },
+            {
+              "opacity": 1,
+              "f": 339
+            },
+            {
+              "opacity": 0,
+              "f": 345
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/cube_y.png",
+          "x": 251,
+          "y": 94,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 237
+            },
+            {
+              "opacity": 1,
+              "f": 240
+            },
+            {
+              "x": 251,
+              "y": 94,
+              "f": 243
+            },
+            {
+              "x": 253,
+              "y": 91,
+              "f": 252
+            },
+            {
+              "opacity": 1,
+              "f": 339
+            },
+            {
+              "opacity": 0,
+              "f": 345
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/rod9.png",
+          "x": 226,
+          "y": 171,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 288
+            },
+            {
+              "opacity": 1,
+              "f": 291
+            },
+            {
+              "opacity": 1,
+              "f": 339
+            },
+            {
+              "opacity": 0,
+              "f": 345
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/cube_y.png",
+          "x": 251,
+          "y": 171,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 288
+            },
+            {
+              "opacity": 1,
+              "f": 291
+            },
+            {
+              "x": 251,
+              "f": 294
+            },
+            {
+              "x": 254,
+              "f": 303
+            },
+            {
+              "opacity": 1,
+              "f": 339
+            },
+            {
+              "opacity": 0,
+              "f": 345
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/spark_split.png",
+          "x": 249,
+          "y": 94,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 240
+            },
+            {
+              "opacity": 1,
+              "f": 243
+            },
+            {
+              "opacity": 0,
+              "f": 252
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/spark_split.png",
+          "x": 249,
+          "y": 171,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 291
+            },
+            {
+              "opacity": 1,
+              "f": 294
+            },
+            {
+              "opacity": 0,
+              "f": 303
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/box_blue.png",
+          "x": 135,
+          "y": 96,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 345
+            },
+            {
+              "x": 60,
+              "f": 345
+            },
+            {
+              "opacity": 1,
+              "f": 351
+            },
+            {
+              "x": 135,
+              "f": 357
+            },
+            {
+              "y": 96,
+              "opacity": 1,
+              "f": 467
+            },
+            {
+              "y": 80,
+              "opacity": 0.25,
+              "f": 482
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "7×99 + 3×9",
+          "x": 135,
+          "y": 96,
+          "size": 16,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 345
+            },
+            {
+              "x": 60,
+              "f": 345
+            },
+            {
+              "opacity": 1,
+              "f": 351
+            },
+            {
+              "x": 135,
+              "f": 357
+            },
+            {
+              "y": 96,
+              "opacity": 1,
+              "f": 467
+            },
+            {
+              "y": 80,
+              "opacity": 0.25,
+              "f": 482
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/box_yellow.png",
+          "x": 135,
+          "y": 178,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 354
+            },
+            {
+              "x": 210,
+              "f": 354
+            },
+            {
+              "opacity": 1,
+              "f": 360
+            },
+            {
+              "x": 135,
+              "f": 366
+            },
+            {
+              "y": 178,
+              "f": 470
+            },
+            {
+              "y": 134,
+              "f": 485
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "7 + 3 + 8",
+          "x": 135,
+          "y": 178,
+          "size": 16,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 354
+            },
+            {
+              "x": 210,
+              "f": 354
+            },
+            {
+              "opacity": 1,
+              "f": 360
+            },
+            {
+              "x": 135,
+              "f": 366
+            },
+            {
+              "y": 178,
+              "f": 470
+            },
+            {
+              "y": 134,
+              "f": 485
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/stamp_ok.png",
+          "x": 95,
+          "y": 137,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 2,
+              "f": 390
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 394
+            },
+            {
+              "opacity": 1,
+              "f": 467
+            },
+            {
+              "opacity": 0,
+              "f": 473
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "÷3 OK",
+          "x": 95,
+          "y": 137,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 2,
+              "f": 390
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 394
+            },
+            {
+              "opacity": 1,
+              "f": 467
+            },
+            {
+              "opacity": 0,
+              "f": 473
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/stamp_ok.png",
+          "x": 175,
+          "y": 137,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 2,
+              "f": 411
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 416
+            },
+            {
+              "opacity": 1,
+              "f": 467
+            },
+            {
+              "opacity": 0,
+              "f": 473
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "÷9 OK",
+          "x": 175,
+          "y": 137,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 2,
+              "f": 411
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 416
+            },
+            {
+              "opacity": 1,
+              "f": 467
+            },
+            {
+              "opacity": 0,
+              "f": 473
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/mark_check.png",
+          "x": 196,
+          "y": 82,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 4,
+              "f": 464
+            },
+            {
+              "opacity": 1,
+              "f": 467
+            },
+            {
+              "opacity": 1,
+              "scale": 2,
+              "f": 468
+            },
+            {
+              "opacity": 0,
+              "f": 476
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/plate_tall.png",
+          "x": 135,
+          "y": 196,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 530
+            },
+            {
+              "opacity": 1,
+              "f": 536
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "자리 숫자의 합",
+          "x": 135,
+          "y": 196,
+          "size": 16,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 530
+            },
+            {
+              "opacity": 1,
+              "f": 536
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/pointer.png",
+          "x": 42,
+          "y": 134,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 494
+            },
+            {
+              "opacity": 1,
+              "f": 500
+            },
+            {
+              "x": 36,
+              "f": 500
+            },
+            {
+              "x": 44,
+              "f": 512
+            },
+            {
+              "x": 38,
+              "f": 524
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 225,
+          "y": 258,
+          "scale": 2,
+          "keys": []
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 1005,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "from": 1161,
+      "dur": 251,
+      "bg": "episodes/divisibility-rules/assets/bg_chalkboard.png",
+      "objects": [
+        {
+          "type": "text",
+          "text": "7 + 3 + 8 = 18",
+          "x": 135,
+          "y": 72,
+          "size": 16,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 4
+            },
+            {
+              "opacity": 1,
+              "f": 10
+            },
+            {
+              "opacity": 1,
+              "f": 133
+            },
+            {
+              "opacity": 0,
+              "f": 139
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "738 = 9 × 82",
+          "x": 135,
+          "y": 98,
+          "size": 16,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 49
+            },
+            {
+              "opacity": 1,
+              "f": 55
+            },
+            {
+              "opacity": 1,
+              "f": 133
+            },
+            {
+              "opacity": 0,
+              "f": 139
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/stamp_ok.png",
+          "x": 112,
+          "y": 132,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 2,
+              "f": 76
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 80
+            },
+            {
+              "opacity": 1,
+              "f": 133
+            },
+            {
+              "opacity": 0,
+              "f": 139
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3의 배수",
+          "x": 112,
+          "y": 132,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 2,
+              "f": 76
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 80
+            },
+            {
+              "opacity": 1,
+              "f": 133
+            },
+            {
+              "opacity": 0,
+              "f": 139
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/mark_o.png",
+          "x": 166,
+          "y": 132,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 2,
+              "f": 78
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 82
+            },
+            {
+              "opacity": 1,
+              "f": 133
+            },
+            {
+              "opacity": 0,
+              "f": 139
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/stamp_ok.png",
+          "x": 112,
+          "y": 162,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 2,
+              "f": 98
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "opacity": 1,
+              "f": 133
+            },
+            {
+              "opacity": 0,
+              "f": 139
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "9의 배수",
+          "x": 112,
+          "y": 162,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 2,
+              "f": 98
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "opacity": 1,
+              "f": 133
+            },
+            {
+              "opacity": 0,
+              "f": 139
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/mark_o.png",
+          "x": 166,
+          "y": 162,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 2,
+              "f": 100
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 104
+            },
+            {
+              "opacity": 1,
+              "f": 133
+            },
+            {
+              "opacity": 0,
+              "f": 139
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 225,
+          "y": 258,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 98
+            },
+            {
+              "opacity": 0,
+              "f": 100
+            },
+            {
+              "opacity": 0,
+              "f": 132
+            },
+            {
+              "opacity": 1,
+              "f": 133
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "cheer",
+          "x": 225,
+          "y": 258,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 98
+            },
+            {
+              "opacity": 1,
+              "f": 100
+            },
+            {
+              "opacity": 1,
+              "f": 132
+            },
+            {
+              "opacity": 0,
+              "f": 133
+            }
+          ],
+          "loop": "bob"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/bonus_panel.png",
+          "x": 135,
+          "y": 146,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 139
+            },
+            {
+              "opacity": 1,
+              "f": 145
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/tag_bonus.png",
+          "x": 92,
+          "y": 114,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 143
+            },
+            {
+              "opacity": 1,
+              "f": 149
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "BONUS",
+          "x": 92,
+          "y": 114,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 143
+            },
+            {
+              "opacity": 1,
+              "f": 149
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "4의 배수",
+          "x": 172,
+          "y": 102,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 145
+            },
+            {
+              "opacity": 1,
+              "f": 151
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/card_row3.png",
+          "x": 108,
+          "y": 142,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 150
+            },
+            {
+              "opacity": 1,
+              "f": 156
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3",
+          "x": 87,
+          "y": 142,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 150
+            },
+            {
+              "opacity": 1,
+              "f": 156
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1",
+          "x": 108,
+          "y": 142,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 150
+            },
+            {
+              "opacity": 1,
+              "f": 156
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "6",
+          "x": 129,
+          "y": 142,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 150
+            },
+            {
+              "opacity": 1,
+              "f": 156
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1",
+          "x": 108,
+          "y": 142,
+          "size": 24,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 177
+            },
+            {
+              "opacity": 1,
+              "f": 183
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "6",
+          "x": 129,
+          "y": 142,
+          "size": 24,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 177
+            },
+            {
+              "opacity": 1,
+              "f": 183
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/hl_cell2.png",
+          "x": 119,
+          "y": 142,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 177
+            },
+            {
+              "scale": 1,
+              "f": 177
+            },
+            {
+              "scale": 2,
+              "f": 181
+            },
+            {
+              "opacity": 1,
+              "f": 183
+            },
+            {
+              "scale": 1,
+              "f": 186
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/arrow.png",
+          "x": 156,
+          "y": 142,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 189
+            },
+            {
+              "opacity": 1,
+              "f": 195
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/mark_o.png",
+          "x": 180,
+          "y": 142,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 2,
+              "f": 210
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 215
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "16 = 4 × 4",
+          "x": 135,
+          "y": 166,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 198
+            },
+            {
+              "opacity": 1,
+              "f": 204
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/card_row2.png",
+          "x": 100,
+          "y": 210,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 217
+            },
+            {
+              "opacity": 1,
+              "f": 223
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1",
+          "x": 89.5,
+          "y": 210,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 217
+            },
+            {
+              "opacity": 1,
+              "f": 223
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "4",
+          "x": 110.5,
+          "y": 210,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 217
+            },
+            {
+              "opacity": 1,
+              "f": 223
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/arrow.png",
+          "x": 134,
+          "y": 210,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 222
+            },
+            {
+              "opacity": 1,
+              "f": 228
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/divisibility-rules/assets/mark_x.png",
+          "x": 158,
+          "y": 210,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 4,
+              "f": 225
+            },
+            {
+              "opacity": 1,
+              "scale": 2,
+              "f": 229
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 1261,
+          "volume": 0.15
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "from": 1412,
+      "dur": 120,
+      "bg": "episodes/divisibility-rules/assets/bg_chalkboard.png",
+      "objects": [],
+      "sfx": []
+    }
+  ],
+  "lines": [
+    {
+      "scene": "hook",
+      "from": 3,
+      "dur": 108,
+      "text": "안 나누고 3의 배수를\n알 수 있을까요?",
+      "hl": [
+        "3의 배수"
+      ],
+      "audio": "episodes/divisibility-rules/audio/hook_0.mp3",
+      "speechDur": 97
+    },
+    {
+      "scene": "basics",
+      "from": 124,
+      "dur": 173,
+      "text": "2와 5의 배수는\n일의 자리만 보면 돼요.",
+      "hl": [
+        "일의 자리"
+      ],
+      "audio": "episodes/divisibility-rules/audio/basics_0.mp3",
+      "speechDur": 111
+    },
+    {
+      "scene": "twist",
+      "from": 310,
+      "dur": 109,
+      "text": "그런데 3의 배수는\n자리 숫자를 더하죠.",
+      "hl": [
+        "더하죠"
+      ],
+      "audio": "episodes/divisibility-rules/audio/twist_0.mp3",
+      "speechDur": 101
+    },
+    {
+      "scene": "twist",
+      "from": 419,
+      "dur": 118,
+      "text": "왜 일의 자리가 아니라\n합을 볼까요?",
+      "hl": [
+        "합"
+      ],
+      "audio": "episodes/divisibility-rules/audio/twist_1.mp3",
+      "speechDur": 83
+    },
+    {
+      "scene": "explain",
+      "from": 550,
+      "dur": 110,
+      "text": "비밀은 10 = 9 + 1\n이라는 데 있어요.",
+      "hl": [
+        "10 = 9 + 1"
+      ],
+      "audio": "episodes/divisibility-rules/audio/explain_0.mp3",
+      "speechDur": 102
+    },
+    {
+      "scene": "explain",
+      "from": 660,
+      "dur": 102,
+      "text": "738을 자리별로\n나눠 볼게요.",
+      "hl": [
+        "738"
+      ],
+      "audio": "episodes/divisibility-rules/audio/explain_1.mp3",
+      "speechDur": 94
+    },
+    {
+      "scene": "explain",
+      "from": 762,
+      "dur": 126,
+      "text": "100은 99 + 1,\n10은 9 + 1이에요.",
+      "hl": [
+        "99 + 1",
+        "9 + 1이에요"
+      ],
+      "audio": "episodes/divisibility-rules/audio/explain_2.mp3",
+      "speechDur": 118
+    },
+    {
+      "scene": "explain",
+      "from": 888,
+      "dur": 122,
+      "text": "99와 9는 3으로도\n9로도 나누어떨어져요.",
+      "hl": [
+        "나누어떨어져요"
+      ],
+      "audio": "episodes/divisibility-rules/audio/explain_3.mp3",
+      "speechDur": 115
+    },
+    {
+      "scene": "explain",
+      "from": 1010,
+      "dur": 148,
+      "text": "남는 건 7 + 3 + 8,\n자리 숫자의 합이에요.",
+      "hl": [
+        "자리 숫자의 합"
+      ],
+      "audio": "episodes/divisibility-rules/audio/explain_4.mp3",
+      "speechDur": 137
+    },
+    {
+      "scene": "answer",
+      "from": 1171,
+      "dur": 131,
+      "text": "합이 18이니까 738은\n3과 9의 배수예요.",
+      "hl": [
+        "3과 9의 배수"
+      ],
+      "audio": "episodes/divisibility-rules/audio/answer_0.mp3",
+      "speechDur": 123
+    },
+    {
+      "scene": "answer",
+      "from": 1302,
+      "dur": 107,
+      "text": "4의 배수는 끝 두 자리만\n보면 돼요.",
+      "hl": [
+        "끝 두 자리"
+      ],
+      "audio": "episodes/divisibility-rules/audio/answer_1.mp3",
+      "speechDur": 97
+    },
+    {
+      "scene": "ending",
+      "from": 1442,
+      "dur": 87,
+      "text": "오늘도 교과서 너머로!",
+      "hl": [],
+      "audio": "episodes/divisibility-rules/audio/ending_0.mp3",
+      "speechDur": 69
+    }
+  ]
+}

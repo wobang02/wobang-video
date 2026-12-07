@@ -1,0 +1,79 @@
+{
+  "voice": "ko-KR-SunHiNeural",
+  "rate": "+12%",
+  "engine": "edge-tts",
+  "clips": {
+    "hook_0": {
+      "file": "hook_0.mp3",
+      "say": "크레파스가 두 도구를 합친 말이라고요?",
+      "hash": "d63453508e41",
+      "sec": 3.048
+    },
+    "basics_0": {
+      "file": "basics_0.mp3",
+      "say": "미술 시간에 쓰는 크레용은 왁스로 굳혀서 단단해요.",
+      "hash": "3019130eda8a",
+      "sec": 4.08
+    },
+    "basics_1": {
+      "file": "basics_1.mp3",
+      "say": "파스텔은 색 가루를 살짝 뭉쳐서 잘 번져요.",
+      "hash": "f80e3c3d29a6",
+      "sec": 3.72
+    },
+    "twist_0": {
+      "file": "twist_0.mp3",
+      "say": "크레용의 '크레', 파스텔의 '파스' 같죠?",
+      "hash": "38763028c959",
+      "sec": 3.192
+    },
+    "twist_1": {
+      "file": "twist_1.mp3",
+      "say": "그럼 두 재료를 섞어서 만든 걸까요?",
+      "hash": "6458ffd3fc7e",
+      "sec": 3.12
+    },
+    "explain_0": {
+      "file": "explain_0.mp3",
+      "say": "아니에요. 합친 건 재료가 아니라 이름이에요.",
+      "hash": "bf06cfe11c4b",
+      "sec": 4.224
+    },
+    "explain_1": {
+      "file": "explain_1.mp3",
+      "say": "크레파스는 색을 내는 가루에 왁스와 오일을 섞어 만들어요.",
+      "hash": "8ef6af6a4a8b",
+      "sec": 4.416
+    },
+    "explain_2": {
+      "file": "explain_2.mp3",
+      "say": "크레용보다 오일이 많아서 더 무르고 잘 펴 발려요.",
+      "hash": "16d69e4fce5a",
+      "sec": 3.912
+    },
+    "explain_3": {
+      "file": "explain_3.mp3",
+      "say": "그래서 넓은 면을 칠하고 종이 위에서 색을 섞기 좋아요.",
+      "hash": "9076e5e5bda7",
+      "sec": 4.344
+    },
+    "answer_0": {
+      "file": "answer_0.mp3",
+      "say": "정리하면, 이름은 합쳤고 재료는 새로 만들었어요.",
+      "hash": "8f71ab092414",
+      "sec": 4.296
+    },
+    "answer_1": {
+      "file": "answer_1.mp3",
+      "say": "천구백이십오 년, 일본의 한 회사가 처음 만든 재료예요.",
+      "hash": "f284096d6a30",
+      "sec": 4.368
+    },
+    "ending_0": {
+      "file": "ending_0.mp3",
+      "say": "오늘도 교과서 너머로!",
+      "hash": "75f7610d2579",
+      "sec": 2.304
+    }
+  }
+}

@@ -1,0 +1,2257 @@
+{
+  "episode": "curling-spirit",
+  "fps": 30,
+  "durationInFrames": 1557,
+  "knowledge": "컬링 규칙서 맨 앞엔 컬링 정신,\n실수도 스스로 먼저 밝힌다",
+  "topic": "컬링 규칙서 첫 장엔 뭐가 있을까?",
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "dur": 109,
+      "bg": "episodes/curling-spirit/assets/bg_arena.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/book_closed.png",
+          "x": 135,
+          "y": 140,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 40,
+              "opacity": 0,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 3
+            },
+            {
+              "y": 140,
+              "f": 18
+            },
+            {
+              "opacity": 1,
+              "f": 51
+            },
+            {
+              "opacity": 0,
+              "f": 53
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "RULES",
+          "x": 136,
+          "y": 110,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "y": 10,
+              "opacity": 0,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 3
+            },
+            {
+              "y": 110,
+              "f": 18
+            },
+            {
+              "opacity": 1,
+              "f": 51
+            },
+            {
+              "opacity": 0,
+              "f": 53
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/book_ajar.png",
+          "x": 135,
+          "y": 142,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 51
+            },
+            {
+              "opacity": 1,
+              "f": 53
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 50,
+          "y": 245,
+          "scale": 3,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 50,
+          "y": 182,
+          "scale": 1,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 57
+            },
+            {
+              "scale": 3,
+              "f": 66
+            },
+            {
+              "scale": 2,
+              "f": 72
+            }
+          ],
+          "loop": "float"
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "id": "basics",
+      "from": 109,
+      "dur": 245,
+      "bg": "episodes/curling-spirit/assets/bg_arena.png",
+      "objects": [
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 32,
+          "y": 245,
+          "scale": 3,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/trophy.png",
+          "x": 120,
+          "y": 160,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 1.5,
+              "f": 13
+            },
+            {
+              "opacity": 1,
+              "scale": 3,
+              "f": 22
+            },
+            {
+              "opacity": 1,
+              "f": 102
+            },
+            {
+              "opacity": 0,
+              "f": 110
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/handshake.png",
+          "x": 205,
+          "y": 162,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 1.5,
+              "f": 22
+            },
+            {
+              "opacity": 1,
+              "scale": 3,
+              "f": 31
+            },
+            {
+              "opacity": 1,
+              "f": 102
+            },
+            {
+              "opacity": 0,
+              "f": 110
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "스포츠맨십",
+          "x": 162,
+          "y": 100,
+          "size": 16,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 19
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 28
+            },
+            {
+              "opacity": 1,
+              "f": 102
+            },
+            {
+              "opacity": 0,
+              "f": 110
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/book_closed.png",
+          "x": 135,
+          "y": 130,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 1,
+              "f": 111
+            },
+            {
+              "opacity": 1,
+              "scale": 2,
+              "f": 120
+            },
+            {
+              "opacity": 1,
+              "f": 127
+            },
+            {
+              "opacity": 0,
+              "f": 129
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/book_open.png",
+          "x": 135,
+          "y": 130,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 1.6,
+              "f": 127
+            },
+            {
+              "opacity": 1,
+              "f": 129
+            },
+            {
+              "scale": 2,
+              "f": 138
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "컬링 정신",
+          "x": 83,
+          "y": 80,
+          "size": 14,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 156
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 165
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 50,
+          "y": 76,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 171
+            },
+            {
+              "opacity": 1,
+              "f": 179
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 120,
+          "y": 98,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 175
+            },
+            {
+              "opacity": 1,
+              "f": 183
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 64,
+          "y": 150,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 180
+            },
+            {
+              "opacity": 1,
+              "f": 187
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "text",
+          "text": "1쪽",
+          "x": 83,
+          "y": 220,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 180
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 189
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 342,
+          "volume": 0.22
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "from": 354,
+      "dur": 232,
+      "bg": "episodes/curling-spirit/assets/bg_sheet.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/stone_red.png",
+          "x": 152,
+          "y": 118,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/stone_yellow.png",
+          "x": 182,
+          "y": 168,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/stone_red.png",
+          "x": 92,
+          "y": 178,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/stone_yellow.png",
+          "x": 124,
+          "y": 156,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 124,
+              "y": 156,
+              "f": 168
+            },
+            {
+              "x": 128,
+              "y": 160,
+              "f": 177
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/player_a_crouch.png",
+          "x": 72,
+          "y": 150,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 10
+            },
+            {
+              "opacity": 1,
+              "f": 12
+            },
+            {
+              "y": 150,
+              "f": 28
+            },
+            {
+              "y": 154,
+              "f": 49
+            },
+            {
+              "y": 150,
+              "f": 58
+            },
+            {
+              "y": 154,
+              "f": 67
+            },
+            {
+              "y": 150,
+              "f": 76
+            },
+            {
+              "opacity": 1,
+              "f": 135
+            },
+            {
+              "opacity": 0,
+              "f": 137
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/player_b_crouch_l.png",
+          "x": 210,
+          "y": 150,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 10
+            },
+            {
+              "opacity": 1,
+              "f": 12
+            },
+            {
+              "y": 150,
+              "f": 28
+            },
+            {
+              "y": 154,
+              "f": 49
+            },
+            {
+              "y": 150,
+              "f": 58
+            },
+            {
+              "y": 154,
+              "f": 67
+            },
+            {
+              "y": 150,
+              "f": 76
+            },
+            {
+              "opacity": 1,
+              "f": 135
+            },
+            {
+              "opacity": 0,
+              "f": 137
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "대부분 경기: 선수가 판정",
+          "x": 135,
+          "y": 282,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 52
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 61
+            },
+            {
+              "opacity": 1,
+              "f": 135
+            },
+            {
+              "opacity": 0,
+              "f": 143
+            }
+          ],
+          "font": "sans"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/player_a_back.png",
+          "x": 72,
+          "y": 226,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 72,
+              "y": 150,
+              "f": 135
+            },
+            {
+              "opacity": 0,
+              "f": 135
+            },
+            {
+              "opacity": 1,
+              "f": 137
+            },
+            {
+              "y": 226,
+              "f": 150
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/player_b_back.png",
+          "x": 210,
+          "y": 226,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 210,
+              "y": 150,
+              "f": 135
+            },
+            {
+              "opacity": 0,
+              "f": 135
+            },
+            {
+              "opacity": 1,
+              "f": 137
+            },
+            {
+              "y": 226,
+              "f": 150
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/player_a_side.png",
+          "x": 44,
+          "y": 102,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 14,
+              "y": 72,
+              "f": 135
+            },
+            {
+              "opacity": 0,
+              "f": 135
+            },
+            {
+              "opacity": 1,
+              "f": 143
+            },
+            {
+              "x": 44,
+              "y": 102,
+              "f": 168
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/broom.png",
+          "x": 92,
+          "y": 124,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 62,
+              "y": 94,
+              "f": 135
+            },
+            {
+              "opacity": 0,
+              "f": 135
+            },
+            {
+              "opacity": 1,
+              "f": 143
+            },
+            {
+              "x": 92,
+              "y": 124,
+              "f": 168
+            }
+          ],
+          "rot": -90
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 205,
+          "y": 85,
+          "scale": 1,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 219
+            },
+            {
+              "scale": 5,
+              "f": 228
+            },
+            {
+              "scale": 4,
+              "f": 234
+            }
+          ],
+          "loop": "float"
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 574,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "explain",
+      "from": 586,
+      "dur": 610,
+      "bg": "episodes/curling-spirit/assets/bg_arena.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/page_spirit.png",
+          "x": 135,
+          "y": 105,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 11
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 26
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "컬링 정신",
+          "x": 135,
+          "y": 57,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 29
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 38
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 64,
+          "y": 52,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 38
+            },
+            {
+              "opacity": 1,
+              "f": 45
+            },
+            {
+              "opacity": 1,
+              "f": 108
+            },
+            {
+              "opacity": 0,
+              "f": 116
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 206,
+          "y": 60,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 44
+            },
+            {
+              "opacity": 1,
+              "f": 51
+            },
+            {
+              "opacity": 1,
+              "f": 108
+            },
+            {
+              "opacity": 0,
+              "f": 116
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 190,
+          "y": 156,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 50
+            },
+            {
+              "opacity": 1,
+              "f": 57
+            },
+            {
+              "opacity": 1,
+              "f": 108
+            },
+            {
+              "opacity": 0,
+              "f": 116
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "hero",
+          "pose": "walk",
+          "x": 32,
+          "y": 258,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 11
+            },
+            {
+              "opacity": 1,
+              "f": 13
+            },
+            {
+              "x": -20,
+              "f": 20
+            },
+            {
+              "x": 32,
+              "f": 71
+            },
+            {
+              "opacity": 1,
+              "f": 71
+            },
+            {
+              "opacity": 0,
+              "f": 72
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 32,
+          "y": 258,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 71
+            },
+            {
+              "opacity": 1,
+              "f": 72
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/check.png",
+          "x": 72,
+          "y": 79,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0,
+              "f": 108
+            },
+            {
+              "opacity": 1,
+              "scale": 2,
+              "f": 116
+            },
+            {
+              "scale": 1,
+              "f": 120
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "상대를 얕보지 않기",
+          "x": 131,
+          "y": 79,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 108
+            },
+            {
+              "opacity": 1,
+              "f": 116
+            }
+          ],
+          "font": "sans"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/check.png",
+          "x": 72,
+          "y": 99,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0,
+              "f": 229
+            },
+            {
+              "opacity": 1,
+              "scale": 2,
+              "f": 237
+            },
+            {
+              "scale": 1,
+              "f": 241
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "규칙·전통 지키기",
+          "x": 126,
+          "y": 99,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 229
+            },
+            {
+              "opacity": 1,
+              "f": 237
+            }
+          ],
+          "font": "sans"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/check.png",
+          "x": 72,
+          "y": 119,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0,
+              "f": 357
+            },
+            {
+              "opacity": 1,
+              "scale": 2,
+              "f": 365
+            },
+            {
+              "scale": 1,
+              "f": 369
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "비열한 승리보다 패배",
+          "x": 137,
+          "y": 119,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 357
+            },
+            {
+              "opacity": 1,
+              "f": 365
+            }
+          ],
+          "font": "sans"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/check.png",
+          "x": 72,
+          "y": 139,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0,
+              "f": 459
+            },
+            {
+              "opacity": 1,
+              "scale": 2,
+              "f": 467
+            },
+            {
+              "scale": 1,
+              "f": 471
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "기술 + 스포츠맨십",
+          "x": 129,
+          "y": 139,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 459
+            },
+            {
+              "opacity": 1,
+              "f": 467
+            }
+          ],
+          "font": "sans"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/trophy.png",
+          "x": 92,
+          "y": 258,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 111
+            },
+            {
+              "opacity": 1,
+              "f": 118
+            },
+            {
+              "opacity": 1,
+              "f": 221
+            },
+            {
+              "opacity": 0,
+              "f": 229
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/player_a_side.png",
+          "x": 147,
+          "y": 252,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 111
+            },
+            {
+              "x": 122,
+              "f": 117
+            },
+            {
+              "opacity": 1,
+              "f": 118
+            },
+            {
+              "x": 147,
+              "f": 156
+            },
+            {
+              "opacity": 1,
+              "f": 221
+            },
+            {
+              "opacity": 0,
+              "f": 229
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/player_b_side_l.png",
+          "x": 179,
+          "y": 252,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 111
+            },
+            {
+              "opacity": 1,
+              "f": 118
+            },
+            {
+              "opacity": 1,
+              "f": 221
+            },
+            {
+              "opacity": 0,
+              "f": 229
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/handshake.png",
+          "x": 163,
+          "y": 212,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 1.0,
+              "f": 159
+            },
+            {
+              "opacity": 1,
+              "scale": 2,
+              "f": 168
+            },
+            {
+              "opacity": 1,
+              "f": 221
+            },
+            {
+              "opacity": 0,
+              "f": 229
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/stone_red_side.png",
+          "x": 205,
+          "y": 270,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 229
+            },
+            {
+              "opacity": 1,
+              "f": 237
+            },
+            {
+              "opacity": 1,
+              "f": 349
+            },
+            {
+              "opacity": 0,
+              "f": 357
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/hand.png",
+          "x": 152,
+          "y": 262,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 229
+            },
+            {
+              "x": 110,
+              "f": 232
+            },
+            {
+              "opacity": 1,
+              "f": 237
+            },
+            {
+              "x": 152,
+              "f": 256
+            },
+            {
+              "opacity": 1,
+              "f": 349
+            },
+            {
+              "opacity": 0,
+              "f": 357
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/x_mark.png",
+          "x": 158,
+          "y": 258,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 1.5,
+              "f": 259
+            },
+            {
+              "opacity": 1,
+              "scale": 3,
+              "f": 268
+            },
+            {
+              "opacity": 1,
+              "f": 349
+            },
+            {
+              "opacity": 0,
+              "f": 357
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/book_icon.png",
+          "x": 100,
+          "y": 210,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 1.5,
+              "f": 289
+            },
+            {
+              "opacity": 1,
+              "scale": 3,
+              "f": 298
+            },
+            {
+              "opacity": 1,
+              "f": 349
+            },
+            {
+              "opacity": 0,
+              "f": 357
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 122,
+          "y": 192,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 298
+            },
+            {
+              "opacity": 1,
+              "f": 305
+            },
+            {
+              "opacity": 1,
+              "f": 349
+            },
+            {
+              "opacity": 0,
+              "f": 357
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/scale_level.png",
+          "x": 165,
+          "y": 225,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 357
+            },
+            {
+              "opacity": 1,
+              "f": 359
+            },
+            {
+              "opacity": 1,
+              "f": 408
+            },
+            {
+              "opacity": 0,
+              "f": 409
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/scale_tilt.png",
+          "x": 165,
+          "y": 225,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 408
+            },
+            {
+              "opacity": 1,
+              "f": 409
+            },
+            {
+              "opacity": 1,
+              "f": 451
+            },
+            {
+              "opacity": 0,
+              "f": 453
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "비열한 승리",
+          "x": 110,
+          "y": 250,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 363
+            },
+            {
+              "opacity": 1,
+              "f": 371
+            },
+            {
+              "y": 250,
+              "f": 408
+            },
+            {
+              "y": 236,
+              "f": 414
+            },
+            {
+              "opacity": 1,
+              "f": 451
+            },
+            {
+              "opacity": 0,
+              "f": 459
+            }
+          ],
+          "font": "sans"
+        },
+        {
+          "type": "text",
+          "text": "패배",
+          "x": 220,
+          "y": 250,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 363
+            },
+            {
+              "opacity": 1,
+              "f": 371
+            },
+            {
+              "y": 250,
+              "f": 408
+            },
+            {
+              "y": 264,
+              "f": 414
+            },
+            {
+              "opacity": 1,
+              "f": 451
+            },
+            {
+              "opacity": 0,
+              "f": 459
+            }
+          ],
+          "font": "sans"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/delivery.png",
+          "x": 115,
+          "y": 255,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 85,
+              "f": 459
+            },
+            {
+              "opacity": 0,
+              "f": 459
+            },
+            {
+              "opacity": 1,
+              "f": 467
+            },
+            {
+              "x": 115,
+              "f": 483
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "+",
+          "x": 172,
+          "y": 252,
+          "size": 16,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 492
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 501
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/handshake.png",
+          "x": 215,
+          "y": 272,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 1.0,
+              "f": 498
+            },
+            {
+              "opacity": 1,
+              "scale": 2,
+              "f": 507
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/heart.png",
+          "x": 215,
+          "y": 232,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 1.5,
+              "f": 531
+            },
+            {
+              "opacity": 1,
+              "scale": 3,
+              "f": 540
+            }
+          ],
+          "loop": "pulse"
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 196,
+          "y": 210,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 561
+            },
+            {
+              "opacity": 1,
+              "f": 569
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 238,
+          "y": 250,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 567
+            },
+            {
+              "opacity": 1,
+              "f": 575
+            }
+          ],
+          "loop": "twinkle"
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 688,
+          "volume": 0.2
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 809,
+          "volume": 0.2
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 937,
+          "volume": 0.2
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 1039,
+          "volume": 0.2
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "from": 1196,
+      "dur": 241,
+      "bg": "episodes/curling-spirit/assets/bg_sheet.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/stone_red.png",
+          "x": 152,
+          "y": 118,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": -19
+            },
+            {
+              "opacity": 1,
+              "f": -11
+            },
+            {
+              "opacity": 1,
+              "f": 125
+            },
+            {
+              "opacity": 0,
+              "f": 133
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/stone_yellow.png",
+          "x": 182,
+          "y": 168,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": -19
+            },
+            {
+              "opacity": 1,
+              "f": -11
+            },
+            {
+              "opacity": 1,
+              "f": 125
+            },
+            {
+              "opacity": 0,
+              "f": 133
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/stone_red.png",
+          "x": 92,
+          "y": 178,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": -19
+            },
+            {
+              "opacity": 1,
+              "f": -11
+            },
+            {
+              "opacity": 1,
+              "f": 125
+            },
+            {
+              "opacity": 0,
+              "f": 133
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/stone_yellow.png",
+          "x": 128,
+          "y": 160,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": -19
+            },
+            {
+              "opacity": 1,
+              "f": -11
+            },
+            {
+              "opacity": 1,
+              "f": 125
+            },
+            {
+              "opacity": 0,
+              "f": 133
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/broom.png",
+          "x": 92,
+          "y": 124,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": -19
+            },
+            {
+              "opacity": 1,
+              "f": -11
+            },
+            {
+              "opacity": 1,
+              "f": 125
+            },
+            {
+              "opacity": 0,
+              "f": 133
+            }
+          ],
+          "rot": -90
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/player_a_side.png",
+          "x": 44,
+          "y": 102,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": -19
+            },
+            {
+              "opacity": 1,
+              "f": -17
+            },
+            {
+              "opacity": 1,
+              "f": 29
+            },
+            {
+              "opacity": 0,
+              "f": 31
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/player_a_raise.png",
+          "x": 44,
+          "y": 102,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 29
+            },
+            {
+              "opacity": 1,
+              "f": 31
+            },
+            {
+              "opacity": 1,
+              "f": 125
+            },
+            {
+              "opacity": 0,
+              "f": 126
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/bubble.png",
+          "x": 108,
+          "y": 60,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 35
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 44
+            },
+            {
+              "opacity": 1,
+              "f": 125
+            },
+            {
+              "opacity": 0,
+              "f": 133
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "제가 건드렸어요!",
+          "x": 108,
+          "y": 57,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 41
+            },
+            {
+              "opacity": 1,
+              "f": 49
+            },
+            {
+              "opacity": 1,
+              "f": 125
+            },
+            {
+              "opacity": 0,
+              "f": 133
+            }
+          ],
+          "font": "sans"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/player_a_back.png",
+          "x": 72,
+          "y": 226,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": -19
+            },
+            {
+              "opacity": 1,
+              "f": -17
+            },
+            {
+              "opacity": 1,
+              "f": 47
+            },
+            {
+              "opacity": 0,
+              "f": 49
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/player_b_back.png",
+          "x": 210,
+          "y": 226,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": -19
+            },
+            {
+              "opacity": 1,
+              "f": -17
+            },
+            {
+              "opacity": 1,
+              "f": 47
+            },
+            {
+              "opacity": 0,
+              "f": 49
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/player_a_front.png",
+          "x": 72,
+          "y": 226,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 47
+            },
+            {
+              "opacity": 1,
+              "f": 49
+            },
+            {
+              "opacity": 1,
+              "f": 125
+            },
+            {
+              "opacity": 0,
+              "f": 126
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/player_b_front.png",
+          "x": 210,
+          "y": 226,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 47
+            },
+            {
+              "opacity": 1,
+              "f": 49
+            },
+            {
+              "opacity": 1,
+              "f": 125
+            },
+            {
+              "opacity": 0,
+              "f": 126
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "스스로 먼저 밝히기",
+          "x": 135,
+          "y": 282,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 71
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 80
+            },
+            {
+              "opacity": 1,
+              "f": 125
+            },
+            {
+              "opacity": 0,
+              "f": 133
+            }
+          ],
+          "font": "sans"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/player_a_side.png",
+          "x": 115,
+          "y": 150,
+          "scale": 3,
+          "keys": [
+            {
+              "x": 40,
+              "f": 134
+            },
+            {
+              "opacity": 0,
+              "f": 134
+            },
+            {
+              "opacity": 1,
+              "f": 142
+            },
+            {
+              "x": 105,
+              "f": 158
+            },
+            {
+              "x": 105,
+              "f": 179
+            },
+            {
+              "x": 85,
+              "f": 188
+            },
+            {
+              "x": 85,
+              "f": 194
+            },
+            {
+              "x": 105,
+              "f": 206
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/player_b_side_l.png",
+          "x": 155,
+          "y": 150,
+          "scale": 3,
+          "keys": [
+            {
+              "x": 230,
+              "f": 134
+            },
+            {
+              "opacity": 0,
+              "f": 134
+            },
+            {
+              "opacity": 1,
+              "f": 142
+            },
+            {
+              "x": 165,
+              "f": 158
+            },
+            {
+              "x": 165,
+              "f": 179
+            },
+            {
+              "x": 185,
+              "f": 188
+            },
+            {
+              "x": 185,
+              "f": 194
+            },
+            {
+              "x": 165,
+              "f": 206
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/handshake.png",
+          "x": 135,
+          "y": 90,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 1.0,
+              "f": 158
+            },
+            {
+              "opacity": 1,
+              "scale": 2,
+              "f": 167
+            },
+            {
+              "opacity": 1,
+              "f": 179
+            },
+            {
+              "opacity": 0,
+              "f": 186
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "START: good curling!",
+          "x": 135,
+          "y": 64,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 158
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 167
+            },
+            {
+              "opacity": 1,
+              "f": 182
+            },
+            {
+              "opacity": 0,
+              "f": 190
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/curling-spirit/assets/handshake.png",
+          "x": 135,
+          "y": 90,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 1.0,
+              "f": 206
+            },
+            {
+              "opacity": 1,
+              "scale": 2,
+              "f": 215
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "END",
+          "x": 135,
+          "y": 64,
+          "size": 16,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 209
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 218
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "cheer",
+          "x": 50,
+          "y": 252,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 212
+            },
+            {
+              "opacity": 1,
+              "f": 220
+            }
+          ],
+          "loop": "bob"
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 1324,
+          "volume": 0.2
+        },
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 1425,
+          "volume": 0.22
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "from": 1437,
+      "dur": 120,
+      "bg": "episodes/curling-spirit/assets/bg_arena.png",
+      "objects": [],
+      "sfx": []
+    }
+  ],
+  "lines": [
+    {
+      "scene": "hook",
+      "from": 3,
+      "dur": 103,
+      "text": "컬링 규칙서 첫 장엔\n뭐가 있을까요?",
+      "hl": [
+        "첫 장"
+      ],
+      "audio": "episodes/curling-spirit/audio/hook_0.mp3",
+      "speechDur": 92
+    },
+    {
+      "scene": "basics",
+      "from": 119,
+      "dur": 101,
+      "text": "스포츠맨십,\n체육 시간에 배웠죠?",
+      "hl": [
+        "스포츠맨십"
+      ],
+      "audio": "episodes/curling-spirit/audio/basics_0.mp3",
+      "speechDur": 93
+    },
+    {
+      "scene": "basics",
+      "from": 220,
+      "dur": 131,
+      "text": "컬링은 규칙서 맨 앞에\n'컬링 정신'을 적어 뒀어요.",
+      "hl": [
+        "컬링 정신"
+      ],
+      "audio": "episodes/curling-spirit/audio/basics_1.mp3",
+      "speechDur": 121
+    },
+    {
+      "scene": "twist",
+      "from": 364,
+      "dur": 125,
+      "text": "컬링은 대부분 경기에서\n선수가 스스로 판정해요.",
+      "hl": [
+        "스스로 판정"
+      ],
+      "audio": "episodes/curling-spirit/audio/twist_0.mp3",
+      "speechDur": 117
+    },
+    {
+      "scene": "twist",
+      "from": 489,
+      "dur": 94,
+      "text": "그럼 반칙을 숨기면\n어떡하죠?",
+      "hl": [
+        "숨기면"
+      ],
+      "audio": "episodes/curling-spirit/audio/twist_1.mp3",
+      "speechDur": 84
+    },
+    {
+      "scene": "explain",
+      "from": 597,
+      "dur": 97,
+      "text": "비밀은 바로\n컬링 정신이에요.",
+      "hl": [
+        "컬링 정신"
+      ],
+      "audio": "episodes/curling-spirit/audio/explain_0.mp3",
+      "speechDur": 89
+    },
+    {
+      "scene": "explain",
+      "from": 694,
+      "dur": 121,
+      "text": "이기려고 경기하지만,\n상대를 얕보지 않아요.",
+      "hl": [
+        "얕보지 않아요"
+      ],
+      "audio": "episodes/curling-spirit/audio/explain_1.mp3",
+      "speechDur": 114
+    },
+    {
+      "scene": "explain",
+      "from": 815,
+      "dur": 128,
+      "text": "일부러 규칙을 어기거나\n전통을 가볍게 여기지 않아요.",
+      "hl": [
+        "일부러"
+      ],
+      "audio": "episodes/curling-spirit/audio/explain_2.mp3",
+      "speechDur": 121
+    },
+    {
+      "scene": "explain",
+      "from": 943,
+      "dur": 102,
+      "text": "비열하게 이기기보다\n지는 쪽을 택해요.",
+      "hl": [
+        "지는 쪽"
+      ],
+      "audio": "episodes/curling-spirit/audio/explain_3.mp3",
+      "speechDur": 94
+    },
+    {
+      "scene": "explain",
+      "from": 1045,
+      "dur": 148,
+      "text": "기술뿐 아니라 스포츠맨십,\n온화한 감정, 품행도 봐요.",
+      "hl": [
+        "스포츠맨십"
+      ],
+      "audio": "episodes/curling-spirit/audio/explain_4.mp3",
+      "speechDur": 138
+    },
+    {
+      "scene": "answer",
+      "from": 1207,
+      "dur": 123,
+      "text": "그래서 실수로 규칙을 어기면\n스스로 먼저 밝혀요.",
+      "hl": [
+        "스스로 먼저"
+      ],
+      "audio": "episodes/curling-spirit/audio/answer_0.mp3",
+      "speechDur": 116
+    },
+    {
+      "scene": "answer",
+      "from": 1330,
+      "dur": 104,
+      "text": "경기도 악수로 시작해서\n악수로 끝나요.",
+      "hl": [
+        "악수"
+      ],
+      "audio": "episodes/curling-spirit/audio/answer_1.mp3",
+      "speechDur": 94
+    },
+    {
+      "scene": "ending",
+      "from": 1467,
+      "dur": 87,
+      "text": "오늘도 교과서 너머로!",
+      "hl": [],
+      "audio": "episodes/curling-spirit/audio/ending_0.mp3",
+      "speechDur": 69
+    }
+  ]
+}

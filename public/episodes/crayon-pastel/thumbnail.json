@@ -1,0 +1,15 @@
+{
+  "bg": ["K", "P"],
+  "sprites": [
+    {"src": "assets/stroke_crayon_3.png", "x": 70, "y": 262, "scale": 1},
+    {"src": "assets/smudge_3.png", "x": 190, "y": 262, "scale": 1},
+    {"src": "assets/crayon_red.png", "x": 62, "y": 262, "scale": 3},
+    {"src": "assets/pastel_sky.png", "x": 195, "y": 262, "scale": 4},
+    {"src": "assets/crepas_box_open.png", "x": 92, "y": 346, "scale": 2},
+    {"src": "brand/hero_cheer.png", "x": 222, "y": 344, "scale": 4}
+  ],
+  "title": ["크레파스는", "두 도구를", "합친 말?"],
+  "highlight": ["합친 말"],
+  "title_y": 66,
+  "size": 36
+}

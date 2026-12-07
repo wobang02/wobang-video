@@ -10,7 +10,7 @@ import numpy as np
 import sys
 import wave
 
-from common import (FFMPEG, FPS, WIDTH, HEIGHT, MIN_S, MAX_S, PUBLIC, RENDERS, ENDING_LINE,
+from common import (render_path, FFMPEG, FPS, WIDTH, HEIGHT, MIN_S, MAX_S, PUBLIC, RENDERS, ENDING_LINE,
                     ep_dir, probe, read_json, write_json)
 
 
@@ -74,7 +74,7 @@ def selftest():
 
 def main(slug):
     ep = ep_dir(slug)
-    mp4 = RENDERS / f"{slug}.mp4"
+    mp4 = render_path(slug)
     tl = read_json(ep / "timeline.json")
     res = []
     if not mp4.exists():

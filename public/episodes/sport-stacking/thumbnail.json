@@ -1,0 +1,12 @@
+{
+  "bg": "assets/bg_gym.png",
+  "dim": 80,
+  "sprites": [
+    {"src": "assets/stack6.png", "x": 92, "y": 300, "scale": 4},
+    {"src": "brand/hero_cheer.png", "x": 205, "y": 318, "scale": 5}
+  ],
+  "title": ["컵쌓기에도", "이름이 있다?"],
+  "highlight": ["이름"],
+  "title_y": 70,
+  "size": 36
+}

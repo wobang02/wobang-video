@@ -1,0 +1,3111 @@
+{
+ "hook": {
+  "bg": "assets/bg_sea.png",
+  "objects": [
+   {
+    "type": "sprite",
+    "src": "assets/map_base.png",
+    "x": 80,
+    "y": 168,
+    "scale": 2,
+    "keys": []
+   },
+   {
+    "type": "sprite",
+    "src": "assets/region_gangwon_hi.png",
+    "x": 80,
+    "y": 168,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": -0.35,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 0.2,
+      "opacity": 0.15
+     },
+     {
+      "line": 0,
+      "off": 0.45,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 0.7,
+      "opacity": 0.15
+     },
+     {
+      "line": 0,
+      "off": 0.95,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 1.2,
+      "opacity": 0.15
+     },
+     {
+      "line": 0,
+      "off": 1.45,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 1.7,
+      "opacity": 0.15
+     },
+     {
+      "line": 0,
+      "off": 1.95,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "line",
+    "x1": 102,
+    "y1": 98,
+    "x2": 156,
+    "y2": 89,
+    "color": "W",
+    "keys": [
+     {
+      "line": 0,
+      "off": -0.2,
+      "p": 0
+     },
+     {
+      "line": 0,
+      "off": 0.3,
+      "p": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/sign.png",
+    "x": 198,
+    "y": 95,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.9,
+      "x": 198
+     },
+     {
+      "line": 0,
+      "off": 0.99,
+      "x": 201
+     },
+     {
+      "line": 0,
+      "off": 1.08,
+      "x": 195
+     },
+     {
+      "line": 0,
+      "off": 1.17,
+      "x": 201
+     },
+     {
+      "line": 0,
+      "off": 1.26,
+      "x": 195
+     },
+     {
+      "line": 0,
+      "off": 1.35,
+      "x": 201
+     },
+     {
+      "line": 0,
+      "off": 1.44,
+      "x": 195
+     },
+     {
+      "line": 0,
+      "off": 1.53,
+      "x": 198
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "강원",
+    "x": 188,
+    "y": 89,
+    "size": 11,
+    "color": "W",
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.9,
+      "x": 188
+     },
+     {
+      "line": 0,
+      "off": 0.99,
+      "x": 191
+     },
+     {
+      "line": 0,
+      "off": 1.08,
+      "x": 185
+     },
+     {
+      "line": 0,
+      "off": 1.17,
+      "x": 191
+     },
+     {
+      "line": 0,
+      "off": 1.26,
+      "x": 185
+     },
+     {
+      "line": 0,
+      "off": 1.35,
+      "x": 191
+     },
+     {
+      "line": 0,
+      "off": 1.44,
+      "x": 185
+     },
+     {
+      "line": 0,
+      "off": 1.53,
+      "x": 188
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/block_do.png",
+    "x": 210,
+    "y": 89,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.9,
+      "x": 210
+     },
+     {
+      "line": 0,
+      "off": 0.99,
+      "x": 213
+     },
+     {
+      "line": 0,
+      "off": 1.08,
+      "x": 207
+     },
+     {
+      "line": 0,
+      "off": 1.17,
+      "x": 213
+     },
+     {
+      "line": 0,
+      "off": 1.26,
+      "x": 207
+     },
+     {
+      "line": 0,
+      "off": 1.35,
+      "x": 213
+     },
+     {
+      "line": 0,
+      "off": 1.44,
+      "x": 207
+     },
+     {
+      "line": 0,
+      "off": 1.53,
+      "x": 210
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "도",
+    "x": 210,
+    "y": 89,
+    "size": 11,
+    "color": "W",
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.9,
+      "x": 210
+     },
+     {
+      "line": 0,
+      "off": 0.99,
+      "x": 213
+     },
+     {
+      "line": 0,
+      "off": 1.08,
+      "x": 207
+     },
+     {
+      "line": 0,
+      "off": 1.17,
+      "x": 213
+     },
+     {
+      "line": 0,
+      "off": 1.26,
+      "x": 207
+     },
+     {
+      "line": 0,
+      "off": 1.35,
+      "x": 213
+     },
+     {
+      "line": 0,
+      "off": 1.44,
+      "x": 207
+     },
+     {
+      "line": 0,
+      "off": 1.53,
+      "x": 210
+     }
+    ]
+   },
+   {
+    "type": "hero",
+    "pose": "idle",
+    "x": 230,
+    "y": 262,
+    "scale": 2,
+    "keys": []
+   },
+   {
+    "type": "sprite",
+    "src": "brand/icon_question.png",
+    "x": 230,
+    "y": 224,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 1.6,
+      "opacity": 0,
+      "scale": 0
+     },
+     {
+      "line": 0,
+      "off": 1.75,
+      "opacity": 1,
+      "scale": 2.6
+     },
+     {
+      "line": 0,
+      "off": 1.85,
+      "scale": 2
+     }
+    ],
+    "loop": "float"
+   }
+  ],
+  "sfx": [
+   {
+    "src": "brand/audio/blip.wav",
+    "line": 0,
+    "off": 1.85,
+    "volume": 0.3
+   }
+  ]
+ },
+ "basics": {
+  "bg": "assets/bg_classroom.png",
+  "objects": [
+   {
+    "type": "text",
+    "text": "지방 자치",
+    "x": 135,
+    "y": 90,
+    "size": 18,
+    "color": "y",
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.9,
+      "opacity": 0,
+      "scale": 0
+     },
+     {
+      "line": 0,
+      "off": 1.08,
+      "opacity": 1,
+      "scale": 1.3
+     },
+     {
+      "line": 0,
+      "off": 1.2,
+      "scale": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/house_red.png",
+    "x": 95,
+    "y": 142,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.2,
+      "opacity": 0,
+      "scale": 0
+     },
+     {
+      "line": 0,
+      "off": 0.38,
+      "opacity": 1,
+      "scale": 2.6
+     },
+     {
+      "line": 0,
+      "off": 0.5,
+      "scale": 2
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/house_blue.png",
+    "x": 135,
+    "y": 142,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.35,
+      "opacity": 0,
+      "scale": 0
+     },
+     {
+      "line": 0,
+      "off": 0.53,
+      "opacity": 1,
+      "scale": 2.6
+     },
+     {
+      "line": 0,
+      "off": 0.65,
+      "scale": 2
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/house_teal.png",
+    "x": 175,
+    "y": 142,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.5,
+      "opacity": 0,
+      "scale": 0
+     },
+     {
+      "line": 0,
+      "off": 0.68,
+      "opacity": 1,
+      "scale": 2.6
+     },
+     {
+      "line": 0,
+      "off": 0.8,
+      "scale": 2
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/villager_b.png",
+    "x": 70,
+    "y": 178,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.6,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 0.85,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 2.3,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 2.35,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/villager_b_up.png",
+    "x": 70,
+    "y": 178,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 2.3,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 2.35,
+      "opacity": 1
+     }
+    ],
+    "loop": "bob"
+   },
+   {
+    "type": "sprite",
+    "src": "assets/villager_o.png",
+    "x": 97,
+    "y": 178,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.68,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 0.93,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 2.42,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 2.47,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/villager_o_up.png",
+    "x": 97,
+    "y": 178,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 2.42,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 2.47,
+      "opacity": 1
+     }
+    ],
+    "loop": "bob"
+   },
+   {
+    "type": "sprite",
+    "src": "assets/villager_G.png",
+    "x": 124,
+    "y": 178,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.76,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 1.01,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 2.54,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 2.59,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/villager_G_up.png",
+    "x": 124,
+    "y": 178,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 2.54,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 2.59,
+      "opacity": 1
+     }
+    ],
+    "loop": "bob"
+   },
+   {
+    "type": "sprite",
+    "src": "assets/villager_b.png",
+    "x": 151,
+    "y": 178,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.84,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 1.09,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 2.66,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 2.71,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/villager_b_up.png",
+    "x": 151,
+    "y": 178,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 2.66,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 2.71,
+      "opacity": 1
+     }
+    ],
+    "loop": "bob"
+   },
+   {
+    "type": "sprite",
+    "src": "assets/villager_o.png",
+    "x": 178,
+    "y": 178,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.92,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 1.17,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 2.78,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 2.83,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/villager_o_up.png",
+    "x": 178,
+    "y": 178,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 2.78,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 2.83,
+      "opacity": 1
+     }
+    ],
+    "loop": "bob"
+   },
+   {
+    "type": "sprite",
+    "src": "assets/villager_G.png",
+    "x": 205,
+    "y": 178,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 1.0,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 1.25,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 2.9,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 2.95,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/villager_G_up.png",
+    "x": 205,
+    "y": 178,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 2.9,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 2.95,
+      "opacity": 1
+     }
+    ],
+    "loop": "bob"
+   },
+   {
+    "type": "sprite",
+    "src": "assets/check.png",
+    "x": 135,
+    "y": 114,
+    "scale": 3,
+    "keys": [
+     {
+      "line": 0,
+      "off": 3.1,
+      "opacity": 0,
+      "scale": 0
+     },
+     {
+      "line": 0,
+      "off": 3.28,
+      "opacity": 1,
+      "scale": 3.9000000000000004
+     },
+     {
+      "line": 0,
+      "off": 3.4,
+      "scale": 3
+     }
+    ]
+   },
+   {
+    "type": "hero",
+    "pose": "idle",
+    "x": 232,
+    "y": 250,
+    "scale": 2,
+    "keys": []
+   }
+  ]
+ },
+ "twist": {
+  "bg": "assets/bg_sea.png",
+  "objects": [
+   {
+    "type": "sprite",
+    "src": "assets/map_base.png",
+    "x": 80,
+    "y": 168,
+    "scale": 2,
+    "keys": []
+   },
+   {
+    "type": "sprite",
+    "src": "assets/region_gangwon_hi.png",
+    "x": 80,
+    "y": 168,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 0,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 2.3,
+      "opacity": 0.15
+     },
+     {
+      "line": 0,
+      "off": 2.5,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 2.7,
+      "opacity": 0.15
+     },
+     {
+      "line": 0,
+      "off": 2.9,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 3.1,
+      "opacity": 0.15
+     },
+     {
+      "line": 0,
+      "off": 3.3,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 3.5,
+      "opacity": 0.15
+     },
+     {
+      "line": 0,
+      "off": 3.7,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "line",
+    "x1": 102,
+    "y1": 98,
+    "x2": 156,
+    "y2": 89,
+    "color": "W",
+    "keys": []
+   },
+   {
+    "type": "sprite",
+    "src": "assets/sign.png",
+    "x": 198,
+    "y": 95,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 0,
+      "off": 2.4,
+      "x": 198
+     },
+     {
+      "line": 0,
+      "off": 2.49,
+      "x": 202
+     },
+     {
+      "line": 0,
+      "off": 2.58,
+      "x": 194
+     },
+     {
+      "line": 0,
+      "off": 2.67,
+      "x": 202
+     },
+     {
+      "line": 0,
+      "off": 2.76,
+      "x": 194
+     },
+     {
+      "line": 0,
+      "off": 2.85,
+      "x": 202
+     },
+     {
+      "line": 0,
+      "off": 2.94,
+      "x": 194
+     },
+     {
+      "line": 0,
+      "off": 3.03,
+      "x": 202
+     },
+     {
+      "line": 0,
+      "off": 3.12,
+      "x": 194
+     },
+     {
+      "line": 0,
+      "off": 3.21,
+      "x": 198
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "강원",
+    "x": 188,
+    "y": 89,
+    "size": 11,
+    "color": "W",
+    "keys": [
+     {
+      "line": 0,
+      "off": 2.4,
+      "x": 188
+     },
+     {
+      "line": 0,
+      "off": 2.49,
+      "x": 192
+     },
+     {
+      "line": 0,
+      "off": 2.58,
+      "x": 184
+     },
+     {
+      "line": 0,
+      "off": 2.67,
+      "x": 192
+     },
+     {
+      "line": 0,
+      "off": 2.76,
+      "x": 184
+     },
+     {
+      "line": 0,
+      "off": 2.85,
+      "x": 192
+     },
+     {
+      "line": 0,
+      "off": 2.94,
+      "x": 184
+     },
+     {
+      "line": 0,
+      "off": 3.03,
+      "x": 192
+     },
+     {
+      "line": 0,
+      "off": 3.12,
+      "x": 184
+     },
+     {
+      "line": 0,
+      "off": 3.21,
+      "x": 188
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/block_do.png",
+    "x": 210,
+    "y": 89,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 0,
+      "off": 2.4,
+      "x": 210
+     },
+     {
+      "line": 0,
+      "off": 2.49,
+      "x": 214
+     },
+     {
+      "line": 0,
+      "off": 2.58,
+      "x": 206
+     },
+     {
+      "line": 0,
+      "off": 2.67,
+      "x": 214
+     },
+     {
+      "line": 0,
+      "off": 2.76,
+      "x": 206
+     },
+     {
+      "line": 0,
+      "off": 2.85,
+      "x": 214
+     },
+     {
+      "line": 0,
+      "off": 2.94,
+      "x": 206
+     },
+     {
+      "line": 0,
+      "off": 3.03,
+      "x": 214
+     },
+     {
+      "line": 0,
+      "off": 3.12,
+      "x": 206
+     },
+     {
+      "line": 0,
+      "off": 3.21,
+      "x": 210
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "도",
+    "x": 210,
+    "y": 89,
+    "size": 11,
+    "color": "W",
+    "keys": [
+     {
+      "line": 0,
+      "off": 2.4,
+      "x": 210
+     },
+     {
+      "line": 0,
+      "off": 2.49,
+      "x": 214
+     },
+     {
+      "line": 0,
+      "off": 2.58,
+      "x": 206
+     },
+     {
+      "line": 0,
+      "off": 2.67,
+      "x": 214
+     },
+     {
+      "line": 0,
+      "off": 2.76,
+      "x": 206
+     },
+     {
+      "line": 0,
+      "off": 2.85,
+      "x": 214
+     },
+     {
+      "line": 0,
+      "off": 2.94,
+      "x": 206
+     },
+     {
+      "line": 0,
+      "off": 3.03,
+      "x": 214
+     },
+     {
+      "line": 0,
+      "off": 3.12,
+      "x": 206
+     },
+     {
+      "line": 0,
+      "off": 3.21,
+      "x": 210
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/year_card.png",
+    "x": 205,
+    "y": 150,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.45,
+      "y": 90,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 0.6,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 0.9,
+      "y": 150
+     },
+     {
+      "line": 1,
+      "off": 0,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 0.3,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "2023",
+    "x": 205,
+    "y": 151,
+    "size": 12,
+    "color": "R",
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.45,
+      "y": 91,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 0.6,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 0.9,
+      "y": 151
+     },
+     {
+      "line": 1,
+      "off": 0,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 0.3,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/plate_small.png",
+    "x": 205,
+    "y": 150,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 1,
+      "off": 0.2,
+      "opacity": 0,
+      "scale": 0
+     },
+     {
+      "line": 1,
+      "off": 0.38,
+      "opacity": 1,
+      "scale": 1.3
+     },
+     {
+      "line": 1,
+      "off": 0.5,
+      "scale": 1
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "628년",
+    "x": 205,
+    "y": 150,
+    "size": 11,
+    "color": "y",
+    "keys": [
+     {
+      "line": 1,
+      "off": 0.2,
+      "opacity": 0,
+      "scale": 0
+     },
+     {
+      "line": 1,
+      "off": 0.38,
+      "opacity": 1,
+      "scale": 1.3
+     },
+     {
+      "line": 1,
+      "off": 0.5,
+      "scale": 1
+     }
+    ]
+   },
+   {
+    "type": "hero",
+    "pose": "idle",
+    "x": 230,
+    "y": 262,
+    "scale": 2,
+    "keys": []
+   },
+   {
+    "type": "sprite",
+    "src": "brand/icon_question.png",
+    "x": 220,
+    "y": 224,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 1,
+      "off": 2.45,
+      "opacity": 0,
+      "scale": 0
+     },
+     {
+      "line": 1,
+      "off": 2.6,
+      "opacity": 1,
+      "scale": 2.6
+     },
+     {
+      "line": 1,
+      "off": 2.7,
+      "scale": 2
+     }
+    ],
+    "loop": "float"
+   },
+   {
+    "type": "sprite",
+    "src": "brand/icon_question.png",
+    "x": 242,
+    "y": 218,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 1,
+      "off": 2.6,
+      "opacity": 0,
+      "scale": 0
+     },
+     {
+      "line": 1,
+      "off": 2.75,
+      "opacity": 1,
+      "scale": 2.6
+     },
+     {
+      "line": 1,
+      "off": 2.85,
+      "scale": 2
+     }
+    ],
+    "loop": "float"
+   }
+  ],
+  "sfx": [
+   {
+    "src": "brand/audio/blip.wav",
+    "line": 1,
+    "off": 2.7,
+    "volume": 0.3
+   }
+  ]
+ },
+ "explain": {
+  "bg": "assets/bg_sea.png",
+  "objects": [
+   {
+    "type": "sprite",
+    "src": "assets/map_base.png",
+    "x": 80,
+    "y": 168,
+    "scale": 2,
+    "keys": []
+   },
+   {
+    "type": "sprite",
+    "src": "assets/region_gangwon_hi.png",
+    "x": 80,
+    "y": 168,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 0,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 1.5,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 1.8,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/region_gangwon.png",
+    "x": 80,
+    "y": 168,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 1.5,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 1.8,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/region_jeonbuk_hi.png",
+    "x": 80,
+    "y": 168,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 3,
+      "off": 0.8,
+      "opacity": 0
+     },
+     {
+      "line": 3,
+      "off": 0.9,
+      "opacity": 0.15
+     },
+     {
+      "line": 3,
+      "off": 1.08,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 1.26,
+      "opacity": 0.15
+     },
+     {
+      "line": 3,
+      "off": 1.44,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 1.62,
+      "opacity": 0.15
+     },
+     {
+      "line": 3,
+      "off": 1.8,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 2.9,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 3.2,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/region_jeonbuk.png",
+    "x": 80,
+    "y": 168,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 3,
+      "off": 2.9,
+      "opacity": 0
+     },
+     {
+      "line": 3,
+      "off": 3.2,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/region_jeju_hi.png",
+    "x": 80,
+    "y": 168,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 4,
+      "off": 0.8,
+      "opacity": 0
+     },
+     {
+      "line": 4,
+      "off": 1.0,
+      "opacity": 1
+     },
+     {
+      "line": 4,
+      "off": 1.3,
+      "opacity": 1
+     },
+     {
+      "line": 4,
+      "off": 1.6,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/region_jeju.png",
+    "x": 80,
+    "y": 168,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 4,
+      "off": 1.3,
+      "opacity": 0
+     },
+     {
+      "line": 4,
+      "off": 1.6,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "line",
+    "x1": 102,
+    "y1": 98,
+    "x2": 156,
+    "y2": 89,
+    "color": "W",
+    "keys": []
+   },
+   {
+    "type": "sprite",
+    "src": "assets/sign.png",
+    "x": 198,
+    "y": 95,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 0,
+      "off": 1.0,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 1.3,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/sign_wide.png",
+    "x": 198,
+    "y": 95,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 0,
+      "off": 1.0,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 1.3,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "강원",
+    "x": 188,
+    "y": 89,
+    "size": 11,
+    "color": "W",
+    "keys": [
+     {
+      "line": 0,
+      "off": 1.0,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 1.3,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "강원",
+    "x": 162,
+    "y": 89,
+    "size": 11,
+    "color": "W",
+    "keys": [
+     {
+      "line": 0,
+      "off": 1.0,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 1.3,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/block_do.png",
+    "x": 210,
+    "y": 89,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.7,
+      "x": 210,
+      "y": 89,
+      "rot": 0,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 1.3,
+      "x": 260,
+      "y": 19,
+      "rot": 220,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "도",
+    "x": 210,
+    "y": 89,
+    "size": 11,
+    "color": "W",
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.7,
+      "x": 210,
+      "y": 89,
+      "rot": 0,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 1.3,
+      "x": 260,
+      "y": 19,
+      "rot": 220,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/block_special.png",
+    "x": 210,
+    "y": 89,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 0,
+      "off": 1.2,
+      "y": 44,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 1.3,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 1.6,
+      "y": 89,
+      "scale": 1
+     },
+     {
+      "line": 0,
+      "off": 1.7,
+      "scale": 1.25
+     },
+     {
+      "line": 0,
+      "off": 1.9,
+      "scale": 1
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "특별자치도",
+    "x": 210,
+    "y": 89,
+    "size": 10,
+    "color": "W",
+    "keys": [
+     {
+      "line": 0,
+      "off": 1.2,
+      "y": 44,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 1.3,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 1.6,
+      "y": 89,
+      "scale": 1
+     },
+     {
+      "line": 0,
+      "off": 1.7,
+      "scale": 1.25
+     },
+     {
+      "line": 0,
+      "off": 1.9,
+      "scale": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/key.png",
+    "x": 92,
+    "y": 106,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 1,
+      "off": 1.6,
+      "y": 92,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 1.7,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 1.85,
+      "y": 106
+     },
+     {
+      "line": 3,
+      "off": 0,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 0.3,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "+1",
+    "x": 118,
+    "y": 106,
+    "size": 11,
+    "color": "y",
+    "keys": [
+     {
+      "line": 1,
+      "off": 1.7,
+      "opacity": 0,
+      "y": 106
+     },
+     {
+      "line": 1,
+      "off": 1.85,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 2.3,
+      "y": 100
+     },
+     {
+      "line": 1,
+      "off": 2.5,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/key.png",
+    "x": 92,
+    "y": 90,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 1,
+      "off": 2.2,
+      "y": 76,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 2.3,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 2.45,
+      "y": 90
+     },
+     {
+      "line": 3,
+      "off": 0,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 0.3,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "+1",
+    "x": 118,
+    "y": 90,
+    "size": 11,
+    "color": "y",
+    "keys": [
+     {
+      "line": 1,
+      "off": 2.3,
+      "opacity": 0,
+      "y": 90
+     },
+     {
+      "line": 1,
+      "off": 2.45,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 2.9,
+      "y": 84
+     },
+     {
+      "line": 1,
+      "off": 3.1,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/key.png",
+    "x": 92,
+    "y": 74,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 1,
+      "off": 2.8,
+      "y": 60,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 2.9,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 3.05,
+      "y": 74
+     },
+     {
+      "line": 3,
+      "off": 0,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 0.3,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "+1",
+    "x": 118,
+    "y": 74,
+    "size": 11,
+    "color": "y",
+    "keys": [
+     {
+      "line": 1,
+      "off": 2.9,
+      "opacity": 0,
+      "y": 74
+     },
+     {
+      "line": 1,
+      "off": 3.05,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 3.5,
+      "y": 68
+     },
+     {
+      "line": 1,
+      "off": 3.7,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/assembly.png",
+    "x": 205,
+    "y": 250,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 2,
+      "off": 0.4,
+      "opacity": 0,
+      "y": 262
+     },
+     {
+      "line": 2,
+      "off": 0.8,
+      "opacity": 1,
+      "y": 250
+     },
+     {
+      "line": 3,
+      "off": 0,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 0.3,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/scroll_closed.png",
+    "x": 205,
+    "y": 150,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 2,
+      "off": 1.0,
+      "opacity": 0,
+      "y": 225
+     },
+     {
+      "line": 2,
+      "off": 1.1,
+      "opacity": 1
+     },
+     {
+      "line": 2,
+      "off": 1.4,
+      "y": 150
+     },
+     {
+      "line": 2,
+      "off": 1.45,
+      "opacity": 1
+     },
+     {
+      "line": 2,
+      "off": 1.55,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/scroll_open.png",
+    "x": 205,
+    "y": 150,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 2,
+      "off": 1.4,
+      "opacity": 0,
+      "scale": 0.3
+     },
+     {
+      "line": 2,
+      "off": 1.6,
+      "opacity": 1,
+      "scale": 1
+     },
+     {
+      "line": 3,
+      "off": 0,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 0.3,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/seal.png",
+    "x": 205,
+    "y": 156,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 2,
+      "off": 1.7,
+      "opacity": 0,
+      "scale": 3
+     },
+     {
+      "line": 2,
+      "off": 1.8,
+      "opacity": 1
+     },
+     {
+      "line": 2,
+      "off": 1.95,
+      "scale": 1
+     },
+     {
+      "line": 3,
+      "off": 0,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 0.3,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "특별법",
+    "x": 205,
+    "y": 156,
+    "size": 12,
+    "color": "W",
+    "keys": [
+     {
+      "line": 2,
+      "off": 1.7,
+      "opacity": 0,
+      "scale": 3
+     },
+     {
+      "line": 2,
+      "off": 1.8,
+      "opacity": 1
+     },
+     {
+      "line": 2,
+      "off": 1.95,
+      "scale": 1
+     },
+     {
+      "line": 3,
+      "off": 0,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 0.3,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "line",
+    "x1": 110,
+    "y1": 90,
+    "x2": 172,
+    "y2": 140,
+    "color": "y",
+    "keys": [
+     {
+      "line": 2,
+      "off": 2.2,
+      "p": 0
+     },
+     {
+      "line": 2,
+      "off": 2.8,
+      "p": 1
+     },
+     {
+      "line": 3,
+      "off": 0,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 0.3,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/year_card.png",
+    "x": 205,
+    "y": 150,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 3,
+      "off": 0.2,
+      "y": 90,
+      "opacity": 0
+     },
+     {
+      "line": 3,
+      "off": 0.35,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 0.65,
+      "y": 150
+     },
+     {
+      "line": 4,
+      "off": 0,
+      "opacity": 1
+     },
+     {
+      "line": 4,
+      "off": 0.3,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "2024",
+    "x": 205,
+    "y": 151,
+    "size": 12,
+    "color": "R",
+    "keys": [
+     {
+      "line": 3,
+      "off": 0.2,
+      "y": 91,
+      "opacity": 0
+     },
+     {
+      "line": 3,
+      "off": 0.35,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 0.65,
+      "y": 151
+     },
+     {
+      "line": 4,
+      "off": 0,
+      "opacity": 1
+     },
+     {
+      "line": 4,
+      "off": 0.3,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "line",
+    "x1": 70,
+    "y1": 178,
+    "x2": 165,
+    "y2": 209,
+    "color": "W",
+    "keys": [
+     {
+      "line": 3,
+      "off": 0.8,
+      "p": 0
+     },
+     {
+      "line": 3,
+      "off": 1.2,
+      "p": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/sign.png",
+    "x": 198,
+    "y": 215,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 3,
+      "off": 0.8,
+      "opacity": 0
+     },
+     {
+      "line": 3,
+      "off": 1.1,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 2.3,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 2.6,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/sign_wide.png",
+    "x": 198,
+    "y": 215,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 3,
+      "off": 2.3,
+      "opacity": 0
+     },
+     {
+      "line": 3,
+      "off": 2.6,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "전라북",
+    "x": 188,
+    "y": 209,
+    "size": 11,
+    "color": "W",
+    "keys": [
+     {
+      "line": 3,
+      "off": 0.8,
+      "opacity": 0
+     },
+     {
+      "line": 3,
+      "off": 1.1,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 2.3,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 2.6,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "전북",
+    "x": 162,
+    "y": 209,
+    "size": 11,
+    "color": "W",
+    "keys": [
+     {
+      "line": 3,
+      "off": 2.3,
+      "opacity": 0
+     },
+     {
+      "line": 3,
+      "off": 2.6,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/block_do.png",
+    "x": 216,
+    "y": 209,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 3,
+      "off": 0.8,
+      "opacity": 0
+     },
+     {
+      "line": 3,
+      "off": 1.1,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 2.0,
+      "x": 216,
+      "y": 209,
+      "rot": 0,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 2.6,
+      "x": 266,
+      "y": 139,
+      "rot": 220,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "도",
+    "x": 216,
+    "y": 209,
+    "size": 11,
+    "color": "W",
+    "keys": [
+     {
+      "line": 3,
+      "off": 0.8,
+      "opacity": 0
+     },
+     {
+      "line": 3,
+      "off": 1.1,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 2.0,
+      "x": 216,
+      "y": 209,
+      "rot": 0,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 2.6,
+      "x": 266,
+      "y": 139,
+      "rot": 220,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/block_special.png",
+    "x": 210,
+    "y": 209,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 3,
+      "off": 2.5,
+      "y": 164,
+      "opacity": 0
+     },
+     {
+      "line": 3,
+      "off": 2.6,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 2.9,
+      "y": 209,
+      "scale": 1
+     },
+     {
+      "line": 3,
+      "off": 3.0,
+      "scale": 1.25
+     },
+     {
+      "line": 3,
+      "off": 3.2,
+      "scale": 1
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "특별자치도",
+    "x": 210,
+    "y": 209,
+    "size": 10,
+    "color": "W",
+    "keys": [
+     {
+      "line": 3,
+      "off": 2.5,
+      "y": 164,
+      "opacity": 0
+     },
+     {
+      "line": 3,
+      "off": 2.6,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 2.9,
+      "y": 209,
+      "scale": 1
+     },
+     {
+      "line": 3,
+      "off": 3.0,
+      "scale": 1.25
+     },
+     {
+      "line": 3,
+      "off": 3.2,
+      "scale": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/star_badge.png",
+    "x": 38,
+    "y": 256,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 4,
+      "off": 1.0,
+      "opacity": 0,
+      "scale": 0,
+      "rot": -180
+     },
+     {
+      "line": 4,
+      "off": 1.15,
+      "opacity": 1
+     },
+     {
+      "line": 4,
+      "off": 1.3,
+      "scale": 2.4,
+      "rot": 0
+     },
+     {
+      "line": 4,
+      "off": 1.4,
+      "scale": 2
+     },
+     {
+      "line": 4,
+      "off": 3.45,
+      "scale": 2
+     },
+     {
+      "line": 4,
+      "off": 3.65,
+      "scale": 2.6
+     },
+     {
+      "line": 4,
+      "off": 3.85,
+      "scale": 2
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/star_badge.png",
+    "x": 92,
+    "y": 98,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 4,
+      "off": 1.7,
+      "opacity": 0,
+      "scale": 0,
+      "rot": -180
+     },
+     {
+      "line": 4,
+      "off": 1.85,
+      "opacity": 1
+     },
+     {
+      "line": 4,
+      "off": 2.0,
+      "scale": 2.4,
+      "rot": 0
+     },
+     {
+      "line": 4,
+      "off": 2.1,
+      "scale": 2
+     },
+     {
+      "line": 4,
+      "off": 3.45,
+      "scale": 2
+     },
+     {
+      "line": 4,
+      "off": 3.65,
+      "scale": 2.6
+     },
+     {
+      "line": 4,
+      "off": 3.85,
+      "scale": 2
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/star_badge.png",
+    "x": 60,
+    "y": 178,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 4,
+      "off": 2.4,
+      "opacity": 0,
+      "scale": 0,
+      "rot": -180
+     },
+     {
+      "line": 4,
+      "off": 2.55,
+      "opacity": 1
+     },
+     {
+      "line": 4,
+      "off": 2.7,
+      "scale": 2.4,
+      "rot": 0
+     },
+     {
+      "line": 4,
+      "off": 2.8,
+      "scale": 2
+     },
+     {
+      "line": 4,
+      "off": 3.45,
+      "scale": 2
+     },
+     {
+      "line": 4,
+      "off": 3.65,
+      "scale": 2.6
+     },
+     {
+      "line": 4,
+      "off": 3.85,
+      "scale": 2
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/plate_wide.png",
+    "x": 205,
+    "y": 262,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 4,
+      "off": 3.5,
+      "opacity": 0,
+      "scale": 0
+     },
+     {
+      "line": 4,
+      "off": 3.68,
+      "opacity": 1,
+      "scale": 1.3
+     },
+     {
+      "line": 4,
+      "off": 3.8,
+      "scale": 1
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "특별자치도 ×3",
+    "x": 205,
+    "y": 262,
+    "size": 11,
+    "color": "y",
+    "keys": [
+     {
+      "line": 4,
+      "off": 3.5,
+      "opacity": 0,
+      "scale": 0
+     },
+     {
+      "line": 4,
+      "off": 3.68,
+      "opacity": 1,
+      "scale": 1.3
+     },
+     {
+      "line": 4,
+      "off": 3.8,
+      "scale": 1
+     }
+    ]
+   }
+  ],
+  "sfx": [
+   {
+    "src": "brand/audio/ding.wav",
+    "line": 1,
+    "off": 3.05,
+    "volume": 0.15
+   },
+   {
+    "src": "brand/audio/whoosh.wav",
+    "line": 3,
+    "off": -0.25,
+    "volume": 0.2
+   },
+   {
+    "src": "brand/audio/ding.wav",
+    "line": 4,
+    "off": 3.65,
+    "volume": 0.15
+   }
+  ]
+ },
+ "answer": {
+  "bg": "assets/bg_sea.png",
+  "objects": [
+   {
+    "type": "sprite",
+    "src": "assets/map_base.png",
+    "x": 80,
+    "y": 168,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 1,
+      "off": 0,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 0.4,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/region_gangwon.png",
+    "x": 80,
+    "y": 168,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 1,
+      "off": 0,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 0.4,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/region_jeonbuk.png",
+    "x": 80,
+    "y": 168,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 1,
+      "off": 0,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 0.4,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/region_jeju.png",
+    "x": 80,
+    "y": 168,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 1,
+      "off": 0,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 0.4,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/region_jeonnam_gwangju_hi.png",
+    "x": 80,
+    "y": 168,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 1,
+      "off": 1.3,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 1.4,
+      "opacity": 0.15
+     },
+     {
+      "line": 1,
+      "off": 1.6,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 1.8,
+      "opacity": 0.15
+     },
+     {
+      "line": 1,
+      "off": 2.0,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 2.4,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 2.8,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/region_jeonnam_gwangju.png",
+    "x": 80,
+    "y": 168,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 1,
+      "off": 2.4,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 2.9,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/gwangju_dot.png",
+    "x": 80,
+    "y": 168,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 1,
+      "off": 0,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 0.4,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 2.3,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 2.4,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 2.9,
+      "opacity": 0
+     }
+    ],
+    "loop": "pulse"
+   },
+   {
+    "type": "sprite",
+    "src": "assets/year_card.png",
+    "x": 205,
+    "y": 150,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 1,
+      "off": 0.2,
+      "y": 90,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 0.35,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 0.65,
+      "y": 150
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "2026.7.1",
+    "x": 205,
+    "y": 151,
+    "size": 11,
+    "color": "R",
+    "keys": [
+     {
+      "line": 1,
+      "off": 0.2,
+      "y": 91,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 0.35,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 0.65,
+      "y": 151
+     }
+    ]
+   },
+   {
+    "type": "line",
+    "x1": 66,
+    "y1": 208,
+    "x2": 160,
+    "y2": 209,
+    "color": "W",
+    "keys": [
+     {
+      "line": 1,
+      "off": 2.9,
+      "p": 0
+     },
+     {
+      "line": 1,
+      "off": 3.4,
+      "p": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/sign_wide.png",
+    "x": 198,
+    "y": 215,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 1,
+      "off": 3.5,
+      "opacity": 0,
+      "scale": 0.5
+     },
+     {
+      "line": 1,
+      "off": 3.7,
+      "opacity": 1,
+      "scale": 1.1
+     },
+     {
+      "line": 1,
+      "off": 3.8,
+      "scale": 1
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "전남광주통합특별시",
+    "x": 198,
+    "y": 209,
+    "size": 10,
+    "color": "W",
+    "keys": [
+     {
+      "line": 1,
+      "off": 3.5,
+      "opacity": 0,
+      "scale": 0.5
+     },
+     {
+      "line": 1,
+      "off": 3.7,
+      "opacity": 1,
+      "scale": 1.1
+     },
+     {
+      "line": 1,
+      "off": 3.8,
+      "scale": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/checklist.png",
+    "x": 135,
+    "y": 130,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.1,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 0.4,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 0,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 0.3,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "특별자치도가 됨",
+    "x": 134,
+    "y": 120,
+    "size": 12,
+    "color": "B",
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.6,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 0.9,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 0,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 0.3,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "이름도 바뀜",
+    "x": 120,
+    "y": 140,
+    "size": 12,
+    "color": "B",
+    "keys": [
+     {
+      "line": 0,
+      "off": 2.2,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 2.5,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 0,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 0.3,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/check.png",
+    "x": 74,
+    "y": 118,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 1.0,
+      "opacity": 0,
+      "scale": 0
+     },
+     {
+      "line": 0,
+      "off": 1.18,
+      "opacity": 1,
+      "scale": 2.6
+     },
+     {
+      "line": 0,
+      "off": 1.3,
+      "scale": 2
+     },
+     {
+      "line": 1,
+      "off": 0,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 0.3,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/check.png",
+    "x": 74,
+    "y": 138,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 2.9,
+      "opacity": 0,
+      "scale": 0
+     },
+     {
+      "line": 0,
+      "off": 3.08,
+      "opacity": 1,
+      "scale": 2.6
+     },
+     {
+      "line": 0,
+      "off": 3.2,
+      "scale": 2
+     },
+     {
+      "line": 1,
+      "off": 0,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 0.3,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "hero",
+    "pose": "cheer",
+    "x": 135,
+    "y": 215,
+    "scale": 2,
+    "loop": "bob",
+    "keys": [
+     {
+      "line": 0,
+      "off": 0,
+      "x": 135,
+      "y": 215
+     },
+     {
+      "line": 1,
+      "off": 0,
+      "x": 135,
+      "y": 215
+     },
+     {
+      "line": 1,
+      "off": 0.5,
+      "x": 230,
+      "y": 262
+     }
+    ]
+   }
+  ],
+  "sfx": [
+   {
+    "src": "brand/audio/ding.wav",
+    "line": 1,
+    "off": 3.8,
+    "volume": 0.15
+   }
+  ]
+ },
+ "ending": {
+  "bg": "assets/bg_sea.png",
+  "objects": []
+ }
+}

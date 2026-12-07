@@ -1,0 +1,12 @@
+{
+  "bg": "assets/bg_chalkboard.png",
+  "dim": 60,
+  "sprites": [
+    {"src": "assets/flat100_split.png", "x": 82, "y": 300, "scale": 3},
+    {"src": "brand/hero_idle.png", "x": 212, "y": 330, "scale": 5}
+  ],
+  "title": ["738은", "3의 배수일까?"],
+  "highlight": ["738"],
+  "title_y": 72,
+  "size": 36
+}

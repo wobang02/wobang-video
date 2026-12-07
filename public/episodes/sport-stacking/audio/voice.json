@@ -1,0 +1,85 @@
+{
+  "voice": "ko-KR-SunHiNeural",
+  "rate": "+12%",
+  "engine": "edge-tts",
+  "clips": {
+    "hook_0": {
+      "file": "hook_0.mp3",
+      "say": "컵쌓기에도 정식 이름이 있다고요?",
+      "hash": "89c87b5167d3",
+      "sec": 2.856
+    },
+    "basics_0": {
+      "file": "basics_0.mp3",
+      "say": "네, 정식 이름은 '스포츠 스태킹'이에요.",
+      "hash": "6f23dd1fe5be",
+      "sec": 3.264
+    },
+    "basics_1": {
+      "file": "basics_1.mp3",
+      "say": "컵을 쌓았다 내리는 속도를 겨루는 스포츠예요.",
+      "hash": "7581dd00c526",
+      "sec": 3.552
+    },
+    "twist_0": {
+      "file": "twist_0.mp3",
+      "say": "세계 협회가 규칙과 기록을 관리하죠.",
+      "hash": "341eefdb7cba",
+      "sec": 3.24
+    },
+    "twist_1": {
+      "file": "twist_1.mp3",
+      "say": "어떤 종목이 있고, 기록은 몇 초일까요?",
+      "hash": "d2bc0739d5ec",
+      "sec": 3.48
+    },
+    "explain_0": {
+      "file": "explain_0.mp3",
+      "say": "삼삼삼은 컵 아홉 개를 세 개씩 세 더미로 쌓아요.",
+      "hash": "4e5742951ba1",
+      "sec": 3.936
+    },
+    "explain_1": {
+      "file": "explain_1.mp3",
+      "say": "삼육삼은 컵 열두 개를 세 개, 여섯 개, 세 개로 쌓아요.",
+      "hash": "ee7f381d04c7",
+      "sec": 4.728
+    },
+    "explain_2": {
+      "file": "explain_2.mp3",
+      "say": "사이클은 세 모양을 거쳐 삼육삼으로 돌아와요.",
+      "hash": "4bfbcdb859a8",
+      "sec": 3.672
+    },
+    "explain_3": {
+      "file": "explain_3.mp3",
+      "say": "현재 공식 세계 기록, 삼육삼 여자는 일 점 팔육팔 초!",
+      "hash": "ef0cca88f4e2",
+      "sec": 4.584
+    },
+    "explain_4": {
+      "file": "explain_4.mp3",
+      "say": "주인공은 한국의 김시은 선수예요.",
+      "hash": "57e91d4eeaf7",
+      "sec": 3.048
+    },
+    "answer_0": {
+      "file": "answer_0.mp3",
+      "say": "컵쌓기의 효과는 연구마다 엇갈려요.",
+      "hash": "ecbdc138b494",
+      "sec": 3.168
+    },
+    "answer_1": {
+      "file": "answer_1.mp3",
+      "say": "반응이 빨라졌다는 연구도, 차이가 없었다는 연구도 있어요.",
+      "hash": "00ca78e9c955",
+      "sec": 4.656
+    },
+    "ending_0": {
+      "file": "ending_0.mp3",
+      "say": "오늘도 교과서 너머로!",
+      "hash": "75f7610d2579",
+      "sec": 2.304
+    }
+  }
+}

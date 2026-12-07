@@ -1,0 +1,4122 @@
+{
+  "episode": "holland-riasec",
+  "fps": 30,
+  "durationInFrames": 1540,
+  "knowledge": "흥미 유형은 여섯 가지(RIASEC)\n사람은 보통 두세 유형의 조합이다",
+  "topic": "내 성격에 맞는 직업, 정말 따로 있을까?",
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "dur": 102,
+      "bg": "episodes/holland-riasec/assets/bg_corkboard.png",
+      "objects": [
+        {
+          "type": "text",
+          "text": "진로 활동",
+          "x": 46.5,
+          "y": 61.5,
+          "size": 12,
+          "color": "W",
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/card_chef.png",
+          "x": 85,
+          "y": 152,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 3
+            },
+            {
+              "y": 166,
+              "f": 3
+            },
+            {
+              "opacity": 1,
+              "f": 9
+            },
+            {
+              "y": 152,
+              "f": 9
+            }
+          ],
+          "rot": -12
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/card_doctor.png",
+          "x": 135,
+          "y": 142,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 7
+            },
+            {
+              "y": 156,
+              "f": 7
+            },
+            {
+              "opacity": 1,
+              "f": 13
+            },
+            {
+              "y": 142,
+              "f": 13
+            }
+          ],
+          "rot": 0
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/card_art.png",
+          "x": 185,
+          "y": 152,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 12
+            },
+            {
+              "y": 166,
+              "f": 12
+            },
+            {
+              "opacity": 1,
+              "f": 18
+            },
+            {
+              "y": 152,
+              "f": 18
+            }
+          ],
+          "rot": 12
+        },
+        {
+          "type": "line",
+          "x1": 85,
+          "y1": 198,
+          "x2": 209,
+          "y2": 222,
+          "color": "W",
+          "width": 2,
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 1,
+              "f": 24
+            },
+            {
+              "p": 1,
+              "f": 35
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 135,
+          "y1": 188,
+          "x2": 209,
+          "y2": 222,
+          "color": "W",
+          "width": 2,
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 1,
+              "f": 29
+            },
+            {
+              "p": 1,
+              "f": 39
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 185,
+          "y1": 198,
+          "x2": 209,
+          "y2": 222,
+          "color": "W",
+          "width": 2,
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 1,
+              "f": 33
+            },
+            {
+              "p": 1,
+              "f": 43
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 225,
+          "y": 258,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 225,
+          "y": 220,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 43
+            },
+            {
+              "y": 226,
+              "f": 43
+            },
+            {
+              "opacity": 1,
+              "f": 49
+            },
+            {
+              "y": 220,
+              "f": 49
+            },
+            {
+              "opacity": 1,
+              "f": 66
+            },
+            {
+              "opacity": 0.2,
+              "f": 69
+            },
+            {
+              "opacity": 1,
+              "f": 72
+            }
+          ],
+          "loop": "float"
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "id": "basics",
+      "from": 102,
+      "dur": 198,
+      "bg": "episodes/holland-riasec/assets/bg_corkboard.png",
+      "objects": [
+        {
+          "type": "text",
+          "text": "진로 활동",
+          "x": 46.5,
+          "y": 61.5,
+          "size": 12,
+          "color": "W",
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/name_card.png",
+          "x": 120,
+          "y": 96,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 3
+            },
+            {
+              "y": 66,
+              "f": 3
+            },
+            {
+              "opacity": 1,
+              "f": 13
+            },
+            {
+              "y": 96,
+              "f": 13
+            },
+            {
+              "opacity": 1,
+              "f": 115
+            },
+            {
+              "opacity": 0,
+              "f": 121
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "홀랜드",
+          "x": 141,
+          "y": 89,
+          "size": 14,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 3
+            },
+            {
+              "y": 59,
+              "f": 3
+            },
+            {
+              "opacity": 1,
+              "f": 13
+            },
+            {
+              "y": 89,
+              "f": 13
+            },
+            {
+              "opacity": 1,
+              "f": 115
+            },
+            {
+              "opacity": 0,
+              "f": 121
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "미국 심리학자",
+          "x": 141,
+          "y": 105,
+          "size": 12,
+          "color": "Y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 3
+            },
+            {
+              "y": 75,
+              "f": 3
+            },
+            {
+              "opacity": 1,
+              "f": 13
+            },
+            {
+              "y": 105,
+              "f": 13
+            },
+            {
+              "opacity": 1,
+              "f": 115
+            },
+            {
+              "opacity": 0,
+              "f": 121
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/plate_mid.png",
+          "x": 120,
+          "y": 128,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 38
+            },
+            {
+              "opacity": 1,
+              "f": 44
+            },
+            {
+              "opacity": 1,
+              "f": 115
+            },
+            {
+              "opacity": 0,
+              "f": 121
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1959 이론 발표",
+          "x": 120,
+          "y": 128,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 38
+            },
+            {
+              "opacity": 1,
+              "f": 44
+            },
+            {
+              "opacity": 1,
+              "f": 115
+            },
+            {
+              "opacity": 0,
+              "f": 121
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/hex_empty.png",
+          "x": 135,
+          "y": 165,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 159
+            },
+            {
+              "opacity": 1,
+              "f": 163
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 135,
+          "y1": 95,
+          "x2": 196,
+          "y2": 130,
+          "color": "W",
+          "width": 2,
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 1,
+              "f": 141
+            },
+            {
+              "p": 1,
+              "f": 145
+            },
+            {
+              "opacity": 1,
+              "f": 159
+            },
+            {
+              "opacity": 0,
+              "f": 164
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 196,
+          "y1": 130,
+          "x2": 196,
+          "y2": 200,
+          "color": "W",
+          "width": 2,
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 1,
+              "f": 145
+            },
+            {
+              "p": 1,
+              "f": 148
+            },
+            {
+              "opacity": 1,
+              "f": 159
+            },
+            {
+              "opacity": 0,
+              "f": 164
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 196,
+          "y1": 200,
+          "x2": 135,
+          "y2": 235,
+          "color": "W",
+          "width": 2,
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 1,
+              "f": 147
+            },
+            {
+              "p": 1,
+              "f": 151
+            },
+            {
+              "opacity": 1,
+              "f": 159
+            },
+            {
+              "opacity": 0,
+              "f": 164
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 135,
+          "y1": 235,
+          "x2": 74,
+          "y2": 200,
+          "color": "W",
+          "width": 2,
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 1,
+              "f": 151
+            },
+            {
+              "p": 1,
+              "f": 154
+            },
+            {
+              "opacity": 1,
+              "f": 159
+            },
+            {
+              "opacity": 0,
+              "f": 164
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 74,
+          "y1": 200,
+          "x2": 74,
+          "y2": 130,
+          "color": "W",
+          "width": 2,
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 1,
+              "f": 153
+            },
+            {
+              "p": 1,
+              "f": 157
+            },
+            {
+              "opacity": 1,
+              "f": 159
+            },
+            {
+              "opacity": 0,
+              "f": 164
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 74,
+          "y1": 130,
+          "x2": 135,
+          "y2": 95,
+          "color": "W",
+          "width": 2,
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 1,
+              "f": 157
+            },
+            {
+              "opacity": 1,
+              "f": 159
+            },
+            {
+              "p": 1,
+              "f": 160
+            },
+            {
+              "opacity": 0,
+              "f": 164
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/node_empty.png",
+          "x": 45,
+          "y": 150,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 71
+            },
+            {
+              "scale": 2,
+              "f": 71
+            },
+            {
+              "opacity": 1,
+              "f": 74
+            },
+            {
+              "scale": 1,
+              "f": 76
+            },
+            {
+              "x": 45,
+              "y": 150,
+              "f": 125
+            },
+            {
+              "x": 135,
+              "y": 95,
+              "f": 141
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/node_empty.png",
+          "x": 81,
+          "y": 150,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 75
+            },
+            {
+              "scale": 2,
+              "f": 75
+            },
+            {
+              "opacity": 1,
+              "f": 78
+            },
+            {
+              "scale": 1,
+              "f": 80
+            },
+            {
+              "x": 81,
+              "y": 150,
+              "f": 126
+            },
+            {
+              "x": 196,
+              "y": 130,
+              "f": 142
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/node_empty.png",
+          "x": 117,
+          "y": 150,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 78
+            },
+            {
+              "scale": 2,
+              "f": 78
+            },
+            {
+              "opacity": 1,
+              "f": 81
+            },
+            {
+              "scale": 1,
+              "f": 84
+            },
+            {
+              "x": 117,
+              "y": 150,
+              "f": 127
+            },
+            {
+              "x": 196,
+              "y": 200,
+              "f": 143
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/node_empty.png",
+          "x": 153,
+          "y": 150,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 82
+            },
+            {
+              "scale": 2,
+              "f": 82
+            },
+            {
+              "opacity": 1,
+              "f": 85
+            },
+            {
+              "scale": 1,
+              "f": 87
+            },
+            {
+              "x": 153,
+              "y": 150,
+              "f": 128
+            },
+            {
+              "x": 135,
+              "y": 235,
+              "f": 144
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/node_empty.png",
+          "x": 189,
+          "y": 150,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 85
+            },
+            {
+              "scale": 2,
+              "f": 85
+            },
+            {
+              "opacity": 1,
+              "f": 88
+            },
+            {
+              "scale": 1,
+              "f": 91
+            },
+            {
+              "x": 189,
+              "y": 150,
+              "f": 129
+            },
+            {
+              "x": 74,
+              "y": 200,
+              "f": 145
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/node_empty.png",
+          "x": 225,
+          "y": 150,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 89
+            },
+            {
+              "scale": 2,
+              "f": 89
+            },
+            {
+              "opacity": 1,
+              "f": 92
+            },
+            {
+              "scale": 1,
+              "f": 94
+            },
+            {
+              "x": 225,
+              "y": 150,
+              "f": 129
+            },
+            {
+              "x": 74,
+              "y": 130,
+              "f": 146
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 225,
+          "y": 258,
+          "scale": 2,
+          "keys": []
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 227,
+          "volume": 0.2
+        },
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 263,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "from": 300,
+      "dur": 244,
+      "bg": "episodes/holland-riasec/assets/bg_corkboard.png",
+      "objects": [
+        {
+          "type": "text",
+          "text": "진로 활동",
+          "x": 46.5,
+          "y": 61.5,
+          "size": 12,
+          "color": "W",
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/label_mid.png",
+          "x": 140,
+          "y": 62,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 7
+            },
+            {
+              "opacity": 1,
+              "f": 13
+            },
+            {
+              "opacity": 1,
+              "f": 125
+            },
+            {
+              "opacity": 0,
+              "f": 131
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "홀랜드의 생각",
+          "x": 140,
+          "y": 62,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 7
+            },
+            {
+              "opacity": 1,
+              "f": 13
+            },
+            {
+              "opacity": 1,
+              "f": 125
+            },
+            {
+              "opacity": 0,
+              "f": 131
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/person_coat1.png",
+          "x": 50,
+          "y": 172,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 14
+            },
+            {
+              "y": 180,
+              "f": 14
+            },
+            {
+              "opacity": 1,
+              "f": 20
+            },
+            {
+              "y": 172,
+              "f": 20
+            },
+            {
+              "opacity": 1,
+              "f": 124
+            },
+            {
+              "opacity": 0,
+              "f": 130
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/bubble_I.png",
+          "x": 50,
+          "y": 133,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 50
+            },
+            {
+              "scale": 2,
+              "f": 50
+            },
+            {
+              "opacity": 1,
+              "f": 56
+            },
+            {
+              "scale": 1,
+              "f": 56
+            },
+            {
+              "opacity": 1,
+              "f": 124
+            },
+            {
+              "opacity": 0,
+              "f": 130
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/person_coat2.png",
+          "x": 78,
+          "y": 172,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 18
+            },
+            {
+              "y": 180,
+              "f": 18
+            },
+            {
+              "opacity": 1,
+              "f": 24
+            },
+            {
+              "y": 172,
+              "f": 24
+            },
+            {
+              "opacity": 1,
+              "f": 124
+            },
+            {
+              "opacity": 0,
+              "f": 130
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/bubble_I.png",
+          "x": 78,
+          "y": 133,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 53
+            },
+            {
+              "scale": 2,
+              "f": 53
+            },
+            {
+              "scale": 1,
+              "f": 58
+            },
+            {
+              "opacity": 1,
+              "f": 59
+            },
+            {
+              "opacity": 1,
+              "f": 124
+            },
+            {
+              "opacity": 0,
+              "f": 130
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/person_coat3.png",
+          "x": 106,
+          "y": 172,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 20
+            },
+            {
+              "y": 180,
+              "f": 20
+            },
+            {
+              "opacity": 1,
+              "f": 26
+            },
+            {
+              "y": 172,
+              "f": 26
+            },
+            {
+              "opacity": 1,
+              "f": 124
+            },
+            {
+              "opacity": 0,
+              "f": 130
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/bubble_I.png",
+          "x": 106,
+          "y": 133,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 55
+            },
+            {
+              "scale": 2,
+              "f": 55
+            },
+            {
+              "opacity": 1,
+              "f": 61
+            },
+            {
+              "scale": 1,
+              "f": 61
+            },
+            {
+              "opacity": 1,
+              "f": 124
+            },
+            {
+              "opacity": 0,
+              "f": 130
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/person_apron1.png",
+          "x": 164,
+          "y": 172,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 28
+            },
+            {
+              "y": 180,
+              "f": 28
+            },
+            {
+              "opacity": 1,
+              "f": 34
+            },
+            {
+              "y": 172,
+              "f": 34
+            },
+            {
+              "opacity": 1,
+              "f": 124
+            },
+            {
+              "opacity": 0,
+              "f": 130
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/bubble_A.png",
+          "x": 164,
+          "y": 133,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 66
+            },
+            {
+              "scale": 2,
+              "f": 66
+            },
+            {
+              "opacity": 1,
+              "f": 71
+            },
+            {
+              "scale": 1,
+              "f": 71
+            },
+            {
+              "opacity": 1,
+              "f": 124
+            },
+            {
+              "opacity": 0,
+              "f": 130
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/person_apron2.png",
+          "x": 192,
+          "y": 172,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 31
+            },
+            {
+              "y": 180,
+              "f": 31
+            },
+            {
+              "opacity": 1,
+              "f": 37
+            },
+            {
+              "y": 172,
+              "f": 37
+            },
+            {
+              "opacity": 1,
+              "f": 124
+            },
+            {
+              "opacity": 0,
+              "f": 130
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/bubble_A.png",
+          "x": 192,
+          "y": 133,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 68
+            },
+            {
+              "scale": 2,
+              "f": 68
+            },
+            {
+              "scale": 1,
+              "f": 73
+            },
+            {
+              "opacity": 1,
+              "f": 74
+            },
+            {
+              "opacity": 1,
+              "f": 124
+            },
+            {
+              "opacity": 0,
+              "f": 130
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/person_apron3.png",
+          "x": 220,
+          "y": 172,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 34
+            },
+            {
+              "y": 180,
+              "f": 34
+            },
+            {
+              "opacity": 1,
+              "f": 40
+            },
+            {
+              "y": 172,
+              "f": 40
+            },
+            {
+              "opacity": 1,
+              "f": 124
+            },
+            {
+              "opacity": 0,
+              "f": 130
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/bubble_A.png",
+          "x": 220,
+          "y": 133,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 70
+            },
+            {
+              "scale": 2,
+              "f": 70
+            },
+            {
+              "opacity": 1,
+              "f": 76
+            },
+            {
+              "scale": 1,
+              "f": 76
+            },
+            {
+              "opacity": 1,
+              "f": 124
+            },
+            {
+              "opacity": 0,
+              "f": 130
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/card_chef.png",
+          "x": 85,
+          "y": 150,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 134
+            },
+            {
+              "y": 164,
+              "f": 134
+            },
+            {
+              "opacity": 1,
+              "f": 140
+            },
+            {
+              "y": 150,
+              "f": 140
+            },
+            {
+              "opacity": 1,
+              "f": 174
+            },
+            {
+              "y": 150,
+              "f": 174
+            },
+            {
+              "opacity": 0,
+              "f": 180
+            },
+            {
+              "y": 174,
+              "f": 182
+            }
+          ],
+          "rot": -12
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/card_doctor.png",
+          "x": 135,
+          "y": 142,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 137
+            },
+            {
+              "y": 156,
+              "f": 137
+            },
+            {
+              "opacity": 1,
+              "f": 143
+            },
+            {
+              "y": 142,
+              "f": 143
+            },
+            {
+              "x": 135,
+              "y": 142,
+              "f": 179
+            },
+            {
+              "x": 150,
+              "y": 178,
+              "f": 191
+            },
+            {
+              "opacity": 1,
+              "f": 202
+            },
+            {
+              "opacity": 0,
+              "f": 204
+            }
+          ],
+          "rot": 0
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/card_art.png",
+          "x": 185,
+          "y": 150,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 140
+            },
+            {
+              "y": 164,
+              "f": 140
+            },
+            {
+              "opacity": 1,
+              "f": 146
+            },
+            {
+              "y": 150,
+              "f": 146
+            },
+            {
+              "opacity": 1,
+              "f": 174
+            },
+            {
+              "y": 150,
+              "f": 174
+            },
+            {
+              "opacity": 0,
+              "f": 180
+            },
+            {
+              "y": 174,
+              "f": 182
+            }
+          ],
+          "rot": 12
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/card_blank.png",
+          "x": 150,
+          "y": 178,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 200
+            },
+            {
+              "opacity": 1,
+              "f": 204
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 150,
+          "y": 186,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 204
+            },
+            {
+              "scale": 5,
+              "f": 204
+            },
+            {
+              "opacity": 1,
+              "f": 208
+            },
+            {
+              "scale": 3,
+              "f": 210
+            },
+            {
+              "opacity": 1,
+              "f": 230
+            },
+            {
+              "opacity": 0.25,
+              "f": 233
+            },
+            {
+              "opacity": 1,
+              "f": 237
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/label_small.png",
+          "x": 150,
+          "y": 118,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 178
+            },
+            {
+              "opacity": 1,
+              "f": 184
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "딱 하나?",
+          "x": 150,
+          "y": 118,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 178
+            },
+            {
+              "opacity": 1,
+              "f": 184
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 225,
+          "y": 258,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/think_dots.png",
+          "x": 210,
+          "y": 226,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 209
+            },
+            {
+              "opacity": 1,
+              "f": 215
+            }
+          ],
+          "loop": "float"
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 532,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "explain",
+      "from": 544,
+      "dur": 596,
+      "bg": "episodes/holland-riasec/assets/bg_corkboard.png",
+      "objects": [
+        {
+          "type": "text",
+          "text": "진로 활동",
+          "x": 46.5,
+          "y": 61.5,
+          "size": 12,
+          "color": "W",
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/hex_empty.png",
+          "x": 135,
+          "y": 165,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 1
+            },
+            {
+              "scale": 0.5,
+              "f": 1
+            },
+            {
+              "opacity": 1,
+              "f": 10
+            },
+            {
+              "scale": 1,
+              "f": 10
+            },
+            {
+              "opacity": 1,
+              "f": 425
+            },
+            {
+              "opacity": 0,
+              "f": 431
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/edge_RI.png",
+          "x": 135,
+          "y": 165,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 297
+            },
+            {
+              "opacity": 1,
+              "f": 301
+            },
+            {
+              "opacity": 1,
+              "f": 345
+            },
+            {
+              "opacity": 0.35,
+              "f": 351
+            },
+            {
+              "opacity": 0.35,
+              "f": 425
+            },
+            {
+              "opacity": 0,
+              "f": 431
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/edge_IA.png",
+          "x": 135,
+          "y": 165,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 303
+            },
+            {
+              "opacity": 1,
+              "f": 307
+            },
+            {
+              "opacity": 1,
+              "f": 345
+            },
+            {
+              "opacity": 0.35,
+              "f": 351
+            },
+            {
+              "opacity": 0.35,
+              "f": 425
+            },
+            {
+              "opacity": 0,
+              "f": 431
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/edge_AS.png",
+          "x": 135,
+          "y": 165,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 309
+            },
+            {
+              "opacity": 1,
+              "f": 313
+            },
+            {
+              "opacity": 1,
+              "f": 345
+            },
+            {
+              "opacity": 0.35,
+              "f": 351
+            },
+            {
+              "opacity": 0.35,
+              "f": 425
+            },
+            {
+              "opacity": 0,
+              "f": 431
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/edge_SE.png",
+          "x": 135,
+          "y": 165,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 315
+            },
+            {
+              "opacity": 1,
+              "f": 319
+            },
+            {
+              "opacity": 1,
+              "f": 345
+            },
+            {
+              "opacity": 0.35,
+              "f": 351
+            },
+            {
+              "opacity": 0.35,
+              "f": 425
+            },
+            {
+              "opacity": 0,
+              "f": 431
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/edge_EC.png",
+          "x": 135,
+          "y": 165,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 321
+            },
+            {
+              "opacity": 1,
+              "f": 325
+            },
+            {
+              "opacity": 1,
+              "f": 345
+            },
+            {
+              "opacity": 0.35,
+              "f": 351
+            },
+            {
+              "opacity": 0.35,
+              "f": 425
+            },
+            {
+              "opacity": 0,
+              "f": 431
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/edge_CR.png",
+          "x": 135,
+          "y": 165,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 327
+            },
+            {
+              "opacity": 1,
+              "f": 331
+            },
+            {
+              "opacity": 1,
+              "f": 345
+            },
+            {
+              "opacity": 0.35,
+              "f": 351
+            },
+            {
+              "opacity": 0.35,
+              "f": 425
+            },
+            {
+              "opacity": 0,
+              "f": 431
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 135,
+          "y1": 95,
+          "x2": 135,
+          "y2": 235,
+          "color": "y",
+          "width": 2,
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 1,
+              "f": 350
+            },
+            {
+              "p": 1,
+              "f": 358
+            },
+            {
+              "opacity": 1,
+              "f": 359
+            },
+            {
+              "opacity": 0,
+              "f": 363
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/diag_RS.png",
+          "x": 135,
+          "y": 165,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 359
+            },
+            {
+              "opacity": 1,
+              "f": 363
+            },
+            {
+              "opacity": 1,
+              "f": 425
+            },
+            {
+              "opacity": 0,
+              "f": 431
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 196,
+          "y1": 130,
+          "x2": 74,
+          "y2": 200,
+          "color": "y",
+          "width": 2,
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 1,
+              "f": 359
+            },
+            {
+              "p": 1,
+              "f": 367
+            },
+            {
+              "opacity": 1,
+              "f": 368
+            },
+            {
+              "opacity": 0,
+              "f": 373
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/diag_IE.png",
+          "x": 135,
+          "y": 165,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 368
+            },
+            {
+              "opacity": 1,
+              "f": 373
+            },
+            {
+              "opacity": 1,
+              "f": 425
+            },
+            {
+              "opacity": 0,
+              "f": 431
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 196,
+          "y1": 200,
+          "x2": 74,
+          "y2": 130,
+          "color": "y",
+          "width": 2,
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 1,
+              "f": 368
+            },
+            {
+              "p": 1,
+              "f": 376
+            },
+            {
+              "opacity": 1,
+              "f": 377
+            },
+            {
+              "opacity": 0,
+              "f": 381
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/diag_AC.png",
+          "x": 135,
+          "y": 165,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 377
+            },
+            {
+              "opacity": 1,
+              "f": 381
+            },
+            {
+              "opacity": 1,
+              "f": 425
+            },
+            {
+              "opacity": 0,
+              "f": 431
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "만들기",
+          "x": 135,
+          "y": 128,
+          "size": 14,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 134
+            },
+            {
+              "y": 133,
+              "f": 134
+            },
+            {
+              "opacity": 1,
+              "f": 139
+            },
+            {
+              "y": 128,
+              "f": 139
+            },
+            {
+              "opacity": 1,
+              "f": 285
+            },
+            {
+              "opacity": 0,
+              "f": 291
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "탐구",
+          "x": 162,
+          "y": 147,
+          "size": 14,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 159
+            },
+            {
+              "y": 152,
+              "f": 159
+            },
+            {
+              "opacity": 1,
+              "f": 163
+            },
+            {
+              "y": 147,
+              "f": 163
+            },
+            {
+              "opacity": 1,
+              "f": 285
+            },
+            {
+              "opacity": 0,
+              "f": 291
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "표현",
+          "x": 162,
+          "y": 183,
+          "size": 14,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 182
+            },
+            {
+              "y": 188,
+              "f": 182
+            },
+            {
+              "opacity": 1,
+              "f": 187
+            },
+            {
+              "y": 183,
+              "f": 187
+            },
+            {
+              "opacity": 1,
+              "f": 285
+            },
+            {
+              "opacity": 0,
+              "f": 291
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "돕기",
+          "x": 135,
+          "y": 203,
+          "size": 14,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 205
+            },
+            {
+              "y": 208,
+              "f": 205
+            },
+            {
+              "opacity": 1,
+              "f": 209
+            },
+            {
+              "y": 203,
+              "f": 209
+            },
+            {
+              "opacity": 1,
+              "f": 285
+            },
+            {
+              "opacity": 0,
+              "f": 291
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "이끌기",
+          "x": 108,
+          "y": 183,
+          "size": 14,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 225
+            },
+            {
+              "y": 188,
+              "f": 225
+            },
+            {
+              "opacity": 1,
+              "f": 229
+            },
+            {
+              "y": 183,
+              "f": 229
+            },
+            {
+              "opacity": 1,
+              "f": 285
+            },
+            {
+              "opacity": 0,
+              "f": 291
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "정리",
+          "x": 108,
+          "y": 147,
+          "size": 14,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 249
+            },
+            {
+              "y": 152,
+              "f": 249
+            },
+            {
+              "opacity": 1,
+              "f": 254
+            },
+            {
+              "y": 147,
+              "f": 254
+            },
+            {
+              "opacity": 1,
+              "f": 285
+            },
+            {
+              "opacity": 0,
+              "f": 291
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/node_empty.png",
+          "x": 135,
+          "y": 95,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 1
+            },
+            {
+              "opacity": 1,
+              "f": 10
+            },
+            {
+              "opacity": 1,
+              "f": 20
+            },
+            {
+              "opacity": 0,
+              "f": 22
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/node_R.png",
+          "x": 135,
+          "y": 95,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 16
+            },
+            {
+              "scale": 2,
+              "f": 16
+            },
+            {
+              "opacity": 1,
+              "f": 20
+            },
+            {
+              "scale": 1,
+              "f": 21
+            },
+            {
+              "scale": 1,
+              "f": 133
+            },
+            {
+              "scale": 1.5,
+              "f": 137
+            },
+            {
+              "scale": 1,
+              "f": 143
+            },
+            {
+              "opacity": 1,
+              "f": 425
+            },
+            {
+              "opacity": 0,
+              "f": 431
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/plate_R.png",
+          "x": 135,
+          "y": 72,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 18
+            },
+            {
+              "opacity": 1,
+              "f": 22
+            },
+            {
+              "opacity": 1,
+              "f": 425
+            },
+            {
+              "opacity": 0,
+              "f": 431
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "현실형",
+          "x": 135,
+          "y": 72,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 18
+            },
+            {
+              "opacity": 1,
+              "f": 22
+            },
+            {
+              "opacity": 1,
+              "f": 425
+            },
+            {
+              "opacity": 0,
+              "f": 431
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/node_empty.png",
+          "x": 196,
+          "y": 130,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 1
+            },
+            {
+              "opacity": 1,
+              "f": 10
+            },
+            {
+              "opacity": 1,
+              "f": 36
+            },
+            {
+              "opacity": 0,
+              "f": 37
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/node_I.png",
+          "x": 196,
+          "y": 130,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 31
+            },
+            {
+              "scale": 2,
+              "f": 31
+            },
+            {
+              "opacity": 1,
+              "f": 35
+            },
+            {
+              "scale": 1,
+              "f": 36
+            },
+            {
+              "scale": 1,
+              "f": 157
+            },
+            {
+              "scale": 1.5,
+              "f": 162
+            },
+            {
+              "scale": 1,
+              "f": 168
+            },
+            {
+              "opacity": 1,
+              "f": 425
+            },
+            {
+              "opacity": 0,
+              "f": 431
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/plate_I.png",
+          "x": 226,
+          "y": 107,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 32
+            },
+            {
+              "opacity": 1,
+              "f": 37
+            },
+            {
+              "opacity": 1,
+              "f": 425
+            },
+            {
+              "opacity": 0,
+              "f": 431
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "탐구형",
+          "x": 226,
+          "y": 107,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 32
+            },
+            {
+              "opacity": 1,
+              "f": 37
+            },
+            {
+              "opacity": 1,
+              "f": 425
+            },
+            {
+              "opacity": 0,
+              "f": 431
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/node_empty.png",
+          "x": 196,
+          "y": 200,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 1
+            },
+            {
+              "opacity": 1,
+              "f": 10
+            },
+            {
+              "opacity": 1,
+              "f": 50
+            },
+            {
+              "opacity": 0,
+              "f": 52
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/node_A.png",
+          "x": 196,
+          "y": 200,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 46
+            },
+            {
+              "scale": 2,
+              "f": 46
+            },
+            {
+              "opacity": 1,
+              "f": 50
+            },
+            {
+              "scale": 1,
+              "f": 51
+            },
+            {
+              "scale": 1,
+              "f": 181
+            },
+            {
+              "scale": 1.5,
+              "f": 185
+            },
+            {
+              "scale": 1,
+              "f": 191
+            },
+            {
+              "opacity": 1,
+              "f": 425
+            },
+            {
+              "opacity": 0,
+              "f": 431
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/plate_A.png",
+          "x": 226,
+          "y": 178,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 48
+            },
+            {
+              "opacity": 1,
+              "f": 52
+            },
+            {
+              "opacity": 1,
+              "f": 425
+            },
+            {
+              "opacity": 0,
+              "f": 431
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "예술형",
+          "x": 226,
+          "y": 178,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 48
+            },
+            {
+              "opacity": 1,
+              "f": 52
+            },
+            {
+              "opacity": 1,
+              "f": 425
+            },
+            {
+              "opacity": 0,
+              "f": 431
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/node_empty.png",
+          "x": 135,
+          "y": 235,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 1
+            },
+            {
+              "opacity": 1,
+              "f": 10
+            },
+            {
+              "opacity": 1,
+              "f": 66
+            },
+            {
+              "opacity": 0,
+              "f": 67
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/node_S.png",
+          "x": 135,
+          "y": 235,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 61
+            },
+            {
+              "scale": 2,
+              "f": 61
+            },
+            {
+              "opacity": 1,
+              "f": 65
+            },
+            {
+              "scale": 1,
+              "f": 66
+            },
+            {
+              "scale": 1,
+              "f": 203
+            },
+            {
+              "scale": 1.5,
+              "f": 208
+            },
+            {
+              "scale": 1,
+              "f": 214
+            },
+            {
+              "opacity": 1,
+              "f": 425
+            },
+            {
+              "opacity": 0,
+              "f": 431
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/plate_S.png",
+          "x": 135,
+          "y": 257,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 62
+            },
+            {
+              "opacity": 1,
+              "f": 67
+            },
+            {
+              "opacity": 1,
+              "f": 425
+            },
+            {
+              "opacity": 0,
+              "f": 431
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "사회형",
+          "x": 135,
+          "y": 257,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 62
+            },
+            {
+              "opacity": 1,
+              "f": 67
+            },
+            {
+              "opacity": 1,
+              "f": 425
+            },
+            {
+              "opacity": 0,
+              "f": 431
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/node_empty.png",
+          "x": 74,
+          "y": 200,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 1
+            },
+            {
+              "opacity": 1,
+              "f": 10
+            },
+            {
+              "opacity": 1,
+              "f": 80
+            },
+            {
+              "opacity": 0,
+              "f": 82
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/node_E.png",
+          "x": 74,
+          "y": 200,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 76
+            },
+            {
+              "scale": 2,
+              "f": 76
+            },
+            {
+              "opacity": 1,
+              "f": 80
+            },
+            {
+              "scale": 1,
+              "f": 81
+            },
+            {
+              "scale": 1,
+              "f": 223
+            },
+            {
+              "scale": 1.5,
+              "f": 228
+            },
+            {
+              "scale": 1,
+              "f": 234
+            },
+            {
+              "opacity": 1,
+              "f": 425
+            },
+            {
+              "opacity": 0,
+              "f": 431
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/plate_E.png",
+          "x": 44,
+          "y": 178,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 78
+            },
+            {
+              "opacity": 1,
+              "f": 82
+            },
+            {
+              "opacity": 1,
+              "f": 425
+            },
+            {
+              "opacity": 0,
+              "f": 431
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "진취형",
+          "x": 44,
+          "y": 178,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 78
+            },
+            {
+              "opacity": 1,
+              "f": 82
+            },
+            {
+              "opacity": 1,
+              "f": 425
+            },
+            {
+              "opacity": 0,
+              "f": 431
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/node_empty.png",
+          "x": 74,
+          "y": 130,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 1
+            },
+            {
+              "opacity": 1,
+              "f": 10
+            },
+            {
+              "opacity": 1,
+              "f": 96
+            },
+            {
+              "opacity": 0,
+              "f": 97
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/node_C.png",
+          "x": 74,
+          "y": 130,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 91
+            },
+            {
+              "scale": 2,
+              "f": 91
+            },
+            {
+              "opacity": 1,
+              "f": 95
+            },
+            {
+              "scale": 1,
+              "f": 96
+            },
+            {
+              "scale": 1,
+              "f": 247
+            },
+            {
+              "scale": 1.5,
+              "f": 252
+            },
+            {
+              "scale": 1,
+              "f": 258
+            },
+            {
+              "opacity": 1,
+              "f": 425
+            },
+            {
+              "opacity": 0,
+              "f": 431
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/plate_C.png",
+          "x": 44,
+          "y": 107,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 92
+            },
+            {
+              "opacity": 1,
+              "f": 97
+            },
+            {
+              "opacity": 1,
+              "f": 425
+            },
+            {
+              "opacity": 0,
+              "f": 431
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "관습형",
+          "x": 44,
+          "y": 107,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 92
+            },
+            {
+              "opacity": 1,
+              "f": 97
+            },
+            {
+              "opacity": 1,
+              "f": 425
+            },
+            {
+              "opacity": 0,
+              "f": 431
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/label_small.png",
+          "x": 57,
+          "y": 85,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 98
+            },
+            {
+              "opacity": 1,
+              "f": 104
+            },
+            {
+              "opacity": 1,
+              "f": 284
+            },
+            {
+              "opacity": 0,
+              "f": 290
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "RIASEC",
+          "x": 57,
+          "y": 85,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 98
+            },
+            {
+              "opacity": 1,
+              "f": 104
+            },
+            {
+              "opacity": 1,
+              "f": 284
+            },
+            {
+              "opacity": 0,
+              "f": 290
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/label_small.png",
+          "x": 57,
+          "y": 85,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 308
+            },
+            {
+              "opacity": 1,
+              "f": 314
+            },
+            {
+              "opacity": 1,
+              "f": 347
+            },
+            {
+              "opacity": 0,
+              "f": 353
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "가까워요",
+          "x": 57,
+          "y": 85,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 308
+            },
+            {
+              "opacity": 1,
+              "f": 314
+            },
+            {
+              "opacity": 1,
+              "f": 347
+            },
+            {
+              "opacity": 0,
+              "f": 353
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/label_mid.png",
+          "x": 57,
+          "y": 85,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 353
+            },
+            {
+              "opacity": 1,
+              "f": 359
+            },
+            {
+              "opacity": 1,
+              "f": 425
+            },
+            {
+              "opacity": 0,
+              "f": 431
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "가장 멀어요",
+          "x": 57,
+          "y": 85,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 353
+            },
+            {
+              "opacity": 1,
+              "f": 359
+            },
+            {
+              "opacity": 1,
+              "f": 425
+            },
+            {
+              "opacity": 0,
+              "f": 431
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/radar_SAE.png",
+          "x": 225,
+          "y": 190,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 438
+            },
+            {
+              "scale": 2,
+              "f": 438
+            },
+            {
+              "opacity": 1,
+              "f": 446
+            },
+            {
+              "scale": 1,
+              "f": 446
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/chip_S.png",
+          "x": 225,
+          "y": 215,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 464
+            },
+            {
+              "x": 225,
+              "y": 215,
+              "f": 464
+            },
+            {
+              "opacity": 1,
+              "f": 467
+            },
+            {
+              "x": 52,
+              "y": 112,
+              "f": 476
+            },
+            {
+              "x": 52,
+              "y": 112,
+              "opacity": 1,
+              "f": 504
+            },
+            {
+              "x": 66,
+              "y": 156,
+              "opacity": 0,
+              "f": 514
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "S",
+          "x": 225,
+          "y": 215,
+          "size": 16,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 464
+            },
+            {
+              "x": 225,
+              "y": 215,
+              "f": 464
+            },
+            {
+              "opacity": 1,
+              "f": 467
+            },
+            {
+              "x": 52,
+              "y": 112,
+              "f": 476
+            },
+            {
+              "x": 52,
+              "y": 112,
+              "opacity": 1,
+              "f": 504
+            },
+            {
+              "x": 66,
+              "y": 156,
+              "opacity": 0,
+              "f": 514
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/chip_A.png",
+          "x": 246,
+          "y": 204,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 468
+            },
+            {
+              "x": 246,
+              "y": 204,
+              "f": 468
+            },
+            {
+              "opacity": 1,
+              "f": 472
+            },
+            {
+              "x": 82,
+              "y": 112,
+              "f": 480
+            },
+            {
+              "x": 82,
+              "y": 112,
+              "opacity": 1,
+              "f": 504
+            },
+            {
+              "x": 80,
+              "y": 156,
+              "opacity": 0,
+              "f": 514
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "A",
+          "x": 246,
+          "y": 204,
+          "size": 16,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 468
+            },
+            {
+              "x": 246,
+              "y": 204,
+              "f": 468
+            },
+            {
+              "opacity": 1,
+              "f": 472
+            },
+            {
+              "x": 82,
+              "y": 112,
+              "f": 480
+            },
+            {
+              "x": 82,
+              "y": 112,
+              "opacity": 1,
+              "f": 504
+            },
+            {
+              "x": 80,
+              "y": 156,
+              "opacity": 0,
+              "f": 514
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/chip_E.png",
+          "x": 204,
+          "y": 204,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 473
+            },
+            {
+              "x": 204,
+              "y": 204,
+              "f": 473
+            },
+            {
+              "opacity": 1,
+              "f": 476
+            },
+            {
+              "x": 112,
+              "y": 112,
+              "f": 485
+            },
+            {
+              "x": 112,
+              "y": 112,
+              "opacity": 1,
+              "f": 504
+            },
+            {
+              "x": 94,
+              "y": 156,
+              "opacity": 0,
+              "f": 514
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "E",
+          "x": 204,
+          "y": 204,
+          "size": 16,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 473
+            },
+            {
+              "x": 204,
+              "y": 204,
+              "f": 473
+            },
+            {
+              "opacity": 1,
+              "f": 476
+            },
+            {
+              "x": 112,
+              "y": 112,
+              "f": 485
+            },
+            {
+              "x": 112,
+              "y": 112,
+              "opacity": 1,
+              "f": 504
+            },
+            {
+              "x": 94,
+              "y": 156,
+              "opacity": 0,
+              "f": 514
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/code_card.png",
+          "x": 82,
+          "y": 158,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 509
+            },
+            {
+              "scale": 2,
+              "f": 509
+            },
+            {
+              "opacity": 1,
+              "f": 514
+            },
+            {
+              "scale": 1,
+              "f": 514
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "SAE",
+          "x": 82,
+          "y": 158,
+          "size": 24,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 510
+            },
+            {
+              "opacity": 1,
+              "f": 515
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/plate_tall.png",
+          "x": 120,
+          "y": 218,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 516
+            },
+            {
+              "opacity": 1,
+              "f": 522
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "홀랜드 코드\n= 점수 높은 순서",
+          "x": 120,
+          "y": 218,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 516
+            },
+            {
+              "opacity": 1,
+              "f": 522
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/code_card_small.png",
+          "x": 162,
+          "y": 158,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 566
+            },
+            {
+              "scale": 2,
+              "f": 566
+            },
+            {
+              "opacity": 1,
+              "f": 570
+            },
+            {
+              "scale": 1,
+              "f": 571
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "AS",
+          "x": 162,
+          "y": 158,
+          "size": 16,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 568
+            },
+            {
+              "opacity": 1,
+              "f": 571
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 225,
+          "y": 258,
+          "scale": 2,
+          "keys": []
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 675,
+          "volume": 0.12
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 700,
+          "volume": 0.12
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 723,
+          "volume": 0.12
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 746,
+          "volume": 0.12
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 766,
+          "volume": 0.12
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 790,
+          "volume": 0.12
+        },
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 1110,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "from": 1140,
+      "dur": 280,
+      "bg": "episodes/holland-riasec/assets/bg_corkboard.png",
+      "objects": [
+        {
+          "type": "text",
+          "text": "진로 활동",
+          "x": 46.5,
+          "y": 61.5,
+          "size": 12,
+          "color": "W",
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/plate_mid.png",
+          "x": 58,
+          "y": 128,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 19
+            },
+            {
+              "opacity": 1,
+              "f": 25
+            },
+            {
+              "opacity": 1,
+              "f": 149
+            },
+            {
+              "opacity": 0,
+              "f": 155
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "흥미와 맞는 일",
+          "x": 58,
+          "y": 128,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 19
+            },
+            {
+              "opacity": 1,
+              "f": 25
+            },
+            {
+              "opacity": 1,
+              "f": 149
+            },
+            {
+              "opacity": 0,
+              "f": 155
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/scale_level.png",
+          "x": 105,
+          "y": 185,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 4
+            },
+            {
+              "opacity": 1,
+              "f": 10
+            },
+            {
+              "opacity": 1,
+              "f": 73
+            },
+            {
+              "opacity": 0,
+              "f": 74
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/scale_tilt.png",
+          "x": 105,
+          "y": 185,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 73
+            },
+            {
+              "opacity": 1,
+              "f": 74
+            },
+            {
+              "opacity": 1,
+              "f": 149
+            },
+            {
+              "opacity": 0,
+              "f": 155
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/heart.png",
+          "x": 53,
+          "y": 120,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 46
+            },
+            {
+              "y": 140,
+              "f": 46
+            },
+            {
+              "opacity": 1,
+              "f": 49
+            },
+            {
+              "y": 176,
+              "f": 67
+            },
+            {
+              "y": 176,
+              "f": 73
+            },
+            {
+              "y": 182,
+              "f": 76
+            },
+            {
+              "opacity": 1,
+              "f": 149
+            },
+            {
+              "opacity": 0,
+              "f": 155
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/icon_coworkers.png",
+          "x": 214,
+          "y": 98,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 98
+            },
+            {
+              "y": 104,
+              "f": 98
+            },
+            {
+              "scale": 3,
+              "f": 98
+            },
+            {
+              "opacity": 1,
+              "f": 104
+            },
+            {
+              "y": 98,
+              "f": 104
+            },
+            {
+              "scale": 2,
+              "f": 104
+            },
+            {
+              "opacity": 1,
+              "f": 149
+            },
+            {
+              "opacity": 0,
+              "f": 155
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "동료",
+          "x": 214,
+          "y": 120,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 100
+            },
+            {
+              "opacity": 1,
+              "f": 106
+            },
+            {
+              "opacity": 1,
+              "f": 149
+            },
+            {
+              "opacity": 0,
+              "f": 155
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/icon_company.png",
+          "x": 214,
+          "y": 146,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 106
+            },
+            {
+              "y": 152,
+              "f": 106
+            },
+            {
+              "scale": 3,
+              "f": 106
+            },
+            {
+              "scale": 2,
+              "f": 111
+            },
+            {
+              "opacity": 1,
+              "f": 112
+            },
+            {
+              "y": 146,
+              "f": 112
+            },
+            {
+              "opacity": 1,
+              "f": 149
+            },
+            {
+              "opacity": 0,
+              "f": 155
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "회사·상사",
+          "x": 214,
+          "y": 168,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 108
+            },
+            {
+              "opacity": 1,
+              "f": 114
+            },
+            {
+              "opacity": 1,
+              "f": 149
+            },
+            {
+              "opacity": 0,
+              "f": 155
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/coin.png",
+          "x": 214,
+          "y": 194,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 114
+            },
+            {
+              "y": 200,
+              "f": 114
+            },
+            {
+              "scale": 3,
+              "f": 114
+            },
+            {
+              "scale": 2,
+              "f": 119
+            },
+            {
+              "opacity": 1,
+              "f": 120
+            },
+            {
+              "y": 194,
+              "f": 120
+            },
+            {
+              "opacity": 1,
+              "f": 149
+            },
+            {
+              "opacity": 0,
+              "f": 155
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "급여",
+          "x": 214,
+          "y": 216,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 115
+            },
+            {
+              "opacity": 1,
+              "f": 121
+            },
+            {
+              "opacity": 1,
+              "f": 149
+            },
+            {
+              "opacity": 0,
+              "f": 155
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/test_sheet.png",
+          "x": 105,
+          "y": 160,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 158
+            },
+            {
+              "opacity": 1,
+              "f": 164
+            },
+            {
+              "opacity": 1,
+              "f": 206
+            },
+            {
+              "opacity": 0,
+              "f": 212
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/mark_o.png",
+          "x": 105,
+          "y": 160,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 176
+            },
+            {
+              "scale": 3,
+              "f": 176
+            },
+            {
+              "opacity": 1,
+              "f": 180
+            },
+            {
+              "scale": 2,
+              "f": 181
+            },
+            {
+              "opacity": 1,
+              "f": 206
+            },
+            {
+              "opacity": 0,
+              "f": 212
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/mark_x.png",
+          "x": 105,
+          "y": 160,
+          "scale": 4,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 191
+            },
+            {
+              "scale": 6,
+              "f": 191
+            },
+            {
+              "opacity": 1,
+              "f": 194
+            },
+            {
+              "scale": 4,
+              "f": 196
+            },
+            {
+              "opacity": 1,
+              "f": 206
+            },
+            {
+              "opacity": 0,
+              "f": 212
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/compass.png",
+          "x": 105,
+          "y": 160,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 210
+            },
+            {
+              "scale": 1,
+              "f": 210
+            },
+            {
+              "opacity": 1,
+              "f": 215
+            },
+            {
+              "rot": 0,
+              "f": 215
+            },
+            {
+              "scale": 3,
+              "f": 216
+            },
+            {
+              "rot": -20,
+              "f": 230
+            },
+            {
+              "rot": 10,
+              "f": 245
+            },
+            {
+              "rot": 0,
+              "f": 260
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/label_small.png",
+          "x": 105,
+          "y": 218,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 224
+            },
+            {
+              "opacity": 1,
+              "f": 230
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "탐색 도구",
+          "x": 105,
+          "y": 218,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 224
+            },
+            {
+              "opacity": 1,
+              "f": 230
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 225,
+          "y": 258,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/holland-riasec/assets/map_open.png",
+          "x": 170,
+          "y": 262,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 215
+            },
+            {
+              "y": 270,
+              "f": 215
+            },
+            {
+              "opacity": 1,
+              "f": 221
+            },
+            {
+              "y": 262,
+              "f": 221
+            }
+          ]
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "id": "ending",
+      "from": 1420,
+      "dur": 120,
+      "bg": "episodes/holland-riasec/assets/bg_corkboard.png",
+      "objects": [],
+      "sfx": []
+    }
+  ],
+  "lines": [
+    {
+      "scene": "hook",
+      "from": 3,
+      "dur": 96,
+      "text": "성격에 맞는 직업이\n따로 있을까요?",
+      "hl": [
+        "맞는 직업"
+      ],
+      "audio": "episodes/holland-riasec/audio/hook_0.mp3",
+      "speechDur": 86
+    },
+    {
+      "scene": "basics",
+      "from": 113,
+      "dur": 184,
+      "text": "심리학자 홀랜드는 흥미를\n여섯 가지로 나눴어요.",
+      "hl": [
+        "홀랜드",
+        "여섯 가지"
+      ],
+      "audio": "episodes/holland-riasec/audio/basics_0.mp3",
+      "speechDur": 112
+    },
+    {
+      "scene": "twist",
+      "from": 310,
+      "dur": 124,
+      "text": "같은 일 하는 사람끼리\n성격이 비슷한 편이라 봤죠.",
+      "hl": [
+        "비슷한 편"
+      ],
+      "audio": "episodes/holland-riasec/audio/twist_0.mp3",
+      "speechDur": 116
+    },
+    {
+      "scene": "twist",
+      "from": 434,
+      "dur": 107,
+      "text": "그럼 내게 맞는 직업도\n딱 하나일까요?",
+      "hl": [
+        "딱 하나"
+      ],
+      "audio": "episodes/holland-riasec/audio/twist_1.mp3",
+      "speechDur": 96
+    },
+    {
+      "scene": "explain",
+      "from": 554,
+      "dur": 119,
+      "text": "현실형부터 관습형까지\n육각형에 놓아 볼게요.",
+      "hl": [
+        "육각형"
+      ],
+      "audio": "episodes/holland-riasec/audio/explain_0.mp3",
+      "speechDur": 111
+    },
+    {
+      "scene": "explain",
+      "from": 673,
+      "dur": 164,
+      "text": "만들기, 탐구, 표현,\n돕기, 이끌기, 정리!",
+      "hl": [
+        "만들기",
+        "정리"
+      ],
+      "audio": "episodes/holland-riasec/audio/explain_1.mp3",
+      "speechDur": 157
+    },
+    {
+      "scene": "explain",
+      "from": 837,
+      "dur": 141,
+      "text": "이웃은 서로 비슷하고,\n맞은편은 가장 덜 비슷해요.",
+      "hl": [
+        "이웃",
+        "맞은편"
+      ],
+      "audio": "episodes/holland-riasec/audio/explain_2.mp3",
+      "speechDur": 133
+    },
+    {
+      "scene": "explain",
+      "from": 978,
+      "dur": 159,
+      "text": "사람은 대부분 두세 유형의\n조합, 홀랜드 코드로 봐요.",
+      "hl": [
+        "두세 유형",
+        "홀랜드 코드"
+      ],
+      "audio": "episodes/holland-riasec/audio/explain_3.mp3",
+      "speechDur": 131
+    },
+    {
+      "scene": "answer",
+      "from": 1150,
+      "dur": 148,
+      "text": "맞는 일을 하면 더 만족하는\n경향이 있지만, 전부는 아니에요.",
+      "hl": [
+        "경향",
+        "전부는 아니에요"
+      ],
+      "audio": "episodes/holland-riasec/audio/answer_0.mp3",
+      "speechDur": 140
+    },
+    {
+      "scene": "answer",
+      "from": 1298,
+      "dur": 119,
+      "text": "검사는 정답이 아니라\n나를 알아보는 도구예요.",
+      "hl": [
+        "도구예요"
+      ],
+      "audio": "episodes/holland-riasec/audio/answer_1.mp3",
+      "speechDur": 108
+    },
+    {
+      "scene": "ending",
+      "from": 1450,
+      "dur": 87,
+      "text": "오늘도 교과서 너머로!",
+      "hl": [],
+      "audio": "episodes/holland-riasec/audio/ending_0.mp3",
+      "speechDur": 69
+    }
+  ]
+}

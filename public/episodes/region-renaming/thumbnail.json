@@ -1,0 +1,42 @@
+{
+  "bg": [
+    "N",
+    "c"
+  ],
+  "sprites": [
+    {
+      "src": "assets/map_base.png",
+      "x": 100,
+      "y": 326,
+      "scale": 2
+    },
+    {
+      "src": "assets/region_gangwon_hi.png",
+      "x": 100,
+      "y": 326,
+      "scale": 2
+    },
+    {
+      "src": "assets/region_jeonbuk_hi.png",
+      "x": 100,
+      "y": 326,
+      "scale": 2
+    },
+    {
+      "src": "brand/hero_cheer.png",
+      "x": 212,
+      "y": 356,
+      "scale": 4
+    }
+  ],
+  "title": [
+    "강원·전북",
+    "이름이",
+    "바뀌었다?"
+  ],
+  "highlight": [
+    "이름"
+  ],
+  "title_y": 66,
+  "size": 36
+}

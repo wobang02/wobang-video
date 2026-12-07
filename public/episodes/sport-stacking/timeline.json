@@ -1,0 +1,3800 @@
+{
+  "episode": "sport-stacking",
+  "fps": 30,
+  "durationInFrames": 1611,
+  "knowledge": "컵쌓기의 정식 이름은\n'스포츠 스태킹'이다",
+  "topic": "컵쌓기에도 이름이 있다?",
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "dur": 102,
+      "bg": "episodes/sport-stacking/assets/bg_gym.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/table.png",
+          "x": 135,
+          "y": 250,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/stack6.png",
+          "x": 135,
+          "y": 194,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/plate_small.png",
+          "x": 135,
+          "y": 136,
+          "scale": 1,
+          "keys": [
+            {
+              "rot": -5,
+              "f": 0
+            },
+            {
+              "opacity": 0,
+              "f": 10
+            },
+            {
+              "rot": 5,
+              "f": 13
+            },
+            {
+              "rot": -5,
+              "f": 26
+            },
+            {
+              "opacity": 1,
+              "f": 26
+            },
+            {
+              "rot": 5,
+              "f": 38
+            },
+            {
+              "rot": -5,
+              "f": 51
+            },
+            {
+              "rot": 5,
+              "f": 64
+            },
+            {
+              "rot": -5,
+              "f": 76
+            },
+            {
+              "rot": 5,
+              "f": 89
+            },
+            {
+              "rot": -5,
+              "f": 102
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "???",
+          "x": 135,
+          "y": 136,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "rot": -5,
+              "f": 0
+            },
+            {
+              "opacity": 0,
+              "f": 10
+            },
+            {
+              "rot": 5,
+              "f": 13
+            },
+            {
+              "rot": -5,
+              "f": 26
+            },
+            {
+              "opacity": 1,
+              "f": 26
+            },
+            {
+              "rot": 5,
+              "f": 38
+            },
+            {
+              "rot": -5,
+              "f": 51
+            },
+            {
+              "rot": 5,
+              "f": 64
+            },
+            {
+              "rot": -5,
+              "f": 76
+            },
+            {
+              "rot": 5,
+              "f": 89
+            },
+            {
+              "rot": -5,
+              "f": 102
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 238,
+          "y": 264,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 238,
+          "y": 226,
+          "scale": 2,
+          "loop": "float",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 12
+            },
+            {
+              "scale": 3,
+              "f": 31
+            },
+            {
+              "scale": 2,
+              "f": 41
+            }
+          ]
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "id": "basics",
+      "from": 102,
+      "dur": 236,
+      "bg": "episodes/sport-stacking/assets/bg_gym.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/table.png",
+          "x": 135,
+          "y": 250,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/stack6.png",
+          "x": 135,
+          "y": 194,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 116
+            },
+            {
+              "opacity": 0,
+              "f": 124
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/plate_small.png",
+          "x": 135,
+          "y": 136,
+          "scale": 1,
+          "keys": [
+            {
+              "scale": 1,
+              "f": 35
+            },
+            {
+              "scale": 0,
+              "f": 44
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "???",
+          "x": 135,
+          "y": 136,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "scale": 1,
+              "f": 35
+            },
+            {
+              "scale": 0,
+              "f": 44
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/plate_wide.png",
+          "x": 135,
+          "y": 100,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 44
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 53
+            },
+            {
+              "opacity": 1,
+              "f": 116
+            },
+            {
+              "opacity": 0,
+              "f": 124
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "SPORT STACKING",
+          "x": 135,
+          "y": 100,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 44
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 53
+            },
+            {
+              "opacity": 1,
+              "f": 116
+            },
+            {
+              "opacity": 0,
+              "f": 124
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "스포츠 스태킹",
+          "x": 135,
+          "y": 126,
+          "size": 16,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 53
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 62
+            },
+            {
+              "opacity": 1,
+              "f": 116
+            },
+            {
+              "opacity": 0,
+              "f": 124
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 238,
+          "y": 264,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 53
+            },
+            {
+              "opacity": 0,
+              "f": 55
+            },
+            {
+              "opacity": 0,
+              "f": 116
+            },
+            {
+              "opacity": 1,
+              "f": 118
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "cheer",
+          "x": 238,
+          "y": 264,
+          "scale": 2,
+          "loop": "bob",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 53
+            },
+            {
+              "opacity": 1,
+              "f": 55
+            },
+            {
+              "opacity": 1,
+              "f": 116
+            },
+            {
+              "opacity": 0,
+              "f": 118
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/timer.png",
+          "x": 135,
+          "y": 110,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 116
+            },
+            {
+              "opacity": 1,
+              "f": 124
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/cup.png",
+          "x": 0,
+          "y": 0,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 116
+            },
+            {
+              "x": 135,
+              "y": 216,
+              "f": 116
+            },
+            {
+              "opacity": 1,
+              "f": 124
+            },
+            {
+              "x": 123,
+              "y": 216,
+              "f": 132
+            },
+            {
+              "x": 135,
+              "y": 216,
+              "f": 144
+            },
+            {
+              "x": 123,
+              "y": 216,
+              "f": 156
+            },
+            {
+              "x": 135,
+              "y": 216,
+              "f": 168
+            },
+            {
+              "x": 123,
+              "y": 216,
+              "f": 180
+            },
+            {
+              "x": 135,
+              "y": 216,
+              "f": 192
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/cup.png",
+          "x": 0,
+          "y": 0,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 116
+            },
+            {
+              "x": 135,
+              "y": 210,
+              "f": 116
+            },
+            {
+              "opacity": 1,
+              "f": 124
+            },
+            {
+              "x": 147,
+              "y": 216,
+              "f": 132
+            },
+            {
+              "x": 135,
+              "y": 210,
+              "f": 144
+            },
+            {
+              "x": 147,
+              "y": 216,
+              "f": 156
+            },
+            {
+              "x": 135,
+              "y": 210,
+              "f": 168
+            },
+            {
+              "x": 147,
+              "y": 216,
+              "f": 180
+            },
+            {
+              "x": 135,
+              "y": 210,
+              "f": 192
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/cup.png",
+          "x": 0,
+          "y": 0,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 116
+            },
+            {
+              "x": 135,
+              "y": 204,
+              "f": 116
+            },
+            {
+              "opacity": 1,
+              "f": 124
+            },
+            {
+              "x": 135,
+              "y": 194,
+              "f": 132
+            },
+            {
+              "x": 135,
+              "y": 204,
+              "f": 144
+            },
+            {
+              "x": 135,
+              "y": 194,
+              "f": 156
+            },
+            {
+              "x": 135,
+              "y": 204,
+              "f": 168
+            },
+            {
+              "x": 135,
+              "y": 194,
+              "f": 180
+            },
+            {
+              "x": 135,
+              "y": 204,
+              "f": 192
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "0.000",
+          "x": 134,
+          "y": 113,
+          "size": 20,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 116
+            },
+            {
+              "opacity": 1,
+              "f": 125
+            },
+            {
+              "opacity": 1,
+              "f": 132
+            },
+            {
+              "opacity": 0,
+              "f": 133
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "0.310",
+          "x": 134,
+          "y": 113,
+          "size": 20,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 132
+            },
+            {
+              "opacity": 1,
+              "f": 133
+            },
+            {
+              "opacity": 1,
+              "f": 141
+            },
+            {
+              "opacity": 0,
+              "f": 142
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "0.620",
+          "x": 134,
+          "y": 113,
+          "size": 20,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 141
+            },
+            {
+              "opacity": 1,
+              "f": 142
+            },
+            {
+              "opacity": 1,
+              "f": 149
+            },
+            {
+              "opacity": 0,
+              "f": 150
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "0.940",
+          "x": 134,
+          "y": 113,
+          "size": 20,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 149
+            },
+            {
+              "opacity": 1,
+              "f": 150
+            },
+            {
+              "opacity": 1,
+              "f": 157
+            },
+            {
+              "opacity": 0,
+              "f": 158
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1.250",
+          "x": 134,
+          "y": 113,
+          "size": 20,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 157
+            },
+            {
+              "opacity": 1,
+              "f": 158
+            },
+            {
+              "opacity": 1,
+              "f": 166
+            },
+            {
+              "opacity": 0,
+              "f": 167
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1.570",
+          "x": 134,
+          "y": 113,
+          "size": 20,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 166
+            },
+            {
+              "opacity": 1,
+              "f": 167
+            },
+            {
+              "opacity": 1,
+              "f": 174
+            },
+            {
+              "opacity": 0,
+              "f": 175
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1.880",
+          "x": 134,
+          "y": 113,
+          "size": 20,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 174
+            },
+            {
+              "opacity": 1,
+              "f": 175
+            },
+            {
+              "opacity": 1,
+              "f": 182
+            },
+            {
+              "opacity": 0,
+              "f": 183
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2.190",
+          "x": 134,
+          "y": 113,
+          "size": 20,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 182
+            },
+            {
+              "opacity": 1,
+              "f": 183
+            },
+            {
+              "opacity": 1,
+              "f": 191
+            },
+            {
+              "opacity": 0,
+              "f": 192
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2.470",
+          "x": 134,
+          "y": 113,
+          "size": 20,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 191
+            },
+            {
+              "opacity": 1,
+              "f": 192
+            },
+            {
+              "opacity": 1,
+              "f": 199
+            },
+            {
+              "opacity": 0,
+              "f": 200
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2.614",
+          "x": 134,
+          "y": 113,
+          "size": 20,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 199
+            },
+            {
+              "opacity": 1,
+              "f": 200
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 189,
+          "volume": 0.2
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 304,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "from": 338,
+      "dur": 233,
+      "bg": "episodes/sport-stacking/assets/bg_gym.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/globe.png",
+          "x": 75,
+          "y": 112,
+          "scale": 2,
+          "loop": "float",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 1.0,
+              "f": 14
+            },
+            {
+              "opacity": 1,
+              "scale": 2,
+              "f": 23
+            },
+            {
+              "opacity": 1,
+              "f": 115
+            },
+            {
+              "opacity": 0,
+              "f": 124
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "WSSA",
+          "x": 175,
+          "y": 100,
+          "size": 20,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 20
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 29
+            },
+            {
+              "opacity": 1,
+              "f": 115
+            },
+            {
+              "opacity": 0,
+              "f": 124
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "세계 스포츠\n스태킹 협회",
+          "x": 175,
+          "y": 132,
+          "size": 10,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 26
+            },
+            {
+              "opacity": 1,
+              "f": 33
+            },
+            {
+              "opacity": 1,
+              "f": 115
+            },
+            {
+              "opacity": 0,
+              "f": 124
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/doc_rules.png",
+          "x": 85,
+          "y": 192,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 1.0,
+              "f": 41
+            },
+            {
+              "opacity": 1,
+              "scale": 2,
+              "f": 50
+            },
+            {
+              "opacity": 1,
+              "f": 115
+            },
+            {
+              "opacity": 0,
+              "f": 124
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/trophy.png",
+          "x": 175,
+          "y": 200,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 1.5,
+              "f": 77
+            },
+            {
+              "opacity": 1,
+              "scale": 3,
+              "f": 86
+            },
+            {
+              "opacity": 1,
+              "f": 115
+            },
+            {
+              "opacity": 0,
+              "f": 124
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/table.png",
+          "x": 135,
+          "y": 250,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 115
+            },
+            {
+              "opacity": 1,
+              "f": 124
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/stack3_grey.png",
+          "x": 60,
+          "y": 205,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 124
+            },
+            {
+              "opacity": 1,
+              "f": 131
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/stack6_grey.png",
+          "x": 135,
+          "y": 194,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 133
+            },
+            {
+              "opacity": 1,
+              "f": 141
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/stack3_grey.png",
+          "x": 210,
+          "y": 205,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 142
+            },
+            {
+              "opacity": 1,
+              "f": 149
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/timer.png",
+          "x": 135,
+          "y": 105,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 151
+            },
+            {
+              "opacity": 1,
+              "f": 159
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "?.???초",
+          "x": 134,
+          "y": 108,
+          "size": 20,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 189
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 197
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 238,
+          "y": 264,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 238,
+          "y": 226,
+          "scale": 2,
+          "loop": "float",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 181
+            },
+            {
+              "scale": 3,
+              "f": 189
+            },
+            {
+              "scale": 2,
+              "f": 193
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 425,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 537,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "explain",
+      "from": 571,
+      "dur": 653,
+      "bg": "episodes/sport-stacking/assets/bg_gym.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/table.png",
+          "x": 135,
+          "y": 250,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 403
+            },
+            {
+              "opacity": 0,
+              "f": 412
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/plate_mid.png",
+          "x": 135,
+          "y": 84,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 14
+            },
+            {
+              "opacity": 1,
+              "f": 21
+            },
+            {
+              "opacity": 1,
+              "f": 136
+            },
+            {
+              "opacity": 0,
+              "f": 144
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3-3-3 · 컵 9개",
+          "x": 135,
+          "y": 84,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 14
+            },
+            {
+              "opacity": 1,
+              "f": 21
+            },
+            {
+              "opacity": 1,
+              "f": 136
+            },
+            {
+              "opacity": 0,
+              "f": 144
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/cup.png",
+          "x": 48,
+          "y": 216,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 192,
+              "f": 35
+            },
+            {
+              "opacity": 1,
+              "f": 38
+            },
+            {
+              "y": 216,
+              "f": 43
+            },
+            {
+              "opacity": 1,
+              "f": 136
+            },
+            {
+              "opacity": 0,
+              "f": 145
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/cup.png",
+          "x": 72,
+          "y": 216,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 192,
+              "f": 41
+            },
+            {
+              "opacity": 1,
+              "f": 44
+            },
+            {
+              "y": 216,
+              "f": 49
+            },
+            {
+              "opacity": 1,
+              "f": 136
+            },
+            {
+              "opacity": 0,
+              "f": 145
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/cup.png",
+          "x": 123,
+          "y": 216,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 192,
+              "f": 57
+            },
+            {
+              "opacity": 1,
+              "f": 61
+            },
+            {
+              "y": 216,
+              "f": 65
+            },
+            {
+              "opacity": 1,
+              "f": 136
+            },
+            {
+              "opacity": 0,
+              "f": 145
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/cup.png",
+          "x": 147,
+          "y": 216,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 192,
+              "f": 63
+            },
+            {
+              "opacity": 1,
+              "f": 67
+            },
+            {
+              "y": 216,
+              "f": 71
+            },
+            {
+              "opacity": 1,
+              "f": 136
+            },
+            {
+              "opacity": 0,
+              "f": 145
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/cup.png",
+          "x": 198,
+          "y": 216,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 192,
+              "f": 80
+            },
+            {
+              "opacity": 1,
+              "f": 83
+            },
+            {
+              "y": 216,
+              "f": 87
+            },
+            {
+              "opacity": 1,
+              "f": 136
+            },
+            {
+              "opacity": 0,
+              "f": 145
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/cup.png",
+          "x": 222,
+          "y": 216,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 192,
+              "f": 86
+            },
+            {
+              "opacity": 1,
+              "f": 89
+            },
+            {
+              "y": 216,
+              "f": 93
+            },
+            {
+              "opacity": 1,
+              "f": 136
+            },
+            {
+              "opacity": 0,
+              "f": 145
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/cup.png",
+          "x": 60,
+          "y": 194,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 170,
+              "f": 47
+            },
+            {
+              "opacity": 1,
+              "f": 50
+            },
+            {
+              "y": 194,
+              "f": 55
+            },
+            {
+              "opacity": 1,
+              "f": 136
+            },
+            {
+              "opacity": 0,
+              "f": 145
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/cup.png",
+          "x": 135,
+          "y": 194,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 170,
+              "f": 69
+            },
+            {
+              "opacity": 1,
+              "f": 72
+            },
+            {
+              "y": 194,
+              "f": 77
+            },
+            {
+              "opacity": 1,
+              "f": 136
+            },
+            {
+              "opacity": 0,
+              "f": 145
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/cup.png",
+          "x": 210,
+          "y": 194,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 170,
+              "f": 92
+            },
+            {
+              "opacity": 1,
+              "f": 95
+            },
+            {
+              "y": 194,
+              "f": 99
+            },
+            {
+              "opacity": 1,
+              "f": 136
+            },
+            {
+              "opacity": 0,
+              "f": 145
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3",
+          "x": 60,
+          "y": 160,
+          "size": 14,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 49
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 57
+            },
+            {
+              "opacity": 1,
+              "f": 136
+            },
+            {
+              "opacity": 0,
+              "f": 145
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3",
+          "x": 135,
+          "y": 160,
+          "size": 14,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 71
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 80
+            },
+            {
+              "opacity": 1,
+              "f": 136
+            },
+            {
+              "opacity": 0,
+              "f": 145
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3",
+          "x": 210,
+          "y": 160,
+          "size": 14,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 93
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "opacity": 1,
+              "f": 136
+            },
+            {
+              "opacity": 0,
+              "f": 145
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/cup.png",
+          "x": 48,
+          "y": 216,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 192,
+              "f": 160
+            },
+            {
+              "x": 48,
+              "f": 160
+            },
+            {
+              "opacity": 1,
+              "f": 163
+            },
+            {
+              "y": 216,
+              "f": 168
+            },
+            {
+              "x": 48,
+              "y": 216,
+              "f": 298
+            },
+            {
+              "y": 202,
+              "f": 305
+            },
+            {
+              "x": 61,
+              "y": 216,
+              "f": 312
+            },
+            {
+              "x": 61,
+              "y": 216,
+              "f": 320
+            },
+            {
+              "y": 202,
+              "f": 327
+            },
+            {
+              "x": 50,
+              "y": 216,
+              "f": 334
+            },
+            {
+              "x": 50,
+              "y": 216,
+              "f": 343
+            },
+            {
+              "y": 202,
+              "f": 350
+            },
+            {
+              "x": 48,
+              "y": 216,
+              "f": 356
+            },
+            {
+              "opacity": 1,
+              "f": 403
+            },
+            {
+              "opacity": 0,
+              "f": 412
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/cup.png",
+          "x": 72,
+          "y": 216,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 192,
+              "f": 166
+            },
+            {
+              "x": 72,
+              "f": 166
+            },
+            {
+              "opacity": 1,
+              "f": 169
+            },
+            {
+              "y": 216,
+              "f": 174
+            },
+            {
+              "x": 72,
+              "y": 216,
+              "f": 298
+            },
+            {
+              "y": 202,
+              "f": 305
+            },
+            {
+              "x": 85,
+              "y": 216,
+              "f": 312
+            },
+            {
+              "x": 85,
+              "y": 216,
+              "f": 320
+            },
+            {
+              "y": 202,
+              "f": 327
+            },
+            {
+              "x": 99,
+              "y": 216,
+              "f": 334
+            },
+            {
+              "x": 99,
+              "y": 216,
+              "f": 343
+            },
+            {
+              "y": 202,
+              "f": 350
+            },
+            {
+              "x": 72,
+              "y": 216,
+              "f": 356
+            },
+            {
+              "opacity": 1,
+              "f": 403
+            },
+            {
+              "opacity": 0,
+              "f": 412
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/cup.png",
+          "x": 111,
+          "y": 216,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 192,
+              "f": 184
+            },
+            {
+              "x": 111,
+              "f": 184
+            },
+            {
+              "opacity": 1,
+              "f": 187
+            },
+            {
+              "y": 216,
+              "f": 192
+            },
+            {
+              "x": 111,
+              "y": 216,
+              "f": 298
+            },
+            {
+              "y": 202,
+              "f": 305
+            },
+            {
+              "x": 109,
+              "y": 216,
+              "f": 312
+            },
+            {
+              "x": 109,
+              "y": 216,
+              "f": 320
+            },
+            {
+              "y": 202,
+              "f": 327
+            },
+            {
+              "x": 123,
+              "y": 216,
+              "f": 334
+            },
+            {
+              "x": 123,
+              "y": 216,
+              "f": 343
+            },
+            {
+              "y": 202,
+              "f": 350
+            },
+            {
+              "x": 111,
+              "y": 216,
+              "f": 356
+            },
+            {
+              "opacity": 1,
+              "f": 403
+            },
+            {
+              "opacity": 0,
+              "f": 412
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/cup.png",
+          "x": 135,
+          "y": 216,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 192,
+              "f": 189
+            },
+            {
+              "x": 135,
+              "f": 189
+            },
+            {
+              "opacity": 1,
+              "f": 192
+            },
+            {
+              "y": 216,
+              "f": 197
+            },
+            {
+              "x": 135,
+              "y": 216,
+              "f": 298
+            },
+            {
+              "y": 202,
+              "f": 305
+            },
+            {
+              "x": 161,
+              "y": 216,
+              "f": 312
+            },
+            {
+              "x": 161,
+              "y": 216,
+              "f": 320
+            },
+            {
+              "y": 202,
+              "f": 327
+            },
+            {
+              "x": 147,
+              "y": 216,
+              "f": 334
+            },
+            {
+              "x": 147,
+              "y": 216,
+              "f": 343
+            },
+            {
+              "y": 202,
+              "f": 350
+            },
+            {
+              "x": 135,
+              "y": 216,
+              "f": 356
+            },
+            {
+              "opacity": 1,
+              "f": 403
+            },
+            {
+              "opacity": 0,
+              "f": 412
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/cup.png",
+          "x": 159,
+          "y": 216,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 192,
+              "f": 195
+            },
+            {
+              "x": 159,
+              "f": 195
+            },
+            {
+              "opacity": 1,
+              "f": 198
+            },
+            {
+              "y": 216,
+              "f": 202
+            },
+            {
+              "x": 159,
+              "y": 216,
+              "f": 298
+            },
+            {
+              "y": 202,
+              "f": 305
+            },
+            {
+              "x": 185,
+              "y": 216,
+              "f": 312
+            },
+            {
+              "x": 185,
+              "y": 216,
+              "f": 320
+            },
+            {
+              "y": 202,
+              "f": 327
+            },
+            {
+              "x": 171,
+              "y": 216,
+              "f": 334
+            },
+            {
+              "x": 171,
+              "y": 216,
+              "f": 343
+            },
+            {
+              "y": 202,
+              "f": 350
+            },
+            {
+              "x": 159,
+              "y": 216,
+              "f": 356
+            },
+            {
+              "opacity": 1,
+              "f": 403
+            },
+            {
+              "opacity": 0,
+              "f": 412
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/cup.png",
+          "x": 198,
+          "y": 216,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 192,
+              "f": 226
+            },
+            {
+              "x": 198,
+              "f": 226
+            },
+            {
+              "opacity": 1,
+              "f": 229
+            },
+            {
+              "y": 216,
+              "f": 234
+            },
+            {
+              "x": 198,
+              "y": 216,
+              "f": 298
+            },
+            {
+              "y": 202,
+              "f": 305
+            },
+            {
+              "x": 209,
+              "y": 216,
+              "f": 312
+            },
+            {
+              "x": 209,
+              "y": 216,
+              "f": 320
+            },
+            {
+              "y": 202,
+              "f": 327
+            },
+            {
+              "x": 220,
+              "y": 216,
+              "f": 334
+            },
+            {
+              "x": 220,
+              "y": 216,
+              "f": 343
+            },
+            {
+              "y": 202,
+              "f": 350
+            },
+            {
+              "x": 198,
+              "y": 216,
+              "f": 356
+            },
+            {
+              "opacity": 1,
+              "f": 403
+            },
+            {
+              "opacity": 0,
+              "f": 412
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/cup.png",
+          "x": 222,
+          "y": 216,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 192,
+              "f": 232
+            },
+            {
+              "x": 222,
+              "f": 232
+            },
+            {
+              "opacity": 1,
+              "f": 235
+            },
+            {
+              "y": 216,
+              "f": 240
+            },
+            {
+              "x": 222,
+              "y": 216,
+              "f": 298
+            },
+            {
+              "y": 180,
+              "f": 305
+            },
+            {
+              "x": 73,
+              "y": 194,
+              "f": 312
+            },
+            {
+              "x": 73,
+              "y": 194,
+              "f": 320
+            },
+            {
+              "y": 180,
+              "f": 327
+            },
+            {
+              "x": 111,
+              "y": 194,
+              "f": 334
+            },
+            {
+              "x": 111,
+              "y": 194,
+              "f": 343
+            },
+            {
+              "y": 180,
+              "f": 350
+            },
+            {
+              "x": 222,
+              "y": 216,
+              "f": 356
+            },
+            {
+              "opacity": 1,
+              "f": 403
+            },
+            {
+              "opacity": 0,
+              "f": 412
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/cup.png",
+          "x": 60,
+          "y": 194,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 170,
+              "f": 172
+            },
+            {
+              "x": 60,
+              "f": 172
+            },
+            {
+              "opacity": 1,
+              "f": 175
+            },
+            {
+              "y": 194,
+              "f": 180
+            },
+            {
+              "x": 60,
+              "y": 194,
+              "f": 298
+            },
+            {
+              "y": 180,
+              "f": 305
+            },
+            {
+              "x": 97,
+              "y": 194,
+              "f": 312
+            },
+            {
+              "x": 97,
+              "y": 194,
+              "f": 320
+            },
+            {
+              "y": 180,
+              "f": 327
+            },
+            {
+              "x": 135,
+              "y": 194,
+              "f": 334
+            },
+            {
+              "x": 135,
+              "y": 194,
+              "f": 343
+            },
+            {
+              "y": 180,
+              "f": 350
+            },
+            {
+              "x": 60,
+              "y": 194,
+              "f": 356
+            },
+            {
+              "opacity": 1,
+              "f": 403
+            },
+            {
+              "opacity": 0,
+              "f": 412
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/cup.png",
+          "x": 123,
+          "y": 194,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 170,
+              "f": 200
+            },
+            {
+              "x": 123,
+              "f": 200
+            },
+            {
+              "opacity": 1,
+              "f": 203
+            },
+            {
+              "y": 194,
+              "f": 208
+            },
+            {
+              "x": 123,
+              "y": 194,
+              "f": 298
+            },
+            {
+              "y": 180,
+              "f": 305
+            },
+            {
+              "x": 173,
+              "y": 194,
+              "f": 312
+            },
+            {
+              "x": 173,
+              "y": 194,
+              "f": 320
+            },
+            {
+              "y": 180,
+              "f": 327
+            },
+            {
+              "x": 159,
+              "y": 194,
+              "f": 334
+            },
+            {
+              "x": 159,
+              "y": 194,
+              "f": 343
+            },
+            {
+              "y": 180,
+              "f": 350
+            },
+            {
+              "x": 123,
+              "y": 194,
+              "f": 356
+            },
+            {
+              "opacity": 1,
+              "f": 403
+            },
+            {
+              "opacity": 0,
+              "f": 412
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/cup.png",
+          "x": 147,
+          "y": 194,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 170,
+              "f": 206
+            },
+            {
+              "x": 147,
+              "f": 206
+            },
+            {
+              "opacity": 1,
+              "f": 209
+            },
+            {
+              "y": 194,
+              "f": 213
+            },
+            {
+              "x": 147,
+              "y": 194,
+              "f": 298
+            },
+            {
+              "y": 180,
+              "f": 305
+            },
+            {
+              "x": 197,
+              "y": 194,
+              "f": 312
+            },
+            {
+              "x": 197,
+              "y": 194,
+              "f": 320
+            },
+            {
+              "y": 158,
+              "f": 327
+            },
+            {
+              "x": 123,
+              "y": 172,
+              "f": 334
+            },
+            {
+              "x": 123,
+              "y": 172,
+              "f": 343
+            },
+            {
+              "y": 158,
+              "f": 350
+            },
+            {
+              "x": 147,
+              "y": 194,
+              "f": 356
+            },
+            {
+              "opacity": 1,
+              "f": 403
+            },
+            {
+              "opacity": 0,
+              "f": 412
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/cup.png",
+          "x": 210,
+          "y": 194,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 170,
+              "f": 238
+            },
+            {
+              "x": 210,
+              "f": 238
+            },
+            {
+              "opacity": 1,
+              "f": 241
+            },
+            {
+              "y": 194,
+              "f": 246
+            },
+            {
+              "x": 210,
+              "y": 194,
+              "f": 298
+            },
+            {
+              "y": 158,
+              "f": 305
+            },
+            {
+              "x": 85,
+              "y": 172,
+              "f": 312
+            },
+            {
+              "x": 85,
+              "y": 172,
+              "f": 320
+            },
+            {
+              "y": 158,
+              "f": 327
+            },
+            {
+              "x": 147,
+              "y": 172,
+              "f": 334
+            },
+            {
+              "x": 147,
+              "y": 172,
+              "f": 343
+            },
+            {
+              "y": 158,
+              "f": 350
+            },
+            {
+              "x": 210,
+              "y": 194,
+              "f": 356
+            },
+            {
+              "opacity": 1,
+              "f": 403
+            },
+            {
+              "opacity": 0,
+              "f": 412
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/cup.png",
+          "x": 135,
+          "y": 172,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 148,
+              "f": 211
+            },
+            {
+              "x": 135,
+              "f": 211
+            },
+            {
+              "opacity": 1,
+              "f": 214
+            },
+            {
+              "y": 172,
+              "f": 218
+            },
+            {
+              "x": 135,
+              "y": 172,
+              "f": 298
+            },
+            {
+              "y": 158,
+              "f": 305
+            },
+            {
+              "x": 185,
+              "y": 172,
+              "f": 312
+            },
+            {
+              "x": 185,
+              "y": 172,
+              "f": 320
+            },
+            {
+              "y": 136,
+              "f": 327
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "f": 334
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "f": 343
+            },
+            {
+              "y": 136,
+              "f": 350
+            },
+            {
+              "x": 135,
+              "y": 172,
+              "f": 356
+            },
+            {
+              "opacity": 1,
+              "f": 403
+            },
+            {
+              "opacity": 0,
+              "f": 412
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3",
+          "x": 60,
+          "y": 160,
+          "size": 14,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 175
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 184
+            },
+            {
+              "opacity": 1,
+              "f": 286
+            },
+            {
+              "opacity": 0,
+              "f": 294
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "6",
+          "x": 135,
+          "y": 135,
+          "size": 14,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 217
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 226
+            },
+            {
+              "opacity": 1,
+              "f": 286
+            },
+            {
+              "opacity": 0,
+              "f": 294
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3",
+          "x": 210,
+          "y": 160,
+          "size": 14,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 241
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 250
+            },
+            {
+              "opacity": 1,
+              "f": 286
+            },
+            {
+              "opacity": 0,
+              "f": 294
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/plate_mid.png",
+          "x": 135,
+          "y": 84,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 139
+            },
+            {
+              "opacity": 1,
+              "f": 146
+            },
+            {
+              "opacity": 1,
+              "f": 286
+            },
+            {
+              "opacity": 0,
+              "f": 292
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3-6-3 · 컵 12개",
+          "x": 135,
+          "y": 84,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 139
+            },
+            {
+              "opacity": 1,
+              "f": 146
+            },
+            {
+              "opacity": 1,
+              "f": 286
+            },
+            {
+              "opacity": 0,
+              "f": 292
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/plate_mid.png",
+          "x": 135,
+          "y": 84,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 289
+            },
+            {
+              "opacity": 1,
+              "f": 296
+            },
+            {
+              "opacity": 1,
+              "f": 403
+            },
+            {
+              "opacity": 0,
+              "f": 412
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "사이클 · 컵 12개",
+          "x": 135,
+          "y": 84,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 289
+            },
+            {
+              "opacity": 1,
+              "f": 296
+            },
+            {
+              "opacity": 1,
+              "f": 403
+            },
+            {
+              "opacity": 0,
+              "f": 412
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3-6-3",
+          "x": 135,
+          "y": 112,
+          "size": 14,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 286
+            },
+            {
+              "opacity": 1,
+              "f": 292
+            },
+            {
+              "opacity": 1,
+              "f": 298
+            },
+            {
+              "opacity": 0,
+              "f": 302
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "6-6",
+          "x": 135,
+          "y": 112,
+          "size": 14,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 298
+            },
+            {
+              "opacity": 1,
+              "f": 304
+            },
+            {
+              "opacity": 1,
+              "f": 320
+            },
+            {
+              "opacity": 0,
+              "f": 325
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1-10-1",
+          "x": 135,
+          "y": 112,
+          "size": 14,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 320
+            },
+            {
+              "opacity": 1,
+              "f": 326
+            },
+            {
+              "opacity": 1,
+              "f": 343
+            },
+            {
+              "opacity": 0,
+              "f": 347
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3-6-3",
+          "x": 135,
+          "y": 112,
+          "size": 14,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 343
+            },
+            {
+              "opacity": 1,
+              "f": 349
+            },
+            {
+              "opacity": 1,
+              "f": 403
+            },
+            {
+              "opacity": 0,
+              "f": 412
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/check.png",
+          "x": 186,
+          "y": 112,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 1.0,
+              "f": 360
+            },
+            {
+              "opacity": 1,
+              "scale": 2,
+              "f": 368
+            },
+            {
+              "opacity": 1,
+              "f": 403
+            },
+            {
+              "opacity": 0,
+              "f": 412
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "끝!",
+          "x": 214,
+          "y": 112,
+          "size": 14,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 362
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 372
+            },
+            {
+              "opacity": 1,
+              "f": 403
+            },
+            {
+              "opacity": 0,
+              "f": 412
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/timer.png",
+          "x": 110,
+          "y": 172,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 1,
+              "f": 409
+            },
+            {
+              "opacity": 1,
+              "scale": 2,
+              "f": 421
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "0.000초",
+          "x": 109,
+          "y": 175,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 412
+            },
+            {
+              "opacity": 1,
+              "f": 421
+            },
+            {
+              "opacity": 1,
+              "f": 426
+            },
+            {
+              "opacity": 0,
+              "f": 427
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "0.241초",
+          "x": 109,
+          "y": 175,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 426
+            },
+            {
+              "opacity": 1,
+              "f": 427
+            },
+            {
+              "opacity": 1,
+              "f": 433
+            },
+            {
+              "opacity": 0,
+              "f": 434
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "0.465초",
+          "x": 109,
+          "y": 175,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 433
+            },
+            {
+              "opacity": 1,
+              "f": 434
+            },
+            {
+              "opacity": 1,
+              "f": 439
+            },
+            {
+              "opacity": 0,
+              "f": 440
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "0.672초",
+          "x": 109,
+          "y": 175,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 439
+            },
+            {
+              "opacity": 1,
+              "f": 440
+            },
+            {
+              "opacity": 1,
+              "f": 446
+            },
+            {
+              "opacity": 0,
+              "f": 447
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "0.863초",
+          "x": 109,
+          "y": 175,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 446
+            },
+            {
+              "opacity": 1,
+              "f": 447
+            },
+            {
+              "opacity": 1,
+              "f": 452
+            },
+            {
+              "opacity": 0,
+              "f": 453
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1.038초",
+          "x": 109,
+          "y": 175,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 452
+            },
+            {
+              "opacity": 1,
+              "f": 453
+            },
+            {
+              "opacity": 1,
+              "f": 458
+            },
+            {
+              "opacity": 0,
+              "f": 459
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1.196초",
+          "x": 109,
+          "y": 175,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 458
+            },
+            {
+              "opacity": 1,
+              "f": 459
+            },
+            {
+              "opacity": 1,
+              "f": 465
+            },
+            {
+              "opacity": 0,
+              "f": 466
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1.337초",
+          "x": 109,
+          "y": 175,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 465
+            },
+            {
+              "opacity": 1,
+              "f": 466
+            },
+            {
+              "opacity": 1,
+              "f": 471
+            },
+            {
+              "opacity": 0,
+              "f": 472
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1.461초",
+          "x": 109,
+          "y": 175,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 471
+            },
+            {
+              "opacity": 1,
+              "f": 472
+            },
+            {
+              "opacity": 1,
+              "f": 478
+            },
+            {
+              "opacity": 0,
+              "f": 479
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1.569초",
+          "x": 109,
+          "y": 175,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 478
+            },
+            {
+              "opacity": 1,
+              "f": 479
+            },
+            {
+              "opacity": 1,
+              "f": 484
+            },
+            {
+              "opacity": 0,
+              "f": 485
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1.660초",
+          "x": 109,
+          "y": 175,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 484
+            },
+            {
+              "opacity": 1,
+              "f": 485
+            },
+            {
+              "opacity": 1,
+              "f": 490
+            },
+            {
+              "opacity": 0,
+              "f": 491
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1.735초",
+          "x": 109,
+          "y": 175,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 490
+            },
+            {
+              "opacity": 1,
+              "f": 491
+            },
+            {
+              "opacity": 1,
+              "f": 497
+            },
+            {
+              "opacity": 0,
+              "f": 498
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1.793초",
+          "x": 109,
+          "y": 175,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 497
+            },
+            {
+              "opacity": 1,
+              "f": 498
+            },
+            {
+              "opacity": 1,
+              "f": 503
+            },
+            {
+              "opacity": 0,
+              "f": 504
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1.835초",
+          "x": 109,
+          "y": 175,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 503
+            },
+            {
+              "opacity": 1,
+              "f": 504
+            },
+            {
+              "opacity": 1,
+              "f": 510
+            },
+            {
+              "opacity": 0,
+              "f": 511
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1.860초",
+          "x": 109,
+          "y": 175,
+          "size": 24,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 510
+            },
+            {
+              "opacity": 1,
+              "f": 511
+            },
+            {
+              "opacity": 1,
+              "f": 516
+            },
+            {
+              "opacity": 0,
+              "f": 517
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1.868초",
+          "x": 109,
+          "y": 175,
+          "size": 24,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 516
+            },
+            {
+              "opacity": 1,
+              "f": 517
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3-6-3 여자",
+          "x": 110,
+          "y": 100,
+          "size": 14,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 412
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 421
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "현재 공식 세계 기록",
+          "x": 110,
+          "y": 120,
+          "size": 11,
+          "color": "c",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 418
+            },
+            {
+              "opacity": 1,
+              "f": 425
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2026년 12월 기준",
+          "x": 110,
+          "y": 228,
+          "size": 10,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 427
+            },
+            {
+              "opacity": 1,
+              "f": 435
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/medal.png",
+          "x": 236,
+          "y": 172,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 90,
+              "f": 593
+            },
+            {
+              "opacity": 1,
+              "f": 596
+            },
+            {
+              "y": 172,
+              "f": 616
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 222,
+          "y": 140,
+          "scale": 2,
+          "loop": "twinkle",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 617
+            },
+            {
+              "opacity": 1,
+              "f": 623
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 252,
+          "y": 160,
+          "scale": 2,
+          "loop": "twinkle",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 622
+            },
+            {
+              "opacity": 1,
+              "f": 628
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 230,
+          "y": 200,
+          "scale": 2,
+          "loop": "twinkle",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 626
+            },
+            {
+              "opacity": 1,
+              "f": 632
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "김시은 (한국) · 2026년 5월",
+          "x": 160,
+          "y": 264,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 578
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 587
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "cheer",
+          "x": 40,
+          "y": 264,
+          "scale": 2,
+          "loop": "bob",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 554
+            },
+            {
+              "opacity": 1,
+              "f": 560
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 678,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 827,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 947,
+          "volume": 0.2
+        },
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 1090,
+          "volume": 0.2
+        },
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 1189,
+          "volume": 0.2
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "from": 1224,
+      "dur": 267,
+      "bg": "episodes/sport-stacking/assets/bg_gym.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/table.png",
+          "x": 135,
+          "y": 250,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/doc.png",
+          "x": 45,
+          "y": 192,
+          "scale": 2,
+          "keys": [
+            {
+              "x": -40,
+              "f": 20
+            },
+            {
+              "x": 45,
+              "f": 38
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/doc.png",
+          "x": 225,
+          "y": 192,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 310,
+              "f": 20
+            },
+            {
+              "x": 225,
+              "f": 38
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/balance.png",
+          "x": 135,
+          "y": 188,
+          "scale": 2,
+          "keys": [
+            {
+              "rot": -3,
+              "f": 27
+            },
+            {
+              "opacity": 0,
+              "scale": 1.0,
+              "f": 41
+            },
+            {
+              "opacity": 1,
+              "scale": 2,
+              "f": 50
+            },
+            {
+              "rot": 3,
+              "f": 53
+            },
+            {
+              "rot": -3,
+              "f": 80
+            },
+            {
+              "rot": 3,
+              "f": 107
+            },
+            {
+              "rot": -3,
+              "f": 134
+            },
+            {
+              "rot": 3,
+              "f": 160
+            },
+            {
+              "rot": -3,
+              "f": 187
+            },
+            {
+              "rot": 3,
+              "f": 214
+            },
+            {
+              "rot": -3,
+              "f": 240
+            },
+            {
+              "rot": 0,
+              "f": 267
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "반응 빨라짐\n(2004)",
+          "x": 62,
+          "y": 100,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 125
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 134
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/arrow_up.png",
+          "x": 45,
+          "y": 134,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 150,
+              "f": 134
+            },
+            {
+              "opacity": 1,
+              "y": 134,
+              "f": 146
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "차이 없음\n(2005)",
+          "x": 208,
+          "y": 100,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 173
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 182
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sport-stacking/assets/equal.png",
+          "x": 225,
+          "y": 134,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 1.0,
+              "f": 185
+            },
+            {
+              "opacity": 1,
+              "scale": 2,
+              "f": 194
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 135,
+          "y": 264,
+          "scale": 2,
+          "keys": [
+            {
+              "rot": -10,
+              "f": 122
+            },
+            {
+              "rot": 0,
+              "f": 140
+            },
+            {
+              "rot": -10,
+              "f": 158
+            },
+            {
+              "rot": 0,
+              "f": 176
+            },
+            {
+              "rot": -10,
+              "f": 194
+            },
+            {
+              "rot": 0,
+              "f": 212
+            },
+            {
+              "rot": -10,
+              "f": 230
+            },
+            {
+              "rot": 0,
+              "f": 248
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 1455,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "from": 1491,
+      "dur": 120,
+      "bg": "episodes/sport-stacking/assets/bg_gym.png",
+      "objects": [],
+      "sfx": []
+    }
+  ],
+  "lines": [
+    {
+      "scene": "hook",
+      "from": 3,
+      "dur": 96,
+      "text": "컵쌓기에도\n정식 이름이 있다고요?",
+      "hl": [
+        "정식 이름"
+      ],
+      "audio": "episodes/sport-stacking/audio/hook_0.mp3",
+      "speechDur": 86
+    },
+    {
+      "scene": "basics",
+      "from": 113,
+      "dur": 105,
+      "text": "네, 정식 이름은\n'스포츠 스태킹'이에요.",
+      "hl": [
+        "스포츠 스태킹"
+      ],
+      "audio": "episodes/sport-stacking/audio/basics_0.mp3",
+      "speechDur": 98
+    },
+    {
+      "scene": "basics",
+      "from": 218,
+      "dur": 117,
+      "text": "컵을 쌓았다 내리는\n속도를 겨루는 스포츠예요.",
+      "hl": [
+        "속도"
+      ],
+      "audio": "episodes/sport-stacking/audio/basics_1.mp3",
+      "speechDur": 107
+    },
+    {
+      "scene": "twist",
+      "from": 349,
+      "dur": 104,
+      "text": "세계 협회가 규칙과\n기록을 관리하죠.",
+      "hl": [
+        "규칙과",
+        "기록"
+      ],
+      "audio": "episodes/sport-stacking/audio/twist_0.mp3",
+      "speechDur": 97
+    },
+    {
+      "scene": "twist",
+      "from": 453,
+      "dur": 115,
+      "text": "어떤 종목이 있고,\n기록은 몇 초일까요?",
+      "hl": [
+        "몇 초"
+      ],
+      "audio": "episodes/sport-stacking/audio/twist_1.mp3",
+      "speechDur": 104
+    },
+    {
+      "scene": "explain",
+      "from": 582,
+      "dur": 125,
+      "text": "3-3-3은 컵 9개를\n3개씩 세 더미로 쌓아요.",
+      "hl": [
+        "컵 9개"
+      ],
+      "audio": "episodes/sport-stacking/audio/explain_0.mp3",
+      "speechDur": 118
+    },
+    {
+      "scene": "explain",
+      "from": 707,
+      "dur": 150,
+      "text": "3-6-3은 컵 12개를\n3개, 6개, 3개로 쌓아요.",
+      "hl": [
+        "컵 12개"
+      ],
+      "audio": "episodes/sport-stacking/audio/explain_1.mp3",
+      "speechDur": 142
+    },
+    {
+      "scene": "explain",
+      "from": 857,
+      "dur": 117,
+      "text": "사이클은 세 모양을 거쳐\n3-6-3으로 돌아와요.",
+      "hl": [
+        "3-6-3으로 돌아와요"
+      ],
+      "audio": "episodes/sport-stacking/audio/explain_2.mp3",
+      "speechDur": 110
+    },
+    {
+      "scene": "explain",
+      "from": 974,
+      "dur": 145,
+      "text": "현재 공식 세계 기록,\n3-6-3 여자는 1.868초!",
+      "hl": [
+        "1.868초"
+      ],
+      "audio": "episodes/sport-stacking/audio/explain_3.mp3",
+      "speechDur": 138
+    },
+    {
+      "scene": "explain",
+      "from": 1119,
+      "dur": 102,
+      "text": "주인공은 한국의\n김시은 선수예요.",
+      "hl": [
+        "김시은 선수"
+      ],
+      "audio": "episodes/sport-stacking/audio/explain_4.mp3",
+      "speechDur": 91
+    },
+    {
+      "scene": "answer",
+      "from": 1235,
+      "dur": 102,
+      "text": "컵쌓기의 효과는\n연구마다 엇갈려요.",
+      "hl": [
+        "엇갈려요"
+      ],
+      "audio": "episodes/sport-stacking/audio/answer_0.mp3",
+      "speechDur": 95
+    },
+    {
+      "scene": "answer",
+      "from": 1337,
+      "dur": 151,
+      "text": "반응이 빨라졌다는 연구도,\n차이가 없었다는 연구도 있어요.",
+      "hl": [
+        "빨라졌다는",
+        "차이가 없었다는"
+      ],
+      "audio": "episodes/sport-stacking/audio/answer_1.mp3",
+      "speechDur": 140
+    },
+    {
+      "scene": "ending",
+      "from": 1521,
+      "dur": 87,
+      "text": "오늘도 교과서 너머로!",
+      "hl": [],
+      "audio": "episodes/sport-stacking/audio/ending_0.mp3",
+      "speechDur": 69
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "bg": "assets/bg_dark.png",
+  "dim": 60,
+  "sprites": [
+    {"src": "assets/arr_2026.png", "x": 135, "y": 248, "scale": 2},
+    {"src": "assets/bundle.png", "x": 44, "y": 352, "scale": 4},
+    {"src": "assets/calculator.png", "x": 222, "y": 350, "scale": 3},
+    {"src": "assets/red_x.png", "x": 222, "y": 350, "scale": 3},
+    {"src": "brand/hero_cheer.png", "x": 130, "y": 346, "scale": 4}
+  ],
+  "title": ["조선 시대에도", "계산기가", "있었다고?"],
+  "highlight": ["계산기"],
+  "title_y": 70,
+  "size": 36
+}

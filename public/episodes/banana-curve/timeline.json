@@ -1,0 +1,2100 @@
+{
+  "episode": "banana-curve",
+  "fps": 30,
+  "durationInFrames": 1569,
+  "knowledge": "바나나 열매는 중력 반대쪽,\n위로 자라서 끝이 휜다",
+  "topic": "바나나가 휘어 있는 이유는?",
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "dur": 95,
+      "bg": "episodes/banana-curve/assets/bg_sky.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/banana-curve/assets/banana.png",
+          "x": 135,
+          "y": 150,
+          "scale": 4,
+          "keys": [
+            {
+              "y": -60,
+              "f": 0
+            },
+            {
+              "y": 150,
+              "f": 12
+            },
+            {
+              "y": 138,
+              "f": 17
+            },
+            {
+              "y": 150,
+              "f": 22
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/banana-curve/assets/banana_dots.png",
+          "x": 135,
+          "y": 150,
+          "scale": 4,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 38
+            },
+            {
+              "opacity": 1,
+              "f": 53
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 225,
+          "y": 235,
+          "scale": 3,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 225,
+          "y": 180,
+          "scale": 0,
+          "loop": "float",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 84
+            },
+            {
+              "scale": 3.9,
+              "f": 87
+            },
+            {
+              "scale": 3,
+              "f": 90
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 84,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "basics",
+      "from": 95,
+      "dur": 218,
+      "bg": "episodes/banana-curve/assets/bg_room.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/banana-curve/assets/pot_1.png",
+          "x": 110,
+          "y": 170,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": -96
+            },
+            {
+              "opacity": 1,
+              "f": -95
+            },
+            {
+              "opacity": 1,
+              "f": 29
+            },
+            {
+              "opacity": 0,
+              "f": 30
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/banana-curve/assets/pot_2.png",
+          "x": 110,
+          "y": 170,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 29
+            },
+            {
+              "opacity": 1,
+              "f": 30
+            },
+            {
+              "opacity": 1,
+              "f": 49
+            },
+            {
+              "opacity": 0,
+              "f": 50
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/banana-curve/assets/pot_3.png",
+          "x": 110,
+          "y": 170,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 49
+            },
+            {
+              "opacity": 1,
+              "f": 50
+            },
+            {
+              "opacity": 1,
+              "f": 114
+            },
+            {
+              "opacity": 0,
+              "f": 115
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/banana-curve/assets/pot_roots_1.png",
+          "x": 110,
+          "y": 170,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 114
+            },
+            {
+              "opacity": 1,
+              "f": 115
+            },
+            {
+              "opacity": 1,
+              "f": 132
+            },
+            {
+              "opacity": 0,
+              "f": 133
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/banana-curve/assets/pot_roots_2.png",
+          "x": 110,
+          "y": 170,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 132
+            },
+            {
+              "opacity": 1,
+              "f": 133
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/banana-curve/assets/arrow_up.png",
+          "x": 110,
+          "y": 80,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 64
+            },
+            {
+              "opacity": 1,
+              "f": 65
+            },
+            {
+              "opacity": 1,
+              "f": 69
+            },
+            {
+              "opacity": 0,
+              "f": 70
+            },
+            {
+              "opacity": 0,
+              "f": 74
+            },
+            {
+              "opacity": 1,
+              "f": 75
+            },
+            {
+              "opacity": 1,
+              "f": 79
+            },
+            {
+              "opacity": 0,
+              "f": 80
+            },
+            {
+              "opacity": 0,
+              "f": 84
+            },
+            {
+              "opacity": 1,
+              "f": 85
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "줄기 ↑",
+          "x": 160,
+          "y": 80,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 67
+            },
+            {
+              "opacity": 1,
+              "f": 71
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/banana-curve/assets/arrow_down.png",
+          "x": 185,
+          "y": 215,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 109
+            },
+            {
+              "opacity": 1,
+              "f": 110
+            },
+            {
+              "opacity": 1,
+              "f": 114
+            },
+            {
+              "opacity": 0,
+              "f": 115
+            },
+            {
+              "opacity": 0,
+              "f": 119
+            },
+            {
+              "opacity": 1,
+              "f": 120
+            },
+            {
+              "opacity": 1,
+              "f": 124
+            },
+            {
+              "opacity": 0,
+              "f": 125
+            },
+            {
+              "opacity": 0,
+              "f": 129
+            },
+            {
+              "opacity": 1,
+              "f": 130
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "뿌리 ↓",
+          "x": 185,
+          "y": 250,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 137
+            },
+            {
+              "opacity": 1,
+              "f": 141
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 230,
+          "y": 240,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 240,
+              "f": 55
+            },
+            {
+              "y": 244,
+              "f": 59
+            },
+            {
+              "y": 240,
+              "f": 63
+            },
+            {
+              "y": 240,
+              "f": 155
+            },
+            {
+              "y": 244,
+              "f": 159
+            },
+            {
+              "y": 240,
+              "f": 163
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 93,
+          "volume": 0.3
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 202,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "from": 313,
+      "dur": 235,
+      "bg": "episodes/banana-curve/assets/bg_field.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/banana-curve/assets/plant_3.png",
+          "x": 110,
+          "y": 165,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 110,
+              "f": 27
+            },
+            {
+              "x": 111,
+              "f": 37
+            },
+            {
+              "x": 110,
+              "f": 47
+            },
+            {
+              "x": 109,
+              "f": 57
+            },
+            {
+              "x": 110,
+              "f": 67
+            },
+            {
+              "opacity": 1,
+              "f": 120
+            },
+            {
+              "opacity": 0,
+              "f": 121
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/banana-curve/assets/arrow_down.png",
+          "x": 192,
+          "y": 170,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 56
+            },
+            {
+              "opacity": 1,
+              "f": 57
+            },
+            {
+              "opacity": 1,
+              "f": 61
+            },
+            {
+              "opacity": 0,
+              "f": 62
+            },
+            {
+              "opacity": 0,
+              "f": 66
+            },
+            {
+              "opacity": 1,
+              "f": 67
+            },
+            {
+              "opacity": 1,
+              "f": 71
+            },
+            {
+              "opacity": 0,
+              "f": 72
+            },
+            {
+              "opacity": 0,
+              "f": 76
+            },
+            {
+              "opacity": 1,
+              "f": 77
+            },
+            {
+              "opacity": 1,
+              "f": 114
+            },
+            {
+              "opacity": 0,
+              "f": 115
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "거꾸로 매달림",
+          "x": 175,
+          "y": 235,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 62
+            },
+            {
+              "opacity": 1,
+              "f": 66
+            },
+            {
+              "opacity": 1,
+              "f": 111
+            },
+            {
+              "opacity": 0,
+              "f": 115
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/banana-curve/assets/zoom_frame.png",
+          "x": 135,
+          "y": 165,
+          "scale": 2,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 115
+            },
+            {
+              "opacity": 1,
+              "f": 115
+            },
+            {
+              "scale": 2.2,
+              "f": 118
+            },
+            {
+              "scale": 2,
+              "f": 121
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/banana-curve/assets/bunch_hanging.png",
+          "x": 135,
+          "y": 165,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 117
+            },
+            {
+              "opacity": 1,
+              "f": 118
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/banana-curve/assets/tip_ring.png",
+          "x": 167,
+          "y": 97,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 124
+            },
+            {
+              "opacity": 1,
+              "f": 125
+            },
+            {
+              "opacity": 1,
+              "f": 132
+            },
+            {
+              "opacity": 0,
+              "f": 133
+            },
+            {
+              "opacity": 0,
+              "f": 138
+            },
+            {
+              "opacity": 1,
+              "f": 139
+            },
+            {
+              "opacity": 1,
+              "f": 146
+            },
+            {
+              "opacity": 0,
+              "f": 147
+            },
+            {
+              "opacity": 0,
+              "f": 152
+            },
+            {
+              "opacity": 1,
+              "f": 153
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/banana-curve/assets/arrow_up.png",
+          "x": 167,
+          "y": 71,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 157
+            },
+            {
+              "opacity": 1,
+              "f": 161
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "열매 끝",
+          "x": 205,
+          "y": 97,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 159
+            },
+            {
+              "opacity": 1,
+              "f": 163
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 248,
+          "y": 258,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 248,
+          "y": 222,
+          "scale": 0,
+          "loop": "float",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 167
+            },
+            {
+              "scale": 2.6,
+              "f": 170
+            },
+            {
+              "scale": 2,
+              "f": 173
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 308,
+          "volume": 0.3
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 426,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "explain",
+      "from": 548,
+      "dur": 635,
+      "bg": "episodes/banana-curve/assets/bg_field.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/banana-curve/assets/plant_0.png",
+          "x": 110,
+          "y": 165,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": -549
+            },
+            {
+              "opacity": 1,
+              "f": -548
+            },
+            {
+              "opacity": 1,
+              "f": 61
+            },
+            {
+              "opacity": 0,
+              "f": 62
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/banana-curve/assets/plant_1.png",
+          "x": 110,
+          "y": 165,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 61
+            },
+            {
+              "opacity": 1,
+              "f": 62
+            },
+            {
+              "opacity": 1,
+              "f": 91
+            },
+            {
+              "opacity": 0,
+              "f": 92
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/banana-curve/assets/plant_2.png",
+          "x": 110,
+          "y": 165,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 91
+            },
+            {
+              "opacity": 1,
+              "f": 92
+            },
+            {
+              "opacity": 1,
+              "f": 133
+            },
+            {
+              "opacity": 0,
+              "f": 134
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/banana-curve/assets/arrow_down.png",
+          "x": 172,
+          "y": 180,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 96
+            },
+            {
+              "opacity": 1,
+              "f": 97
+            },
+            {
+              "opacity": 1,
+              "f": 101
+            },
+            {
+              "opacity": 0,
+              "f": 102
+            },
+            {
+              "opacity": 0,
+              "f": 106
+            },
+            {
+              "opacity": 1,
+              "f": 107
+            },
+            {
+              "opacity": 1,
+              "f": 111
+            },
+            {
+              "opacity": 0,
+              "f": 112
+            },
+            {
+              "opacity": 0,
+              "f": 116
+            },
+            {
+              "opacity": 1,
+              "f": 117
+            },
+            {
+              "opacity": 1,
+              "f": 133
+            },
+            {
+              "opacity": 0,
+              "f": 134
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "꽃 송이 → 아래로",
+          "x": 195,
+          "y": 235,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 100
+            },
+            {
+              "opacity": 1,
+              "f": 104
+            },
+            {
+              "opacity": 1,
+              "f": 130
+            },
+            {
+              "opacity": 0,
+              "f": 134
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/banana-curve/assets/zoom_frame.png",
+          "x": 135,
+          "y": 165,
+          "scale": 2,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 134
+            },
+            {
+              "opacity": 1,
+              "f": 134
+            },
+            {
+              "scale": 2.2,
+              "f": 137
+            },
+            {
+              "scale": 2,
+              "f": 140
+            },
+            {
+              "opacity": 1,
+              "f": 246
+            },
+            {
+              "opacity": 0,
+              "f": 247
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/banana-curve/assets/bud_closed.png",
+          "x": 135,
+          "y": 170,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 135
+            },
+            {
+              "opacity": 1,
+              "f": 136
+            },
+            {
+              "opacity": 1,
+              "f": 163
+            },
+            {
+              "opacity": 0,
+              "f": 164
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/banana-curve/assets/bud_open.png",
+          "x": 135,
+          "y": 170,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 163
+            },
+            {
+              "opacity": 1,
+              "f": 164
+            },
+            {
+              "opacity": 1,
+              "f": 246
+            },
+            {
+              "opacity": 0,
+              "f": 247
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "덮개 잎",
+          "x": 205,
+          "y": 72,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 166
+            },
+            {
+              "opacity": 1,
+              "f": 170
+            },
+            {
+              "opacity": 1,
+              "f": 243
+            },
+            {
+              "opacity": 0,
+              "f": 247
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/banana-curve/assets/grow_1.png",
+          "x": 115,
+          "y": 165,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 246
+            },
+            {
+              "opacity": 1,
+              "f": 247
+            },
+            {
+              "opacity": 1,
+              "f": 396
+            },
+            {
+              "opacity": 0,
+              "f": 397
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/banana-curve/assets/grow_2.png",
+          "x": 115,
+          "y": 165,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 396
+            },
+            {
+              "opacity": 1,
+              "f": 397
+            },
+            {
+              "opacity": 1,
+              "f": 420
+            },
+            {
+              "opacity": 0,
+              "f": 421
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/banana-curve/assets/grow_3.png",
+          "x": 115,
+          "y": 165,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 420
+            },
+            {
+              "opacity": 1,
+              "f": 421
+            },
+            {
+              "opacity": 1,
+              "f": 444
+            },
+            {
+              "opacity": 0,
+              "f": 445
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/banana-curve/assets/grow_4.png",
+          "x": 115,
+          "y": 165,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 444
+            },
+            {
+              "opacity": 1,
+              "f": 445
+            },
+            {
+              "opacity": 1,
+              "f": 509
+            },
+            {
+              "opacity": 0,
+              "f": 510
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/banana-curve/assets/gravity_icon.png",
+          "x": 232,
+          "y": 112,
+          "scale": 2,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 250
+            },
+            {
+              "opacity": 1,
+              "f": 250
+            },
+            {
+              "scale": 2.6,
+              "f": 253
+            },
+            {
+              "scale": 2,
+              "f": 256
+            },
+            {
+              "opacity": 1,
+              "f": 509
+            },
+            {
+              "opacity": 0,
+              "f": 510
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "중력",
+          "x": 232,
+          "y": 142,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 250
+            },
+            {
+              "opacity": 1,
+              "f": 254
+            },
+            {
+              "opacity": 1,
+              "f": 506
+            },
+            {
+              "opacity": 0,
+              "f": 510
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/banana-curve/assets/arrow_up.png",
+          "x": 152,
+          "y": 165,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 286
+            },
+            {
+              "opacity": 1,
+              "f": 287
+            },
+            {
+              "opacity": 1,
+              "f": 291
+            },
+            {
+              "opacity": 0,
+              "f": 292
+            },
+            {
+              "opacity": 0,
+              "f": 296
+            },
+            {
+              "opacity": 1,
+              "f": 297
+            },
+            {
+              "opacity": 1,
+              "f": 301
+            },
+            {
+              "opacity": 0,
+              "f": 302
+            },
+            {
+              "opacity": 0,
+              "f": 306
+            },
+            {
+              "opacity": 1,
+              "f": 307
+            },
+            {
+              "opacity": 1,
+              "f": 386
+            },
+            {
+              "opacity": 0,
+              "f": 387
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "중력 반대쪽 ↑",
+          "x": 152,
+          "y": 272,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 290
+            },
+            {
+              "opacity": 1,
+              "f": 294
+            },
+            {
+              "opacity": 1,
+              "f": 383
+            },
+            {
+              "opacity": 0,
+              "f": 387
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/banana-curve/assets/arrow_up.png",
+          "x": 167,
+          "y": 90,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 471
+            },
+            {
+              "opacity": 1,
+              "f": 472
+            },
+            {
+              "opacity": 1,
+              "f": 476
+            },
+            {
+              "opacity": 0,
+              "f": 477
+            },
+            {
+              "opacity": 0,
+              "f": 481
+            },
+            {
+              "opacity": 1,
+              "f": 482
+            },
+            {
+              "opacity": 1,
+              "f": 486
+            },
+            {
+              "opacity": 0,
+              "f": 487
+            },
+            {
+              "opacity": 0,
+              "f": 491
+            },
+            {
+              "opacity": 1,
+              "f": 492
+            },
+            {
+              "opacity": 1,
+              "f": 509
+            },
+            {
+              "opacity": 0,
+              "f": 510
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/banana-curve/assets/arrow_up.png",
+          "x": 64,
+          "y": 89,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 471
+            },
+            {
+              "opacity": 1,
+              "f": 472
+            },
+            {
+              "opacity": 1,
+              "f": 476
+            },
+            {
+              "opacity": 0,
+              "f": 477
+            },
+            {
+              "opacity": 0,
+              "f": 481
+            },
+            {
+              "opacity": 1,
+              "f": 482
+            },
+            {
+              "opacity": 1,
+              "f": 486
+            },
+            {
+              "opacity": 0,
+              "f": 487
+            },
+            {
+              "opacity": 0,
+              "f": 491
+            },
+            {
+              "opacity": 1,
+              "f": 492
+            },
+            {
+              "opacity": 1,
+              "f": 509
+            },
+            {
+              "opacity": 0,
+              "f": 510
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/banana-curve/assets/arrow_down.png",
+          "x": 91,
+          "y": 232,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 452
+            },
+            {
+              "opacity": 1,
+              "f": 456
+            },
+            {
+              "opacity": 1,
+              "f": 506
+            },
+            {
+              "opacity": 0,
+              "f": 510
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "송이 ↓ / 열매 끝 ↑",
+          "x": 135,
+          "y": 272,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 474
+            },
+            {
+              "opacity": 1,
+              "f": 478
+            },
+            {
+              "opacity": 1,
+              "f": 506
+            },
+            {
+              "opacity": 0,
+              "f": 510
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/banana-curve/assets/pot_side_0.png",
+          "x": 78,
+          "y": 150,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 509
+            },
+            {
+              "opacity": 1,
+              "f": 510
+            },
+            {
+              "opacity": 1,
+              "f": 537
+            },
+            {
+              "opacity": 0,
+              "f": 538
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/banana-curve/assets/pot_side_1.png",
+          "x": 78,
+          "y": 150,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 537
+            },
+            {
+              "opacity": 1,
+              "f": 538
+            },
+            {
+              "opacity": 1,
+              "f": 553
+            },
+            {
+              "opacity": 0,
+              "f": 554
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/banana-curve/assets/pot_side_2.png",
+          "x": 78,
+          "y": 150,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 553
+            },
+            {
+              "opacity": 1,
+              "f": 554
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/banana-curve/assets/grow_4.png",
+          "x": 210,
+          "y": 136,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 509
+            },
+            {
+              "opacity": 1,
+              "f": 510
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "누운 줄기",
+          "x": 78,
+          "y": 205,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 512
+            },
+            {
+              "opacity": 1,
+              "f": 516
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "바나나",
+          "x": 210,
+          "y": 250,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 512
+            },
+            {
+              "opacity": 1,
+              "f": 516
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/banana-curve/assets/arrow_up.png",
+          "x": 102,
+          "y": 92,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 561
+            },
+            {
+              "opacity": 1,
+              "f": 562
+            },
+            {
+              "opacity": 1,
+              "f": 566
+            },
+            {
+              "opacity": 0,
+              "f": 567
+            },
+            {
+              "opacity": 0,
+              "f": 571
+            },
+            {
+              "opacity": 1,
+              "f": 572
+            },
+            {
+              "opacity": 1,
+              "f": 576
+            },
+            {
+              "opacity": 0,
+              "f": 577
+            },
+            {
+              "opacity": 0,
+              "f": 581
+            },
+            {
+              "opacity": 1,
+              "f": 582
+            },
+            {
+              "opacity": 1,
+              "f": 586
+            },
+            {
+              "opacity": 0,
+              "f": 587
+            },
+            {
+              "opacity": 0,
+              "f": 591
+            },
+            {
+              "opacity": 1,
+              "f": 592
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/banana-curve/assets/arrow_up.png",
+          "x": 244,
+          "y": 92,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 561
+            },
+            {
+              "opacity": 1,
+              "f": 562
+            },
+            {
+              "opacity": 1,
+              "f": 566
+            },
+            {
+              "opacity": 0,
+              "f": 567
+            },
+            {
+              "opacity": 0,
+              "f": 571
+            },
+            {
+              "opacity": 1,
+              "f": 572
+            },
+            {
+              "opacity": 1,
+              "f": 576
+            },
+            {
+              "opacity": 0,
+              "f": 577
+            },
+            {
+              "opacity": 0,
+              "f": 581
+            },
+            {
+              "opacity": 1,
+              "f": 582
+            },
+            {
+              "opacity": 1,
+              "f": 586
+            },
+            {
+              "opacity": 0,
+              "f": 587
+            },
+            {
+              "opacity": 0,
+              "f": 591
+            },
+            {
+              "opacity": 1,
+              "f": 592
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "=",
+          "x": 147,
+          "y": 126,
+          "size": 20,
+          "color": "y",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 566
+            },
+            {
+              "opacity": 1,
+              "f": 566
+            },
+            {
+              "scale": 1.4,
+              "f": 569
+            },
+            {
+              "scale": 1,
+              "f": 572
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/banana-curve/assets/gravity_icon.png",
+          "x": 147,
+          "y": 222,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 562
+            },
+            {
+              "opacity": 1,
+              "f": 566
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "중력",
+          "x": 147,
+          "y": 252,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 562
+            },
+            {
+              "opacity": 1,
+              "f": 566
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 543,
+          "volume": 0.3
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 792,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 932,
+          "volume": 0.2
+        },
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 1172,
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "from": 1183,
+      "dur": 266,
+      "bg": "episodes/banana-curve/assets/bg_sky.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/banana-curve/assets/bunch_ripe.png",
+          "x": 70,
+          "y": 130,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/banana-curve/assets/gravity_icon.png",
+          "x": 130,
+          "y": 175,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 17
+            },
+            {
+              "opacity": 1,
+              "f": 21
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "중력",
+          "x": 130,
+          "y": 203,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 17
+            },
+            {
+              "opacity": 1,
+              "f": 21
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "+ 송이는 아래로",
+          "x": 198,
+          "y": 84,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 32
+            },
+            {
+              "opacity": 1,
+              "f": 36
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "+ 열매는\n중력 반대쪽으로",
+          "x": 198,
+          "y": 128,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 77
+            },
+            {
+              "opacity": 1,
+              "f": 81
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 230,
+          "y": 230,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": -1184
+            },
+            {
+              "opacity": 1,
+              "f": -1183
+            },
+            {
+              "opacity": 1,
+              "f": 106
+            },
+            {
+              "opacity": 0,
+              "f": 107
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "cheer",
+          "x": 230,
+          "y": 230,
+          "scale": 2,
+          "loop": "bob",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 106
+            },
+            {
+              "opacity": 1,
+              "f": 107
+            },
+            {
+              "opacity": 1,
+              "f": 142
+            },
+            {
+              "opacity": 0,
+              "f": 143
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/banana-curve/assets/variety_1.png",
+          "x": 60,
+          "y": 258,
+          "scale": 2,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 143
+            },
+            {
+              "opacity": 1,
+              "f": 143
+            },
+            {
+              "scale": 2.6,
+              "f": 146
+            },
+            {
+              "scale": 2,
+              "f": 149
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/banana-curve/assets/variety_2.png",
+          "x": 135,
+          "y": 258,
+          "scale": 2,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 147
+            },
+            {
+              "opacity": 1,
+              "f": 147
+            },
+            {
+              "scale": 2.6,
+              "f": 150
+            },
+            {
+              "scale": 2,
+              "f": 153
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/banana-curve/assets/variety_3.png",
+          "x": 210,
+          "y": 258,
+          "scale": 2,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 151
+            },
+            {
+              "opacity": 1,
+              "f": 151
+            },
+            {
+              "scale": 2.6,
+              "f": 154
+            },
+            {
+              "scale": 2,
+              "f": 157
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "품종마다 달라요",
+          "x": 135,
+          "y": 228,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 162
+            },
+            {
+              "opacity": 1,
+              "f": 166
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 1324,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "from": 1449,
+      "dur": 120,
+      "bg": "episodes/banana-curve/assets/bg_sky.png",
+      "objects": [],
+      "sfx": []
+    }
+  ],
+  "lines": [
+    {
+      "scene": "hook",
+      "from": 3,
+      "dur": 89,
+      "text": "바나나는 왜\n휘어 있을까요?",
+      "hl": [
+        "휘어"
+      ],
+      "audio": "episodes/banana-curve/audio/hook_0.mp3",
+      "speechDur": 78
+    },
+    {
+      "scene": "basics",
+      "from": 105,
+      "dur": 103,
+      "text": "식물을 키워 보면\n줄기는 위로 자라요.",
+      "hl": [
+        "줄기는 위로"
+      ],
+      "audio": "episodes/banana-curve/audio/basics_0.mp3",
+      "speechDur": 95
+    },
+    {
+      "scene": "basics",
+      "from": 208,
+      "dur": 102,
+      "text": "뿌리는 반대로\n땅속 아래로 뻗고요.",
+      "hl": [
+        "아래로"
+      ],
+      "audio": "episodes/banana-curve/audio/basics_1.mp3",
+      "speechDur": 91
+    },
+    {
+      "scene": "twist",
+      "from": 323,
+      "dur": 109,
+      "text": "그런데 바나나 송이는\n거꾸로 매달려 있어요.",
+      "hl": [
+        "거꾸로"
+      ],
+      "audio": "episodes/banana-curve/audio/twist_0.mp3",
+      "speechDur": 102
+    },
+    {
+      "scene": "twist",
+      "from": 432,
+      "dur": 112,
+      "text": "그럼 열매 끝은 왜\n위로 휘어 있을까요?",
+      "hl": [
+        "열매 끝"
+      ],
+      "audio": "episodes/banana-curve/audio/twist_1.mp3",
+      "speechDur": 102
+    },
+    {
+      "scene": "explain",
+      "from": 558,
+      "dur": 128,
+      "text": "바나나꽃 송이는 줄기 끝에서\n나온 뒤 아래로 굽어요.",
+      "hl": [
+        "아래로 굽어요"
+      ],
+      "audio": "episodes/banana-curve/audio/explain_0.mp3",
+      "speechDur": 120
+    },
+    {
+      "scene": "explain",
+      "from": 686,
+      "dur": 112,
+      "text": "덮개 잎이 들리면\n작은 바나나들이 드러나요.",
+      "hl": [
+        "덮개 잎"
+      ],
+      "audio": "episodes/banana-curve/audio/explain_1.mp3",
+      "speechDur": 105
+    },
+    {
+      "scene": "explain",
+      "from": 798,
+      "dur": 140,
+      "text": "이 열매는 중력 반대쪽,\n위로 자라는 성질이 있어요.",
+      "hl": [
+        "중력 반대쪽"
+      ],
+      "audio": "episodes/banana-curve/audio/explain_2.mp3",
+      "speechDur": 132
+    },
+    {
+      "scene": "explain",
+      "from": 938,
+      "dur": 126,
+      "text": "그래서 송이는 아래로 매달려도\n끝은 위로 휘어 올라가요.",
+      "hl": [
+        "위로 휘어"
+      ],
+      "audio": "episodes/banana-curve/audio/explain_3.mp3",
+      "speechDur": 119
+    },
+    {
+      "scene": "explain",
+      "from": 1064,
+      "dur": 116,
+      "text": "누운 줄기가 다시\n위로 고개를 드는 것처럼요.",
+      "hl": [
+        "누운 줄기"
+      ],
+      "audio": "episodes/banana-curve/audio/explain_4.mp3",
+      "speechDur": 105
+    },
+    {
+      "scene": "answer",
+      "from": 1193,
+      "dur": 137,
+      "text": "우리가 흔히 먹는 바나나는\n중력 반대쪽으로 자라서 휘어요.",
+      "hl": [
+        "중력 반대쪽"
+      ],
+      "audio": "episodes/banana-curve/audio/answer_0.mp3",
+      "speechDur": 130
+    },
+    {
+      "scene": "answer",
+      "from": 1330,
+      "dur": 116,
+      "text": "다만 품종마다\n휘는 모양은 조금씩 달라요.",
+      "hl": [
+        "품종마다"
+      ],
+      "audio": "episodes/banana-curve/audio/answer_1.mp3",
+      "speechDur": 105
+    },
+    {
+      "scene": "ending",
+      "from": 1479,
+      "dur": 87,
+      "text": "오늘도 교과서 너머로!",
+      "hl": [],
+      "audio": "episodes/banana-curve/audio/ending_0.mp3",
+      "speechDur": 69
+    }
+  ]
+}

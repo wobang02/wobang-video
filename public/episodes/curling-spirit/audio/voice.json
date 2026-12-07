@@ -1,0 +1,85 @@
+{
+  "voice": "ko-KR-SunHiNeural",
+  "rate": "+12%",
+  "engine": "edge-tts",
+  "clips": {
+    "hook_0": {
+      "file": "hook_0.mp3",
+      "say": "컬링 규칙서 첫 장엔 뭐가 있을까요?",
+      "hash": "5490c8667171",
+      "sec": 3.072
+    },
+    "basics_0": {
+      "file": "basics_0.mp3",
+      "say": "스포츠맨십, 체육 시간에 배웠죠?",
+      "hash": "65446508a139",
+      "sec": 3.096
+    },
+    "basics_1": {
+      "file": "basics_1.mp3",
+      "say": "컬링은 규칙서 맨 앞에 컬링 정신을 적어 뒀어요.",
+      "hash": "3a5b71d397e0",
+      "sec": 4.032
+    },
+    "twist_0": {
+      "file": "twist_0.mp3",
+      "say": "컬링은 대부분 경기에서 선수가 스스로 판정해요.",
+      "hash": "75b2c6bc2e6a",
+      "sec": 3.888
+    },
+    "twist_1": {
+      "file": "twist_1.mp3",
+      "say": "그럼 반칙을 숨기면 어떡하죠?",
+      "hash": "ed321be22a3d",
+      "sec": 2.808
+    },
+    "explain_0": {
+      "file": "explain_0.mp3",
+      "say": "비밀은 바로 컬링 정신이에요.",
+      "hash": "a62d1f6e229d",
+      "sec": 2.976
+    },
+    "explain_1": {
+      "file": "explain_1.mp3",
+      "say": "이기려고 경기하지만, 상대를 얕보지 않아요.",
+      "hash": "835eea4be583",
+      "sec": 3.792
+    },
+    "explain_2": {
+      "file": "explain_2.mp3",
+      "say": "일부러 규칙을 어기거나 전통을 가볍게 여기지 않아요.",
+      "hash": "3d258b376800",
+      "sec": 4.032
+    },
+    "explain_3": {
+      "file": "explain_3.mp3",
+      "say": "비열하게 이기기보다 지는 쪽을 택해요.",
+      "hash": "af7c3b82c313",
+      "sec": 3.144
+    },
+    "explain_4": {
+      "file": "explain_4.mp3",
+      "say": "기술뿐 아니라 스포츠맨십, 온화한 감정, 품행도 봐요.",
+      "hash": "d7b9ea9dff39",
+      "sec": 4.584
+    },
+    "answer_0": {
+      "file": "answer_0.mp3",
+      "say": "그래서 실수로 규칙을 어기면 스스로 먼저 밝혀요.",
+      "hash": "6eb39cddd238",
+      "sec": 3.864
+    },
+    "answer_1": {
+      "file": "answer_1.mp3",
+      "say": "경기도 악수로 시작해서 악수로 끝나요.",
+      "hash": "1f6a3d68b553",
+      "sec": 3.12
+    },
+    "ending_0": {
+      "file": "ending_0.mp3",
+      "say": "오늘도 교과서 너머로!",
+      "hash": "75f7610d2579",
+      "sec": 2.304
+    }
+  }
+}

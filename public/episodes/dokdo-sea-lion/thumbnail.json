@@ -1,0 +1,14 @@
+{
+  "bg": "assets/bg_sea.png",
+  "dim": 80,
+  "sprites": [
+    {"src": "assets/dokdo.png", "x": 135, "y": 258, "scale": 2},
+    {"src": "assets/rock.png", "x": 92, "y": 414, "scale": 3},
+    {"src": "assets/sealion.png", "x": 92, "y": 366, "scale": 4},
+    {"src": "brand/hero_idle.png", "x": 214, "y": 378, "scale": 4}
+  ],
+  "title": ["독도에", "바다사자가", "살았다고?"],
+  "highlight": ["바다사자"],
+  "title_y": 66,
+  "size": 36
+}

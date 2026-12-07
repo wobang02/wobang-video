@@ -9,6 +9,15 @@ RENDERS = ROOT / "renders"
 _BIN = ROOT / "node_modules" / "@remotion" / "compositor-win32-x64-msvc"  # ffmpeg bundled with Remotion
 FFMPEG, FFPROBE = str(_BIN / "ffmpeg.exe"), str(_BIN / "ffprobe.exe")
 
+
+def render_path(slug, root=None):
+    """renders/NN-<slug>.mp4 once package.py has numbered it, else renders/<slug>.mp4."""
+    import re
+    root = root or RENDERS
+    pat = re.compile(r"\d+-" + re.escape(slug) + r"\.mp4")
+    numbered = [p for p in root.glob(f"*-{slug}.mp4") if pat.fullmatch(p.name)] if root.exists() else []
+    return numbered[0] if numbered else root / f"{slug}.mp4"
+
 # Fixed channel spec (brand/STYLE_GUIDE.md)
 FPS, WIDTH, HEIGHT = 30, 1080, 1920
 MIN_S, MAX_S = 45.0, 55.0

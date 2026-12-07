@@ -1,0 +1,14 @@
+{
+  "bg": "assets/bg_wall.png",
+  "dim": 90,
+  "sprites": [
+    {"src": "assets/board.png", "x": 135, "y": 290, "scale": 1},
+    {"src": "assets/hl_triple20.png", "x": 135, "y": 290, "scale": 1},
+    {"src": "assets/dart_stuck.png", "x": 135, "y": 247, "scale": 3},
+    {"src": "brand/hero_idle.png", "x": 222, "y": 368, "scale": 4}
+  ],
+  "title": ["다트 최고점", "가운데일까?"],
+  "highlight": ["최고점"],
+  "title_y": 72,
+  "size": 36
+}

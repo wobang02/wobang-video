@@ -1,0 +1,4697 @@
+{
+  "episode": "dart-scoring",
+  "fps": 30,
+  "durationInFrames": 1593,
+  "knowledge": "다트 한 개 최고점은 트리플 20의 60점\n3개 모두 넣으면 180점",
+  "topic": "다트 한 개 최고점, 가운데일까?",
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "dur": 113,
+      "bg": "episodes/dart-scoring/assets/bg_wall.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/board.png",
+          "x": 135,
+          "y": 150,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "20",
+          "size": 9,
+          "color": "W",
+          "x": 135.0,
+          "y": 69.0,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "1",
+          "size": 9,
+          "color": "W",
+          "x": 160.03,
+          "y": 72.96,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "18",
+          "size": 9,
+          "color": "W",
+          "x": 182.61,
+          "y": 84.47,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "4",
+          "size": 9,
+          "color": "W",
+          "x": 200.53,
+          "y": 102.39,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "13",
+          "size": 9,
+          "color": "W",
+          "x": 212.04,
+          "y": 124.97,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "6",
+          "size": 9,
+          "color": "W",
+          "x": 216.0,
+          "y": 150.0,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "10",
+          "size": 9,
+          "color": "W",
+          "x": 212.04,
+          "y": 175.03,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "15",
+          "size": 9,
+          "color": "W",
+          "x": 200.53,
+          "y": 197.61,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "2",
+          "size": 9,
+          "color": "W",
+          "x": 182.61,
+          "y": 215.53,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "17",
+          "size": 9,
+          "color": "W",
+          "x": 160.03,
+          "y": 227.04,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "3",
+          "size": 9,
+          "color": "W",
+          "x": 135.0,
+          "y": 231.0,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "19",
+          "size": 9,
+          "color": "W",
+          "x": 109.97,
+          "y": 227.04,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "7",
+          "size": 9,
+          "color": "W",
+          "x": 87.39,
+          "y": 215.53,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "16",
+          "size": 9,
+          "color": "W",
+          "x": 69.47,
+          "y": 197.61,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "8",
+          "size": 9,
+          "color": "W",
+          "x": 57.96,
+          "y": 175.03,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "11",
+          "size": 9,
+          "color": "W",
+          "x": 54.0,
+          "y": 150.0,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "14",
+          "size": 9,
+          "color": "W",
+          "x": 57.96,
+          "y": 124.97,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "9",
+          "size": 9,
+          "color": "W",
+          "x": 69.47,
+          "y": 102.39,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "12",
+          "size": 9,
+          "color": "W",
+          "x": 87.39,
+          "y": 84.47,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "5",
+          "size": 9,
+          "color": "W",
+          "x": 109.97,
+          "y": 72.96,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 34,
+          "y": 254,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/dart_side.png",
+          "scale": 2,
+          "rot": -47.3,
+          "keys": [
+            {
+              "x": 33.0,
+              "y": 260.6,
+              "opacity": 0,
+              "f": 9
+            },
+            {
+              "opacity": 1,
+              "f": 11
+            },
+            {
+              "x": 99.7,
+              "y": 188.2,
+              "f": 35
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 135,
+          "y": 124,
+          "loop": "twinkle",
+          "keys": [
+            {
+              "scale": 0,
+              "opacity": 1,
+              "f": 36
+            },
+            {
+              "scale": 4,
+              "f": 42
+            },
+            {
+              "scale": 3,
+              "f": 47
+            }
+          ]
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "id": "basics",
+      "from": 113,
+      "dur": 217,
+      "bg": "episodes/dart-scoring/assets/bg_wall.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/board.png",
+          "keys": [
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "x": 96,
+              "y": 160,
+              "scale": 1,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_num20.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 23
+            },
+            {
+              "opacity": 1,
+              "f": 25
+            },
+            {
+              "opacity": 1,
+              "f": 34
+            },
+            {
+              "opacity": 0,
+              "f": 40
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "x": 96,
+              "y": 160,
+              "scale": 1,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_num1.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 27
+            },
+            {
+              "opacity": 1,
+              "f": 29
+            },
+            {
+              "opacity": 1,
+              "f": 38
+            },
+            {
+              "opacity": 0,
+              "f": 44
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "x": 96,
+              "y": 160,
+              "scale": 1,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_num18.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 30
+            },
+            {
+              "opacity": 1,
+              "f": 32
+            },
+            {
+              "opacity": 1,
+              "f": 41
+            },
+            {
+              "opacity": 0,
+              "f": 47
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "x": 96,
+              "y": 160,
+              "scale": 1,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_num4.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 34
+            },
+            {
+              "opacity": 1,
+              "f": 36
+            },
+            {
+              "opacity": 1,
+              "f": 45
+            },
+            {
+              "opacity": 0,
+              "f": 51
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "x": 96,
+              "y": 160,
+              "scale": 1,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_num13.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 38
+            },
+            {
+              "opacity": 1,
+              "f": 40
+            },
+            {
+              "opacity": 1,
+              "f": 48
+            },
+            {
+              "opacity": 0,
+              "f": 54
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "x": 96,
+              "y": 160,
+              "scale": 1,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_num6.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 41
+            },
+            {
+              "opacity": 1,
+              "f": 43
+            },
+            {
+              "opacity": 1,
+              "f": 52
+            },
+            {
+              "opacity": 0,
+              "f": 58
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "x": 96,
+              "y": 160,
+              "scale": 1,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_num10.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 45
+            },
+            {
+              "opacity": 1,
+              "f": 47
+            },
+            {
+              "opacity": 1,
+              "f": 56
+            },
+            {
+              "opacity": 0,
+              "f": 62
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "x": 96,
+              "y": 160,
+              "scale": 1,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_num15.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 48
+            },
+            {
+              "opacity": 1,
+              "f": 50
+            },
+            {
+              "opacity": 1,
+              "f": 59
+            },
+            {
+              "opacity": 0,
+              "f": 65
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "x": 96,
+              "y": 160,
+              "scale": 1,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_num2.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 52
+            },
+            {
+              "opacity": 1,
+              "f": 54
+            },
+            {
+              "opacity": 1,
+              "f": 63
+            },
+            {
+              "opacity": 0,
+              "f": 69
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "x": 96,
+              "y": 160,
+              "scale": 1,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_num17.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 56
+            },
+            {
+              "opacity": 1,
+              "f": 58
+            },
+            {
+              "opacity": 1,
+              "f": 66
+            },
+            {
+              "opacity": 0,
+              "f": 72
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "x": 96,
+              "y": 160,
+              "scale": 1,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_num3.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 59
+            },
+            {
+              "opacity": 1,
+              "f": 61
+            },
+            {
+              "opacity": 1,
+              "f": 70
+            },
+            {
+              "opacity": 0,
+              "f": 76
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "x": 96,
+              "y": 160,
+              "scale": 1,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_num19.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 63
+            },
+            {
+              "opacity": 1,
+              "f": 65
+            },
+            {
+              "opacity": 1,
+              "f": 74
+            },
+            {
+              "opacity": 0,
+              "f": 80
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "x": 96,
+              "y": 160,
+              "scale": 1,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_num7.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 66
+            },
+            {
+              "opacity": 1,
+              "f": 68
+            },
+            {
+              "opacity": 1,
+              "f": 77
+            },
+            {
+              "opacity": 0,
+              "f": 83
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "x": 96,
+              "y": 160,
+              "scale": 1,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_num16.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 70
+            },
+            {
+              "opacity": 1,
+              "f": 72
+            },
+            {
+              "opacity": 1,
+              "f": 81
+            },
+            {
+              "opacity": 0,
+              "f": 87
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "x": 96,
+              "y": 160,
+              "scale": 1,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_num8.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 74
+            },
+            {
+              "opacity": 1,
+              "f": 76
+            },
+            {
+              "opacity": 1,
+              "f": 84
+            },
+            {
+              "opacity": 0,
+              "f": 90
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "x": 96,
+              "y": 160,
+              "scale": 1,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_num11.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 77
+            },
+            {
+              "opacity": 1,
+              "f": 79
+            },
+            {
+              "opacity": 1,
+              "f": 88
+            },
+            {
+              "opacity": 0,
+              "f": 94
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "x": 96,
+              "y": 160,
+              "scale": 1,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_num14.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 81
+            },
+            {
+              "opacity": 1,
+              "f": 83
+            },
+            {
+              "opacity": 1,
+              "f": 92
+            },
+            {
+              "opacity": 0,
+              "f": 98
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "x": 96,
+              "y": 160,
+              "scale": 1,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_num9.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 84
+            },
+            {
+              "opacity": 1,
+              "f": 86
+            },
+            {
+              "opacity": 1,
+              "f": 95
+            },
+            {
+              "opacity": 0,
+              "f": 101
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "x": 96,
+              "y": 160,
+              "scale": 1,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_num12.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 88
+            },
+            {
+              "opacity": 1,
+              "f": 90
+            },
+            {
+              "opacity": 1,
+              "f": 99
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "opacity": 0,
+              "f": 105
+            },
+            {
+              "x": 96,
+              "y": 160,
+              "scale": 1,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_num5.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 92
+            },
+            {
+              "opacity": 1,
+              "f": 94
+            },
+            {
+              "opacity": 1,
+              "f": 102
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "opacity": 0,
+              "f": 108
+            },
+            {
+              "x": 96,
+              "y": 160,
+              "scale": 1,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_num20.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 100
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "opacity": 0.8,
+              "f": 104
+            },
+            {
+              "x": 96,
+              "y": 160,
+              "scale": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 118
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_num1.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 100
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "opacity": 0.8,
+              "f": 104
+            },
+            {
+              "x": 96,
+              "y": 160,
+              "scale": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 118
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_num18.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 100
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "opacity": 0.8,
+              "f": 104
+            },
+            {
+              "x": 96,
+              "y": 160,
+              "scale": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 118
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_num4.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 100
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "opacity": 0.8,
+              "f": 104
+            },
+            {
+              "x": 96,
+              "y": 160,
+              "scale": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 118
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_num13.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 100
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "opacity": 0.8,
+              "f": 104
+            },
+            {
+              "x": 96,
+              "y": 160,
+              "scale": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 118
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_num6.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 100
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "opacity": 0.8,
+              "f": 104
+            },
+            {
+              "x": 96,
+              "y": 160,
+              "scale": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 118
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_num10.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 100
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "opacity": 0.8,
+              "f": 104
+            },
+            {
+              "x": 96,
+              "y": 160,
+              "scale": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 118
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_num15.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 100
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "opacity": 0.8,
+              "f": 104
+            },
+            {
+              "x": 96,
+              "y": 160,
+              "scale": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 118
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_num2.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 100
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "opacity": 0.8,
+              "f": 104
+            },
+            {
+              "x": 96,
+              "y": 160,
+              "scale": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 118
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_num17.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 100
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "opacity": 0.8,
+              "f": 104
+            },
+            {
+              "x": 96,
+              "y": 160,
+              "scale": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 118
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_num3.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 100
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "opacity": 0.8,
+              "f": 104
+            },
+            {
+              "x": 96,
+              "y": 160,
+              "scale": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 118
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_num19.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 100
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "opacity": 0.8,
+              "f": 104
+            },
+            {
+              "x": 96,
+              "y": 160,
+              "scale": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 118
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_num7.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 100
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "opacity": 0.8,
+              "f": 104
+            },
+            {
+              "x": 96,
+              "y": 160,
+              "scale": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 118
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_num16.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 100
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "opacity": 0.8,
+              "f": 104
+            },
+            {
+              "x": 96,
+              "y": 160,
+              "scale": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 118
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_num8.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 100
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "opacity": 0.8,
+              "f": 104
+            },
+            {
+              "x": 96,
+              "y": 160,
+              "scale": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 118
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_num11.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 100
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "opacity": 0.8,
+              "f": 104
+            },
+            {
+              "x": 96,
+              "y": 160,
+              "scale": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 118
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_num14.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 100
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "opacity": 0.8,
+              "f": 104
+            },
+            {
+              "x": 96,
+              "y": 160,
+              "scale": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 118
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_num9.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 100
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "opacity": 0.8,
+              "f": 104
+            },
+            {
+              "x": 96,
+              "y": 160,
+              "scale": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 118
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_num12.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 100
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "opacity": 0.8,
+              "f": 104
+            },
+            {
+              "x": 96,
+              "y": 160,
+              "scale": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 118
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_num5.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 100
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "opacity": 0.8,
+              "f": 104
+            },
+            {
+              "x": 96,
+              "y": 160,
+              "scale": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 118
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "20",
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "x": 135.0,
+              "y": 69.0,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "x": 96.0,
+              "y": 79.0,
+              "scale": 1,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1",
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "x": 160.03,
+              "y": 72.96,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "x": 121.03,
+              "y": 82.96,
+              "scale": 1,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "18",
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "x": 182.61,
+              "y": 84.47,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "x": 143.61,
+              "y": 94.47,
+              "scale": 1,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "4",
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "x": 200.53,
+              "y": 102.39,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "x": 161.53,
+              "y": 112.39,
+              "scale": 1,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "13",
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "x": 212.04,
+              "y": 124.97,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "x": 173.04,
+              "y": 134.97,
+              "scale": 1,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "6",
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "x": 216.0,
+              "y": 150.0,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "x": 177.0,
+              "y": 160.0,
+              "scale": 1,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "10",
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "x": 212.04,
+              "y": 175.03,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "x": 173.04,
+              "y": 185.03,
+              "scale": 1,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "15",
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "x": 200.53,
+              "y": 197.61,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "x": 161.53,
+              "y": 207.61,
+              "scale": 1,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2",
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "x": 182.61,
+              "y": 215.53,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "x": 143.61,
+              "y": 225.53,
+              "scale": 1,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "17",
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "x": 160.03,
+              "y": 227.04,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "x": 121.03,
+              "y": 237.04,
+              "scale": 1,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3",
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "x": 135.0,
+              "y": 231.0,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "x": 96.0,
+              "y": 241.0,
+              "scale": 1,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "19",
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "x": 109.97,
+              "y": 227.04,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "x": 70.97,
+              "y": 237.04,
+              "scale": 1,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "7",
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "x": 87.39,
+              "y": 215.53,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "x": 48.39,
+              "y": 225.53,
+              "scale": 1,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "16",
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "x": 69.47,
+              "y": 197.61,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "x": 30.47,
+              "y": 207.61,
+              "scale": 1,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "8",
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "x": 57.96,
+              "y": 175.03,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "x": 18.96,
+              "y": 185.03,
+              "scale": 1,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "11",
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "x": 54.0,
+              "y": 150.0,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "x": 15.0,
+              "y": 160.0,
+              "scale": 1,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "14",
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "x": 57.96,
+              "y": 124.97,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "x": 18.96,
+              "y": 134.97,
+              "scale": 1,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "9",
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "x": 69.47,
+              "y": 102.39,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "x": 30.47,
+              "y": 112.39,
+              "scale": 1,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "12",
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "x": 87.39,
+              "y": 84.47,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "x": 48.39,
+              "y": 94.47,
+              "scale": 1,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "5",
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "x": 109.97,
+              "y": 72.96,
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "x": 70.97,
+              "y": 82.96,
+              "scale": 1,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/chalkboard.png",
+          "x": 228,
+          "y": 112,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 119
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 123
+            },
+            {
+              "scale": 1.0,
+              "f": 128
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "×2",
+          "size": 16,
+          "color": "y",
+          "x": 212,
+          "y": 120,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 121
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 125
+            },
+            {
+              "scale": 1.0,
+              "f": 129
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "×3",
+          "size": 16,
+          "color": "y",
+          "x": 245,
+          "y": 120,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 127
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 131
+            },
+            {
+              "scale": 1.0,
+              "f": 135
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 228,
+          "y": 254,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 254,
+              "f": 119
+            },
+            {
+              "y": 248,
+              "f": 125
+            },
+            {
+              "y": 254,
+              "f": 131
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 232,
+          "volume": 0.2
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "from": 330,
+      "dur": 210,
+      "bg": "episodes/dart-scoring/assets/bg_wall.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/board.png",
+          "keys": [
+            {
+              "x": 135,
+              "y": 165,
+              "scale": 2,
+              "f": 0
+            },
+            {
+              "x": 135,
+              "y": 165,
+              "scale": 2,
+              "f": 83
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 101
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "20",
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "x": 135.0,
+              "y": 3.0,
+              "scale": 2,
+              "f": 0
+            },
+            {
+              "x": 135.0,
+              "y": 3.0,
+              "scale": 2,
+              "f": 83
+            },
+            {
+              "opacity": 0,
+              "f": 95
+            },
+            {
+              "x": 135.0,
+              "y": 69.0,
+              "scale": 1,
+              "f": 101
+            },
+            {
+              "opacity": 1,
+              "f": 101
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1",
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "x": 185.06,
+              "y": 10.93,
+              "scale": 2,
+              "f": 0
+            },
+            {
+              "x": 185.06,
+              "y": 10.93,
+              "scale": 2,
+              "f": 83
+            },
+            {
+              "opacity": 0,
+              "f": 95
+            },
+            {
+              "x": 160.03,
+              "y": 72.96,
+              "scale": 1,
+              "f": 101
+            },
+            {
+              "opacity": 1,
+              "f": 101
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "18",
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "x": 230.22,
+              "y": 33.94,
+              "scale": 2,
+              "f": 0
+            },
+            {
+              "x": 230.22,
+              "y": 33.94,
+              "scale": 2,
+              "f": 83
+            },
+            {
+              "opacity": 0,
+              "f": 95
+            },
+            {
+              "x": 182.61,
+              "y": 84.47,
+              "scale": 1,
+              "f": 101
+            },
+            {
+              "opacity": 1,
+              "f": 101
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "4",
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "x": 266.06,
+              "y": 69.78,
+              "scale": 2,
+              "f": 0
+            },
+            {
+              "x": 266.06,
+              "y": 69.78,
+              "scale": 2,
+              "f": 83
+            },
+            {
+              "x": 200.53,
+              "y": 102.39,
+              "scale": 1,
+              "f": 101
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "13",
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "x": 289.07,
+              "y": 114.94,
+              "scale": 2,
+              "f": 0
+            },
+            {
+              "x": 289.07,
+              "y": 114.94,
+              "scale": 2,
+              "f": 83
+            },
+            {
+              "x": 212.04,
+              "y": 124.97,
+              "scale": 1,
+              "f": 101
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "6",
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "x": 297.0,
+              "y": 165.0,
+              "scale": 2,
+              "f": 0
+            },
+            {
+              "x": 297.0,
+              "y": 165.0,
+              "scale": 2,
+              "f": 83
+            },
+            {
+              "x": 216.0,
+              "y": 150.0,
+              "scale": 1,
+              "f": 101
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "10",
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "x": 289.07,
+              "y": 215.06,
+              "scale": 2,
+              "f": 0
+            },
+            {
+              "x": 289.07,
+              "y": 215.06,
+              "scale": 2,
+              "f": 83
+            },
+            {
+              "x": 212.04,
+              "y": 175.03,
+              "scale": 1,
+              "f": 101
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "15",
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "x": 266.06,
+              "y": 260.22,
+              "scale": 2,
+              "f": 0
+            },
+            {
+              "x": 266.06,
+              "y": 260.22,
+              "scale": 2,
+              "f": 83
+            },
+            {
+              "x": 200.53,
+              "y": 197.61,
+              "scale": 1,
+              "f": 101
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2",
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "x": 230.22,
+              "y": 296.06,
+              "scale": 2,
+              "f": 0
+            },
+            {
+              "x": 230.22,
+              "y": 296.06,
+              "scale": 2,
+              "f": 83
+            },
+            {
+              "x": 182.61,
+              "y": 215.53,
+              "scale": 1,
+              "f": 101
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "17",
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "x": 185.06,
+              "y": 319.07,
+              "scale": 2,
+              "f": 0
+            },
+            {
+              "x": 185.06,
+              "y": 319.07,
+              "scale": 2,
+              "f": 83
+            },
+            {
+              "x": 160.03,
+              "y": 227.04,
+              "scale": 1,
+              "f": 101
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3",
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "x": 135.0,
+              "y": 327.0,
+              "scale": 2,
+              "f": 0
+            },
+            {
+              "x": 135.0,
+              "y": 327.0,
+              "scale": 2,
+              "f": 83
+            },
+            {
+              "x": 135.0,
+              "y": 231.0,
+              "scale": 1,
+              "f": 101
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "19",
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "x": 84.94,
+              "y": 319.07,
+              "scale": 2,
+              "f": 0
+            },
+            {
+              "x": 84.94,
+              "y": 319.07,
+              "scale": 2,
+              "f": 83
+            },
+            {
+              "x": 109.97,
+              "y": 227.04,
+              "scale": 1,
+              "f": 101
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "7",
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "x": 39.78,
+              "y": 296.06,
+              "scale": 2,
+              "f": 0
+            },
+            {
+              "x": 39.78,
+              "y": 296.06,
+              "scale": 2,
+              "f": 83
+            },
+            {
+              "x": 87.39,
+              "y": 215.53,
+              "scale": 1,
+              "f": 101
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "16",
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "x": 3.94,
+              "y": 260.22,
+              "scale": 2,
+              "f": 0
+            },
+            {
+              "x": 3.94,
+              "y": 260.22,
+              "scale": 2,
+              "f": 83
+            },
+            {
+              "x": 69.47,
+              "y": 197.61,
+              "scale": 1,
+              "f": 101
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "8",
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "x": -19.07,
+              "y": 215.06,
+              "scale": 2,
+              "f": 0
+            },
+            {
+              "x": -19.07,
+              "y": 215.06,
+              "scale": 2,
+              "f": 83
+            },
+            {
+              "x": 57.96,
+              "y": 175.03,
+              "scale": 1,
+              "f": 101
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "11",
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "x": -27.0,
+              "y": 165.0,
+              "scale": 2,
+              "f": 0
+            },
+            {
+              "x": -27.0,
+              "y": 165.0,
+              "scale": 2,
+              "f": 83
+            },
+            {
+              "x": 54.0,
+              "y": 150.0,
+              "scale": 1,
+              "f": 101
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "14",
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "x": -19.07,
+              "y": 114.94,
+              "scale": 2,
+              "f": 0
+            },
+            {
+              "x": -19.07,
+              "y": 114.94,
+              "scale": 2,
+              "f": 83
+            },
+            {
+              "x": 57.96,
+              "y": 124.97,
+              "scale": 1,
+              "f": 101
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "9",
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "x": 3.94,
+              "y": 69.78,
+              "scale": 2,
+              "f": 0
+            },
+            {
+              "x": 3.94,
+              "y": 69.78,
+              "scale": 2,
+              "f": 83
+            },
+            {
+              "x": 69.47,
+              "y": 102.39,
+              "scale": 1,
+              "f": 101
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "12",
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "x": 39.78,
+              "y": 33.94,
+              "scale": 2,
+              "f": 0
+            },
+            {
+              "x": 39.78,
+              "y": 33.94,
+              "scale": 2,
+              "f": 83
+            },
+            {
+              "opacity": 0,
+              "f": 95
+            },
+            {
+              "x": 87.39,
+              "y": 84.47,
+              "scale": 1,
+              "f": 101
+            },
+            {
+              "opacity": 1,
+              "f": 101
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "5",
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "x": 84.94,
+              "y": 10.93,
+              "scale": 2,
+              "f": 0
+            },
+            {
+              "x": 84.94,
+              "y": 10.93,
+              "scale": 2,
+              "f": 83
+            },
+            {
+              "opacity": 0,
+              "f": 95
+            },
+            {
+              "x": 109.97,
+              "y": 72.96,
+              "scale": 1,
+              "f": 101
+            },
+            {
+              "opacity": 1,
+              "f": 101
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_bull50.png",
+          "keys": [
+            {
+              "x": 135,
+              "y": 165,
+              "scale": 2,
+              "f": 0
+            },
+            {
+              "opacity": 0,
+              "f": 11
+            },
+            {
+              "opacity": 1,
+              "f": 12
+            },
+            {
+              "opacity": 0,
+              "f": 29
+            },
+            {
+              "x": 135,
+              "y": 165,
+              "scale": 2,
+              "f": 83
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 101
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/dart_stuck.png",
+          "keys": [
+            {
+              "x": 135,
+              "y": 165,
+              "scale": 2,
+              "f": 0
+            },
+            {
+              "opacity": 0,
+              "f": 11
+            },
+            {
+              "opacity": 1,
+              "f": 12
+            },
+            {
+              "x": 135,
+              "y": 165,
+              "scale": 2,
+              "f": 83
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "scale": 1,
+              "f": 101
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/chalkboard.png",
+          "x": 222,
+          "y": 96,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 15
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 20
+            },
+            {
+              "scale": 1.0,
+              "f": 25
+            },
+            {
+              "opacity": 1,
+              "f": 83
+            },
+            {
+              "opacity": 0,
+              "f": 89
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "불스아이",
+          "size": 11,
+          "color": "W",
+          "x": 222,
+          "y": 94,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 19
+            },
+            {
+              "opacity": 1,
+              "f": 25
+            },
+            {
+              "opacity": 1,
+              "f": 83
+            },
+            {
+              "opacity": 0,
+              "f": 89
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "50점",
+          "size": 16,
+          "color": "y",
+          "x": 222,
+          "y": 110,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 20
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 25
+            },
+            {
+              "scale": 1.0,
+              "f": 29
+            },
+            {
+              "opacity": 1,
+              "f": 83
+            },
+            {
+              "opacity": 0,
+              "f": 89
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 34,
+          "y": 254,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 254,
+              "f": 47
+            },
+            {
+              "y": 258,
+              "f": 53
+            },
+            {
+              "y": 254,
+              "f": 59
+            },
+            {
+              "y": 258,
+              "f": 65
+            },
+            {
+              "y": 254,
+              "f": 71
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 108,
+          "y": 98,
+          "loop": "float",
+          "keys": [
+            {
+              "scale": 0,
+              "opacity": 1,
+              "f": 104
+            },
+            {
+              "scale": 3,
+              "f": 108
+            },
+            {
+              "scale": 2,
+              "f": 113
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 135,
+          "y": 88,
+          "loop": "float",
+          "keys": [
+            {
+              "scale": 0,
+              "opacity": 1,
+              "f": 108
+            },
+            {
+              "scale": 3,
+              "f": 113
+            },
+            {
+              "scale": 2,
+              "f": 118
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 162,
+          "y": 98,
+          "loop": "float",
+          "keys": [
+            {
+              "scale": 0,
+              "opacity": 1,
+              "f": 113
+            },
+            {
+              "scale": 3,
+              "f": 118
+            },
+            {
+              "scale": 2,
+              "f": 122
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 341,
+          "volume": 0.2
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 434,
+          "volume": 0.2
+        }
+      ]
+    },
+    {
+      "id": "explain",
+      "from": 540,
+      "dur": 656,
+      "bg": "episodes/dart-scoring/assets/bg_wall.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/board.png",
+          "x": 96,
+          "y": 160,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_single20.png",
+          "x": 96,
+          "y": 160,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 10
+            },
+            {
+              "opacity": 1,
+              "f": 11
+            },
+            {
+              "opacity": 0.15,
+              "f": 18
+            },
+            {
+              "opacity": 1,
+              "f": 24
+            },
+            {
+              "opacity": 0.15,
+              "f": 31
+            },
+            {
+              "opacity": 1,
+              "f": 38
+            },
+            {
+              "opacity": 0.55,
+              "f": 52
+            },
+            {
+              "opacity": 0.55,
+              "f": 121
+            },
+            {
+              "opacity": 0,
+              "f": 129
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_double20.png",
+          "x": 96,
+          "y": 160,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 124
+            },
+            {
+              "opacity": 1,
+              "f": 125
+            },
+            {
+              "opacity": 0.15,
+              "f": 132
+            },
+            {
+              "opacity": 1,
+              "f": 138
+            },
+            {
+              "opacity": 0.15,
+              "f": 145
+            },
+            {
+              "opacity": 1,
+              "f": 152
+            },
+            {
+              "opacity": 0.55,
+              "f": 166
+            },
+            {
+              "opacity": 0.55,
+              "f": 238
+            },
+            {
+              "opacity": 0,
+              "f": 246
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_triple20.png",
+          "x": 96,
+          "y": 160,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 241
+            },
+            {
+              "opacity": 1,
+              "f": 242
+            },
+            {
+              "opacity": 0.15,
+              "f": 249
+            },
+            {
+              "opacity": 1,
+              "f": 255
+            },
+            {
+              "opacity": 0.15,
+              "f": 262
+            },
+            {
+              "opacity": 1,
+              "f": 269
+            },
+            {
+              "opacity": 0.55,
+              "f": 283
+            },
+            {
+              "opacity": 0.55,
+              "f": 356
+            },
+            {
+              "opacity": 0,
+              "f": 364
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_bull25.png",
+          "x": 96,
+          "y": 160,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 359
+            },
+            {
+              "opacity": 1,
+              "f": 360
+            },
+            {
+              "opacity": 0.15,
+              "f": 367
+            },
+            {
+              "opacity": 1,
+              "f": 373
+            },
+            {
+              "opacity": 0.15,
+              "f": 380
+            },
+            {
+              "opacity": 1,
+              "f": 387
+            },
+            {
+              "opacity": 0.55,
+              "f": 401
+            },
+            {
+              "opacity": 0.55,
+              "f": 431
+            },
+            {
+              "opacity": 0,
+              "f": 438
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_bull50.png",
+          "x": 96,
+          "y": 160,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 434
+            },
+            {
+              "opacity": 1,
+              "f": 435
+            },
+            {
+              "opacity": 0.15,
+              "f": 442
+            },
+            {
+              "opacity": 1,
+              "f": 448
+            },
+            {
+              "opacity": 0.15,
+              "f": 455
+            },
+            {
+              "opacity": 1,
+              "f": 462
+            },
+            {
+              "opacity": 0.55,
+              "f": 476
+            },
+            {
+              "opacity": 0.55,
+              "f": 515
+            },
+            {
+              "opacity": 0,
+              "f": 523
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_sector20.png",
+          "x": 96,
+          "y": 160,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 521
+            },
+            {
+              "opacity": 1,
+              "f": 522
+            },
+            {
+              "opacity": 0.15,
+              "f": 529
+            },
+            {
+              "opacity": 1,
+              "f": 535
+            },
+            {
+              "opacity": 0.15,
+              "f": 542
+            },
+            {
+              "opacity": 1,
+              "f": 549
+            },
+            {
+              "opacity": 0.55,
+              "f": 563
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_sector1.png",
+          "x": 96,
+          "y": 160,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 548
+            },
+            {
+              "opacity": 1,
+              "f": 549
+            },
+            {
+              "opacity": 0.15,
+              "f": 556
+            },
+            {
+              "opacity": 1,
+              "f": 562
+            },
+            {
+              "opacity": 0.15,
+              "f": 569
+            },
+            {
+              "opacity": 1,
+              "f": 576
+            },
+            {
+              "opacity": 0.55,
+              "f": 590
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_sector5.png",
+          "x": 96,
+          "y": 160,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 548
+            },
+            {
+              "opacity": 1,
+              "f": 549
+            },
+            {
+              "opacity": 0.15,
+              "f": 556
+            },
+            {
+              "opacity": 1,
+              "f": 562
+            },
+            {
+              "opacity": 0.15,
+              "f": 569
+            },
+            {
+              "opacity": 1,
+              "f": 576
+            },
+            {
+              "opacity": 0.55,
+              "f": 590
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "20",
+          "size": 9,
+          "color": "W",
+          "x": 96.0,
+          "y": 79.0,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "1",
+          "size": 9,
+          "color": "W",
+          "x": 121.03,
+          "y": 82.96,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "18",
+          "size": 9,
+          "color": "W",
+          "x": 143.61,
+          "y": 94.47,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "4",
+          "size": 9,
+          "color": "W",
+          "x": 161.53,
+          "y": 112.39,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "13",
+          "size": 9,
+          "color": "W",
+          "x": 173.04,
+          "y": 134.97,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "6",
+          "size": 9,
+          "color": "W",
+          "x": 177.0,
+          "y": 160.0,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "10",
+          "size": 9,
+          "color": "W",
+          "x": 173.04,
+          "y": 185.03,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "15",
+          "size": 9,
+          "color": "W",
+          "x": 161.53,
+          "y": 207.61,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "2",
+          "size": 9,
+          "color": "W",
+          "x": 143.61,
+          "y": 225.53,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "17",
+          "size": 9,
+          "color": "W",
+          "x": 121.03,
+          "y": 237.04,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "3",
+          "size": 9,
+          "color": "W",
+          "x": 96.0,
+          "y": 241.0,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "19",
+          "size": 9,
+          "color": "W",
+          "x": 70.97,
+          "y": 237.04,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "7",
+          "size": 9,
+          "color": "W",
+          "x": 48.39,
+          "y": 225.53,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "16",
+          "size": 9,
+          "color": "W",
+          "x": 30.47,
+          "y": 207.61,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "8",
+          "size": 9,
+          "color": "W",
+          "x": 18.96,
+          "y": 185.03,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "11",
+          "size": 9,
+          "color": "W",
+          "x": 15.0,
+          "y": 160.0,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "14",
+          "size": 9,
+          "color": "W",
+          "x": 18.96,
+          "y": 134.97,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "9",
+          "size": 9,
+          "color": "W",
+          "x": 30.47,
+          "y": 112.39,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "12",
+          "size": 9,
+          "color": "W",
+          "x": 48.39,
+          "y": 94.47,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "5",
+          "size": 9,
+          "color": "W",
+          "x": 70.97,
+          "y": 82.96,
+          "scale": 1,
+          "keys": []
+        },
+        {
+          "type": "line",
+          "x1": 190,
+          "y1": 66,
+          "x2": 102,
+          "y2": 104,
+          "color": "K",
+          "width": 3,
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 1,
+              "f": 28
+            },
+            {
+              "p": 1,
+              "f": 37
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 190,
+          "y1": 66,
+          "x2": 102,
+          "y2": 104,
+          "color": "y",
+          "width": 1,
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 1,
+              "f": 28
+            },
+            {
+              "p": 1,
+              "f": 37
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "싱글 ×1",
+          "size": 12,
+          "color": "y",
+          "x": 228,
+          "y": 64,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 28
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 32
+            },
+            {
+              "scale": 1.0,
+              "f": 37
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "20×1=20",
+          "size": 11,
+          "color": "W",
+          "x": 228,
+          "y": 79,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 36
+            },
+            {
+              "opacity": 1,
+              "f": 42
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 190,
+          "y1": 106,
+          "x2": 102,
+          "y2": 90,
+          "color": "K",
+          "width": 3,
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 1,
+              "f": 124
+            },
+            {
+              "p": 1,
+              "f": 133
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 190,
+          "y1": 106,
+          "x2": 102,
+          "y2": 90,
+          "color": "y",
+          "width": 1,
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 1,
+              "f": 124
+            },
+            {
+              "p": 1,
+              "f": 133
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "더블 ×2",
+          "size": 12,
+          "color": "y",
+          "x": 228,
+          "y": 104,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 124
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 129
+            },
+            {
+              "scale": 1.0,
+              "f": 133
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "20×2=40",
+          "size": 11,
+          "color": "W",
+          "x": 228,
+          "y": 119,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 131
+            },
+            {
+              "opacity": 1,
+              "f": 137
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 190,
+          "y1": 146,
+          "x2": 101,
+          "y2": 117,
+          "color": "K",
+          "width": 3,
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 1,
+              "f": 241
+            },
+            {
+              "p": 1,
+              "f": 250
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 190,
+          "y1": 146,
+          "x2": 101,
+          "y2": 117,
+          "color": "y",
+          "width": 1,
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 1,
+              "f": 241
+            },
+            {
+              "p": 1,
+              "f": 250
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "트리플 ×3",
+          "size": 12,
+          "color": "y",
+          "x": 228,
+          "y": 144,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 241
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 246
+            },
+            {
+              "scale": 1.0,
+              "f": 250
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "20×3=60",
+          "size": 11,
+          "color": "W",
+          "x": 228,
+          "y": 159,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 248
+            },
+            {
+              "opacity": 1,
+              "f": 254
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 190,
+          "y1": 200,
+          "x2": 101,
+          "y2": 165,
+          "color": "K",
+          "width": 3,
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 1,
+              "f": 359
+            },
+            {
+              "p": 1,
+              "f": 368
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 190,
+          "y1": 200,
+          "x2": 101,
+          "y2": 165,
+          "color": "y",
+          "width": 1,
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 1,
+              "f": 359
+            },
+            {
+              "p": 1,
+              "f": 368
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "싱글 불 25",
+          "size": 12,
+          "color": "y",
+          "x": 228,
+          "y": 198,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 359
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 364
+            },
+            {
+              "scale": 1.0,
+              "f": 368
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 190,
+          "y1": 218,
+          "x2": 96,
+          "y2": 160,
+          "color": "K",
+          "width": 3,
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 1,
+              "f": 434
+            },
+            {
+              "p": 1,
+              "f": 443
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 190,
+          "y1": 218,
+          "x2": 96,
+          "y2": 160,
+          "color": "y",
+          "width": 1,
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 1,
+              "f": 434
+            },
+            {
+              "p": 1,
+              "f": 443
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "더블 불 50",
+          "size": 12,
+          "color": "y",
+          "x": 228,
+          "y": 216,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 434
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 438
+            },
+            {
+              "scale": 1.0,
+              "f": 443
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/dart_side.png",
+          "scale": 1,
+          "rot": -50.6,
+          "keys": [
+            {
+              "x": -28.9,
+              "y": 272.8,
+              "opacity": 0,
+              "f": 613
+            },
+            {
+              "opacity": 1,
+              "f": 614
+            },
+            {
+              "opacity": 1,
+              "f": 625
+            },
+            {
+              "x": 100.1,
+              "y": 115.8,
+              "f": 626
+            },
+            {
+              "opacity": 0,
+              "f": 626
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/dart_stuck.png",
+          "x": 109,
+          "y": 105,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 626
+            },
+            {
+              "opacity": 1,
+              "f": 627
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "20 → 1",
+          "size": 14,
+          "color": "R",
+          "x": 196,
+          "y": 240,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 230,
+              "f": 627
+            },
+            {
+              "opacity": 1,
+              "f": 630
+            },
+            {
+              "y": 242,
+              "f": 635
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 246,
+          "y": 254,
+          "scale": 2,
+          "keys": []
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 661,
+          "volume": 0.2
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 778,
+          "volume": 0.2
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 896,
+          "volume": 0.2
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 1055,
+          "volume": 0.2
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 1166,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "from": 1196,
+      "dur": 277,
+      "bg": "episodes/dart-scoring/assets/bg_wall.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/board.png",
+          "x": 135,
+          "y": 230,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "20",
+          "size": 9,
+          "color": "W",
+          "x": 135.0,
+          "y": 68.0,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "1",
+          "size": 9,
+          "color": "W",
+          "x": 185.06,
+          "y": 75.93,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "18",
+          "size": 9,
+          "color": "W",
+          "x": 230.22,
+          "y": 98.94,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "4",
+          "size": 9,
+          "color": "W",
+          "x": 266.06,
+          "y": 134.78,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "13",
+          "size": 9,
+          "color": "W",
+          "x": 289.07,
+          "y": 179.94,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "6",
+          "size": 9,
+          "color": "W",
+          "x": 297.0,
+          "y": 230.0,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "10",
+          "size": 9,
+          "color": "W",
+          "x": 289.07,
+          "y": 280.06,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "15",
+          "size": 9,
+          "color": "W",
+          "x": 266.06,
+          "y": 325.22,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "2",
+          "size": 9,
+          "color": "W",
+          "x": 230.22,
+          "y": 361.06,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "17",
+          "size": 9,
+          "color": "W",
+          "x": 185.06,
+          "y": 384.07,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "3",
+          "size": 9,
+          "color": "W",
+          "x": 135.0,
+          "y": 392.0,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "19",
+          "size": 9,
+          "color": "W",
+          "x": 84.94,
+          "y": 384.07,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "7",
+          "size": 9,
+          "color": "W",
+          "x": 39.78,
+          "y": 361.06,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "16",
+          "size": 9,
+          "color": "W",
+          "x": 3.94,
+          "y": 325.22,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "8",
+          "size": 9,
+          "color": "W",
+          "x": -19.07,
+          "y": 280.06,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "11",
+          "size": 9,
+          "color": "W",
+          "x": -27.0,
+          "y": 230.0,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "14",
+          "size": 9,
+          "color": "W",
+          "x": -19.07,
+          "y": 179.94,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "9",
+          "size": 9,
+          "color": "W",
+          "x": 3.94,
+          "y": 134.78,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "12",
+          "size": 9,
+          "color": "W",
+          "x": 39.78,
+          "y": 98.94,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "5",
+          "size": 9,
+          "color": "W",
+          "x": 84.94,
+          "y": 75.93,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/hl_triple20.png",
+          "x": 135,
+          "y": 230,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 10
+            },
+            {
+              "opacity": 1,
+              "f": 11
+            },
+            {
+              "opacity": 0.15,
+              "f": 18
+            },
+            {
+              "opacity": 1,
+              "f": 24
+            },
+            {
+              "opacity": 0.15,
+              "f": 31
+            },
+            {
+              "opacity": 1,
+              "f": 38
+            },
+            {
+              "opacity": 0.7,
+              "f": 52
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/dart_stuck.png",
+          "x": 135,
+          "y": 144,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 3,
+              "f": 9
+            },
+            {
+              "opacity": 1,
+              "scale": 3,
+              "f": 10
+            },
+            {
+              "scale": 2,
+              "f": 14
+            },
+            {
+              "opacity": 1,
+              "f": 103
+            },
+            {
+              "opacity": 0,
+              "f": 105
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "60",
+          "size": 32,
+          "color": "y",
+          "x": 205,
+          "y": 134,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 12
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 16
+            },
+            {
+              "scale": 1.0,
+              "f": 20
+            },
+            {
+              "opacity": 1,
+              "f": 103
+            },
+            {
+              "opacity": 0,
+              "f": 109
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/chalkboard.png",
+          "x": 218,
+          "y": 252,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "불스아이",
+          "size": 11,
+          "color": "w",
+          "x": 218,
+          "y": 246,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 28
+            },
+            {
+              "opacity": 1,
+              "f": 34
+            },
+            {
+              "opacity": 1,
+              "f": 161
+            },
+            {
+              "opacity": 0,
+              "f": 167
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "50점",
+          "size": 14,
+          "color": "w",
+          "x": 218,
+          "y": 262,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 28
+            },
+            {
+              "opacity": 1,
+              "f": 34
+            },
+            {
+              "opacity": 1,
+              "f": 161
+            },
+            {
+              "opacity": 0,
+              "f": 167
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "60×3",
+          "size": 13,
+          "color": "W",
+          "x": 218,
+          "y": 244,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 170
+            },
+            {
+              "opacity": 1,
+              "f": 176
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "=180",
+          "size": 13,
+          "color": "y",
+          "x": 218,
+          "y": 261,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 176
+            },
+            {
+              "opacity": 1,
+              "f": 182
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/dart_stuck.png",
+          "x": 127,
+          "y": 146,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 3,
+              "f": 112
+            },
+            {
+              "opacity": 1,
+              "scale": 3,
+              "f": 113
+            },
+            {
+              "scale": 2,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/dart_stuck.png",
+          "x": 143,
+          "y": 144,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 3,
+              "f": 122
+            },
+            {
+              "opacity": 1,
+              "scale": 3,
+              "f": 123
+            },
+            {
+              "scale": 2,
+              "f": 127
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/dart-scoring/assets/dart_stuck.png",
+          "x": 135,
+          "y": 142,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 3,
+              "f": 130
+            },
+            {
+              "opacity": 1,
+              "scale": 3,
+              "f": 131
+            },
+            {
+              "scale": 2,
+              "f": 135
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "180",
+          "size": 36,
+          "color": "y",
+          "x": 205,
+          "y": 134,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 245
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 249
+            },
+            {
+              "scale": 1.0,
+              "f": 254
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 34,
+          "y": 254,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": -20
+            },
+            {
+              "opacity": 1,
+              "f": -19
+            },
+            {
+              "opacity": 1,
+              "f": 245
+            },
+            {
+              "opacity": 0,
+              "f": 246
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "cheer",
+          "x": 34,
+          "y": 254,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 245
+            },
+            {
+              "opacity": 1,
+              "f": 246
+            }
+          ],
+          "loop": "bob"
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 1206,
+          "volume": 0.2
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 1309,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 1319,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 1327,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 1441,
+          "volume": 0.22
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "from": 1473,
+      "dur": 120,
+      "bg": "episodes/dart-scoring/assets/bg_wall.png",
+      "objects": [],
+      "sfx": []
+    }
+  ],
+  "lines": [
+    {
+      "scene": "hook",
+      "from": 3,
+      "dur": 107,
+      "text": "다트 한 개 최고점,\n가운데일까요?",
+      "hl": [
+        "최고점"
+      ],
+      "audio": "episodes/dart-scoring/audio/hook_0.mp3",
+      "speechDur": 96
+    },
+    {
+      "scene": "basics",
+      "from": 123,
+      "dur": 115,
+      "text": "다트판엔 1부터 20까지\n숫자가 둘러 있어요.",
+      "hl": [
+        "1부터 20까지"
+      ],
+      "audio": "episodes/dart-scoring/audio/basics_0.mp3",
+      "speechDur": 107
+    },
+    {
+      "scene": "basics",
+      "from": 238,
+      "dur": 89,
+      "text": "점수는 곱셈으로\n계산해요.",
+      "hl": [
+        "곱셈"
+      ],
+      "audio": "episodes/dart-scoring/audio/basics_1.mp3",
+      "speechDur": 78
+    },
+    {
+      "scene": "twist",
+      "from": 341,
+      "dur": 99,
+      "text": "한가운데 불스아이는\n50점이에요.",
+      "hl": [
+        "불스아이"
+      ],
+      "audio": "episodes/dart-scoring/audio/twist_0.mp3",
+      "speechDur": 92
+    },
+    {
+      "scene": "twist",
+      "from": 440,
+      "dur": 97,
+      "text": "그런데 이보다\n높은 칸이 있어요.",
+      "hl": [
+        "높은 칸"
+      ],
+      "audio": "episodes/dart-scoring/audio/twist_1.mp3",
+      "speechDur": 83
+    },
+    {
+      "scene": "explain",
+      "from": 550,
+      "dur": 117,
+      "text": "넓은 칸은 싱글,\n적힌 숫자 그대로예요.",
+      "hl": [
+        "싱글"
+      ],
+      "audio": "episodes/dart-scoring/audio/explain_0.mp3",
+      "speechDur": 109
+    },
+    {
+      "scene": "explain",
+      "from": 667,
+      "dur": 117,
+      "text": "맨 바깥 좁은 링은 더블,\n숫자의 2배예요.",
+      "hl": [
+        "더블",
+        "2배"
+      ],
+      "audio": "episodes/dart-scoring/audio/explain_1.mp3",
+      "speechDur": 109
+    },
+    {
+      "scene": "explain",
+      "from": 784,
+      "dur": 118,
+      "text": "안쪽 좁은 링은 트리플,\n숫자의 3배예요.",
+      "hl": [
+        "트리플",
+        "3배"
+      ],
+      "audio": "episodes/dart-scoring/audio/explain_2.mp3",
+      "speechDur": 111
+    },
+    {
+      "scene": "explain",
+      "from": 902,
+      "dur": 159,
+      "text": "초록 고리는 싱글 불 25점,\n빨간 점은 더블 불 50점!",
+      "hl": [
+        "25점",
+        "50점"
+      ],
+      "audio": "episodes/dart-scoring/audio/explain_3.mp3",
+      "speechDur": 151
+    },
+    {
+      "scene": "explain",
+      "from": 1061,
+      "dur": 132,
+      "text": "20 양옆엔 1과 5,\n빗나가면 손해가 커요.",
+      "hl": [
+        "1과 5"
+      ],
+      "audio": "episodes/dart-scoring/audio/explain_4.mp3",
+      "speechDur": 122
+    },
+    {
+      "scene": "answer",
+      "from": 1206,
+      "dur": 127,
+      "text": "그래서 한 개 최고점은\n트리플 20, 60점이에요!",
+      "hl": [
+        "60점"
+      ],
+      "audio": "episodes/dart-scoring/audio/answer_0.mp3",
+      "speechDur": 120
+    },
+    {
+      "scene": "answer",
+      "from": 1333,
+      "dur": 137,
+      "text": "3개 다 넣으면 180점,\n규칙상 최고예요.",
+      "hl": [
+        "180점"
+      ],
+      "audio": "episodes/dart-scoring/audio/answer_1.mp3",
+      "speechDur": 126
+    },
+    {
+      "scene": "ending",
+      "from": 1503,
+      "dur": 87,
+      "text": "오늘도 교과서 너머로!",
+      "hl": [],
+      "audio": "episodes/dart-scoring/audio/ending_0.mp3",
+      "speechDur": 69
+    }
+  ]
+}

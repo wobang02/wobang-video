@@ -1,0 +1,85 @@
+{
+  "voice": "ko-KR-SunHiNeural",
+  "rate": "+12%",
+  "engine": "edge-tts",
+  "clips": {
+    "hook_0": {
+      "file": "hook_0.mp3",
+      "say": "조선 시대에도 계산기가 있었다고?",
+      "hash": "7923dea4e58e",
+      "sec": 2.856
+    },
+    "basics_0": {
+      "file": "basics_0.mp3",
+      "say": "네, 산가지라는 막대가 있었어요.",
+      "hash": "59aa1efdea36",
+      "sec": 3.264
+    },
+    "basics_1": {
+      "file": "basics_1.mp3",
+      "say": "기계 말고, 사람이 막대를 옮겨 셈하는 도구예요.",
+      "hash": "27b79276691a",
+      "sec": 3.888
+    },
+    "twist_0": {
+      "file": "twist_0.mp3",
+      "say": "그런데 나란히 놓인 막대 세 개는 무슨 수일까요?",
+      "hash": "1ea4f1ddf23c",
+      "sec": 3.624
+    },
+    "twist_1": {
+      "file": "twist_1.mp3",
+      "say": "삼도, 십이도, 이십일도, 백십일도 될 수 있어요.",
+      "hash": "96d2fbfafc2a",
+      "sec": 4.896
+    },
+    "explain_0": {
+      "file": "explain_0.mp3",
+      "say": "일부터 오까지는 막대 개수, 육부터는 방향이 다른 막대가 오예요.",
+      "hash": "7a5e737b0426",
+      "sec": 4.992
+    },
+    "explain_1": {
+      "file": "explain_1.mp3",
+      "say": "그리고 자리마다 세로, 가로를 번갈아 놓았어요.",
+      "hash": "e837ece8e92b",
+      "sec": 3.792
+    },
+    "explain_2": {
+      "file": "explain_2.mp3",
+      "say": "일과 백의 자리는 세로, 십과 천의 자리는 가로예요.",
+      "hash": "c5e256a0dd91",
+      "sec": 4.2
+    },
+    "explain_3": {
+      "file": "explain_3.mp3",
+      "say": "영은 기호 없이 그 자리를 비워 뒀어요.",
+      "hash": "0dd6e71ff219",
+      "sec": 3.504
+    },
+    "explain_4": {
+      "file": "explain_4.mp3",
+      "say": "모양이 번갈아 바뀌니 빈자리도 잘 보였죠.",
+      "hash": "5d89c223ab23",
+      "sec": 3.504
+    },
+    "answer_0": {
+      "file": "answer_0.mp3",
+      "say": "초등 수학의 자릿값을 막대 방향으로 구별한 거예요.",
+      "hash": "bd0c7c630ec2",
+      "sec": 3.888
+    },
+    "answer_1": {
+      "file": "answer_1.mp3",
+      "say": "영은 빈자리로 나타냈고요.",
+      "hash": "7ccfe67b2452",
+      "sec": 2.64
+    },
+    "ending_0": {
+      "file": "ending_0.mp3",
+      "say": "오늘도 교과서 너머로!",
+      "hash": "75f7610d2579",
+      "sec": 2.304
+    }
+  }
+}

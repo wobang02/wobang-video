@@ -1,0 +1,2149 @@
+{
+  "episode": "human-rights-day",
+  "fps": 30,
+  "durationInFrames": 1577,
+  "knowledge": "12월 10일은 세계인권선언이\n채택된 날이라 인권의 날이다",
+  "topic": "인권의 날은 왜 12월 10일일까?",
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "dur": 104,
+      "bg": "episodes/human-rights-day/assets/bg_classroom.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/calendar.png",
+          "x": 165,
+          "scale": 3,
+          "keys": [
+            {
+              "y": -100,
+              "f": 0
+            },
+            {
+              "y": 168,
+              "f": 17
+            },
+            {
+              "y": 154,
+              "f": 21
+            },
+            {
+              "y": 160,
+              "f": 25
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "12월",
+          "x": 165,
+          "size": 16,
+          "color": "W",
+          "keys": [
+            {
+              "y": -149,
+              "f": 0
+            },
+            {
+              "y": 119,
+              "f": 17
+            },
+            {
+              "y": 105,
+              "f": 21
+            },
+            {
+              "y": 111,
+              "f": 25
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/cal_glow.png",
+          "x": 164,
+          "y": 174,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 39
+            },
+            {
+              "opacity": 1,
+              "f": 43
+            },
+            {
+              "opacity": 0,
+              "f": 49
+            },
+            {
+              "opacity": 1,
+              "f": 54
+            },
+            {
+              "opacity": 0,
+              "f": 60
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/ring_red.png",
+          "x": 164,
+          "y": 174,
+          "keys": [
+            {
+              "scale": 0,
+              "opacity": 0,
+              "f": 27
+            },
+            {
+              "opacity": 1,
+              "f": 29
+            },
+            {
+              "scale": 2,
+              "f": 36
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 55,
+          "y": 236,
+          "scale": 3,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 55,
+          "y": 182,
+          "loop": "float",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 63
+            },
+            {
+              "scale": 3,
+              "f": 67
+            },
+            {
+              "scale": 2,
+              "f": 72
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 67,
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "id": "basics",
+      "from": 104,
+      "dur": 196,
+      "bg": "episodes/human-rights-day/assets/bg_chalkboard.png",
+      "objects": [
+        {
+          "type": "text",
+          "text": "인권",
+          "x": 135,
+          "y": 100,
+          "size": 22,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 37
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 46
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "= 누구나 누리는 권리",
+          "x": 135,
+          "y": 140,
+          "size": 12,
+          "color": "Y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 79
+            },
+            {
+              "opacity": 1,
+              "f": 91
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/person_child.png",
+          "x": 45,
+          "y": 243,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 16
+            },
+            {
+              "scale": 3,
+              "f": 24
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/person_adult.png",
+          "x": 105,
+          "y": 234,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 25
+            },
+            {
+              "scale": 3,
+              "f": 32
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/person_grandma.png",
+          "x": 165,
+          "y": 237,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 34
+            },
+            {
+              "scale": 3,
+              "f": 42
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/person_youth.png",
+          "x": 225,
+          "y": 238,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 43
+            },
+            {
+              "scale": 3,
+              "f": 50
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/heart.png",
+          "x": 45,
+          "y": 202,
+          "loop": "pulse",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 64
+            },
+            {
+              "scale": 3,
+              "f": 70
+            },
+            {
+              "scale": 2,
+              "f": 74
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/heart.png",
+          "x": 105,
+          "y": 184,
+          "loop": "pulse",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 64
+            },
+            {
+              "scale": 3,
+              "f": 70
+            },
+            {
+              "scale": 2,
+              "f": 74
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/heart.png",
+          "x": 165,
+          "y": 190,
+          "loop": "pulse",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 64
+            },
+            {
+              "scale": 3,
+              "f": 70
+            },
+            {
+              "scale": 2,
+              "f": 74
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/heart.png",
+          "x": 225,
+          "y": 193,
+          "loop": "pulse",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 64
+            },
+            {
+              "scale": 3,
+              "f": 70
+            },
+            {
+              "scale": 2,
+              "f": 74
+            }
+          ]
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "id": "twist",
+      "from": 300,
+      "dur": 248,
+      "bg": "episodes/human-rights-day/assets/bg_world.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/globe.png",
+          "x": 135,
+          "y": 150,
+          "scale": 2,
+          "keys": [
+            {
+              "rot": 0,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 70
+            },
+            {
+              "opacity": 0.4,
+              "f": 82
+            },
+            {
+              "rot": 120,
+              "f": 132
+            },
+            {
+              "opacity": 0.4,
+              "f": 132
+            },
+            {
+              "opacity": 0,
+              "f": 144
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/marker_R.png",
+          "scale": 2,
+          "orbit": {
+            "cx": 135,
+            "cy": 150,
+            "r": 82,
+            "sec": 10,
+            "start": 0
+          },
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 25
+            },
+            {
+              "opacity": 1,
+              "f": 34
+            },
+            {
+              "opacity": 1,
+              "f": 132
+            },
+            {
+              "opacity": 0,
+              "f": 144
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/marker_y.png",
+          "scale": 2,
+          "orbit": {
+            "cx": 135,
+            "cy": 150,
+            "r": 82,
+            "sec": 10,
+            "start": 1.047
+          },
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 30
+            },
+            {
+              "opacity": 1,
+              "f": 38
+            },
+            {
+              "opacity": 1,
+              "f": 132
+            },
+            {
+              "opacity": 0,
+              "f": 144
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/marker_G.png",
+          "scale": 2,
+          "orbit": {
+            "cx": 135,
+            "cy": 150,
+            "r": 82,
+            "sec": 10,
+            "start": 2.094
+          },
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 34
+            },
+            {
+              "opacity": 1,
+              "f": 43
+            },
+            {
+              "opacity": 1,
+              "f": 132
+            },
+            {
+              "opacity": 0,
+              "f": 144
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/marker_c.png",
+          "scale": 2,
+          "orbit": {
+            "cx": 135,
+            "cy": 150,
+            "r": 82,
+            "sec": 10,
+            "start": 3.142
+          },
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 38
+            },
+            {
+              "opacity": 1,
+              "f": 48
+            },
+            {
+              "opacity": 1,
+              "f": 132
+            },
+            {
+              "opacity": 0,
+              "f": 144
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/marker_o.png",
+          "scale": 2,
+          "orbit": {
+            "cx": 135,
+            "cy": 150,
+            "r": 82,
+            "sec": 10,
+            "start": 4.189
+          },
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 43
+            },
+            {
+              "opacity": 1,
+              "f": 52
+            },
+            {
+              "opacity": 1,
+              "f": 132
+            },
+            {
+              "opacity": 0,
+              "f": 144
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/marker_p.png",
+          "scale": 2,
+          "orbit": {
+            "cx": 135,
+            "cy": 150,
+            "r": 82,
+            "sec": 10,
+            "start": 5.236
+          },
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 48
+            },
+            {
+              "opacity": 1,
+              "f": 56
+            },
+            {
+              "opacity": 1,
+              "f": 132
+            },
+            {
+              "opacity": 0,
+              "f": 144
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/scroll_closed.png",
+          "x": 135,
+          "y": 150,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 58
+            },
+            {
+              "opacity": 1,
+              "f": 67
+            },
+            {
+              "opacity": 1,
+              "f": 76
+            },
+            {
+              "opacity": 0,
+              "f": 79
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/scroll_open.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 76
+            },
+            {
+              "opacity": 1,
+              "f": 79
+            },
+            {
+              "scale": 2,
+              "f": 88
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "f": 132
+            },
+            {
+              "x": 65,
+              "y": 160,
+              "f": 150
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "인권 약속",
+          "size": 11,
+          "color": "r",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 88
+            },
+            {
+              "opacity": 1,
+              "f": 97
+            },
+            {
+              "x": 135,
+              "y": 108,
+              "f": 132
+            },
+            {
+              "x": 65,
+              "y": 118,
+              "f": 150
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/calendar.png",
+          "y": 160,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 320,
+              "f": 132
+            },
+            {
+              "x": 212,
+              "f": 150
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "12월",
+          "y": 127,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "x": 320,
+              "f": 132
+            },
+            {
+              "x": 212,
+              "f": 150
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/ring_red.png",
+          "x": 211,
+          "y": 169,
+          "scale": 1.5,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 150
+            },
+            {
+              "opacity": 1,
+              "f": 156
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 130,
+          "y1": 160,
+          "x2": 164,
+          "y2": 160,
+          "color": "y",
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 1,
+              "f": 153
+            },
+            {
+              "p": 1,
+              "f": 165
+            },
+            {
+              "opacity": 0.2,
+              "f": 174
+            },
+            {
+              "opacity": 1,
+              "f": 183
+            },
+            {
+              "opacity": 0.2,
+              "f": 192
+            },
+            {
+              "opacity": 1,
+              "f": 201
+            },
+            {
+              "opacity": 0.2,
+              "f": 210
+            },
+            {
+              "opacity": 1,
+              "f": 219
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 147,
+          "y": 136,
+          "loop": "float",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 207
+            },
+            {
+              "scale": 3,
+              "f": 212
+            },
+            {
+              "scale": 2,
+              "f": 216
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "walk",
+          "y": 256,
+          "scale": 2,
+          "keys": [
+            {
+              "x": -20,
+              "opacity": 1,
+              "f": 132
+            },
+            {
+              "x": 140,
+              "f": 186
+            },
+            {
+              "opacity": 0,
+              "f": 188
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 140,
+          "y": 256,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "rot": 0,
+              "f": 186
+            },
+            {
+              "opacity": 1,
+              "f": 188
+            },
+            {
+              "rot": -12,
+              "f": 198
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 512,
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "id": "explain",
+      "from": 548,
+      "dur": 624,
+      "bg": "episodes/human-rights-day/assets/bg_war.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/smoke.png",
+          "y": 150,
+          "scale": 2,
+          "loop": "float",
+          "keys": [
+            {
+              "x": 50,
+              "f": 0
+            },
+            {
+              "x": 70,
+              "f": 135
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/smoke.png",
+          "y": 115,
+          "scale": 2,
+          "loop": "float",
+          "keys": [
+            {
+              "x": 175,
+              "f": 0
+            },
+            {
+              "x": 195,
+              "f": 135
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/smoke.png",
+          "y": 195,
+          "scale": 2,
+          "loop": "float",
+          "keys": [
+            {
+              "x": 225,
+              "f": 0
+            },
+            {
+              "x": 245,
+              "f": 135
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "제2차 세계대전",
+          "x": 135,
+          "y": 72,
+          "size": 15,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 16
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 28
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/bg_dawn.png",
+          "x": 135,
+          "y": 240,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 126
+            },
+            {
+              "opacity": 1,
+              "f": 165
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "여러 나라 대표",
+          "x": 135,
+          "y": 72,
+          "size": 13,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 177
+            },
+            {
+              "opacity": 1,
+              "f": 189
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/delegate_B.png",
+          "x": 80,
+          "y": 197,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 159
+            },
+            {
+              "opacity": 1,
+              "f": 168
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/delegate_G.png",
+          "x": 106,
+          "y": 196,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 165
+            },
+            {
+              "opacity": 1,
+              "f": 174
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/chair_person.png",
+          "x": 135,
+          "y": 194,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 153
+            },
+            {
+              "opacity": 1,
+              "f": 162
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/delegate_o.png",
+          "x": 164,
+          "y": 196,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 171
+            },
+            {
+              "opacity": 1,
+              "f": 180
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/delegate_r.png",
+          "x": 190,
+          "y": 197,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 177
+            },
+            {
+              "opacity": 1,
+              "f": 186
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/table.png",
+          "x": 135,
+          "y": 222,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 147
+            },
+            {
+              "opacity": 1,
+              "f": 159
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/delegate_e.png",
+          "x": 52,
+          "y": 222,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 183
+            },
+            {
+              "opacity": 1,
+              "f": 192
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/delegate_G.png",
+          "x": 218,
+          "y": 222,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 189
+            },
+            {
+              "opacity": 1,
+              "f": 198
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/paper.png",
+          "x": 135,
+          "y": 214,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 165
+            },
+            {
+              "opacity": 1,
+              "f": 174
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 121,
+          "y1": 210,
+          "x2": 149,
+          "y2": 210,
+          "color": "K",
+          "width": 1,
+          "keys": [
+            {
+              "p": 0,
+              "f": 183
+            },
+            {
+              "p": 1,
+              "f": 201
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 121,
+          "y1": 213,
+          "x2": 149,
+          "y2": 213,
+          "color": "K",
+          "width": 1,
+          "keys": [
+            {
+              "p": 0,
+              "f": 204
+            },
+            {
+              "p": 1,
+              "f": 222
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 121,
+          "y1": 216,
+          "x2": 145,
+          "y2": 216,
+          "color": "K",
+          "width": 1,
+          "keys": [
+            {
+              "p": 0,
+              "f": 225
+            },
+            {
+              "p": 1,
+              "f": 260
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/pen.png",
+          "x": 92,
+          "y": 208,
+          "scale": 2,
+          "loop": "bob",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 177
+            },
+            {
+              "opacity": 1,
+              "f": 186
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/pen.png",
+          "x": 178,
+          "y": 208,
+          "scale": 2,
+          "loop": "bob",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 183
+            },
+            {
+              "opacity": 1,
+              "f": 192
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/pen.png",
+          "x": 66,
+          "y": 226,
+          "scale": 2,
+          "loop": "bob",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 195
+            },
+            {
+              "opacity": 1,
+              "f": 204
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/pen.png",
+          "x": 204,
+          "y": 226,
+          "scale": 2,
+          "loop": "bob",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 201
+            },
+            {
+              "opacity": 1,
+              "f": 210
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/nameplate.png",
+          "x": 135,
+          "y": 162,
+          "loop": "pulse",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 266
+            },
+            {
+              "scale": 3,
+              "f": 275
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "의장",
+          "x": 135,
+          "y": 160,
+          "size": 12,
+          "color": "r",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 272
+            },
+            {
+              "opacity": 1,
+              "f": 278
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 175,
+          "y": 150,
+          "scale": 2,
+          "loop": "twinkle",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 275
+            },
+            {
+              "opacity": 1,
+              "f": 281
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "엘리너 루스벨트",
+          "x": 135,
+          "y": 132,
+          "size": 14,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 290
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 302
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/bg_hall.png",
+          "x": 135,
+          "y": 240,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 361
+            },
+            {
+              "opacity": 1,
+              "f": 382
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1948.12.10",
+          "x": 135,
+          "y": 82,
+          "size": 15,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 382
+            },
+            {
+              "opacity": 1,
+              "f": 394
+            },
+            {
+              "opacity": 1,
+              "f": 478
+            },
+            {
+              "opacity": 0,
+              "f": 480
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1948.12.10",
+          "x": 135,
+          "y": 82,
+          "size": 15,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 1,
+              "f": 478
+            },
+            {
+              "opacity": 1,
+              "f": 480
+            },
+            {
+              "scale": 1.25,
+              "f": 482
+            },
+            {
+              "scale": 1,
+              "f": 488
+            },
+            {
+              "opacity": 1,
+              "f": 509
+            },
+            {
+              "opacity": 0,
+              "f": 518
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "파리 · 유엔 총회",
+          "x": 135,
+          "y": 104,
+          "size": 10,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 406
+            },
+            {
+              "opacity": 1,
+              "f": 418
+            },
+            {
+              "opacity": 1,
+              "f": 509
+            },
+            {
+              "opacity": 0,
+              "f": 518
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/gavel_block.png",
+          "x": 148,
+          "y": 141,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 382
+            },
+            {
+              "opacity": 1,
+              "f": 394
+            },
+            {
+              "opacity": 1,
+              "f": 509
+            },
+            {
+              "opacity": 0,
+              "f": 518
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/gavel.png",
+          "x": 158,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 382
+            },
+            {
+              "opacity": 1,
+              "f": 394
+            },
+            {
+              "rot": 0,
+              "y": 130,
+              "f": 460
+            },
+            {
+              "rot": 35,
+              "y": 120,
+              "f": 470
+            },
+            {
+              "rot": -8,
+              "y": 133,
+              "f": 478
+            },
+            {
+              "rot": 0,
+              "y": 130,
+              "f": 486
+            },
+            {
+              "opacity": 1,
+              "f": 509
+            },
+            {
+              "opacity": 0,
+              "f": 518
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "탕!",
+          "x": 96,
+          "y": 142,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 478
+            },
+            {
+              "opacity": 1,
+              "scale": 1.3,
+              "f": 481
+            },
+            {
+              "scale": 1,
+              "f": 487
+            },
+            {
+              "opacity": 1,
+              "f": 509
+            },
+            {
+              "opacity": 0,
+              "f": 515
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/scroll_open.png",
+          "x": 135,
+          "y": 196,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 509
+            },
+            {
+              "opacity": 1,
+              "f": 513
+            },
+            {
+              "scale": 2,
+              "f": 524
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "세계인권선언",
+          "x": 135,
+          "y": 154,
+          "size": 12,
+          "color": "r",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 539
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 551
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "전문 + 30개 조항",
+          "x": 135,
+          "y": 282,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 518
+            },
+            {
+              "opacity": 1,
+              "f": 530
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 674,
+          "volume": 0.2
+        },
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 909,
+          "volume": 0.2
+        },
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 1026,
+          "volume": 0.15
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "from": 1172,
+      "dur": 285,
+      "bg": "episodes/human-rights-day/assets/bg_classroom.png",
+      "objects": [
+        {
+          "type": "text",
+          "text": "1950년 유엔 권고",
+          "x": 135,
+          "y": 62,
+          "size": 13,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 17
+            },
+            {
+              "opacity": 1,
+              "f": 29
+            },
+            {
+              "opacity": 1,
+              "f": 155
+            },
+            {
+              "opacity": 0,
+              "f": 167
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/calendar.png",
+          "x": 165,
+          "y": 160,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 23
+            },
+            {
+              "opacity": 1,
+              "f": 155
+            },
+            {
+              "opacity": 0,
+              "f": 167
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "12월",
+          "x": 165,
+          "y": 111,
+          "size": 16,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 23
+            },
+            {
+              "opacity": 1,
+              "f": 155
+            },
+            {
+              "opacity": 0,
+              "f": 167
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/ring_red.png",
+          "x": 164,
+          "y": 174,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 23
+            },
+            {
+              "opacity": 1,
+              "f": 155
+            },
+            {
+              "opacity": 0,
+              "f": 167
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/sticker.png",
+          "x": 165,
+          "y": 214,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 4,
+              "rot": -14,
+              "f": 113
+            },
+            {
+              "opacity": 1,
+              "f": 116
+            },
+            {
+              "scale": 2,
+              "rot": -4,
+              "f": 125
+            },
+            {
+              "opacity": 1,
+              "f": 155
+            },
+            {
+              "opacity": 0,
+              "f": 167
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "인권의 날",
+          "x": 165,
+          "y": 213,
+          "size": 12,
+          "color": "r",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 2,
+              "rot": -14,
+              "f": 113
+            },
+            {
+              "opacity": 1,
+              "f": 116
+            },
+            {
+              "scale": 1,
+              "rot": -4,
+              "f": 125
+            },
+            {
+              "opacity": 1,
+              "f": 155
+            },
+            {
+              "opacity": 0,
+              "f": 167
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 55,
+          "y": 236,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 125
+            },
+            {
+              "opacity": 0,
+              "f": 127
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "cheer",
+          "x": 55,
+          "y": 236,
+          "scale": 3,
+          "loop": "bob",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 125
+            },
+            {
+              "opacity": 1,
+              "f": 127
+            },
+            {
+              "opacity": 1,
+              "f": 155
+            },
+            {
+              "opacity": 0,
+              "f": 167
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/scroll_open.png",
+          "x": 135,
+          "y": 170,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 161
+            },
+            {
+              "opacity": 1,
+              "f": 165
+            },
+            {
+              "scale": 2,
+              "f": 176
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "세계인권선언",
+          "x": 135,
+          "y": 128,
+          "size": 12,
+          "color": "r",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 173
+            },
+            {
+              "opacity": 1,
+              "f": 182
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/lang_0.png",
+          "scale": 2,
+          "loop": "float",
+          "keys": [
+            {
+              "x": 135,
+              "y": 170,
+              "opacity": 0,
+              "f": 185
+            },
+            {
+              "opacity": 1,
+              "f": 188
+            },
+            {
+              "x": 232,
+              "y": 170,
+              "f": 209
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/lang_1.png",
+          "scale": 2,
+          "loop": "float",
+          "keys": [
+            {
+              "x": 135,
+              "y": 170,
+              "opacity": 0,
+              "f": 189
+            },
+            {
+              "opacity": 1,
+              "f": 193
+            },
+            {
+              "x": 206,
+              "y": 244,
+              "f": 213
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/lang_2.png",
+          "scale": 2,
+          "loop": "float",
+          "keys": [
+            {
+              "x": 135,
+              "y": 170,
+              "opacity": 0,
+              "f": 194
+            },
+            {
+              "opacity": 1,
+              "f": 197
+            },
+            {
+              "x": 135,
+              "y": 270,
+              "f": 218
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/lang_3.png",
+          "scale": 2,
+          "loop": "float",
+          "keys": [
+            {
+              "x": 135,
+              "y": 170,
+              "opacity": 0,
+              "f": 199
+            },
+            {
+              "opacity": 1,
+              "f": 201
+            },
+            {
+              "x": 64,
+              "y": 244,
+              "f": 223
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/lang_0.png",
+          "scale": 2,
+          "loop": "float",
+          "keys": [
+            {
+              "x": 135,
+              "y": 170,
+              "opacity": 0,
+              "f": 203
+            },
+            {
+              "opacity": 1,
+              "f": 206
+            },
+            {
+              "x": 38,
+              "y": 170,
+              "f": 227
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/lang_1.png",
+          "scale": 2,
+          "loop": "float",
+          "keys": [
+            {
+              "x": 135,
+              "y": 170,
+              "opacity": 0,
+              "f": 207
+            },
+            {
+              "opacity": 1,
+              "f": 211
+            },
+            {
+              "x": 64,
+              "y": 96,
+              "f": 231
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/lang_2.png",
+          "scale": 2,
+          "loop": "float",
+          "keys": [
+            {
+              "x": 135,
+              "y": 170,
+              "opacity": 0,
+              "f": 212
+            },
+            {
+              "opacity": 1,
+              "f": 215
+            },
+            {
+              "x": 135,
+              "y": 70,
+              "f": 236
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/human-rights-day/assets/lang_3.png",
+          "scale": 2,
+          "loop": "float",
+          "keys": [
+            {
+              "x": 135,
+              "y": 170,
+              "opacity": 0,
+              "f": 216
+            },
+            {
+              "opacity": 1,
+              "f": 219
+            },
+            {
+              "x": 206,
+              "y": 96,
+              "f": 241
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 1297,
+          "volume": 0.15
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "from": 1457,
+      "dur": 120,
+      "bg": "episodes/human-rights-day/assets/bg_classroom.png",
+      "objects": [],
+      "sfx": []
+    }
+  ],
+  "lines": [
+    {
+      "scene": "hook",
+      "from": 3,
+      "dur": 98,
+      "text": "왜 12월 10일이\n인권의 날일까요?",
+      "hl": [
+        "12월 10일"
+      ],
+      "audio": "episodes/human-rights-day/audio/hook_0.mp3",
+      "speechDur": 87
+    },
+    {
+      "scene": "basics",
+      "from": 114,
+      "dur": 183,
+      "text": "사회 시간에 배운 인권,\n누구나 누리는 권리예요.",
+      "hl": [
+        "누구나"
+      ],
+      "audio": "episodes/human-rights-day/audio/basics_0.mp3",
+      "speechDur": 121
+    },
+    {
+      "scene": "twist",
+      "from": 310,
+      "dur": 122,
+      "text": "그런데 여러 나라가 함께\n만든 인권 약속이 있어요.",
+      "hl": [
+        "인권 약속"
+      ],
+      "audio": "episodes/human-rights-day/audio/twist_0.mp3",
+      "speechDur": 114
+    },
+    {
+      "scene": "twist",
+      "from": 432,
+      "dur": 112,
+      "text": "그 약속과 12월 10일은\n무슨 관계일까요?",
+      "hl": [
+        "무슨 관계"
+      ],
+      "audio": "episodes/human-rights-day/audio/twist_1.mp3",
+      "speechDur": 102
+    },
+    {
+      "scene": "explain",
+      "from": 558,
+      "dur": 125,
+      "text": "제2차 세계대전 때\n끔찍한 일이 많이 벌어졌어요.",
+      "hl": [
+        "제2차 세계대전"
+      ],
+      "audio": "episodes/human-rights-day/audio/explain_0.mp3",
+      "speechDur": 117
+    },
+    {
+      "scene": "explain",
+      "from": 683,
+      "dur": 125,
+      "text": "그 반성으로 여러 나라\n대표가 함께 선언을 썼어요.",
+      "hl": [
+        "반성"
+      ],
+      "audio": "episodes/human-rights-day/audio/explain_1.mp3",
+      "speechDur": 118
+    },
+    {
+      "scene": "explain",
+      "from": 808,
+      "dur": 110,
+      "text": "의장은 미국의\n엘리너 루스벨트였어요.",
+      "hl": [
+        "엘리너 루스벨트"
+      ],
+      "audio": "episodes/human-rights-day/audio/explain_2.mp3",
+      "speechDur": 102
+    },
+    {
+      "scene": "explain",
+      "from": 918,
+      "dur": 139,
+      "text": "1948년 12월 10일\n유엔 총회에서 채택됐어요.",
+      "hl": [
+        "1948년 12월 10일"
+      ],
+      "audio": "episodes/human-rights-day/audio/explain_3.mp3",
+      "speechDur": 131
+    },
+    {
+      "scene": "explain",
+      "from": 1057,
+      "dur": 112,
+      "text": "30개 조항으로 된\n세계인권선언이에요.",
+      "hl": [
+        "세계인권선언"
+      ],
+      "audio": "episodes/human-rights-day/audio/explain_4.mp3",
+      "speechDur": 102
+    },
+    {
+      "scene": "answer",
+      "from": 1183,
+      "dur": 144,
+      "text": "1950년 유엔은 이날을\n인권의 날로 기념하자고 했어요.",
+      "hl": [
+        "인권의 날"
+      ],
+      "audio": "episodes/human-rights-day/audio/answer_0.mp3",
+      "speechDur": 136
+    },
+    {
+      "scene": "answer",
+      "from": 1327,
+      "dur": 127,
+      "text": "이 선언은 세계에서 가장\n많이 번역된 문서예요.",
+      "hl": [
+        "가장"
+      ],
+      "audio": "episodes/human-rights-day/audio/answer_1.mp3",
+      "speechDur": 117
+    },
+    {
+      "scene": "ending",
+      "from": 1487,
+      "dur": 87,
+      "text": "오늘도 교과서 너머로!",
+      "hl": [],
+      "audio": "episodes/human-rights-day/audio/ending_0.mp3",
+      "speechDur": 69
+    }
+  ]
+}

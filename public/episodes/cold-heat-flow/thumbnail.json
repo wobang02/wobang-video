@@ -1,0 +1,13 @@
+{
+  "bg": ["N", "c"],
+  "sprites": [
+    {"src": "assets/cup_hot.png", "x": 58, "y": 236, "scale": 3},
+    {"src": "assets/heat_arrow.png", "x": 135, "y": 240, "scale": 2},
+    {"src": "assets/cup_cold.png", "x": 212, "y": 236, "scale": 3},
+    {"src": "brand/hero_idle.png", "x": 135, "y": 352, "scale": 4}
+  ],
+  "title": ["차가운 기운도", "이동할까?"],
+  "highlight": ["차가운 기운"],
+  "title_y": 70,
+  "size": 36
+}

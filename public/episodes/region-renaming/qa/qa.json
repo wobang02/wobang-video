@@ -1,0 +1,89 @@
+{
+  "video": "renders\\region-renaming.mp4",
+  "pass": true,
+  "checks": [
+    {
+      "check": "container mp4",
+      "pass": true,
+      "detail": "mov,mp4,m4a,3gp,3g2,mj2"
+    },
+    {
+      "check": "video codec h264",
+      "pass": true,
+      "detail": "h264"
+    },
+    {
+      "check": "audio codec aac",
+      "pass": true,
+      "detail": "aac"
+    },
+    {
+      "check": "resolution 1080x1920",
+      "pass": true,
+      "detail": "1080x1920"
+    },
+    {
+      "check": "fps 30",
+      "pass": true,
+      "detail": "30/1"
+    },
+    {
+      "check": "duration 45.0-55.0s",
+      "pass": true,
+      "detail": "53.42s"
+    },
+    {
+      "check": "pixel format yuv420p",
+      "pass": true,
+      "detail": "yuv420p"
+    },
+    {
+      "check": "loudness -18..-11 LUFS",
+      "pass": true,
+      "detail": "-17.07 LUFS"
+    },
+    {
+      "check": "true peak <= -1 dBTP",
+      "pass": true,
+      "detail": "-5.93 dBTP"
+    },
+    {
+      "check": "narration sync <= 1 frame (envelope xcorr)",
+      "pass": true,
+      "detail": "worst lag 0ms over 12 lines"
+    },
+    {
+      "check": "frame count matches timeline",
+      "pass": true,
+      "detail": "1603 vs 1602"
+    },
+    {
+      "check": "no overlapping narration",
+      "pass": true,
+      "detail": "OK"
+    },
+    {
+      "check": "fixed ending line",
+      "pass": true,
+      "detail": "오늘도 교과서 너머로!"
+    },
+    {
+      "check": "srt cue count = lines",
+      "pass": true,
+      "detail": "12 cues"
+    },
+    {
+      "check": "all assets exist",
+      "pass": true,
+      "detail": "OK"
+    }
+  ],
+  "stills": [
+    "hook.png",
+    "basics.png",
+    "twist.png",
+    "explain.png",
+    "answer.png",
+    "ending.png"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "voice": "ko-KR-SunHiNeural",
+  "rate": "+12%",
+  "engine": "edge-tts",
+  "clips": {
+    "hook_0": {
+      "file": "hook_0.mp3",
+      "say": "강원도가 이름을 바꿨다고요?",
+      "hash": "35e634da2497",
+      "sec": 2.568
+    },
+    "basics_0": {
+      "file": "basics_0.mp3",
+      "say": "사회에서 배운 '지방 자치', 지역 일을 스스로 정하는 거죠.",
+      "hash": "3863e5de343d",
+      "sec": 4.248
+    },
+    "twist_0": {
+      "file": "twist_0.mp3",
+      "say": "그런데 이천이십삼 년, 강원도 이름이 바뀌었어요.",
+      "hash": "7eaa19277f8c",
+      "sec": 4.176
+    },
+    "twist_1": {
+      "file": "twist_1.mp3",
+      "say": "육백이십팔 년 쓴 이름을 왜 바꿨을까요?",
+      "hash": "01e17d401db1",
+      "sec": 3.432
+    },
+    "explain_0": {
+      "file": "explain_0.mp3",
+      "say": "새 이름은 강원특별자치도예요.",
+      "hash": "93f69e1bc400",
+      "sec": 2.808
+    },
+    "explain_1": {
+      "file": "explain_1.mp3",
+      "say": "특별자치도는 스스로 정할 권한이 더 많아요.",
+      "hash": "90d0529a183b",
+      "sec": 3.792
+    },
+    "explain_2": {
+      "file": "explain_2.mp3",
+      "say": "그 권한은 국회가 만든 특별법으로 보장돼요.",
+      "hash": "6792c421ccf6",
+      "sec": 3.552
+    },
+    "explain_3": {
+      "file": "explain_3.mp3",
+      "say": "이천이십사 년엔 전라북도도 전북특별자치도가 됐어요.",
+      "hash": "0827197a0c9a",
+      "sec": 4.464
+    },
+    "explain_4": {
+      "file": "explain_4.mp3",
+      "say": "특별자치도는 제주, 강원, 전북 세 곳이에요.",
+      "hash": "5b72f9882197",
+      "sec": 4.416
+    },
+    "answer_0": {
+      "file": "answer_0.mp3",
+      "say": "정리하면, 특별자치도가 되면서 이름도 바뀐 거예요.",
+      "hash": "e9e5e4eba367",
+      "sec": 4.296
+    },
+    "answer_1": {
+      "file": "answer_1.mp3",
+      "say": "이천이십육 년엔 전남과 광주가 통합특별시로 합쳐졌어요.",
+      "hash": "a0137c9b207b",
+      "sec": 4.56
+    },
+    "ending_0": {
+      "file": "ending_0.mp3",
+      "say": "오늘도 교과서 너머로!",
+      "hash": "75f7610d2579",
+      "sec": 2.304
+    }
+  }
+}

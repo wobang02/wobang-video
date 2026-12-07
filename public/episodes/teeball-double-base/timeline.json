@@ -1,0 +1,2718 @@
+{
+  "episode": "teeball-double-base",
+  "fps": 30,
+  "durationInFrames": 1593,
+  "knowledge": "티볼 1루엔 베이스가 2장,\n주자와 수비가 나눠 밟아 안 부딪힌다",
+  "topic": "티볼 루 베이스는 왜 4장일까?",
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "dur": 109,
+      "bg": "episodes/teeball-double-base/assets/bg_diamond.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/home.png",
+          "x": 135,
+          "y": 257,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/tee.png",
+          "x": 135,
+          "y": 240,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/base_w.png",
+          "x": 135,
+          "y": 112,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 3,
+              "f": 7
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 13
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/base_w.png",
+          "x": 66,
+          "y": 185,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 3,
+              "f": 18
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 23
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/base_w.png",
+          "x": 204,
+          "y": 185,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 3,
+              "f": 29
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 34
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/base_r.png",
+          "x": 212,
+          "y": 192,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 3,
+              "f": 37
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 43
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 40,
+          "y": 258,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 40,
+          "y": 212,
+          "loop": "float",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 54
+            },
+            {
+              "scale": 3,
+              "f": 60
+            },
+            {
+              "scale": 2,
+              "f": 63
+            }
+          ]
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "id": "basics",
+      "from": 109,
+      "dur": 260,
+      "bg": "episodes/teeball-double-base/assets/bg_diamond.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/tee.png",
+          "x": 135,
+          "y": 240,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/home.png",
+          "x": 135,
+          "y": 257,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 150
+            },
+            {
+              "opacity": 0,
+              "f": 162
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/home_grey.png",
+          "x": 135,
+          "y": 257,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 150
+            },
+            {
+              "opacity": 1,
+              "f": 162
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/base_w.png",
+          "x": 135,
+          "y": 112,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/base_w.png",
+          "x": 66,
+          "y": 185,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/base_w.png",
+          "x": 204,
+          "y": 185,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/base_r.png",
+          "x": 212,
+          "y": 192,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/plate_s.png",
+          "x": 135,
+          "y": 90,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 97
+            },
+            {
+              "opacity": 1,
+              "f": 103
+            },
+            {
+              "opacity": 1,
+              "f": 138
+            },
+            {
+              "opacity": 0,
+              "f": 144
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2루",
+          "size": 9,
+          "color": "W",
+          "x": 135,
+          "y": 90,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 97
+            },
+            {
+              "opacity": 1,
+              "f": 103
+            },
+            {
+              "opacity": 1,
+              "f": 138
+            },
+            {
+              "opacity": 0,
+              "f": 144
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/plate_s.png",
+          "x": 40,
+          "y": 162,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 109
+            },
+            {
+              "opacity": 1,
+              "f": 115
+            },
+            {
+              "opacity": 1,
+              "f": 138
+            },
+            {
+              "opacity": 0,
+              "f": 144
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3루",
+          "size": 9,
+          "color": "W",
+          "x": 40,
+          "y": 162,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 109
+            },
+            {
+              "opacity": 1,
+              "f": 115
+            },
+            {
+              "opacity": 1,
+              "f": 138
+            },
+            {
+              "opacity": 0,
+              "f": 144
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/plate_s.png",
+          "x": 234,
+          "y": 166,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 85
+            },
+            {
+              "opacity": 1,
+              "f": 91
+            },
+            {
+              "opacity": 1,
+              "f": 138
+            },
+            {
+              "opacity": 0,
+              "f": 144
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1루",
+          "size": 9,
+          "color": "W",
+          "x": 234,
+          "y": 166,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 85
+            },
+            {
+              "opacity": 1,
+              "f": 91
+            },
+            {
+              "opacity": 1,
+              "f": 138
+            },
+            {
+              "opacity": 0,
+              "f": 144
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/plate_m.png",
+          "x": 135,
+          "y": 280,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 156
+            },
+            {
+              "opacity": 1,
+              "f": 162
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "홈 제외",
+          "size": 9,
+          "color": "W",
+          "x": 135,
+          "y": 280,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 156
+            },
+            {
+              "opacity": 1,
+              "f": 162
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/plate_l.png",
+          "x": 135,
+          "y": 62,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 225
+            },
+            {
+              "opacity": 1,
+              "f": 231
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "루 베이스 4장 + 홈 1장",
+          "size": 9,
+          "color": "W",
+          "x": 135,
+          "y": 62,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 225
+            },
+            {
+              "opacity": 1,
+              "f": 231
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 40,
+          "y": 258,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/chip.png",
+          "x": 190,
+          "y": 170,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 183
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 188
+            },
+            {
+              "scale": 1.0,
+              "f": 192
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1",
+          "size": 10,
+          "color": "W",
+          "x": 190,
+          "y": 171,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 183
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 188
+            },
+            {
+              "scale": 1.0,
+              "f": 192
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/chip.png",
+          "x": 230,
+          "y": 208,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 194
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 198
+            },
+            {
+              "scale": 1.0,
+              "f": 202
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2",
+          "size": 10,
+          "color": "W",
+          "x": 230,
+          "y": 209,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 194
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 198
+            },
+            {
+              "scale": 1.0,
+              "f": 202
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/chip.png",
+          "x": 135,
+          "y": 95,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 204
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 208
+            },
+            {
+              "scale": 1.0,
+              "f": 213
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3",
+          "size": 10,
+          "color": "W",
+          "x": 135,
+          "y": 96,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 204
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 208
+            },
+            {
+              "scale": 1.0,
+              "f": 213
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/chip_y.png",
+          "x": 66,
+          "y": 168,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 214
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 219
+            },
+            {
+              "scale": 1.0,
+              "f": 224
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "4",
+          "size": 10,
+          "color": "y",
+          "x": 66,
+          "y": 169,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 214
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 219
+            },
+            {
+              "scale": 1.0,
+              "f": 224
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 357,
+          "volume": 0.22
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "from": 369,
+      "dur": 230,
+      "bg": "episodes/teeball-double-base/assets/bg_first.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/bg_diamond.png",
+          "keys": [
+            {
+              "x": 135.0,
+              "y": 240.0,
+              "scale": 1,
+              "f": 2
+            },
+            {
+              "x": 16.0,
+              "y": 283.25,
+              "scale": 2,
+              "f": 11
+            },
+            {
+              "x": 16.0,
+              "y": 283.25,
+              "scale": 2,
+              "f": 19
+            },
+            {
+              "x": -103.0,
+              "y": 326.5,
+              "scale": 3,
+              "f": 27
+            },
+            {
+              "opacity": 1,
+              "f": 29
+            },
+            {
+              "opacity": 0,
+              "f": 38
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/home.png",
+          "keys": [
+            {
+              "x": 135.0,
+              "y": 257.0,
+              "scale": 1,
+              "f": 2
+            },
+            {
+              "opacity": 1,
+              "f": 2
+            },
+            {
+              "opacity": 0,
+              "f": 8
+            },
+            {
+              "x": 16.0,
+              "y": 317.25,
+              "scale": 2,
+              "f": 11
+            },
+            {
+              "x": 16.0,
+              "y": 317.25,
+              "scale": 2,
+              "f": 19
+            },
+            {
+              "x": -103.0,
+              "y": 377.5,
+              "scale": 3,
+              "f": 27
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/base_w.png",
+          "keys": [
+            {
+              "x": 135.0,
+              "y": 112.0,
+              "scale": 1,
+              "f": 2
+            },
+            {
+              "x": 16.0,
+              "y": 27.25,
+              "scale": 2,
+              "f": 11
+            },
+            {
+              "x": 16.0,
+              "y": 27.25,
+              "scale": 2,
+              "f": 19
+            },
+            {
+              "x": -103.0,
+              "y": -57.5,
+              "scale": 3,
+              "f": 27
+            },
+            {
+              "opacity": 1,
+              "f": 29
+            },
+            {
+              "opacity": 0,
+              "f": 38
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/base_w.png",
+          "keys": [
+            {
+              "x": 66.0,
+              "y": 185.0,
+              "scale": 1,
+              "f": 2
+            },
+            {
+              "x": -122.0,
+              "y": 173.25,
+              "scale": 2,
+              "f": 11
+            },
+            {
+              "x": -122.0,
+              "y": 173.25,
+              "scale": 2,
+              "f": 19
+            },
+            {
+              "x": -310.0,
+              "y": 161.5,
+              "scale": 3,
+              "f": 27
+            },
+            {
+              "opacity": 1,
+              "f": 29
+            },
+            {
+              "opacity": 0,
+              "f": 38
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/base_w.png",
+          "keys": [
+            {
+              "x": 204.0,
+              "y": 185.0,
+              "scale": 1,
+              "f": 2
+            },
+            {
+              "x": 154.0,
+              "y": 173.25,
+              "scale": 2,
+              "f": 11
+            },
+            {
+              "x": 154.0,
+              "y": 173.25,
+              "scale": 2,
+              "f": 19
+            },
+            {
+              "x": 104.0,
+              "y": 161.5,
+              "scale": 3,
+              "f": 27
+            },
+            {
+              "opacity": 1,
+              "f": 29
+            },
+            {
+              "opacity": 0,
+              "f": 38
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/base_r.png",
+          "keys": [
+            {
+              "x": 212.0,
+              "y": 192.0,
+              "scale": 1,
+              "f": 2
+            },
+            {
+              "x": 170.0,
+              "y": 187.25,
+              "scale": 2,
+              "f": 11
+            },
+            {
+              "x": 170.0,
+              "y": 187.25,
+              "scale": 2,
+              "f": 19
+            },
+            {
+              "x": 128.0,
+              "y": 182.5,
+              "scale": 3,
+              "f": 27
+            },
+            {
+              "opacity": 1,
+              "f": 29
+            },
+            {
+              "opacity": 0,
+              "f": 38
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/base_w_big.png",
+          "x": 116,
+          "y": 172,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 29
+            },
+            {
+              "opacity": 1,
+              "f": 38
+            },
+            {
+              "scale": 1,
+              "f": 120
+            },
+            {
+              "scale": 1.25,
+              "f": 125
+            },
+            {
+              "scale": 1,
+              "f": 129
+            },
+            {
+              "scale": 1.25,
+              "f": 133
+            },
+            {
+              "scale": 1,
+              "f": 138
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/base_r_big.png",
+          "x": 153,
+          "y": 172,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 29
+            },
+            {
+              "opacity": 1,
+              "f": 38
+            },
+            {
+              "scale": 1,
+              "f": 144
+            },
+            {
+              "scale": 1.25,
+              "f": 149
+            },
+            {
+              "scale": 1,
+              "f": 153
+            },
+            {
+              "scale": 1.25,
+              "f": 157
+            },
+            {
+              "scale": 1,
+              "f": 162
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/plate_m.png",
+          "x": 135,
+          "y": 92,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 41
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 45
+            },
+            {
+              "scale": 1.0,
+              "f": 50
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1루 = 2장",
+          "size": 9,
+          "color": "W",
+          "x": 135,
+          "y": 92,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 41
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 45
+            },
+            {
+              "scale": 1.0,
+              "f": 50
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 50,
+          "y": 262,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 38
+            },
+            {
+              "opacity": 1,
+              "f": 44
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 135,
+          "y": 128,
+          "loop": "float",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 177
+            },
+            {
+              "scale": 4,
+              "f": 183
+            },
+            {
+              "scale": 3,
+              "f": 187
+            },
+            {
+              "scale": 3,
+              "f": 218
+            },
+            {
+              "scale": 4,
+              "f": 221
+            },
+            {
+              "scale": 3,
+              "f": 225
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 587,
+          "volume": 0.2
+        }
+      ]
+    },
+    {
+      "id": "explain",
+      "from": 599,
+      "dur": 586,
+      "bg": "episodes/teeball-double-base/assets/bg_first.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/base_r_big.png",
+          "x": 153,
+          "y": 172,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 253
+            },
+            {
+              "opacity": 0,
+              "scale": 1,
+              "f": 262
+            },
+            {
+              "opacity": 0,
+              "scale": 0.3,
+              "f": 512
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 517
+            },
+            {
+              "scale": 1,
+              "f": 523
+            },
+            {
+              "scale": 1,
+              "f": 573
+            },
+            {
+              "scale": 1.15,
+              "f": 576
+            },
+            {
+              "scale": 1,
+              "f": 581
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/base_w_big.png",
+          "x": 116,
+          "y": 172,
+          "keys": [
+            {
+              "scale": 1,
+              "f": 512
+            },
+            {
+              "scale": 1.15,
+              "f": 515
+            },
+            {
+              "scale": 1,
+              "f": 521
+            },
+            {
+              "scale": 1,
+              "f": 573
+            },
+            {
+              "scale": 1.15,
+              "f": 576
+            },
+            {
+              "scale": 1,
+              "f": 581
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/plate_m.png",
+          "x": 68,
+          "y": 78,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 26
+            },
+            {
+              "opacity": 1,
+              "f": 32
+            },
+            {
+              "opacity": 1,
+              "f": 253
+            },
+            {
+              "opacity": 0,
+              "f": 259
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "안쪽 (페어)",
+          "size": 9,
+          "color": "W",
+          "x": 68,
+          "y": 78,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 26
+            },
+            {
+              "opacity": 1,
+              "f": 32
+            },
+            {
+              "opacity": 1,
+              "f": 253
+            },
+            {
+              "opacity": 0,
+              "f": 259
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/plate_m.png",
+          "x": 202,
+          "y": 78,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 149
+            },
+            {
+              "opacity": 1,
+              "f": 155
+            },
+            {
+              "opacity": 1,
+              "f": 253
+            },
+            {
+              "opacity": 0,
+              "f": 259
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "바깥 (파울)",
+          "size": 9,
+          "color": "W",
+          "x": 202,
+          "y": 78,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 149
+            },
+            {
+              "opacity": 1,
+              "f": 155
+            },
+            {
+              "opacity": 1,
+              "f": 253
+            },
+            {
+              "opacity": 0,
+              "f": 259
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/fielder.png",
+          "scale": 2,
+          "keys": [
+            {
+              "x": 30,
+              "y": 150,
+              "opacity": 0,
+              "f": 29
+            },
+            {
+              "opacity": 1,
+              "f": 35
+            },
+            {
+              "x": 114,
+              "f": 65
+            },
+            {
+              "opacity": 1,
+              "f": 80
+            },
+            {
+              "opacity": 0,
+              "f": 81
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/fielder_reach.png",
+          "x": 114,
+          "y": 150,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 80
+            },
+            {
+              "opacity": 1,
+              "f": 81
+            },
+            {
+              "opacity": 1,
+              "f": 253
+            },
+            {
+              "opacity": 0,
+              "f": 254
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/plate_m.png",
+          "x": 98,
+          "y": 214,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 83
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 87
+            },
+            {
+              "scale": 1.0,
+              "f": 92
+            },
+            {
+              "opacity": 1,
+              "f": 253
+            },
+            {
+              "opacity": 0,
+              "f": 259
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "수비용",
+          "size": 9,
+          "color": "W",
+          "x": 98,
+          "y": 214,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 83
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 87
+            },
+            {
+              "scale": 1.0,
+              "f": 92
+            },
+            {
+              "opacity": 1,
+              "f": 253
+            },
+            {
+              "opacity": 0,
+              "f": 259
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/ball_base.png",
+          "keys": [
+            {
+              "x": 20,
+              "y": 110,
+              "opacity": 0,
+              "f": 107
+            },
+            {
+              "opacity": 1,
+              "f": 110
+            },
+            {
+              "x": 128,
+              "y": 132,
+              "f": 128
+            },
+            {
+              "opacity": 1,
+              "f": 134
+            },
+            {
+              "opacity": 0,
+              "f": 143
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/runner_back.png",
+          "loop": "bob",
+          "scale": 2,
+          "keys": [
+            {
+              "x": 155,
+              "y": 272,
+              "opacity": 0,
+              "f": 128
+            },
+            {
+              "opacity": 1,
+              "f": 131
+            },
+            {
+              "y": 158,
+              "f": 182
+            },
+            {
+              "opacity": 1,
+              "f": 183
+            },
+            {
+              "opacity": 0,
+              "f": 184
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/runner.png",
+          "x": 155,
+          "y": 158,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 183
+            },
+            {
+              "opacity": 1,
+              "f": 184
+            },
+            {
+              "opacity": 1,
+              "f": 253
+            },
+            {
+              "opacity": 0,
+              "f": 254
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/plate_m.png",
+          "x": 174,
+          "y": 214,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 194
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 198
+            },
+            {
+              "scale": 1.0,
+              "f": 203
+            },
+            {
+              "opacity": 1,
+              "f": 253
+            },
+            {
+              "opacity": 0,
+              "f": 259
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "타자 주자용",
+          "size": 9,
+          "color": "W",
+          "x": 174,
+          "y": 214,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 194
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 198
+            },
+            {
+              "scale": 1.0,
+              "f": 203
+            },
+            {
+              "opacity": 1,
+              "f": 253
+            },
+            {
+              "opacity": 0,
+              "f": 259
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/plate_l.png",
+          "x": 135,
+          "y": 78,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 262
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 267
+            },
+            {
+              "scale": 1.0,
+              "f": 271
+            },
+            {
+              "opacity": 1,
+              "f": 491
+            },
+            {
+              "opacity": 0,
+              "f": 497
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "베이스가 1장이면?",
+          "size": 9,
+          "color": "W",
+          "x": 135,
+          "y": 78,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 262
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 267
+            },
+            {
+              "scale": 1.0,
+              "f": 271
+            },
+            {
+              "opacity": 1,
+              "f": 491
+            },
+            {
+              "opacity": 0,
+              "f": 497
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/fielder_reach.png",
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 265
+            },
+            {
+              "x": 40,
+              "y": 160,
+              "f": 265
+            },
+            {
+              "opacity": 1,
+              "f": 271
+            },
+            {
+              "x": 74,
+              "y": 158,
+              "f": 349
+            },
+            {
+              "x": 74,
+              "y": 158,
+              "f": 374
+            },
+            {
+              "x": 100,
+              "y": 156,
+              "f": 452
+            },
+            {
+              "opacity": 1,
+              "f": 494
+            },
+            {
+              "opacity": 0,
+              "f": 500
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/runner_back.png",
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 265
+            },
+            {
+              "x": 116,
+              "y": 272,
+              "f": 265
+            },
+            {
+              "opacity": 1,
+              "f": 271
+            },
+            {
+              "x": 116,
+              "y": 240,
+              "f": 349
+            },
+            {
+              "x": 116,
+              "y": 240,
+              "f": 374
+            },
+            {
+              "x": 126,
+              "y": 204,
+              "f": 452
+            },
+            {
+              "opacity": 1,
+              "f": 494
+            },
+            {
+              "opacity": 0,
+              "f": 500
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 86,
+          "y1": 172,
+          "x2": 100,
+          "y2": 172,
+          "color": "y",
+          "keys": [
+            {
+              "p": 0,
+              "f": 301
+            },
+            {
+              "p": 1,
+              "f": 322
+            },
+            {
+              "opacity": 1,
+              "f": 368
+            },
+            {
+              "opacity": 0,
+              "f": 377
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 116,
+          "y1": 212,
+          "x2": 116,
+          "y2": 192,
+          "color": "y",
+          "keys": [
+            {
+              "p": 0,
+              "f": 307
+            },
+            {
+              "p": 1,
+              "f": 328
+            },
+            {
+              "opacity": 1,
+              "f": 368
+            },
+            {
+              "opacity": 0,
+              "f": 377
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/ball_base.png",
+          "keys": [
+            {
+              "x": 20,
+              "y": 100,
+              "opacity": 0,
+              "f": 368
+            },
+            {
+              "opacity": 1,
+              "f": 371
+            },
+            {
+              "x": 108,
+              "y": 134,
+              "f": 392
+            },
+            {
+              "opacity": 1,
+              "f": 491
+            },
+            {
+              "opacity": 0,
+              "f": 494
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/bang.png",
+          "x": 114,
+          "y": 172,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 1.0,
+              "f": 478
+            },
+            {
+              "opacity": 1,
+              "scale": 2.4,
+              "f": 483
+            },
+            {
+              "scale": 2,
+              "f": 487
+            },
+            {
+              "opacity": 1,
+              "f": 494
+            },
+            {
+              "opacity": 0,
+              "f": 500
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/fielder_reach.png",
+          "x": 50,
+          "y": 165,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 527
+            },
+            {
+              "opacity": 1,
+              "f": 533
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/runner_back.png",
+          "x": 153,
+          "y": 262,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 527
+            },
+            {
+              "opacity": 1,
+              "f": 533
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/arrow_dot_r.png",
+          "x": 84,
+          "y": 172,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 539
+            },
+            {
+              "opacity": 1,
+              "f": 545
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/arrow_dot_u.png",
+          "x": 153,
+          "y": 212,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 542
+            },
+            {
+              "opacity": 1,
+              "f": 548
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/plate_y.png",
+          "x": 135,
+          "y": 78,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 527
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 531
+            },
+            {
+              "scale": 1.0,
+              "f": 536
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "밟는 곳을 둘로!",
+          "size": 9,
+          "color": "W",
+          "x": 135,
+          "y": 78,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 527
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 531
+            },
+            {
+              "scale": 1.0,
+              "f": 536
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 727,
+          "volume": 0.22
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 1077,
+          "volume": 0.22
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 1080,
+          "volume": 0.22
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 1172,
+          "volume": 0.2
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "from": 1185,
+      "dur": 288,
+      "bg": "episodes/teeball-double-base/assets/bg_first.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/base_r_big.png",
+          "x": 153,
+          "y": 172,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/base_w_big.png",
+          "x": 116,
+          "y": 172,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/runner_back.png",
+          "loop": "bob",
+          "scale": 2,
+          "keys": [
+            {
+              "x": 155,
+              "y": 272,
+              "opacity": 0,
+              "f": 16
+            },
+            {
+              "opacity": 1,
+              "f": 19
+            },
+            {
+              "y": 158,
+              "f": 64
+            },
+            {
+              "opacity": 1,
+              "f": 65
+            },
+            {
+              "opacity": 0,
+              "f": 66
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/runner.png",
+          "x": 155,
+          "y": 158,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 65
+            },
+            {
+              "opacity": 1,
+              "f": 66
+            },
+            {
+              "opacity": 1,
+              "f": 143
+            },
+            {
+              "opacity": 0,
+              "f": 144
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/runner_thumb_l.png",
+          "x": 155,
+          "y": 158,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 143
+            },
+            {
+              "opacity": 1,
+              "f": 144
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/fielder.png",
+          "scale": 2,
+          "keys": [
+            {
+              "x": 30,
+              "y": 150,
+              "opacity": 0,
+              "f": 16
+            },
+            {
+              "opacity": 1,
+              "f": 22
+            },
+            {
+              "x": 114,
+              "f": 64
+            },
+            {
+              "opacity": 1,
+              "f": 143
+            },
+            {
+              "opacity": 0,
+              "f": 144
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/fielder_thumb.png",
+          "x": 114,
+          "y": 150,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 143
+            },
+            {
+              "opacity": 1,
+              "f": 144
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/plate_m.png",
+          "x": 186,
+          "y": 214,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 37
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 42
+            },
+            {
+              "scale": 1.0,
+              "f": 46
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "주자 = 빨강",
+          "size": 9,
+          "color": "W",
+          "x": 186,
+          "y": 214,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 37
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 42
+            },
+            {
+              "scale": 1.0,
+              "f": 46
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/plate_m.png",
+          "x": 84,
+          "y": 214,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 88
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 92
+            },
+            {
+              "scale": 1.0,
+              "f": 97
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "수비 = 흰색",
+          "size": 9,
+          "color": "W",
+          "x": 84,
+          "y": 214,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 88
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 92
+            },
+            {
+              "scale": 1.0,
+              "f": 97
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/bg_diamond.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 149
+            },
+            {
+              "x": -103.0,
+              "y": 326.5,
+              "scale": 3,
+              "f": 151
+            },
+            {
+              "opacity": 1,
+              "f": 153
+            },
+            {
+              "x": 16.0,
+              "y": 283.25,
+              "scale": 2,
+              "f": 163
+            },
+            {
+              "x": 16.0,
+              "y": 283.25,
+              "scale": 2,
+              "f": 167
+            },
+            {
+              "x": 135.0,
+              "y": 240.0,
+              "scale": 1,
+              "f": 177
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/home.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 149
+            },
+            {
+              "x": -103.0,
+              "y": 377.5,
+              "scale": 3,
+              "f": 151
+            },
+            {
+              "opacity": 1,
+              "f": 153
+            },
+            {
+              "x": 16.0,
+              "y": 317.25,
+              "scale": 2,
+              "f": 163
+            },
+            {
+              "x": 16.0,
+              "y": 317.25,
+              "scale": 2,
+              "f": 167
+            },
+            {
+              "x": 135.0,
+              "y": 257.0,
+              "scale": 1,
+              "f": 177
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/base_w.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 149
+            },
+            {
+              "x": -103.0,
+              "y": -57.5,
+              "scale": 3,
+              "f": 151
+            },
+            {
+              "opacity": 1,
+              "f": 153
+            },
+            {
+              "x": 16.0,
+              "y": 27.25,
+              "scale": 2,
+              "f": 163
+            },
+            {
+              "x": 16.0,
+              "y": 27.25,
+              "scale": 2,
+              "f": 167
+            },
+            {
+              "x": 135.0,
+              "y": 112.0,
+              "scale": 1,
+              "f": 177
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/base_w.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 149
+            },
+            {
+              "x": -310.0,
+              "y": 161.5,
+              "scale": 3,
+              "f": 151
+            },
+            {
+              "opacity": 1,
+              "f": 153
+            },
+            {
+              "x": -122.0,
+              "y": 173.25,
+              "scale": 2,
+              "f": 163
+            },
+            {
+              "x": -122.0,
+              "y": 173.25,
+              "scale": 2,
+              "f": 167
+            },
+            {
+              "x": 66.0,
+              "y": 185.0,
+              "scale": 1,
+              "f": 177
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/base_w.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 149
+            },
+            {
+              "x": 104.0,
+              "y": 161.5,
+              "scale": 3,
+              "f": 151
+            },
+            {
+              "opacity": 1,
+              "f": 153
+            },
+            {
+              "x": 154.0,
+              "y": 173.25,
+              "scale": 2,
+              "f": 163
+            },
+            {
+              "x": 154.0,
+              "y": 173.25,
+              "scale": 2,
+              "f": 167
+            },
+            {
+              "x": 204.0,
+              "y": 185.0,
+              "scale": 1,
+              "f": 177
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/base_r.png",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 149
+            },
+            {
+              "x": 128.0,
+              "y": 182.5,
+              "scale": 3,
+              "f": 151
+            },
+            {
+              "opacity": 1,
+              "f": 153
+            },
+            {
+              "x": 170.0,
+              "y": 187.25,
+              "scale": 2,
+              "f": 163
+            },
+            {
+              "x": 170.0,
+              "y": 187.25,
+              "scale": 2,
+              "f": 167
+            },
+            {
+              "x": 212.0,
+              "y": 192.0,
+              "scale": 1,
+              "f": 177
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/plate_s.png",
+          "x": 42,
+          "y": 66,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 191
+            },
+            {
+              "opacity": 1,
+              "f": 197
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "소프트볼",
+          "size": 8,
+          "color": "W",
+          "x": 42,
+          "y": 66,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 191
+            },
+            {
+              "opacity": 1,
+              "f": 197
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/ball_soft.png",
+          "x": 42,
+          "y": 90,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 1.0,
+              "f": 191
+            },
+            {
+              "opacity": 1,
+              "scale": 2.4,
+              "f": 195
+            },
+            {
+              "scale": 2,
+              "f": 200
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/double_icon.png",
+          "x": 42,
+          "y": 118,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 1.0,
+              "f": 197
+            },
+            {
+              "opacity": 1,
+              "scale": 2.4,
+              "f": 201
+            },
+            {
+              "scale": 2,
+              "f": 206
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/plate_s.png",
+          "x": 228,
+          "y": 66,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 209
+            },
+            {
+              "opacity": 1,
+              "f": 215
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "야구",
+          "size": 8,
+          "color": "W",
+          "x": 228,
+          "y": 66,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 209
+            },
+            {
+              "opacity": 1,
+              "f": 215
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/ball_base.png",
+          "x": 228,
+          "y": 90,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 1.0,
+              "f": 209
+            },
+            {
+              "opacity": 1,
+              "scale": 2.4,
+              "f": 213
+            },
+            {
+              "scale": 2,
+              "f": 218
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/double_icon.png",
+          "x": 228,
+          "y": 118,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 1.0,
+              "f": 215
+            },
+            {
+              "opacity": 1,
+              "scale": 2.4,
+              "f": 219
+            },
+            {
+              "scale": 2,
+              "f": 224
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/teeball-double-base/assets/plate_l.png",
+          "x": 135,
+          "y": 284,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 227
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 231
+            },
+            {
+              "scale": 1.0,
+              "f": 236
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "이중 베이스, 점점 퍼지는 중",
+          "size": 8,
+          "color": "W",
+          "x": 135,
+          "y": 284,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 227
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 231
+            },
+            {
+              "scale": 1.0,
+              "f": 236
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "cheer",
+          "x": 40,
+          "y": 258,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 179
+            },
+            {
+              "opacity": 1,
+              "f": 185
+            }
+          ],
+          "loop": "bob"
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 1328,
+          "volume": 0.2
+        },
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 1459,
+          "volume": 0.22
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "from": 1473,
+      "dur": 120,
+      "bg": "episodes/teeball-double-base/assets/bg_diamond.png",
+      "objects": [],
+      "sfx": []
+    }
+  ],
+  "lines": [
+    {
+      "scene": "hook",
+      "from": 3,
+      "dur": 103,
+      "text": "티볼 루 베이스는\n왜 4장일까요?",
+      "hl": [
+        "4장"
+      ],
+      "audio": "episodes/teeball-double-base/audio/hook_0.mp3",
+      "speechDur": 92
+    },
+    {
+      "scene": "basics",
+      "from": 119,
+      "dur": 134,
+      "text": "체육 시간 티볼,\n루는 1, 2, 3루죠.",
+      "hl": [
+        "1, 2, 3루"
+      ],
+      "audio": "episodes/teeball-double-base/audio/basics_0.mp3",
+      "speechDur": 126
+    },
+    {
+      "scene": "basics",
+      "from": 253,
+      "dur": 113,
+      "text": "그런데 홈 베이스 빼고\n세어 보면 4장이에요.",
+      "hl": [
+        "홈 베이스 빼고"
+      ],
+      "audio": "episodes/teeball-double-base/audio/basics_1.mp3",
+      "speechDur": 103
+    },
+    {
+      "scene": "twist",
+      "from": 380,
+      "dur": 106,
+      "text": "1루에만 베이스가\n2장 놓여 있거든요.",
+      "hl": [
+        "1루에만"
+      ],
+      "audio": "episodes/teeball-double-base/audio/twist_0.mp3",
+      "speechDur": 99
+    },
+    {
+      "scene": "twist",
+      "from": 486,
+      "dur": 110,
+      "text": "흰색과 빨간색,\n왜 따로 둘까요?",
+      "hl": [
+        "따로"
+      ],
+      "audio": "episodes/teeball-double-base/audio/twist_1.mp3",
+      "speechDur": 100
+    },
+    {
+      "scene": "explain",
+      "from": 610,
+      "dur": 123,
+      "text": "흰 베이스는 안쪽,\n1루수가 밟는 수비용이에요.",
+      "hl": [
+        "수비용"
+      ],
+      "audio": "episodes/teeball-double-base/audio/explain_0.mp3",
+      "speechDur": 116
+    },
+    {
+      "scene": "explain",
+      "from": 733,
+      "dur": 119,
+      "text": "빨간 베이스는 바깥쪽,\n타자 주자용이에요.",
+      "hl": [
+        "타자 주자용"
+      ],
+      "audio": "episodes/teeball-double-base/audio/explain_1.mp3",
+      "speechDur": 111
+    },
+    {
+      "scene": "explain",
+      "from": 852,
+      "dur": 109,
+      "text": "베이스가 하나뿐이면\n둘이 같은 곳을 밟아요.",
+      "hl": [
+        "같은 곳"
+      ],
+      "audio": "episodes/teeball-double-base/audio/explain_2.mp3",
+      "speechDur": 102
+    },
+    {
+      "scene": "explain",
+      "from": 961,
+      "dur": 123,
+      "text": "공을 받는 1루수와 달려온\n주자가 부딪힐 수 있죠.",
+      "hl": [
+        "부딪힐"
+      ],
+      "audio": "episodes/teeball-double-base/audio/explain_3.mp3",
+      "speechDur": 115
+    },
+    {
+      "scene": "explain",
+      "from": 1084,
+      "dur": 98,
+      "text": "그래서 밟는 곳을\n둘로 나눈 거예요.",
+      "hl": [
+        "둘로 나눈"
+      ],
+      "audio": "episodes/teeball-double-base/audio/explain_4.mp3",
+      "speechDur": 87
+    },
+    {
+      "scene": "answer",
+      "from": 1195,
+      "dur": 139,
+      "text": "주자는 바깥 빨간 베이스,\n1루수는 안쪽 흰 베이스!",
+      "hl": [
+        "빨간 베이스",
+        "흰 베이스"
+      ],
+      "audio": "episodes/teeball-double-base/audio/answer_0.mp3",
+      "speechDur": 132
+    },
+    {
+      "scene": "answer",
+      "from": 1334,
+      "dur": 136,
+      "text": "이중 베이스는 요즘\n소프트볼·야구로도 퍼져요.",
+      "hl": [
+        "이중 베이스"
+      ],
+      "audio": "episodes/teeball-double-base/audio/answer_1.mp3",
+      "speechDur": 125
+    },
+    {
+      "scene": "ending",
+      "from": 1503,
+      "dur": 87,
+      "text": "오늘도 교과서 너머로!",
+      "hl": [],
+      "audio": "episodes/teeball-double-base/audio/ending_0.mp3",
+      "speechDur": 69
+    }
+  ]
+}

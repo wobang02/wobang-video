@@ -1,0 +1,3784 @@
+{
+  "episode": "sangaji-counting-rods",
+  "fps": 30,
+  "durationInFrames": 1636,
+  "knowledge": "산가지는 자리마다 세로·가로를 번갈아,\n0은 빈자리로 수를 나타냈다",
+  "topic": "조선 시대에도 계산기가 있었다고?",
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "dur": 102,
+      "bg": "episodes/sangaji-counting-rods/assets/bg_room.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/bundle.png",
+          "x": 135,
+          "y": 204,
+          "scale": 4,
+          "keys": [
+            {
+              "y": -40,
+              "f": 0
+            },
+            {
+              "y": 204,
+              "f": 14
+            },
+            {
+              "y": 192,
+              "f": 19
+            },
+            {
+              "y": 204,
+              "f": 24
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/bundle_flash.png",
+          "x": 135,
+          "y": 204,
+          "scale": 4,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 13
+            },
+            {
+              "opacity": 1,
+              "f": 14
+            },
+            {
+              "opacity": 1,
+              "f": 15
+            },
+            {
+              "opacity": 0,
+              "f": 16
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 222,
+          "y": 250,
+          "scale": 3,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/q_yellow.png",
+          "x": 222,
+          "y": 192,
+          "scale": 0,
+          "loop": "float",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 87
+            },
+            {
+              "scale": 3.6,
+              "f": 90
+            },
+            {
+              "scale": 3,
+              "f": 93
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 90,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "basics",
+      "from": 102,
+      "dur": 246,
+      "bg": "episodes/sangaji-counting-rods/assets/bg_room.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/bundle.png",
+          "x": 135,
+          "y": 204,
+          "scale": 4,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": -103
+            },
+            {
+              "opacity": 1,
+              "f": -102
+            },
+            {
+              "opacity": 1,
+              "f": 7
+            },
+            {
+              "opacity": 0,
+              "f": 8
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/fan_1.png",
+          "x": 135,
+          "y": 198,
+          "scale": 4,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 1
+            },
+            {
+              "opacity": 1,
+              "f": 2
+            },
+            {
+              "opacity": 1,
+              "f": 4
+            },
+            {
+              "opacity": 0,
+              "f": 5
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/fan_2.png",
+          "x": 135,
+          "y": 198,
+          "scale": 4,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 4
+            },
+            {
+              "opacity": 1,
+              "f": 5
+            },
+            {
+              "opacity": 1,
+              "f": 7
+            },
+            {
+              "opacity": 0,
+              "f": 8
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/fan_3.png",
+          "x": 135,
+          "y": 198,
+          "scale": 4,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 7
+            },
+            {
+              "opacity": 1,
+              "f": 8
+            },
+            {
+              "opacity": 1,
+              "f": 10
+            },
+            {
+              "opacity": 0,
+              "f": 11
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/fan_4.png",
+          "x": 135,
+          "y": 198,
+          "scale": 4,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 10
+            },
+            {
+              "opacity": 1,
+              "f": 11
+            },
+            {
+              "opacity": 1,
+              "f": 13
+            },
+            {
+              "opacity": 0,
+              "f": 14
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/fan_5.png",
+          "x": 135,
+          "y": 198,
+          "scale": 4,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 13
+            },
+            {
+              "opacity": 1,
+              "f": 14
+            },
+            {
+              "opacity": 1,
+              "f": 16
+            },
+            {
+              "opacity": 0,
+              "f": 17
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/fan_6.png",
+          "x": 135,
+          "y": 198,
+          "scale": 4,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 16
+            },
+            {
+              "opacity": 1,
+              "f": 17
+            },
+            {
+              "opacity": 1,
+              "f": 19
+            },
+            {
+              "opacity": 0,
+              "f": 20
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/fan_7.png",
+          "x": 135,
+          "y": 198,
+          "scale": 4,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 19
+            },
+            {
+              "opacity": 1,
+              "f": 20
+            },
+            {
+              "opacity": 1,
+              "f": 106
+            },
+            {
+              "opacity": 0,
+              "f": 110
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "산가지",
+          "x": 135,
+          "y": 100,
+          "size": 20,
+          "color": "y",
+          "keys": [
+            {
+              "y": 60,
+              "opacity": 0,
+              "f": 24
+            },
+            {
+              "y": 100,
+              "opacity": 1,
+              "f": 34
+            },
+            {
+              "opacity": 1,
+              "f": 106
+            },
+            {
+              "opacity": 0,
+              "f": 110
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "대나무 막대",
+          "x": 135,
+          "y": 252,
+          "size": 10,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 56
+            },
+            {
+              "opacity": 1,
+              "f": 60
+            },
+            {
+              "opacity": 1,
+              "f": 106
+            },
+            {
+              "opacity": 0,
+              "f": 110
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/calculator.png",
+          "x": 40,
+          "y": 100,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 112
+            },
+            {
+              "opacity": 1,
+              "f": 116
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/red_x.png",
+          "x": 40,
+          "y": 100,
+          "scale": 2,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 120
+            },
+            {
+              "opacity": 1,
+              "f": 120
+            },
+            {
+              "scale": 2.6,
+              "f": 123
+            },
+            {
+              "scale": 2,
+              "f": 126
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/board_4.png",
+          "x": 120,
+          "y": 200,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 146
+            },
+            {
+              "opacity": 1,
+              "f": 150
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "셈판",
+          "x": 120,
+          "y": 162,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 148
+            },
+            {
+              "opacity": 1,
+              "f": 152
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 245,
+          "y": 212,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/rod_v.png",
+          "x": 0,
+          "y": 0,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 232,
+              "y": 214,
+              "opacity": 0,
+              "f": 177
+            },
+            {
+              "opacity": 1,
+              "f": 179
+            },
+            {
+              "x": 190,
+              "y": 200,
+              "f": 194
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/rod_v.png",
+          "x": 0,
+          "y": 0,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 232,
+              "y": 214,
+              "opacity": 0,
+              "f": 219
+            },
+            {
+              "opacity": 1,
+              "f": 221
+            },
+            {
+              "x": 200,
+              "y": 200,
+              "f": 236
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 98,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 338,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "from": 348,
+      "dur": 287,
+      "bg": "episodes/sangaji-counting-rods/assets/bg_dark.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/rod_v.png",
+          "x": 120,
+          "y": 76,
+          "scale": 3,
+          "keys": [
+            {
+              "y": 58,
+              "opacity": 0,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 1
+            },
+            {
+              "y": 76,
+              "f": 4
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/rod_v_flash.png",
+          "x": 120,
+          "y": 76,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 3
+            },
+            {
+              "opacity": 1,
+              "f": 4
+            },
+            {
+              "opacity": 1,
+              "f": 6
+            },
+            {
+              "opacity": 0,
+              "f": 7
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/rod_v.png",
+          "x": 135,
+          "y": 76,
+          "scale": 3,
+          "keys": [
+            {
+              "y": 58,
+              "opacity": 0,
+              "f": 2
+            },
+            {
+              "opacity": 1,
+              "f": 3
+            },
+            {
+              "y": 76,
+              "f": 6
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/rod_v_flash.png",
+          "x": 135,
+          "y": 76,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 5
+            },
+            {
+              "opacity": 1,
+              "f": 6
+            },
+            {
+              "opacity": 1,
+              "f": 8
+            },
+            {
+              "opacity": 0,
+              "f": 9
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/rod_v.png",
+          "x": 150,
+          "y": 76,
+          "scale": 3,
+          "keys": [
+            {
+              "y": 58,
+              "opacity": 0,
+              "f": 4
+            },
+            {
+              "opacity": 1,
+              "f": 5
+            },
+            {
+              "y": 76,
+              "f": 8
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/rod_v_flash.png",
+          "x": 150,
+          "y": 76,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 7
+            },
+            {
+              "opacity": 1,
+              "f": 8
+            },
+            {
+              "opacity": 1,
+              "f": 10
+            },
+            {
+              "opacity": 0,
+              "f": 11
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/q_red.png",
+          "x": 180,
+          "y": 70,
+          "scale": 2,
+          "loop": "float",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 52
+            },
+            {
+              "opacity": 1,
+              "f": 53
+            },
+            {
+              "opacity": 1,
+              "f": 59
+            },
+            {
+              "opacity": 0,
+              "f": 60
+            },
+            {
+              "opacity": 0,
+              "f": 64
+            },
+            {
+              "opacity": 1,
+              "f": 65
+            },
+            {
+              "opacity": 1,
+              "f": 71
+            },
+            {
+              "opacity": 0,
+              "f": 72
+            },
+            {
+              "opacity": 0,
+              "f": 76
+            },
+            {
+              "opacity": 1,
+              "f": 77
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/bubble_3.png",
+          "x": 69,
+          "y": 150,
+          "scale": 2,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 133
+            },
+            {
+              "opacity": 1,
+              "f": 133
+            },
+            {
+              "scale": 2.3,
+              "f": 136
+            },
+            {
+              "scale": 2,
+              "f": 139
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3",
+          "x": 69,
+          "y": 171,
+          "size": 14,
+          "color": "b",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 137
+            },
+            {
+              "opacity": 1,
+              "f": 138
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/bubble_12.png",
+          "x": 201,
+          "y": 150,
+          "scale": 2,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 156
+            },
+            {
+              "opacity": 1,
+              "f": 156
+            },
+            {
+              "scale": 2.3,
+              "f": 159
+            },
+            {
+              "scale": 2,
+              "f": 162
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "12",
+          "x": 201,
+          "y": 171,
+          "size": 14,
+          "color": "b",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 160
+            },
+            {
+              "opacity": 1,
+              "f": 161
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/bubble_21.png",
+          "x": 69,
+          "y": 246,
+          "scale": 2,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 181
+            },
+            {
+              "opacity": 1,
+              "f": 181
+            },
+            {
+              "scale": 2.3,
+              "f": 184
+            },
+            {
+              "scale": 2,
+              "f": 187
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "21",
+          "x": 69,
+          "y": 267,
+          "size": 14,
+          "color": "b",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 185
+            },
+            {
+              "opacity": 1,
+              "f": 186
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/bubble_111.png",
+          "x": 201,
+          "y": 246,
+          "scale": 2,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 208
+            },
+            {
+              "opacity": 1,
+              "f": 208
+            },
+            {
+              "scale": 2.3,
+              "f": 211
+            },
+            {
+              "scale": 2,
+              "f": 214
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "111",
+          "x": 201,
+          "y": 267,
+          "size": 14,
+          "color": "b",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 212
+            },
+            {
+              "opacity": 1,
+              "f": 213
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/bubble_111_hl.png",
+          "x": 201,
+          "y": 246,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 274
+            },
+            {
+              "opacity": 1,
+              "f": 275
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "111",
+          "x": 201,
+          "y": 267,
+          "size": 14,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 274
+            },
+            {
+              "opacity": 1,
+              "f": 275
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 40,
+          "y": 84,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 127
+            },
+            {
+              "opacity": 1,
+              "f": 131
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/q_yellow.png",
+          "x": 22,
+          "y": 58,
+          "scale": 2,
+          "loop": "float",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 219
+            },
+            {
+              "scale": 2.6,
+              "f": 222
+            },
+            {
+              "scale": 2,
+              "f": 225
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/q_yellow.png",
+          "x": 40,
+          "y": 50,
+          "scale": 2,
+          "loop": "float",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 223
+            },
+            {
+              "scale": 2.6,
+              "f": 226
+            },
+            {
+              "scale": 2,
+              "f": 229
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/q_yellow.png",
+          "x": 58,
+          "y": 58,
+          "scale": 2,
+          "loop": "float",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 227
+            },
+            {
+              "scale": 2.6,
+              "f": 230
+            },
+            {
+              "scale": 2,
+              "f": 233
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 352,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 354,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 356,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 623,
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "id": "explain",
+      "from": 635,
+      "dur": 654,
+      "bg": "episodes/sangaji-counting-rods/assets/bg_dark.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/num_v1.png",
+          "x": 9,
+          "y": 150,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 140,
+              "opacity": 0,
+              "f": 15
+            },
+            {
+              "y": 150,
+              "opacity": 1,
+              "f": 19
+            },
+            {
+              "opacity": 1,
+              "f": 178
+            },
+            {
+              "opacity": 0,
+              "f": 182
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1",
+          "x": 9,
+          "y": 182,
+          "size": 14,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 15
+            },
+            {
+              "opacity": 1,
+              "f": 19
+            },
+            {
+              "opacity": 1,
+              "f": 178
+            },
+            {
+              "opacity": 0,
+              "f": 182
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/num_v2.png",
+          "x": 30,
+          "y": 150,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 140,
+              "opacity": 0,
+              "f": 24
+            },
+            {
+              "y": 150,
+              "opacity": 1,
+              "f": 28
+            },
+            {
+              "opacity": 1,
+              "f": 178
+            },
+            {
+              "opacity": 0,
+              "f": 182
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2",
+          "x": 30,
+          "y": 182,
+          "size": 14,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 24
+            },
+            {
+              "opacity": 1,
+              "f": 28
+            },
+            {
+              "opacity": 1,
+              "f": 178
+            },
+            {
+              "opacity": 0,
+              "f": 182
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/num_v3.png",
+          "x": 61,
+          "y": 150,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 140,
+              "opacity": 0,
+              "f": 33
+            },
+            {
+              "y": 150,
+              "opacity": 1,
+              "f": 37
+            },
+            {
+              "opacity": 1,
+              "f": 178
+            },
+            {
+              "opacity": 0,
+              "f": 182
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3",
+          "x": 61,
+          "y": 182,
+          "size": 14,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 33
+            },
+            {
+              "opacity": 1,
+              "f": 37
+            },
+            {
+              "opacity": 1,
+              "f": 178
+            },
+            {
+              "opacity": 0,
+              "f": 182
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/num_v4.png",
+          "x": 102,
+          "y": 150,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 140,
+              "opacity": 0,
+              "f": 42
+            },
+            {
+              "y": 150,
+              "opacity": 1,
+              "f": 46
+            },
+            {
+              "opacity": 1,
+              "f": 178
+            },
+            {
+              "opacity": 0,
+              "f": 182
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "4",
+          "x": 102,
+          "y": 182,
+          "size": 14,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 42
+            },
+            {
+              "opacity": 1,
+              "f": 46
+            },
+            {
+              "opacity": 1,
+              "f": 178
+            },
+            {
+              "opacity": 0,
+              "f": 182
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/num_v5.png",
+          "x": 153,
+          "y": 150,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 140,
+              "opacity": 0,
+              "f": 51
+            },
+            {
+              "y": 150,
+              "opacity": 1,
+              "f": 55
+            },
+            {
+              "opacity": 1,
+              "f": 178
+            },
+            {
+              "opacity": 0,
+              "f": 182
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "5",
+          "x": 153,
+          "y": 182,
+          "size": 14,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 51
+            },
+            {
+              "opacity": 1,
+              "f": 55
+            },
+            {
+              "opacity": 1,
+              "f": 178
+            },
+            {
+              "opacity": 0,
+              "f": 182
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/rod_v_hl.png",
+          "x": 133,
+          "y": 150,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 54
+            },
+            {
+              "opacity": 1,
+              "f": 55
+            },
+            {
+              "opacity": 1,
+              "f": 57
+            },
+            {
+              "opacity": 0,
+              "f": 58
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/rod_v_hl.png",
+          "x": 143,
+          "y": 150,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 56
+            },
+            {
+              "opacity": 1,
+              "f": 57
+            },
+            {
+              "opacity": 1,
+              "f": 59
+            },
+            {
+              "opacity": 0,
+              "f": 60
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/rod_v_hl.png",
+          "x": 153,
+          "y": 150,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 58
+            },
+            {
+              "opacity": 1,
+              "f": 59
+            },
+            {
+              "opacity": 1,
+              "f": 61
+            },
+            {
+              "opacity": 0,
+              "f": 62
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/rod_v_hl.png",
+          "x": 163,
+          "y": 150,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 60
+            },
+            {
+              "opacity": 1,
+              "f": 61
+            },
+            {
+              "opacity": 1,
+              "f": 63
+            },
+            {
+              "opacity": 0,
+              "f": 64
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/rod_v_hl.png",
+          "x": 173,
+          "y": 150,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 62
+            },
+            {
+              "opacity": 1,
+              "f": 63
+            },
+            {
+              "opacity": 1,
+              "f": 65
+            },
+            {
+              "opacity": 0,
+              "f": 66
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/num_six.png",
+          "x": 206,
+          "y": 146,
+          "scale": 2,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 73
+            },
+            {
+              "opacity": 1,
+              "f": 73
+            },
+            {
+              "scale": 2.4,
+              "f": 76
+            },
+            {
+              "scale": 2,
+              "f": 79
+            },
+            {
+              "opacity": 1,
+              "f": 178
+            },
+            {
+              "opacity": 0,
+              "f": 182
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/six_top_hl.png",
+          "x": 206,
+          "y": 146,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 82
+            },
+            {
+              "opacity": 1,
+              "f": 83
+            },
+            {
+              "opacity": 1,
+              "f": 88
+            },
+            {
+              "opacity": 0,
+              "f": 89
+            },
+            {
+              "opacity": 0,
+              "f": 92
+            },
+            {
+              "opacity": 1,
+              "f": 93
+            },
+            {
+              "opacity": 1,
+              "f": 98
+            },
+            {
+              "opacity": 0,
+              "f": 99
+            },
+            {
+              "opacity": 0,
+              "f": 102
+            },
+            {
+              "opacity": 1,
+              "f": 103
+            },
+            {
+              "opacity": 1,
+              "f": 108
+            },
+            {
+              "opacity": 0,
+              "f": 109
+            },
+            {
+              "opacity": 0,
+              "f": 116
+            },
+            {
+              "opacity": 1,
+              "f": 117
+            },
+            {
+              "opacity": 1,
+              "f": 122
+            },
+            {
+              "opacity": 0,
+              "f": 123
+            },
+            {
+              "opacity": 0,
+              "f": 126
+            },
+            {
+              "opacity": 1,
+              "f": 127
+            },
+            {
+              "opacity": 1,
+              "f": 132
+            },
+            {
+              "opacity": 0,
+              "f": 133
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/arrow_left.png",
+          "x": 236,
+          "y": 129,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 117
+            },
+            {
+              "opacity": 1,
+              "f": 120
+            },
+            {
+              "opacity": 1,
+              "f": 179
+            },
+            {
+              "opacity": 0,
+              "f": 182
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "5",
+          "x": 258,
+          "y": 129,
+          "size": 16,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 117
+            },
+            {
+              "opacity": 1,
+              "f": 120
+            },
+            {
+              "opacity": 1,
+              "f": 179
+            },
+            {
+              "opacity": 0,
+              "f": 182
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "5+1=6",
+          "x": 206,
+          "y": 208,
+          "size": 14,
+          "color": "W",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 162
+            },
+            {
+              "opacity": 1,
+              "f": 162
+            },
+            {
+              "scale": 1.3,
+              "f": 165
+            },
+            {
+              "scale": 1,
+              "f": 168
+            },
+            {
+              "opacity": 1,
+              "f": 178
+            },
+            {
+              "opacity": 0,
+              "f": 182
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "백",
+          "x": 85,
+          "y": 48,
+          "size": 10,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 182
+            },
+            {
+              "opacity": 1,
+              "f": 186
+            },
+            {
+              "opacity": 1,
+              "f": 292
+            },
+            {
+              "opacity": 0,
+              "f": 296
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "십",
+          "x": 135,
+          "y": 48,
+          "size": 10,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 182
+            },
+            {
+              "opacity": 1,
+              "f": 186
+            },
+            {
+              "opacity": 1,
+              "f": 292
+            },
+            {
+              "opacity": 0,
+              "f": 296
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "일",
+          "x": 185,
+          "y": 48,
+          "size": 10,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 182
+            },
+            {
+              "opacity": 1,
+              "f": 186
+            },
+            {
+              "opacity": 1,
+              "f": 292
+            },
+            {
+              "opacity": 0,
+              "f": 296
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/arr_3.png",
+          "x": 135,
+          "y": 86,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 76,
+              "opacity": 0,
+              "f": 184
+            },
+            {
+              "y": 86,
+              "opacity": 1,
+              "f": 189
+            },
+            {
+              "opacity": 1,
+              "f": 292
+            },
+            {
+              "opacity": 0,
+              "f": 296
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3",
+          "x": 30,
+          "y": 86,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 184
+            },
+            {
+              "opacity": 1,
+              "f": 188
+            },
+            {
+              "opacity": 1,
+              "f": 292
+            },
+            {
+              "opacity": 0,
+              "f": 296
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/check.png",
+          "x": 236,
+          "y": 86,
+          "scale": 2,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 192
+            },
+            {
+              "opacity": 1,
+              "f": 192
+            },
+            {
+              "scale": 2.6,
+              "f": 195
+            },
+            {
+              "scale": 2,
+              "f": 198
+            },
+            {
+              "opacity": 1,
+              "f": 292
+            },
+            {
+              "opacity": 0,
+              "f": 296
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/arr_12.png",
+          "x": 135,
+          "y": 144,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 134,
+              "opacity": 0,
+              "f": 208
+            },
+            {
+              "y": 144,
+              "opacity": 1,
+              "f": 213
+            },
+            {
+              "opacity": 1,
+              "f": 292
+            },
+            {
+              "opacity": 0,
+              "f": 296
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "12",
+          "x": 30,
+          "y": 144,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 208
+            },
+            {
+              "opacity": 1,
+              "f": 212
+            },
+            {
+              "opacity": 1,
+              "f": 292
+            },
+            {
+              "opacity": 0,
+              "f": 296
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/check.png",
+          "x": 236,
+          "y": 144,
+          "scale": 2,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 216
+            },
+            {
+              "opacity": 1,
+              "f": 216
+            },
+            {
+              "scale": 2.6,
+              "f": 219
+            },
+            {
+              "scale": 2,
+              "f": 222
+            },
+            {
+              "opacity": 1,
+              "f": 292
+            },
+            {
+              "opacity": 0,
+              "f": 296
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/arr_21.png",
+          "x": 135,
+          "y": 202,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 192,
+              "opacity": 0,
+              "f": 232
+            },
+            {
+              "y": 202,
+              "opacity": 1,
+              "f": 237
+            },
+            {
+              "opacity": 1,
+              "f": 292
+            },
+            {
+              "opacity": 0,
+              "f": 296
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "21",
+          "x": 30,
+          "y": 202,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 232
+            },
+            {
+              "opacity": 1,
+              "f": 236
+            },
+            {
+              "opacity": 1,
+              "f": 292
+            },
+            {
+              "opacity": 0,
+              "f": 296
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/check.png",
+          "x": 236,
+          "y": 202,
+          "scale": 2,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 240
+            },
+            {
+              "opacity": 1,
+              "f": 240
+            },
+            {
+              "scale": 2.6,
+              "f": 243
+            },
+            {
+              "scale": 2,
+              "f": 246
+            },
+            {
+              "opacity": 1,
+              "f": 292
+            },
+            {
+              "opacity": 0,
+              "f": 296
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/arr_111.png",
+          "x": 135,
+          "y": 260,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 250,
+              "opacity": 0,
+              "f": 256
+            },
+            {
+              "y": 260,
+              "opacity": 1,
+              "f": 261
+            },
+            {
+              "opacity": 1,
+              "f": 292
+            },
+            {
+              "opacity": 0,
+              "f": 296
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "111",
+          "x": 30,
+          "y": 260,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 256
+            },
+            {
+              "opacity": 1,
+              "f": 260
+            },
+            {
+              "opacity": 1,
+              "f": 292
+            },
+            {
+              "opacity": 0,
+              "f": 296
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/check.png",
+          "x": 236,
+          "y": 260,
+          "scale": 2,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 264
+            },
+            {
+              "opacity": 1,
+              "f": 264
+            },
+            {
+              "scale": 2.6,
+              "f": 267
+            },
+            {
+              "scale": 2,
+              "f": 270
+            },
+            {
+              "opacity": 1,
+              "f": 292
+            },
+            {
+              "opacity": 0,
+              "f": 296
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 53,
+          "y1": 57,
+          "x2": 217,
+          "y2": 57,
+          "color": "y",
+          "width": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 282
+            },
+            {
+              "opacity": 1,
+              "f": 283
+            },
+            {
+              "opacity": 1,
+              "f": 295
+            },
+            {
+              "opacity": 0,
+              "f": 296
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 53,
+          "y1": 291,
+          "x2": 217,
+          "y2": 291,
+          "color": "y",
+          "width": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 282
+            },
+            {
+              "opacity": 1,
+              "f": 283
+            },
+            {
+              "opacity": 1,
+              "f": 295
+            },
+            {
+              "opacity": 0,
+              "f": 296
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 53,
+          "y1": 57,
+          "x2": 53,
+          "y2": 291,
+          "color": "y",
+          "width": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 282
+            },
+            {
+              "opacity": 1,
+              "f": 283
+            },
+            {
+              "opacity": 1,
+              "f": 295
+            },
+            {
+              "opacity": 0,
+              "f": 296
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 217,
+          "y1": 57,
+          "x2": 217,
+          "y2": 291,
+          "color": "y",
+          "width": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 282
+            },
+            {
+              "opacity": 1,
+              "f": 283
+            },
+            {
+              "opacity": 1,
+              "f": 295
+            },
+            {
+              "opacity": 0,
+              "f": 296
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/board_4.png",
+          "x": 135,
+          "y": 150,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 295
+            },
+            {
+              "opacity": 1,
+              "f": 298
+            },
+            {
+              "opacity": 1,
+              "f": 419
+            },
+            {
+              "opacity": 0,
+              "f": 422
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "천",
+          "x": 60,
+          "y": 104,
+          "size": 14,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 295
+            },
+            {
+              "opacity": 1,
+              "f": 298
+            },
+            {
+              "opacity": 1,
+              "f": 419
+            },
+            {
+              "opacity": 0,
+              "f": 422
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "백",
+          "x": 110,
+          "y": 104,
+          "size": 14,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 295
+            },
+            {
+              "opacity": 1,
+              "f": 298
+            },
+            {
+              "opacity": 1,
+              "f": 419
+            },
+            {
+              "opacity": 0,
+              "f": 422
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "십",
+          "x": 160,
+          "y": 104,
+          "size": 14,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 295
+            },
+            {
+              "opacity": 1,
+              "f": 298
+            },
+            {
+              "opacity": 1,
+              "f": 419
+            },
+            {
+              "opacity": 0,
+              "f": 422
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "일",
+          "x": 210,
+          "y": 104,
+          "size": 14,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 295
+            },
+            {
+              "opacity": 1,
+              "f": 298
+            },
+            {
+              "opacity": 1,
+              "f": 419
+            },
+            {
+              "opacity": 0,
+              "f": 422
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "일",
+          "x": 210,
+          "y": 104,
+          "size": 14,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 299
+            },
+            {
+              "opacity": 1,
+              "f": 300
+            },
+            {
+              "opacity": 1,
+              "f": 419
+            },
+            {
+              "opacity": 0,
+              "f": 422
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/rod_v.png",
+          "x": 210,
+          "y": 206,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 196,
+              "opacity": 0,
+              "f": 300
+            },
+            {
+              "y": 206,
+              "opacity": 1,
+              "f": 304
+            },
+            {
+              "opacity": 1,
+              "f": 419
+            },
+            {
+              "opacity": 0,
+              "f": 422
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "세로",
+          "x": 210,
+          "y": 236,
+          "size": 10,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 323
+            },
+            {
+              "opacity": 1,
+              "f": 324
+            },
+            {
+              "opacity": 1,
+              "f": 419
+            },
+            {
+              "opacity": 0,
+              "f": 422
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "백",
+          "x": 110,
+          "y": 104,
+          "size": 14,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 305
+            },
+            {
+              "opacity": 1,
+              "f": 306
+            },
+            {
+              "opacity": 1,
+              "f": 419
+            },
+            {
+              "opacity": 0,
+              "f": 422
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/rod_v.png",
+          "x": 110,
+          "y": 206,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 196,
+              "opacity": 0,
+              "f": 306
+            },
+            {
+              "y": 206,
+              "opacity": 1,
+              "f": 310
+            },
+            {
+              "opacity": 1,
+              "f": 419
+            },
+            {
+              "opacity": 0,
+              "f": 422
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "세로",
+          "x": 110,
+          "y": 236,
+          "size": 10,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 323
+            },
+            {
+              "opacity": 1,
+              "f": 324
+            },
+            {
+              "opacity": 1,
+              "f": 419
+            },
+            {
+              "opacity": 0,
+              "f": 422
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "십",
+          "x": 160,
+          "y": 104,
+          "size": 14,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 344
+            },
+            {
+              "opacity": 1,
+              "f": 345
+            },
+            {
+              "opacity": 1,
+              "f": 419
+            },
+            {
+              "opacity": 0,
+              "f": 422
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/rod_h.png",
+          "x": 160,
+          "y": 206,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 196,
+              "opacity": 0,
+              "f": 345
+            },
+            {
+              "y": 206,
+              "opacity": 1,
+              "f": 349
+            },
+            {
+              "opacity": 1,
+              "f": 419
+            },
+            {
+              "opacity": 0,
+              "f": 422
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "가로",
+          "x": 160,
+          "y": 236,
+          "size": 10,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 375
+            },
+            {
+              "opacity": 1,
+              "f": 376
+            },
+            {
+              "opacity": 1,
+              "f": 419
+            },
+            {
+              "opacity": 0,
+              "f": 422
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "천",
+          "x": 60,
+          "y": 104,
+          "size": 14,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 354
+            },
+            {
+              "opacity": 1,
+              "f": 355
+            },
+            {
+              "opacity": 1,
+              "f": 419
+            },
+            {
+              "opacity": 0,
+              "f": 422
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/rod_h.png",
+          "x": 60,
+          "y": 206,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 196,
+              "opacity": 0,
+              "f": 355
+            },
+            {
+              "y": 206,
+              "opacity": 1,
+              "f": 359
+            },
+            {
+              "opacity": 1,
+              "f": 419
+            },
+            {
+              "opacity": 0,
+              "f": 422
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "가로",
+          "x": 60,
+          "y": 236,
+          "size": 10,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 375
+            },
+            {
+              "opacity": 1,
+              "f": 376
+            },
+            {
+              "opacity": 1,
+              "f": 419
+            },
+            {
+              "opacity": 0,
+              "f": 422
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/cell_hl.png",
+          "x": 210,
+          "y": 150,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 403
+            },
+            {
+              "opacity": 1,
+              "f": 404
+            },
+            {
+              "opacity": 1,
+              "f": 407
+            },
+            {
+              "opacity": 0,
+              "f": 408
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/cell_hl.png",
+          "x": 160,
+          "y": 150,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 407
+            },
+            {
+              "opacity": 1,
+              "f": 408
+            },
+            {
+              "opacity": 1,
+              "f": 411
+            },
+            {
+              "opacity": 0,
+              "f": 412
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/cell_hl.png",
+          "x": 110,
+          "y": 150,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 411
+            },
+            {
+              "opacity": 1,
+              "f": 412
+            },
+            {
+              "opacity": 1,
+              "f": 415
+            },
+            {
+              "opacity": 0,
+              "f": 416
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/cell_hl.png",
+          "x": 60,
+          "y": 150,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 415
+            },
+            {
+              "opacity": 1,
+              "f": 416
+            },
+            {
+              "opacity": 1,
+              "f": 421
+            },
+            {
+              "opacity": 0,
+              "f": 422
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/arr_302.png",
+          "x": 135,
+          "y": 160,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 423
+            },
+            {
+              "opacity": 1,
+              "f": 427
+            },
+            {
+              "opacity": 1,
+              "f": 647
+            },
+            {
+              "opacity": 0,
+              "f": 651
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "백",
+          "x": 60,
+          "y": 106,
+          "size": 14,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 423
+            },
+            {
+              "opacity": 1,
+              "f": 427
+            },
+            {
+              "opacity": 1,
+              "f": 647
+            },
+            {
+              "opacity": 0,
+              "f": 651
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "십",
+          "x": 135,
+          "y": 106,
+          "size": 14,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 423
+            },
+            {
+              "opacity": 1,
+              "f": 427
+            },
+            {
+              "opacity": 1,
+              "f": 647
+            },
+            {
+              "opacity": 0,
+              "f": 651
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "일",
+          "x": 210,
+          "y": 106,
+          "size": 14,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 423
+            },
+            {
+              "opacity": 1,
+              "f": 427
+            },
+            {
+              "opacity": 1,
+              "f": 647
+            },
+            {
+              "opacity": 0,
+              "f": 651
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3",
+          "x": 60,
+          "y": 68,
+          "size": 28,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 428
+            },
+            {
+              "opacity": 1,
+              "f": 432
+            },
+            {
+              "opacity": 1,
+              "f": 647
+            },
+            {
+              "opacity": 0,
+              "f": 651
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2",
+          "x": 210,
+          "y": 68,
+          "size": 28,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 428
+            },
+            {
+              "opacity": 1,
+              "f": 432
+            },
+            {
+              "opacity": 1,
+              "f": 647
+            },
+            {
+              "opacity": 0,
+              "f": 651
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "0",
+          "x": 135,
+          "y": 68,
+          "size": 28,
+          "color": "y",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 431
+            },
+            {
+              "opacity": 0,
+              "f": 431
+            },
+            {
+              "scale": 1.4,
+              "f": 434
+            },
+            {
+              "opacity": 1,
+              "f": 435
+            },
+            {
+              "scale": 1,
+              "f": 437
+            },
+            {
+              "opacity": 1,
+              "f": 647
+            },
+            {
+              "opacity": 0,
+              "f": 651
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "0",
+          "x": 135,
+          "y": 224,
+          "size": 14,
+          "color": "y",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 483
+            },
+            {
+              "opacity": 0,
+              "f": 483
+            },
+            {
+              "scale": 1.4,
+              "f": 486
+            },
+            {
+              "opacity": 1,
+              "f": 487
+            },
+            {
+              "scale": 1,
+              "f": 489
+            },
+            {
+              "opacity": 1,
+              "f": 647
+            },
+            {
+              "opacity": 0,
+              "f": 651
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/cell_empty.png",
+          "x": 135,
+          "y": 160,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 528
+            },
+            {
+              "opacity": 1,
+              "f": 529
+            },
+            {
+              "opacity": 1,
+              "f": 535
+            },
+            {
+              "opacity": 0,
+              "f": 536
+            },
+            {
+              "opacity": 0,
+              "f": 539
+            },
+            {
+              "opacity": 1,
+              "f": 540
+            },
+            {
+              "opacity": 1,
+              "f": 546
+            },
+            {
+              "opacity": 0,
+              "f": 547
+            },
+            {
+              "opacity": 0,
+              "f": 550
+            },
+            {
+              "opacity": 1,
+              "f": 551
+            },
+            {
+              "opacity": 1,
+              "f": 650
+            },
+            {
+              "opacity": 0,
+              "f": 651
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/ghost_h.png",
+          "x": 135,
+          "y": 160,
+          "scale": 3,
+          "keys": [
+            {
+              "y": 172,
+              "opacity": 0,
+              "f": 550
+            },
+            {
+              "y": 160,
+              "opacity": 1,
+              "f": 556
+            },
+            {
+              "opacity": 1,
+              "f": 589
+            },
+            {
+              "opacity": 0,
+              "f": 595
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "walk",
+          "x": 0,
+          "y": 252,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 292,
+              "f": 539
+            },
+            {
+              "x": 236,
+              "f": 578
+            },
+            {
+              "opacity": 1,
+              "f": 578
+            },
+            {
+              "opacity": 0,
+              "f": 579
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 236,
+          "y": 252,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 578
+            },
+            {
+              "opacity": 1,
+              "f": 579
+            },
+            {
+              "opacity": 1,
+              "f": 647
+            },
+            {
+              "opacity": 0,
+              "f": 651
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/arrow_left.png",
+          "x": 166,
+          "y": 224,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 582
+            },
+            {
+              "opacity": 1,
+              "f": 586
+            },
+            {
+              "opacity": 1,
+              "f": 647
+            },
+            {
+              "opacity": 0,
+              "f": 651
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 797,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 918,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 1051,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 1164,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 1276,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "from": 1289,
+      "dur": 227,
+      "bg": "episodes/sangaji-counting-rods/assets/bg_dark.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/arr_2026.png",
+          "x": 135,
+          "y": 170,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "천",
+          "x": 60,
+          "y": 128,
+          "size": 12,
+          "color": "W",
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "백",
+          "x": 110,
+          "y": 128,
+          "size": 12,
+          "color": "W",
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "십",
+          "x": 160,
+          "y": 128,
+          "size": 12,
+          "color": "W",
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "일",
+          "x": 210,
+          "y": 128,
+          "size": 12,
+          "color": "W",
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "일",
+          "x": 210,
+          "y": 128,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 62
+            },
+            {
+              "opacity": 1,
+              "f": 63
+            },
+            {
+              "opacity": 1,
+              "f": 106
+            },
+            {
+              "opacity": 0,
+              "f": 107
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "십",
+          "x": 160,
+          "y": 128,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 68
+            },
+            {
+              "opacity": 1,
+              "f": 69
+            },
+            {
+              "opacity": 1,
+              "f": 106
+            },
+            {
+              "opacity": 0,
+              "f": 107
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "백",
+          "x": 110,
+          "y": 128,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 74
+            },
+            {
+              "opacity": 1,
+              "f": 75
+            },
+            {
+              "opacity": 1,
+              "f": 106
+            },
+            {
+              "opacity": 0,
+              "f": 107
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "천",
+          "x": 60,
+          "y": 128,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 80
+            },
+            {
+              "opacity": 1,
+              "f": 81
+            },
+            {
+              "opacity": 1,
+              "f": 106
+            },
+            {
+              "opacity": 0,
+              "f": 107
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "자릿값",
+          "x": 135,
+          "y": 246,
+          "size": 18,
+          "color": "y",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 36
+            },
+            {
+              "scale": 1.3,
+              "f": 39
+            },
+            {
+              "scale": 1,
+              "f": 42
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2",
+          "x": 60,
+          "y": 88,
+          "size": 28,
+          "color": "W",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 111
+            },
+            {
+              "scale": 1.4,
+              "f": 114
+            },
+            {
+              "scale": 1,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/cell_hl.png",
+          "x": 60,
+          "y": 170,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 110
+            },
+            {
+              "opacity": 1,
+              "f": 111
+            },
+            {
+              "opacity": 1,
+              "f": 116
+            },
+            {
+              "opacity": 0,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "0",
+          "x": 110,
+          "y": 88,
+          "size": 28,
+          "color": "y",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 117
+            },
+            {
+              "scale": 1.4,
+              "f": 120
+            },
+            {
+              "scale": 1,
+              "f": 123
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/cell_hl.png",
+          "x": 110,
+          "y": 170,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 116
+            },
+            {
+              "opacity": 1,
+              "f": 117
+            },
+            {
+              "opacity": 1,
+              "f": 122
+            },
+            {
+              "opacity": 0,
+              "f": 123
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2",
+          "x": 160,
+          "y": 88,
+          "size": 28,
+          "color": "W",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 123
+            },
+            {
+              "scale": 1.4,
+              "f": 126
+            },
+            {
+              "scale": 1,
+              "f": 129
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/cell_hl.png",
+          "x": 160,
+          "y": 170,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 122
+            },
+            {
+              "opacity": 1,
+              "f": 123
+            },
+            {
+              "opacity": 1,
+              "f": 128
+            },
+            {
+              "opacity": 0,
+              "f": 129
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "6",
+          "x": 210,
+          "y": 88,
+          "size": 28,
+          "color": "W",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 129
+            },
+            {
+              "scale": 1.4,
+              "f": 132
+            },
+            {
+              "scale": 1,
+              "f": 135
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/cell_hl.png",
+          "x": 210,
+          "y": 170,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 128
+            },
+            {
+              "opacity": 1,
+              "f": 129
+            },
+            {
+              "opacity": 1,
+              "f": 134
+            },
+            {
+              "opacity": 0,
+              "f": 135
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/cell_empty.png",
+          "x": 110,
+          "y": 170,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 149
+            },
+            {
+              "opacity": 1,
+              "f": 150
+            },
+            {
+              "opacity": 1,
+              "f": 156
+            },
+            {
+              "opacity": 0,
+              "f": 157
+            },
+            {
+              "opacity": 0,
+              "f": 160
+            },
+            {
+              "opacity": 1,
+              "f": 161
+            },
+            {
+              "opacity": 1,
+              "f": 167
+            },
+            {
+              "opacity": 0,
+              "f": 168
+            },
+            {
+              "opacity": 0,
+              "f": 171
+            },
+            {
+              "opacity": 1,
+              "f": 172
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "0",
+          "x": 110,
+          "y": 214,
+          "size": 14,
+          "color": "y",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 153
+            },
+            {
+              "scale": 1.4,
+              "f": 156
+            },
+            {
+              "scale": 1,
+              "f": 159
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/sangaji-counting-rods/assets/check.png",
+          "x": 132,
+          "y": 214,
+          "scale": 2,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 216
+            },
+            {
+              "scale": 2.6,
+              "f": 219
+            },
+            {
+              "scale": 2,
+              "f": 222
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 236,
+          "y": 256,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": -1290
+            },
+            {
+              "opacity": 1,
+              "f": -1289
+            },
+            {
+              "opacity": 1,
+              "f": 215
+            },
+            {
+              "opacity": 0,
+              "f": 216
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "cheer",
+          "x": 236,
+          "y": 256,
+          "scale": 2,
+          "loop": "bob",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 215
+            },
+            {
+              "opacity": 1,
+              "f": 216
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 1418,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 1505,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "from": 1516,
+      "dur": 120,
+      "bg": "episodes/sangaji-counting-rods/assets/bg_room.png",
+      "objects": [],
+      "sfx": []
+    }
+  ],
+  "lines": [
+    {
+      "scene": "hook",
+      "from": 3,
+      "dur": 96,
+      "text": "조선 시대에도\n계산기가 있었다고?",
+      "hl": [
+        "계산기"
+      ],
+      "audio": "episodes/sangaji-counting-rods/audio/hook_0.mp3",
+      "speechDur": 86
+    },
+    {
+      "scene": "basics",
+      "from": 113,
+      "dur": 105,
+      "text": "네, 산가지라는\n막대가 있었어요.",
+      "hl": [
+        "산가지"
+      ],
+      "audio": "episodes/sangaji-counting-rods/audio/basics_0.mp3",
+      "speechDur": 98
+    },
+    {
+      "scene": "basics",
+      "from": 218,
+      "dur": 127,
+      "text": "기계 말고, 사람이 막대를\n옮겨 셈하는 도구예요.",
+      "hl": [
+        "막대를"
+      ],
+      "audio": "episodes/sangaji-counting-rods/audio/basics_1.mp3",
+      "speechDur": 117
+    },
+    {
+      "scene": "twist",
+      "from": 359,
+      "dur": 116,
+      "text": "그런데 나란히 놓인\n막대 세 개는 무슨 수일까요?",
+      "hl": [
+        "막대 세 개"
+      ],
+      "audio": "episodes/sangaji-counting-rods/audio/twist_0.mp3",
+      "speechDur": 109
+    },
+    {
+      "scene": "twist",
+      "from": 475,
+      "dur": 157,
+      "text": "3도, 12도, 21도,\n111도 될 수 있어요.",
+      "hl": [
+        "111"
+      ],
+      "audio": "episodes/sangaji-counting-rods/audio/twist_1.mp3",
+      "speechDur": 147
+    },
+    {
+      "scene": "explain",
+      "from": 646,
+      "dur": 157,
+      "text": "1~5는 막대 개수, 6부터는\n방향이 다른 막대가 5예요.",
+      "hl": [
+        "방향이 다른"
+      ],
+      "audio": "episodes/sangaji-counting-rods/audio/explain_0.mp3",
+      "speechDur": 150
+    },
+    {
+      "scene": "explain",
+      "from": 803,
+      "dur": 121,
+      "text": "그리고 자리마다\n세로, 가로를 번갈아 놓았어요.",
+      "hl": [
+        "번갈아"
+      ],
+      "audio": "episodes/sangaji-counting-rods/audio/explain_1.mp3",
+      "speechDur": 114
+    },
+    {
+      "scene": "explain",
+      "from": 924,
+      "dur": 134,
+      "text": "일·백의 자리는 세로,\n십·천의 자리는 가로예요.",
+      "hl": [
+        "세로",
+        "가로"
+      ],
+      "audio": "episodes/sangaji-counting-rods/audio/explain_2.mp3",
+      "speechDur": 126
+    },
+    {
+      "scene": "explain",
+      "from": 1058,
+      "dur": 112,
+      "text": "0은 기호 없이\n그 자리를 비워 뒀어요.",
+      "hl": [
+        "비워"
+      ],
+      "audio": "episodes/sangaji-counting-rods/audio/explain_3.mp3",
+      "speechDur": 105
+    },
+    {
+      "scene": "explain",
+      "from": 1170,
+      "dur": 116,
+      "text": "모양이 번갈아 바뀌니\n빈자리도 잘 보였죠.",
+      "hl": [
+        "빈자리"
+      ],
+      "audio": "episodes/sangaji-counting-rods/audio/explain_4.mp3",
+      "speechDur": 105
+    },
+    {
+      "scene": "answer",
+      "from": 1300,
+      "dur": 124,
+      "text": "초등 수학의 자릿값을\n막대 방향으로 구별한 거예요.",
+      "hl": [
+        "자릿값"
+      ],
+      "audio": "episodes/sangaji-counting-rods/audio/answer_0.mp3",
+      "speechDur": 117
+    },
+    {
+      "scene": "answer",
+      "from": 1424,
+      "dur": 89,
+      "text": "0은 빈자리로\n나타냈고요.",
+      "hl": [
+        "빈자리"
+      ],
+      "audio": "episodes/sangaji-counting-rods/audio/answer_1.mp3",
+      "speechDur": 79
+    },
+    {
+      "scene": "ending",
+      "from": 1546,
+      "dur": 87,
+      "text": "오늘도 교과서 너머로!",
+      "hl": [],
+      "audio": "episodes/sangaji-counting-rods/audio/ending_0.mp3",
+      "speechDur": 69
+    }
+  ]
+}

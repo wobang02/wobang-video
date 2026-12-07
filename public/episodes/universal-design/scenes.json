@@ -1,0 +1,2331 @@
+{
+ "hook": {
+  "bg": "assets/bg_street.png",
+  "objects": [
+   {
+    "type": "sprite",
+    "src": "assets/entrance_stairs.png",
+    "x": 135,
+    "y": 186,
+    "scale": 2,
+    "keys": []
+   },
+   {
+    "type": "hero",
+    "pose": "idle",
+    "x": 140,
+    "y": 246,
+    "scale": 2,
+    "keys": []
+   },
+   {
+    "type": "sprite",
+    "src": "assets/person_stroller.png",
+    "y": 244,
+    "scale": 2,
+    "keys": [
+     {
+      "t": 0.05,
+      "x": -40
+     },
+     {
+      "t": 0.5,
+      "x": 92
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/person_wheelchair.png",
+    "y": 242,
+    "scale": 2,
+    "keys": [
+     {
+      "t": 0,
+      "x": -30
+     },
+     {
+      "t": 0.4,
+      "x": 34
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/person_elder_l.png",
+    "y": 248,
+    "scale": 2,
+    "keys": [
+     {
+      "t": 0.05,
+      "x": 300
+     },
+     {
+      "t": 0.42,
+      "x": 185
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/person_child_l.png",
+    "y": 253,
+    "scale": 2,
+    "keys": [
+     {
+      "t": 0,
+      "x": 300
+     },
+     {
+      "t": 0.48,
+      "x": 222
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "brand/icon_question.png",
+    "x": 140,
+    "y": 208,
+    "loop": "float",
+    "keys": [
+     {
+      "t": 0.45,
+      "scale": 0
+     },
+     {
+      "t": 0.6,
+      "scale": 3
+     },
+     {
+      "t": 0.7,
+      "scale": 2
+     }
+    ]
+   }
+  ]
+ },
+ "basics": {
+  "bg": "assets/bg_classroom.png",
+  "objects": [
+   {
+    "type": "text",
+    "text": "미술 시간: 디자인",
+    "x": 135,
+    "y": 106,
+    "size": 15,
+    "color": "W",
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.1,
+      "opacity": 0,
+      "scale": 0.6
+     },
+     {
+      "line": 0,
+      "off": 0.5,
+      "opacity": 1,
+      "scale": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/sketchbook.png",
+    "x": 140,
+    "y": 230,
+    "scale": 2,
+    "keys": []
+   },
+   {
+    "type": "sprite",
+    "src": "assets/cup_sketch_1.png",
+    "x": 176,
+    "y": 228,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.5,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 0.6,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 1.1,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 1.15,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/cup_sketch_2.png",
+    "x": 176,
+    "y": 228,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 1.1,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 1.15,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 1.7,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 1.75,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/cup_sketch_3.png",
+    "x": 176,
+    "y": 228,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 1.7,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 1.75,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/pencil.png",
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.2,
+      "x": 230,
+      "y": 170,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 0.5,
+      "x": 184,
+      "y": 196,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 0.9,
+      "x": 206,
+      "y": 214
+     },
+     {
+      "line": 0,
+      "off": 1.3,
+      "x": 182,
+      "y": 230
+     },
+     {
+      "line": 0,
+      "off": 1.7,
+      "x": 214,
+      "y": 204
+     },
+     {
+      "line": 0,
+      "off": 2.0,
+      "x": 200,
+      "y": 226
+     },
+     {
+      "line": 0,
+      "off": 2.3,
+      "x": 230,
+      "y": 190,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 2.6,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/person_elder_l.png",
+    "y": 250,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 1.7,
+      "x": 300
+     },
+     {
+      "line": 0,
+      "off": 2.3,
+      "x": 243
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "brand/icon_question.png",
+    "x": 243,
+    "y": 208,
+    "loop": "float",
+    "keys": [
+     {
+      "line": 0,
+      "off": 2.3,
+      "scale": 0,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 2.5,
+      "scale": 3
+     },
+     {
+      "line": 0,
+      "off": 2.6,
+      "scale": 2
+     },
+     {
+      "line": 0,
+      "off": 3.3,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 3.35,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/exclaim.png",
+    "x": 243,
+    "y": 208,
+    "loop": "float",
+    "keys": [
+     {
+      "line": 0,
+      "off": 3.3,
+      "scale": 0
+     },
+     {
+      "line": 0,
+      "off": 3.45,
+      "scale": 3
+     },
+     {
+      "line": 0,
+      "off": 3.55,
+      "scale": 2
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/plate_wide.png",
+    "x": 135,
+    "y": 166,
+    "keys": [
+     {
+      "line": 0,
+      "off": 2.2,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 2.5,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "쓰는 사람 생각하기",
+    "x": 135,
+    "y": 166,
+    "size": 11,
+    "color": "W",
+    "keys": [
+     {
+      "line": 0,
+      "off": 2.2,
+      "opacity": 0,
+      "scale": 0.6
+     },
+     {
+      "line": 0,
+      "off": 2.5,
+      "opacity": 1,
+      "scale": 1
+     }
+    ]
+   },
+   {
+    "type": "hero",
+    "pose": "idle",
+    "x": 36,
+    "y": 248,
+    "scale": 2,
+    "keys": []
+   }
+  ]
+ },
+ "twist": {
+  "bg": "assets/bg_street.png",
+  "objects": [
+   {
+    "type": "sprite",
+    "src": "assets/entrance_stairs.png",
+    "x": 135,
+    "y": 186,
+    "scale": 2,
+    "keys": []
+   },
+   {
+    "type": "sprite",
+    "src": "assets/lift.png",
+    "x": 193,
+    "y": 230,
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.6,
+      "scale": 2
+     },
+     {
+      "line": 0,
+      "off": 0.8,
+      "scale": 2.3
+     },
+     {
+      "line": 0,
+      "off": 1.0,
+      "scale": 2
+     },
+     {
+      "line": 0,
+      "off": 1.2,
+      "scale": 2.3
+     },
+     {
+      "line": 0,
+      "off": 1.4,
+      "scale": 2
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/barrier.png",
+    "x": 214,
+    "y": 258,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 1,
+      "off": 0.3,
+      "opacity": 0,
+      "scale": 0
+     },
+     {
+      "line": 1,
+      "off": 0.6,
+      "opacity": 1,
+      "scale": 2
+     },
+     {
+      "line": 1,
+      "off": 1.4,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 1.9,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "hero",
+    "pose": "idle",
+    "x": 22,
+    "y": 246,
+    "scale": 2,
+    "keys": []
+   },
+   {
+    "type": "sprite",
+    "src": "assets/person_stroller.png",
+    "y": 244,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 1.4,
+      "x": 92
+     },
+     {
+      "line": 0,
+      "off": 2.4,
+      "x": 80
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/person_elder_l.png",
+    "y": 248,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 1.4,
+      "x": 185
+     },
+     {
+      "line": 0,
+      "off": 2.6,
+      "x": 148
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/person_child_l.png",
+    "y": 253,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 1.5,
+      "x": 222
+     },
+     {
+      "line": 0,
+      "off": 2.8,
+      "x": 118
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/person_wheelchair.png",
+    "y": 242,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 1.4,
+      "x": -30,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 2.8,
+      "x": 243,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 2.85,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/person_wheelchair_l.png",
+    "y": 242,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 2.8,
+      "opacity": 0,
+      "x": 243
+     },
+     {
+      "line": 0,
+      "off": 2.85,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 1.8,
+      "x": 243
+     },
+     {
+      "line": 1,
+      "off": 2.8,
+      "x": 200
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "brand/icon_question.png",
+    "x": 22,
+    "y": 208,
+    "loop": "float",
+    "keys": [
+     {
+      "line": 0,
+      "off": 2.2,
+      "scale": 0,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 2.4,
+      "scale": 3
+     },
+     {
+      "line": 0,
+      "off": 2.5,
+      "scale": 2
+     },
+     {
+      "line": 1,
+      "off": 0,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 0.3,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/plate_small.png",
+    "x": 135,
+    "y": 58,
+    "keys": [
+     {
+      "line": 1,
+      "off": 2.0,
+      "opacity": 0,
+      "scale": 0.6
+     },
+     {
+      "line": 1,
+      "off": 2.4,
+      "opacity": 1,
+      "scale": 1
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "배리어프리",
+    "x": 135,
+    "y": 58,
+    "size": 12,
+    "color": "y",
+    "keys": [
+     {
+      "line": 1,
+      "off": 2.0,
+      "opacity": 0,
+      "scale": 0.6
+     },
+     {
+      "line": 1,
+      "off": 2.4,
+      "opacity": 1,
+      "scale": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/plate_wide.png",
+    "x": 135,
+    "y": 81,
+    "keys": [
+     {
+      "line": 1,
+      "off": 0.4,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 0.8,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "특정한 사람의 장벽 없애기",
+    "x": 135,
+    "y": 81,
+    "size": 11,
+    "color": "W",
+    "keys": [
+     {
+      "line": 1,
+      "off": 0.4,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 0.8,
+      "opacity": 1
+     }
+    ]
+   }
+  ],
+  "sfx": [
+   {
+    "src": "brand/audio/blip.wav",
+    "line": 1,
+    "off": 4.3,
+    "volume": 0.15
+   }
+  ]
+ },
+ "explain": {
+  "bg": "assets/bg_blueprint.png",
+  "objects": [
+   {
+    "type": "line",
+    "x1": 8,
+    "y1": 270,
+    "x2": 262,
+    "y2": 270,
+    "color": "W",
+    "keys": [
+     {
+      "t": 0,
+      "p": 0
+     },
+     {
+      "line": 0,
+      "off": 0.4,
+      "p": 1
+     },
+     {
+      "line": 1,
+      "off": 0,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 0.3,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/blueprint_ramp.png",
+    "x": 135,
+    "y": 186,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.1,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 0.9,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 0,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 0.3,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "line",
+    "x1": 17,
+    "y1": 266,
+    "x2": 60,
+    "y2": 250,
+    "color": "y",
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.9,
+      "p": 0
+     },
+     {
+      "line": 0,
+      "off": 1.5,
+      "p": 1
+     },
+     {
+      "line": 1,
+      "off": 0,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 0.3,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "line",
+    "x1": 253,
+    "y1": 266,
+    "x2": 210,
+    "y2": 250,
+    "color": "y",
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.9,
+      "p": 0
+     },
+     {
+      "line": 0,
+      "off": 1.5,
+      "p": 1
+     },
+     {
+      "line": 1,
+      "off": 0,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 0.3,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/plate_small.png",
+    "x": 135,
+    "y": 70,
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.9,
+      "opacity": 0,
+      "scale": 0.6
+     },
+     {
+      "line": 0,
+      "off": 1.3,
+      "opacity": 1,
+      "scale": 1
+     },
+     {
+      "line": 1,
+      "off": 0,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 0.3,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "처음부터 모두",
+    "x": 135,
+    "y": 70,
+    "size": 11,
+    "color": "y",
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.9,
+      "opacity": 0,
+      "scale": 0.6
+     },
+     {
+      "line": 0,
+      "off": 1.3,
+      "opacity": 1,
+      "scale": 1
+     },
+     {
+      "line": 1,
+      "off": 0,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 0.3,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/person_child.png",
+    "y": 253,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 1.5,
+      "x": -20,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 3.0,
+      "x": 135
+     },
+     {
+      "line": 0,
+      "off": 2.7,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 3.1,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/person_elder.png",
+    "y": 248,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 1.6,
+      "x": -50,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 3.3,
+      "x": 135
+     },
+     {
+      "line": 0,
+      "off": 3.0,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 3.4,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/person_stroller.png",
+    "y": 244,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 1.7,
+      "x": -90,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 3.6,
+      "x": 135
+     },
+     {
+      "line": 0,
+      "off": 3.3,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 3.7,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/person_wheelchair.png",
+    "y": 242,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 1.8,
+      "x": -140,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 3.9,
+      "x": 135
+     },
+     {
+      "line": 0,
+      "off": 3.6,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 4.0,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/person_architect.png",
+    "y": 160,
+    "scale": 3,
+    "keys": [
+     {
+      "line": 1,
+      "off": 0,
+      "x": -50
+     },
+     {
+      "line": 1,
+      "off": 1.2,
+      "x": 135
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/plate_small.png",
+    "x": 135,
+    "y": 222,
+    "keys": [
+     {
+      "line": 1,
+      "off": 1.4,
+      "opacity": 0,
+      "scale": 0.6
+     },
+     {
+      "line": 1,
+      "off": 1.8,
+      "opacity": 1,
+      "scale": 1
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "론 메이스",
+    "x": 135,
+    "y": 222,
+    "size": 12,
+    "color": "y",
+    "keys": [
+     {
+      "line": 1,
+      "off": 1.4,
+      "opacity": 0,
+      "scale": 0.6
+     },
+     {
+      "line": 1,
+      "off": 1.8,
+      "opacity": 1,
+      "scale": 1
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "\"유니버설 디자인\"",
+    "x": 135,
+    "y": 84,
+    "size": 14,
+    "color": "y",
+    "keys": [
+     {
+      "line": 1,
+      "off": 2.3,
+      "opacity": 0,
+      "scale": 0.5
+     },
+     {
+      "line": 1,
+      "off": 2.7,
+      "opacity": 1,
+      "scale": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/bg_doors.png",
+    "x": 135,
+    "y": 240,
+    "keys": [
+     {
+      "line": 2,
+      "off": -0.25,
+      "opacity": 0
+     },
+     {
+      "line": 2,
+      "off": 0.1,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/knob.png",
+    "x": 70,
+    "y": 170,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 2,
+      "off": -0.25,
+      "opacity": 0
+     },
+     {
+      "line": 2,
+      "off": 0.1,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/hand_grip.png",
+    "x": 70,
+    "y": 170,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 2,
+      "off": 0.4,
+      "opacity": 0,
+      "rot": 0
+     },
+     {
+      "line": 2,
+      "off": 0.7,
+      "opacity": 1
+     },
+     {
+      "line": 2,
+      "off": 1.0,
+      "rot": -25
+     },
+     {
+      "line": 2,
+      "off": 1.35,
+      "rot": 25
+     },
+     {
+      "line": 2,
+      "off": 1.7,
+      "rot": -25
+     },
+     {
+      "line": 2,
+      "off": 2.05,
+      "rot": 25
+     },
+     {
+      "line": 2,
+      "off": 2.3,
+      "rot": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/sweat.png",
+    "x": 96,
+    "y": 148,
+    "scale": 2,
+    "loop": "float",
+    "keys": [
+     {
+      "line": 2,
+      "off": 1.0,
+      "opacity": 0
+     },
+     {
+      "line": 2,
+      "off": 1.2,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/sweat.png",
+    "x": 44,
+    "y": 152,
+    "scale": 2,
+    "loop": "float",
+    "keys": [
+     {
+      "line": 2,
+      "off": 1.3,
+      "opacity": 0
+     },
+     {
+      "line": 2,
+      "off": 1.5,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/lever.png",
+    "x": 170,
+    "y": 170,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 2,
+      "off": -0.25,
+      "opacity": 0,
+      "rot": 0
+     },
+     {
+      "line": 2,
+      "off": 0.1,
+      "opacity": 1
+     },
+     {
+      "line": 2,
+      "off": 3.5,
+      "rot": 0
+     },
+     {
+      "line": 2,
+      "off": 4.03,
+      "rot": 25
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/elbow_arm.png",
+    "x": 238,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 2,
+      "off": 1.8,
+      "y": 90,
+      "opacity": 0
+     },
+     {
+      "line": 2,
+      "off": 2.3,
+      "y": 112,
+      "opacity": 1
+     },
+     {
+      "line": 2,
+      "off": 3.5,
+      "y": 137
+     },
+     {
+      "line": 2,
+      "off": 4.03,
+      "y": 151
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/check.png",
+    "x": 150,
+    "y": 128,
+    "keys": [
+     {
+      "line": 2,
+      "off": 4.03,
+      "scale": 0
+     },
+     {
+      "line": 2,
+      "off": 4.2,
+      "scale": 4
+     },
+     {
+      "line": 2,
+      "off": 4.3,
+      "scale": 3
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/plate_small.png",
+    "x": 70,
+    "y": 208,
+    "keys": [
+     {
+      "line": 2,
+      "off": 0.2,
+      "opacity": 0
+     },
+     {
+      "line": 2,
+      "off": 0.5,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "둥근 손잡이",
+    "x": 70,
+    "y": 208,
+    "size": 11,
+    "color": "W",
+    "keys": [
+     {
+      "line": 2,
+      "off": 0.2,
+      "opacity": 0
+     },
+     {
+      "line": 2,
+      "off": 0.5,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/plate_small.png",
+    "x": 200,
+    "y": 208,
+    "keys": [
+     {
+      "line": 2,
+      "off": 0.2,
+      "opacity": 0
+     },
+     {
+      "line": 2,
+      "off": 0.5,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "레버 손잡이",
+    "x": 200,
+    "y": 208,
+    "size": 11,
+    "color": "y",
+    "keys": [
+     {
+      "line": 2,
+      "off": 0.2,
+      "opacity": 0
+     },
+     {
+      "line": 2,
+      "off": 0.5,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/bg_bathroom.png",
+    "x": 135,
+    "y": 240,
+    "keys": [
+     {
+      "line": 3,
+      "off": 0.15,
+      "opacity": 0
+     },
+     {
+      "line": 3,
+      "off": 0.5,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/shampoo_grooved.png",
+    "x": 80,
+    "y": 168,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 3,
+      "off": 0.15,
+      "opacity": 0
+     },
+     {
+      "line": 3,
+      "off": 0.5,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/shampoo_smooth.png",
+    "x": 190,
+    "y": 168,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 3,
+      "off": 0.15,
+      "opacity": 0
+     },
+     {
+      "line": 3,
+      "off": 0.5,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/dim.png",
+    "x": 135,
+    "y": 240,
+    "keys": [
+     {
+      "line": 3,
+      "off": 1.2,
+      "opacity": 0
+     },
+     {
+      "line": 3,
+      "off": 1.6,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/groove_glow.png",
+    "x": 80,
+    "y": 168,
+    "scale": 2,
+    "loop": "twinkle",
+    "keys": [
+     {
+      "line": 3,
+      "off": 2.0,
+      "opacity": 0
+     },
+     {
+      "line": 3,
+      "off": 2.3,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/finger.png",
+    "scale": 2,
+    "keys": [
+     {
+      "line": 3,
+      "off": 1.4,
+      "x": 170,
+      "y": 140,
+      "opacity": 0
+     },
+     {
+      "line": 3,
+      "off": 1.7,
+      "x": 132,
+      "y": 140,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 2.2,
+      "y": 176
+     },
+     {
+      "line": 3,
+      "off": 2.4,
+      "x": 132
+     },
+     {
+      "line": 3,
+      "off": 2.9,
+      "x": 242,
+      "y": 140
+     },
+     {
+      "line": 3,
+      "off": 3.4,
+      "y": 176,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 3.7,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/plate_small.png",
+    "x": 80,
+    "y": 92,
+    "keys": [
+     {
+      "line": 3,
+      "off": 2.2,
+      "opacity": 0,
+      "scale": 0.6
+     },
+     {
+      "line": 3,
+      "off": 2.5,
+      "opacity": 1,
+      "scale": 1
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "샴푸",
+    "x": 80,
+    "y": 92,
+    "size": 12,
+    "color": "y",
+    "keys": [
+     {
+      "line": 3,
+      "off": 2.2,
+      "opacity": 0,
+      "scale": 0.6
+     },
+     {
+      "line": 3,
+      "off": 2.5,
+      "opacity": 1,
+      "scale": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/plate_small.png",
+    "x": 190,
+    "y": 92,
+    "keys": [
+     {
+      "line": 3,
+      "off": 3.0,
+      "opacity": 0,
+      "scale": 0.6
+     },
+     {
+      "line": 3,
+      "off": 3.3,
+      "opacity": 1,
+      "scale": 1
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "린스",
+    "x": 190,
+    "y": 92,
+    "size": 12,
+    "color": "W",
+    "keys": [
+     {
+      "line": 3,
+      "off": 3.0,
+      "opacity": 0,
+      "scale": 0.6
+     },
+     {
+      "line": 3,
+      "off": 3.3,
+      "opacity": 1,
+      "scale": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/plate_wide.png",
+    "x": 135,
+    "y": 62,
+    "keys": [
+     {
+      "line": 3,
+      "off": 3.4,
+      "opacity": 0
+     },
+     {
+      "line": 3,
+      "off": 3.7,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "1991 일본에서 처음",
+    "x": 135,
+    "y": 62,
+    "size": 11,
+    "color": "W",
+    "keys": [
+     {
+      "line": 3,
+      "off": 3.4,
+      "opacity": 0
+     },
+     {
+      "line": 3,
+      "off": 3.7,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/bg_blueprint.png",
+    "x": 135,
+    "y": 240,
+    "keys": [
+     {
+      "line": 3,
+      "off": 4.2,
+      "opacity": 0
+     },
+     {
+      "line": 3,
+      "off": 4.5,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/plate_wide.png",
+    "x": 135,
+    "y": 66,
+    "keys": [
+     {
+      "line": 3,
+      "off": 4.4,
+      "opacity": 0
+     },
+     {
+      "line": 3,
+      "off": 4.7,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "유니버설 디자인",
+    "x": 135,
+    "y": 66,
+    "size": 12,
+    "color": "y",
+    "keys": [
+     {
+      "line": 3,
+      "off": 4.4,
+      "opacity": 0
+     },
+     {
+      "line": 3,
+      "off": 4.7,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/badge_ramp.png",
+    "x": 70,
+    "y": 122,
+    "keys": [
+     {
+      "line": 3,
+      "off": 4.4,
+      "scale": 0
+     },
+     {
+      "line": 3,
+      "off": 4.6,
+      "scale": 2
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/badge_lever.png",
+    "x": 135,
+    "y": 122,
+    "keys": [
+     {
+      "line": 3,
+      "off": 4.55,
+      "scale": 0
+     },
+     {
+      "line": 3,
+      "off": 4.75,
+      "scale": 2
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/badge_groove.png",
+    "x": 200,
+    "y": 122,
+    "keys": [
+     {
+      "line": 3,
+      "off": 4.7,
+      "scale": 0
+     },
+     {
+      "line": 3,
+      "off": 4.9,
+      "scale": 2
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/person_wheelchair.png",
+    "x": 40,
+    "y": 242,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 3,
+      "off": 4.6,
+      "opacity": 0
+     },
+     {
+      "line": 3,
+      "off": 5.0,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/person_stroller.png",
+    "x": 100,
+    "y": 244,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 3,
+      "off": 4.6,
+      "opacity": 0
+     },
+     {
+      "line": 3,
+      "off": 5.0,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/person_elder.png",
+    "x": 152,
+    "y": 248,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 3,
+      "off": 4.6,
+      "opacity": 0
+     },
+     {
+      "line": 3,
+      "off": 5.0,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/person_child.png",
+    "x": 188,
+    "y": 253,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 3,
+      "off": 4.6,
+      "opacity": 0
+     },
+     {
+      "line": 3,
+      "off": 5.0,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/check.png",
+    "x": 40,
+    "y": 202,
+    "keys": [
+     {
+      "line": 3,
+      "off": 5.2,
+      "scale": 0
+     },
+     {
+      "line": 3,
+      "off": 5.35,
+      "scale": 3
+     },
+     {
+      "line": 3,
+      "off": 5.45,
+      "scale": 2
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/check.png",
+    "x": 100,
+    "y": 206,
+    "keys": [
+     {
+      "line": 3,
+      "off": 5.2,
+      "scale": 0
+     },
+     {
+      "line": 3,
+      "off": 5.35,
+      "scale": 3
+     },
+     {
+      "line": 3,
+      "off": 5.45,
+      "scale": 2
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/check.png",
+    "x": 152,
+    "y": 214,
+    "keys": [
+     {
+      "line": 3,
+      "off": 5.2,
+      "scale": 0
+     },
+     {
+      "line": 3,
+      "off": 5.35,
+      "scale": 3
+     },
+     {
+      "line": 3,
+      "off": 5.45,
+      "scale": 2
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/check.png",
+    "x": 188,
+    "y": 226,
+    "keys": [
+     {
+      "line": 3,
+      "off": 5.2,
+      "scale": 0
+     },
+     {
+      "line": 3,
+      "off": 5.35,
+      "scale": 3
+     },
+     {
+      "line": 3,
+      "off": 5.45,
+      "scale": 2
+     }
+    ]
+   },
+   {
+    "type": "hero",
+    "pose": "idle",
+    "scale": 2,
+    "keys": [
+     {
+      "t": 0,
+      "x": 240,
+      "y": 246,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 0.1,
+      "x": 240,
+      "y": 246,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 0.3,
+      "opacity": 0,
+      "x": 240,
+      "y": 246
+     },
+     {
+      "line": 3,
+      "off": 0.35,
+      "x": 24,
+      "y": 256
+     },
+     {
+      "line": 3,
+      "off": 0.4,
+      "opacity": 0
+     },
+     {
+      "line": 3,
+      "off": 0.6,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 4.2,
+      "opacity": 1,
+      "x": 24,
+      "y": 256
+     },
+     {
+      "line": 3,
+      "off": 4.35,
+      "opacity": 0
+     },
+     {
+      "line": 3,
+      "off": 4.4,
+      "x": 235,
+      "y": 246
+     },
+     {
+      "line": 3,
+      "off": 4.5,
+      "opacity": 0
+     },
+     {
+      "line": 3,
+      "off": 4.8,
+      "opacity": 1
+     }
+    ]
+   }
+  ],
+  "sfx": [
+   {
+    "src": "brand/audio/blip.wav",
+    "line": 2,
+    "off": 4.03,
+    "volume": 0.15
+   },
+   {
+    "src": "brand/audio/ding.wav",
+    "line": 3,
+    "off": 5.2,
+    "volume": 0.15
+   }
+  ]
+ },
+ "answer": {
+  "bg": "assets/bg_street.png",
+  "objects": [
+   {
+    "type": "sprite",
+    "src": "assets/entrance_ramp.png",
+    "x": 135,
+    "y": 186,
+    "scale": 2,
+    "keys": []
+   },
+   {
+    "type": "sprite",
+    "src": "assets/checklist.png",
+    "x": 135,
+    "y": 74,
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.3,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 0.7,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/plate_wide.png",
+    "x": 145,
+    "y": 60,
+    "keys": [
+     {
+      "line": 0,
+      "off": 1.6,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 1.9,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "이름: 유니버설 디자인",
+    "x": 145,
+    "y": 60,
+    "size": 11,
+    "color": "W",
+    "keys": [
+     {
+      "line": 0,
+      "off": 1.6,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 1.9,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/check.png",
+    "x": 49,
+    "y": 59,
+    "keys": [
+     {
+      "line": 0,
+      "off": 1.9,
+      "scale": 0
+     },
+     {
+      "line": 0,
+      "off": 2.05,
+      "scale": 3
+     },
+     {
+      "line": 0,
+      "off": 2.15,
+      "scale": 2
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/plate_wide.png",
+    "x": 145,
+    "y": 84,
+    "keys": [
+     {
+      "line": 1,
+      "off": 0.8,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 1.1,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "처음부터 모두를 위해 설계",
+    "x": 145,
+    "y": 84,
+    "size": 11,
+    "color": "W",
+    "keys": [
+     {
+      "line": 1,
+      "off": 0.8,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 1.1,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/check.png",
+    "x": 49,
+    "y": 83,
+    "keys": [
+     {
+      "line": 1,
+      "off": 1.1,
+      "scale": 0
+     },
+     {
+      "line": 1,
+      "off": 1.25,
+      "scale": 3
+     },
+     {
+      "line": 1,
+      "off": 1.35,
+      "scale": 2
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/person_child.png",
+    "y": 253,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 0,
+      "x": -20,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 1.6,
+      "x": 135
+     },
+     {
+      "line": 0,
+      "off": 1.3,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 1.7,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/person_elder.png",
+    "y": 248,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.1,
+      "x": -50,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 1.9,
+      "x": 135
+     },
+     {
+      "line": 0,
+      "off": 1.6,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 2.0,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/person_stroller.png",
+    "y": 244,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.2,
+      "x": -90,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 2.2,
+      "x": 135
+     },
+     {
+      "line": 0,
+      "off": 1.9,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 2.3,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/person_wheelchair.png",
+    "y": 242,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.3,
+      "x": -140,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 2.5,
+      "x": 135
+     },
+     {
+      "line": 0,
+      "off": 2.2,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 2.6,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "hero",
+    "pose": "walk",
+    "y": 246,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.6,
+      "x": -30,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 3.0,
+      "x": 205
+     },
+     {
+      "line": 1,
+      "off": 0,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 0.05,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "hero",
+    "pose": "cheer",
+    "x": 205,
+    "y": 246,
+    "scale": 2,
+    "loop": "bob",
+    "keys": [
+     {
+      "line": 1,
+      "off": 0,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 0.05,
+      "opacity": 1
+     }
+    ]
+   }
+  ]
+ },
+ "ending": {
+  "bg": "assets/bg_street.png",
+  "objects": []
+ }
+}

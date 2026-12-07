@@ -1,0 +1,85 @@
+{
+  "voice": "ko-KR-SunHiNeural",
+  "rate": "+12%",
+  "engine": "edge-tts",
+  "clips": {
+    "hook_0": {
+      "file": "hook_0.mp3",
+      "say": "티볼 루 베이스는 왜 네 장일까요?",
+      "hash": "efc307e987d9",
+      "sec": 3.072
+    },
+    "basics_0": {
+      "file": "basics_0.mp3",
+      "say": "체육 시간 티볼, 루는 일, 이, 삼루죠.",
+      "hash": "903449e4b4cb",
+      "sec": 4.2
+    },
+    "basics_1": {
+      "file": "basics_1.mp3",
+      "say": "그런데 홈 베이스 빼고 세어 보면 네 장이에요.",
+      "hash": "751d44d7e9a5",
+      "sec": 3.432
+    },
+    "twist_0": {
+      "file": "twist_0.mp3",
+      "say": "일루에만 베이스가 두 장 놓여 있거든요.",
+      "hash": "b60322dd5af5",
+      "sec": 3.288
+    },
+    "twist_1": {
+      "file": "twist_1.mp3",
+      "say": "흰색과 빨간색, 왜 따로 둘까요?",
+      "hash": "a2c6f52876c4",
+      "sec": 3.336
+    },
+    "explain_0": {
+      "file": "explain_0.mp3",
+      "say": "흰 베이스는 안쪽, 일루수가 밟는 수비용이에요.",
+      "hash": "7c03c41fd239",
+      "sec": 3.864
+    },
+    "explain_1": {
+      "file": "explain_1.mp3",
+      "say": "빨간 베이스는 바깥쪽, 타자 주자용이에요.",
+      "hash": "8d33ef040fe0",
+      "sec": 3.696
+    },
+    "explain_2": {
+      "file": "explain_2.mp3",
+      "say": "베이스가 하나뿐이면 둘이 같은 곳을 밟아요.",
+      "hash": "d1ee7d5ac58b",
+      "sec": 3.408
+    },
+    "explain_3": {
+      "file": "explain_3.mp3",
+      "say": "공을 받는 일루수와 달려온 주자가 부딪힐 수 있죠.",
+      "hash": "53b303a138d9",
+      "sec": 3.84
+    },
+    "explain_4": {
+      "file": "explain_4.mp3",
+      "say": "그래서 밟는 곳을 둘로 나눈 거예요.",
+      "hash": "38402d575011",
+      "sec": 2.904
+    },
+    "answer_0": {
+      "file": "answer_0.mp3",
+      "say": "주자는 바깥 빨간 베이스, 일루수는 안쪽 흰 베이스!",
+      "hash": "c6b4091af32b",
+      "sec": 4.392
+    },
+    "answer_1": {
+      "file": "answer_1.mp3",
+      "say": "이중 베이스는 요즘 소프트볼, 야구로도 퍼져요.",
+      "hash": "d91362c04fda",
+      "sec": 4.152
+    },
+    "ending_0": {
+      "file": "ending_0.mp3",
+      "say": "오늘도 교과서 너머로!",
+      "hash": "75f7610d2579",
+      "sec": 2.304
+    }
+  }
+}

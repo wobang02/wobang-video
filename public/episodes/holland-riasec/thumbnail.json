@@ -1,0 +1,63 @@
+{
+  "bg": "assets/bg_corkboard.png",
+  "dim": 90,
+  "sprites": [
+    {
+      "src": "assets/hex_full.png",
+      "x": 120,
+      "y": 278,
+      "scale": 1
+    },
+    {
+      "src": "assets/node_R.png",
+      "x": 120,
+      "y": 208,
+      "scale": 1
+    },
+    {
+      "src": "assets/node_I.png",
+      "x": 181,
+      "y": 243,
+      "scale": 1
+    },
+    {
+      "src": "assets/node_A.png",
+      "x": 181,
+      "y": 313,
+      "scale": 1
+    },
+    {
+      "src": "assets/node_S.png",
+      "x": 120,
+      "y": 348,
+      "scale": 1
+    },
+    {
+      "src": "assets/node_E.png",
+      "x": 59,
+      "y": 313,
+      "scale": 1
+    },
+    {
+      "src": "assets/node_C.png",
+      "x": 59,
+      "y": 243,
+      "scale": 1
+    },
+    {
+      "src": "brand/hero_idle.png",
+      "x": 222,
+      "y": 358,
+      "scale": 4
+    }
+  ],
+  "title": [
+    "내 성격에",
+    "맞는 직업은?"
+  ],
+  "highlight": [
+    "직업"
+  ],
+  "title_y": 76,
+  "size": 36
+}
