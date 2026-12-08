@@ -1,0 +1,2290 @@
+{
+  "episode": "antarctic-fish-antifreeze",
+  "fps": 30,
+  "durationInFrames": 1590,
+  "knowledge": "피 속 단백질이 얼음에 붙어\n얼음이 자라지 못하게 막는다",
+  "topic": "남극의 물고기가 얼지 않는 이유는?",
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "dur": 121,
+      "bg": "episodes/antarctic-fish-antifreeze/assets/bg_sea.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/ice_grain.png",
+          "x": 108,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 102,
+              "opacity": 1,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 85
+            },
+            {
+              "y": 250,
+              "f": 97
+            },
+            {
+              "opacity": 0,
+              "f": 103
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/ice_grain.png",
+          "x": 128,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 104,
+              "opacity": 0,
+              "f": 18
+            },
+            {
+              "opacity": 1,
+              "f": 24
+            },
+            {
+              "y": 240,
+              "f": 121
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/ice_grain.png",
+          "x": 148,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 102,
+              "opacity": 0,
+              "f": 42
+            },
+            {
+              "opacity": 1,
+              "f": 48
+            },
+            {
+              "y": 200,
+              "f": 121
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/ice_grain.png",
+          "x": 118,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 104,
+              "opacity": 0,
+              "f": 67
+            },
+            {
+              "opacity": 1,
+              "f": 73
+            },
+            {
+              "y": 170,
+              "f": 121
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/fish.png",
+          "y": 185,
+          "scale": 3,
+          "loop": "float",
+          "keys": [
+            {
+              "x": -60,
+              "f": 0
+            },
+            {
+              "x": 135,
+              "f": 75
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 230,
+          "y": 62,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 204,
+          "y": 52,
+          "loop": "float",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 107
+            },
+            {
+              "scale": 3,
+              "f": 111
+            },
+            {
+              "scale": 2,
+              "f": 115
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 109,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "basics",
+      "from": 121,
+      "dur": 225,
+      "bg": "episodes/antarctic-fish-antifreeze/assets/bg_lab.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/thermo_warm.png",
+          "x": 135,
+          "y": 125,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 10
+            },
+            {
+              "opacity": 0,
+              "f": 34
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/thermo_zero.png",
+          "x": 135,
+          "y": 125,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 10
+            },
+            {
+              "opacity": 1,
+              "f": 34
+            },
+            {
+              "opacity": 1,
+              "f": 130
+            },
+            {
+              "opacity": 0,
+              "f": 160
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/thermo_sea.png",
+          "x": 135,
+          "y": 125,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 130
+            },
+            {
+              "opacity": 1,
+              "f": 160
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/cup_water.png",
+          "x": 55,
+          "y": 178,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/cup_water_ice.png",
+          "x": 55,
+          "y": 178,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 34
+            },
+            {
+              "opacity": 1,
+              "f": 49
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/plate_small.png",
+          "x": 55,
+          "y": 112,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 34
+            },
+            {
+              "opacity": 1,
+              "f": 43
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "0℃",
+          "x": 55,
+          "y": 112,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 34
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 43
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/salt.png",
+          "x": 200,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 60,
+              "opacity": 0,
+              "f": 97
+            },
+            {
+              "opacity": 1,
+              "f": 100
+            },
+            {
+              "opacity": 1,
+              "f": 118
+            },
+            {
+              "y": 165,
+              "f": 124
+            },
+            {
+              "opacity": 0,
+              "f": 130
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/salt.png",
+          "x": 218,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 60,
+              "opacity": 0,
+              "f": 102
+            },
+            {
+              "opacity": 1,
+              "f": 104
+            },
+            {
+              "opacity": 1,
+              "f": 122
+            },
+            {
+              "y": 175,
+              "f": 128
+            },
+            {
+              "opacity": 0,
+              "f": 134
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/salt.png",
+          "x": 232,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 60,
+              "opacity": 0,
+              "f": 106
+            },
+            {
+              "opacity": 1,
+              "f": 109
+            },
+            {
+              "opacity": 1,
+              "f": 127
+            },
+            {
+              "y": 160,
+              "f": 133
+            },
+            {
+              "opacity": 0,
+              "f": 139
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/cup_sea.png",
+          "x": 215,
+          "y": 178,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/cup_sea_ice.png",
+          "x": 215,
+          "y": 178,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 196
+            },
+            {
+              "opacity": 1,
+              "f": 211
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/plate_small.png",
+          "x": 215,
+          "y": 112,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 148
+            },
+            {
+              "opacity": 1,
+              "f": 157
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "약 -1.9℃",
+          "x": 215,
+          "y": 112,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 148
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 157
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 118,
+          "volume": 0.3
+        },
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 333,
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "from": 346,
+      "dur": 268,
+      "bg": "episodes/antarctic-fish-antifreeze/assets/bg_sea.png",
+      "objects": [
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 230,
+          "y": 62,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/fish.png",
+          "x": 190,
+          "y": 130,
+          "scale": 2,
+          "loop": "float",
+          "keys": [
+            {
+              "x": 170,
+              "f": 0
+            },
+            {
+              "x": 195,
+              "f": 268
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "바다",
+          "x": 45,
+          "y": 108,
+          "size": 10,
+          "color": "c",
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/thermo_sea.png",
+          "x": 45,
+          "y": 175,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/calendar.png",
+          "x": 45,
+          "y": 262,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/calendar_page.png",
+          "x": 45,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 270,
+              "opacity": 1,
+              "rot": 0,
+              "f": 20
+            },
+            {
+              "y": 246,
+              "opacity": 0,
+              "rot": -25,
+              "f": 31
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/calendar_page.png",
+          "x": 45,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 270,
+              "opacity": 1,
+              "rot": 0,
+              "f": 38
+            },
+            {
+              "y": 246,
+              "opacity": 0,
+              "rot": -25,
+              "f": 49
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/calendar_page.png",
+          "x": 45,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 270,
+              "opacity": 1,
+              "rot": 0,
+              "f": 56
+            },
+            {
+              "y": 246,
+              "opacity": 0,
+              "rot": -25,
+              "f": 67
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/calendar_page.png",
+          "x": 45,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 270,
+              "opacity": 1,
+              "rot": 0,
+              "f": 74
+            },
+            {
+              "y": 246,
+              "opacity": 0,
+              "rot": -25,
+              "f": 85
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1년 내내",
+          "x": 112,
+          "y": 262,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 35
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 44
+            },
+            {
+              "opacity": 1,
+              "f": 124
+            },
+            {
+              "opacity": 0,
+              "f": 133
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "피",
+          "x": 97,
+          "y": 108,
+          "size": 10,
+          "color": "R",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 154
+            },
+            {
+              "opacity": 1,
+              "f": 166
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/thermo_blood.png",
+          "x": 97,
+          "y": 175,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 154
+            },
+            {
+              "opacity": 1,
+              "f": 166
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 28,
+          "y1": 179,
+          "x2": 112,
+          "y2": 179,
+          "color": "y",
+          "keys": [
+            {
+              "p": 0,
+              "f": 208
+            },
+            {
+              "p": 1,
+              "f": 229
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/lens.png",
+          "x": 190,
+          "y": 200,
+          "keys": [
+            {
+              "scale": 0,
+              "opacity": 0,
+              "f": 130
+            },
+            {
+              "opacity": 1,
+              "f": 132
+            },
+            {
+              "scale": 1,
+              "f": 145
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/salt.png",
+          "x": 176,
+          "y": 190,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 160
+            },
+            {
+              "opacity": 1,
+              "f": 169
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/salt.png",
+          "x": 202,
+          "y": 196,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 164
+            },
+            {
+              "opacity": 1,
+              "f": 174
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/salt.png",
+          "x": 188,
+          "y": 214,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 169
+            },
+            {
+              "opacity": 1,
+              "f": 178
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/plate_wide.png",
+          "x": 155,
+          "y": 272,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 199
+            },
+            {
+              "opacity": 1,
+              "f": 208
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "피: 약 -1℃에서 얼어야 함",
+          "x": 155,
+          "y": 272,
+          "size": 10,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 199
+            },
+            {
+              "opacity": 1,
+              "f": 208
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/exclaim.png",
+          "x": 206,
+          "y": 54,
+          "loop": "float",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 256
+            },
+            {
+              "scale": 3,
+              "f": 260
+            },
+            {
+              "scale": 2,
+              "f": 265
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 346,
+          "volume": 0.3
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 603,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "explain",
+      "from": 614,
+      "dur": 600,
+      "bg": "episodes/antarctic-fish-antifreeze/assets/bg_sea.png",
+      "objects": [
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 230,
+          "y": 62,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/lens.png",
+          "x": 135,
+          "y": 170,
+          "keys": [
+            {
+              "scale": 0.5,
+              "opacity": 0,
+              "f": -1
+            },
+            {
+              "scale": 2,
+              "opacity": 1,
+              "f": 17
+            },
+            {
+              "opacity": 1,
+              "scale": 2,
+              "f": 118
+            },
+            {
+              "opacity": 0,
+              "scale": 1,
+              "f": 130
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/plate_wide.png",
+          "x": 135,
+          "y": 282,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 56
+            },
+            {
+              "opacity": 1,
+              "f": 65
+            },
+            {
+              "opacity": 1,
+              "f": 118
+            },
+            {
+              "opacity": 0,
+              "f": 127
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "얼지 않게 하는 단백질",
+          "x": 135,
+          "y": 282,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 56
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 65
+            },
+            {
+              "opacity": 1,
+              "f": 118
+            },
+            {
+              "opacity": 0,
+              "f": 127
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/fish.png",
+          "x": 50,
+          "y": 135,
+          "scale": 2,
+          "loop": "float",
+          "keys": [
+            {
+              "opacity": 0,
+              "x": -150,
+              "f": 118
+            },
+            {
+              "opacity": 1,
+              "f": 124
+            },
+            {
+              "x": 50,
+              "f": 142
+            },
+            {
+              "opacity": 1,
+              "f": 220
+            },
+            {
+              "opacity": 0,
+              "f": 231
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/fish.png",
+          "x": 135,
+          "y": 135,
+          "scale": 2,
+          "loop": "float",
+          "keys": [
+            {
+              "opacity": 0,
+              "x": -65,
+              "f": 119
+            },
+            {
+              "opacity": 1,
+              "f": 125
+            },
+            {
+              "x": 135,
+              "f": 143
+            },
+            {
+              "opacity": 1,
+              "f": 220
+            },
+            {
+              "opacity": 0,
+              "f": 231
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/fish.png",
+          "x": 220,
+          "y": 135,
+          "scale": 2,
+          "loop": "float",
+          "keys": [
+            {
+              "opacity": 0,
+              "x": 20,
+              "f": 121
+            },
+            {
+              "opacity": 1,
+              "f": 127
+            },
+            {
+              "x": 220,
+              "f": 145
+            },
+            {
+              "opacity": 1,
+              "f": 220
+            },
+            {
+              "opacity": 0,
+              "f": 231
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/fish.png",
+          "x": 92,
+          "y": 205,
+          "scale": 2,
+          "loop": "float",
+          "keys": [
+            {
+              "opacity": 0,
+              "x": -108,
+              "f": 123
+            },
+            {
+              "opacity": 1,
+              "f": 129
+            },
+            {
+              "x": 92,
+              "f": 147
+            },
+            {
+              "opacity": 1,
+              "f": 220
+            },
+            {
+              "opacity": 0,
+              "f": 231
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/fish.png",
+          "x": 178,
+          "y": 205,
+          "scale": 2,
+          "loop": "float",
+          "keys": [
+            {
+              "opacity": 0,
+              "x": -22,
+              "f": 124
+            },
+            {
+              "opacity": 1,
+              "f": 130
+            },
+            {
+              "x": 178,
+              "f": 148
+            },
+            {
+              "opacity": 1,
+              "f": 220
+            },
+            {
+              "opacity": 0,
+              "f": 231
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/check.png",
+          "x": 50,
+          "y": 107,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 148
+            },
+            {
+              "scale": 2,
+              "f": 154
+            },
+            {
+              "opacity": 1,
+              "f": 220
+            },
+            {
+              "opacity": 0,
+              "f": 231
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/check.png",
+          "x": 135,
+          "y": 107,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 154
+            },
+            {
+              "scale": 2,
+              "f": 160
+            },
+            {
+              "opacity": 1,
+              "f": 220
+            },
+            {
+              "opacity": 0,
+              "f": 231
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/check.png",
+          "x": 220,
+          "y": 107,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 160
+            },
+            {
+              "scale": 2,
+              "f": 166
+            },
+            {
+              "opacity": 1,
+              "f": 220
+            },
+            {
+              "opacity": 0,
+              "f": 231
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/check.png",
+          "x": 92,
+          "y": 177,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 166
+            },
+            {
+              "scale": 2,
+              "f": 172
+            },
+            {
+              "opacity": 1,
+              "f": 220
+            },
+            {
+              "opacity": 0,
+              "f": 231
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/qmark_grey.png",
+          "x": 178,
+          "y": 176,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 178
+            },
+            {
+              "scale": 2,
+              "f": 184
+            },
+            {
+              "opacity": 1,
+              "f": 220
+            },
+            {
+              "opacity": 0,
+              "f": 231
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/plate_wide.png",
+          "x": 135,
+          "y": 262,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 175
+            },
+            {
+              "opacity": 1,
+              "f": 184
+            },
+            {
+              "opacity": 1,
+              "f": 220
+            },
+            {
+              "opacity": 0,
+              "f": 231
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "노토테니아류 대부분",
+          "x": 135,
+          "y": 262,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 175
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 184
+            },
+            {
+              "opacity": 1,
+              "f": 220
+            },
+            {
+              "opacity": 0,
+              "f": 231
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/lens.png",
+          "x": 135,
+          "y": 170,
+          "keys": [
+            {
+              "scale": 1.5,
+              "opacity": 0,
+              "f": 220
+            },
+            {
+              "scale": 2,
+              "opacity": 1,
+              "f": 231
+            },
+            {
+              "opacity": 1,
+              "f": 468
+            },
+            {
+              "opacity": 0,
+              "f": 480
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/ice_seed.png",
+          "x": 135,
+          "scale": 3,
+          "keys": [
+            {
+              "y": 96,
+              "opacity": 0,
+              "f": 228
+            },
+            {
+              "opacity": 1,
+              "f": 234
+            },
+            {
+              "y": 170,
+              "f": 276
+            },
+            {
+              "opacity": 1,
+              "f": 288
+            },
+            {
+              "opacity": 0,
+              "f": 306
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/ice_branch.png",
+          "x": 135,
+          "y": 170,
+          "scale": 3,
+          "loop": "pulse",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 288
+            },
+            {
+              "opacity": 1,
+              "f": 306
+            },
+            {
+              "opacity": 1,
+              "f": 334
+            },
+            {
+              "opacity": 0,
+              "f": 341
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/ice_stopped.png",
+          "x": 135,
+          "y": 170,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 334
+            },
+            {
+              "opacity": 1,
+              "f": 341
+            },
+            {
+              "opacity": 1,
+              "f": 468
+            },
+            {
+              "opacity": 0,
+              "f": 480
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/protein.png",
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "x": 127,
+              "y": 110,
+              "f": 20
+            },
+            {
+              "opacity": 1,
+              "f": 38
+            },
+            {
+              "x": 131,
+              "y": 116,
+              "f": 101
+            },
+            {
+              "opacity": 1,
+              "f": 118
+            },
+            {
+              "opacity": 0,
+              "f": 130
+            },
+            {
+              "opacity": 0,
+              "f": 222
+            },
+            {
+              "opacity": 1,
+              "f": 237
+            },
+            {
+              "x": 131,
+              "y": 116,
+              "f": 320
+            },
+            {
+              "x": 133.5,
+              "y": 147.5,
+              "f": 332
+            },
+            {
+              "opacity": 1,
+              "f": 338
+            },
+            {
+              "opacity": 0,
+              "f": 342
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/protein.png",
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "x": 195,
+              "y": 147,
+              "f": 20
+            },
+            {
+              "opacity": 1,
+              "f": 38
+            },
+            {
+              "x": 189,
+              "y": 152,
+              "f": 101
+            },
+            {
+              "opacity": 1,
+              "f": 118
+            },
+            {
+              "opacity": 0,
+              "f": 130
+            },
+            {
+              "opacity": 0,
+              "f": 222
+            },
+            {
+              "opacity": 1,
+              "f": 237
+            },
+            {
+              "x": 189,
+              "y": 152,
+              "f": 320
+            },
+            {
+              "x": 157.5,
+              "y": 162.5,
+              "f": 332
+            },
+            {
+              "opacity": 1,
+              "f": 338
+            },
+            {
+              "opacity": 0,
+              "f": 342
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/protein.png",
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "x": 181,
+              "y": 222,
+              "f": 23
+            },
+            {
+              "opacity": 1,
+              "f": 41
+            },
+            {
+              "x": 175,
+              "y": 217,
+              "f": 101
+            },
+            {
+              "opacity": 1,
+              "f": 118
+            },
+            {
+              "opacity": 0,
+              "f": 130
+            },
+            {
+              "opacity": 0,
+              "f": 222
+            },
+            {
+              "opacity": 1,
+              "f": 237
+            },
+            {
+              "x": 175,
+              "y": 217,
+              "f": 323
+            },
+            {
+              "x": 151.5,
+              "y": 189.5,
+              "f": 335
+            },
+            {
+              "opacity": 1,
+              "f": 338
+            },
+            {
+              "opacity": 0,
+              "f": 342
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/protein.png",
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "x": 82,
+              "y": 199,
+              "f": 23
+            },
+            {
+              "opacity": 1,
+              "f": 41
+            },
+            {
+              "x": 88,
+              "y": 195,
+              "f": 101
+            },
+            {
+              "opacity": 1,
+              "f": 118
+            },
+            {
+              "opacity": 0,
+              "f": 130
+            },
+            {
+              "opacity": 0,
+              "f": 222
+            },
+            {
+              "opacity": 1,
+              "f": 237
+            },
+            {
+              "x": 88,
+              "y": 195,
+              "f": 323
+            },
+            {
+              "x": 115.5,
+              "y": 180.5,
+              "f": 335
+            },
+            {
+              "opacity": 1,
+              "f": 338
+            },
+            {
+              "opacity": 0,
+              "f": 342
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/protein.png",
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "x": 75,
+              "y": 134,
+              "f": 26
+            },
+            {
+              "opacity": 1,
+              "f": 44
+            },
+            {
+              "x": 81,
+              "y": 138,
+              "f": 101
+            },
+            {
+              "opacity": 1,
+              "f": 118
+            },
+            {
+              "opacity": 0,
+              "f": 130
+            },
+            {
+              "opacity": 0,
+              "f": 222
+            },
+            {
+              "opacity": 1,
+              "f": 237
+            },
+            {
+              "x": 81,
+              "y": 138,
+              "f": 320
+            },
+            {
+              "x": 112.5,
+              "y": 156.5,
+              "f": 332
+            },
+            {
+              "opacity": 1,
+              "f": 338
+            },
+            {
+              "opacity": 0,
+              "f": 342
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/protein.png",
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "x": 142,
+              "y": 228,
+              "f": 26
+            },
+            {
+              "opacity": 1,
+              "f": 44
+            },
+            {
+              "x": 138,
+              "y": 224,
+              "f": 101
+            },
+            {
+              "opacity": 1,
+              "f": 118
+            },
+            {
+              "opacity": 0,
+              "f": 130
+            },
+            {
+              "opacity": 0,
+              "f": 222
+            },
+            {
+              "opacity": 1,
+              "f": 237
+            },
+            {
+              "x": 138,
+              "y": 224,
+              "f": 323
+            },
+            {
+              "x": 136.5,
+              "y": 192.5,
+              "f": 335
+            },
+            {
+              "opacity": 1,
+              "f": 338
+            },
+            {
+              "opacity": 0,
+              "f": 342
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/plate_small.png",
+          "x": 135,
+          "y": 282,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 407
+            },
+            {
+              "opacity": 1,
+              "f": 416
+            },
+            {
+              "opacity": 1,
+              "f": 468
+            },
+            {
+              "opacity": 0,
+              "f": 480
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "성장 STOP",
+          "x": 135,
+          "y": 282,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 407
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 416
+            },
+            {
+              "opacity": 1,
+              "f": 468
+            },
+            {
+              "opacity": 0,
+              "f": 480
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/thermo_sea.png",
+          "x": 85,
+          "y": 170,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 468
+            },
+            {
+              "opacity": 1,
+              "f": 483
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/thermo_body.png",
+          "x": 185,
+          "y": 170,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 468
+            },
+            {
+              "opacity": 1,
+              "f": 483
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/thermo_sea.png",
+          "x": 185,
+          "y": 170,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 468
+            },
+            {
+              "opacity": 1,
+              "f": 483
+            },
+            {
+              "opacity": 1,
+              "f": 522
+            },
+            {
+              "opacity": 0,
+              "f": 546
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 204,
+          "x2": 212,
+          "y2": 204,
+          "color": "c",
+          "keys": [
+            {
+              "p": 0,
+              "f": 492
+            },
+            {
+              "p": 1,
+              "f": 516
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "바닷물이\n어는 온도",
+          "x": 33,
+          "y": 204,
+          "size": 10,
+          "color": "c",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 480
+            },
+            {
+              "opacity": 1,
+              "f": 492
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "몸속이\n어는 온도",
+          "x": 236,
+          "y": 230,
+          "size": 10,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 486
+            },
+            {
+              "opacity": 1,
+              "f": 498
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/arrow_down.png",
+          "x": 135,
+          "keys": [
+            {
+              "y": 196,
+              "opacity": 0,
+              "f": 528
+            },
+            {
+              "opacity": 1,
+              "f": 534
+            },
+            {
+              "y": 220,
+              "f": 552
+            },
+            {
+              "scale": 2,
+              "f": 586
+            },
+            {
+              "scale": 2.6,
+              "f": 590
+            },
+            {
+              "scale": 2,
+              "f": 596
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "더 낮다",
+          "x": 135,
+          "y": 252,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 543
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 555
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 613,
+          "volume": 0.3
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 836,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 946,
+          "volume": 0.2
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 949,
+          "volume": 0.2
+        },
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 1200,
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "from": 1214,
+      "dur": 256,
+      "bg": "episodes/antarctic-fish-antifreeze/assets/bg_sea.png",
+      "objects": [
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 230,
+          "y": 62,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 135
+            },
+            {
+              "opacity": 0,
+              "f": 137
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "cheer",
+          "x": 230,
+          "y": 62,
+          "scale": 2,
+          "loop": "bob",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 135
+            },
+            {
+              "opacity": 1,
+              "f": 137
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/checklist.png",
+          "x": 135,
+          "y": 140,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 1
+            },
+            {
+              "opacity": 1,
+              "f": 13
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "+ 피 속 단백질",
+          "x": 135,
+          "y": 126,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 37
+            },
+            {
+              "opacity": 1,
+              "f": 46
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "+ 얼음에 붙어 성장 막기",
+          "x": 135,
+          "y": 152,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 79
+            },
+            {
+              "opacity": 1,
+              "f": 88
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/fish_ice.png",
+          "y": 220,
+          "scale": 3,
+          "loop": "float",
+          "keys": [
+            {
+              "x": -60,
+              "f": 0
+            },
+            {
+              "x": 150,
+              "f": 55
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 218,
+          "x2": 120,
+          "y2": 217,
+          "color": "W",
+          "keys": [
+            {
+              "p": 0,
+              "f": 147
+            },
+            {
+              "p": 1,
+              "f": 162
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/ice_stopped.png",
+          "x": 40,
+          "y": 218,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 1,
+              "f": 156
+            },
+            {
+              "opacity": 1,
+              "scale": 3,
+              "f": 168
+            },
+            {
+              "scale": 3,
+              "f": 242
+            },
+            {
+              "scale": 3.5,
+              "f": 247
+            },
+            {
+              "scale": 3,
+              "f": 253
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 126,
+          "y": 211,
+          "scale": 2,
+          "loop": "twinkle",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 141
+            },
+            {
+              "opacity": 1,
+              "f": 150
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctic-fish-antifreeze/assets/plate_wide.png",
+          "x": 135,
+          "y": 275,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 165
+            },
+            {
+              "opacity": 1,
+              "f": 174
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "작은 얼음 OK, 성장 X",
+          "x": 135,
+          "y": 275,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 165
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 174
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 1213,
+          "volume": 0.3
+        },
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 1456,
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "from": 1470,
+      "dur": 120,
+      "bg": "episodes/antarctic-fish-antifreeze/assets/bg_sea.png",
+      "objects": [],
+      "sfx": []
+    }
+  ],
+  "lines": [
+    {
+      "scene": "hook",
+      "from": 3,
+      "dur": 115,
+      "text": "얼음 바다 속 물고기는\n왜 얼지 않을까요?",
+      "hl": [
+        "왜 얼지"
+      ],
+      "audio": "episodes/antarctic-fish-antifreeze/audio/hook_0.mp3",
+      "speechDur": 104
+    },
+    {
+      "scene": "basics",
+      "from": 131,
+      "dur": 78,
+      "text": "물은 0℃에서 얼지만,",
+      "hl": [
+        "0℃"
+      ],
+      "audio": "episodes/antarctic-fish-antifreeze/audio/basics_0.mp3",
+      "speechDur": 70
+    },
+    {
+      "scene": "basics",
+      "from": 209,
+      "dur": 134,
+      "text": "바닷물은 소금 때문에\n약 -1.9℃에서 얼어요.",
+      "hl": [
+        "-1.9℃"
+      ],
+      "audio": "episodes/antarctic-fish-antifreeze/audio/basics_1.mp3",
+      "speechDur": 124
+    },
+    {
+      "scene": "twist",
+      "from": 357,
+      "dur": 113,
+      "text": "남극 바다는 일 년 내내\n그 온도 근처예요.",
+      "hl": [
+        "일 년 내내"
+      ],
+      "audio": "episodes/antarctic-fish-antifreeze/audio/twist_0.mp3",
+      "speechDur": 106
+    },
+    {
+      "scene": "twist",
+      "from": 470,
+      "dur": 141,
+      "text": "그런데 물고기 피는 덜 짜서\n약 -1℃면 얼어야 해요.",
+      "hl": [
+        "-1℃"
+      ],
+      "audio": "episodes/antarctic-fish-antifreeze/audio/twist_1.mp3",
+      "speechDur": 131
+    },
+    {
+      "scene": "explain",
+      "from": 625,
+      "dur": 110,
+      "text": "비밀은 피 속에 있는\n특별한 단백질이에요.",
+      "hl": [
+        "단백질"
+      ],
+      "audio": "episodes/antarctic-fish-antifreeze/audio/explain_0.mp3",
+      "speechDur": 103
+    },
+    {
+      "scene": "explain",
+      "from": 735,
+      "dur": 107,
+      "text": "노토테니아류 물고기\n대부분이 갖고 있죠.",
+      "hl": [
+        "대부분"
+      ],
+      "audio": "episodes/antarctic-fish-antifreeze/audio/explain_1.mp3",
+      "speechDur": 99
+    },
+    {
+      "scene": "explain",
+      "from": 842,
+      "dur": 110,
+      "text": "작은 얼음 알갱이는\n몸속에 들어오기도 해요.",
+      "hl": [
+        "작은 얼음"
+      ],
+      "audio": "episodes/antarctic-fish-antifreeze/audio/explain_2.mp3",
+      "speechDur": 103
+    },
+    {
+      "scene": "explain",
+      "from": 952,
+      "dur": 136,
+      "text": "그러면 단백질이 얼음에 붙어\n더 자라지 못하게 막아요.",
+      "hl": [
+        "붙어",
+        "자라지 못하게"
+      ],
+      "audio": "episodes/antarctic-fish-antifreeze/audio/explain_3.mp3",
+      "speechDur": 128
+    },
+    {
+      "scene": "explain",
+      "from": 1088,
+      "dur": 122,
+      "text": "그래서 몸속이 어는 온도가\n바닷물보다 낮아져요.",
+      "hl": [
+        "바닷물보다 낮아져요"
+      ],
+      "audio": "episodes/antarctic-fish-antifreeze/audio/explain_4.mp3",
+      "speechDur": 112
+    },
+    {
+      "scene": "answer",
+      "from": 1224,
+      "dur": 125,
+      "text": "정리하면, 단백질이\n얼음 성장을 막아 줘요.",
+      "hl": [
+        "얼음 성장"
+      ],
+      "audio": "episodes/antarctic-fish-antifreeze/audio/answer_0.mp3",
+      "speechDur": 117
+    },
+    {
+      "scene": "answer",
+      "from": 1349,
+      "dur": 118,
+      "text": "얼음이 안 생기는 게 아니라\n자라지 못하는 거예요.",
+      "hl": [
+        "자라지 못하는"
+      ],
+      "audio": "episodes/antarctic-fish-antifreeze/audio/answer_1.mp3",
+      "speechDur": 107
+    },
+    {
+      "scene": "ending",
+      "from": 1500,
+      "dur": 87,
+      "text": "오늘도 교과서 너머로!",
+      "hl": [],
+      "audio": "episodes/antarctic-fish-antifreeze/audio/ending_0.mp3",
+      "speechDur": 69
+    }
+  ]
+}

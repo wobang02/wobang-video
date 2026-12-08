@@ -1,0 +1,13 @@
+{
+  "bg": "assets/bg_sea.png",
+  "dim": 90,
+  "sprites": [
+    {"src": "assets/fish.png", "x": 112, "y": 240, "scale": 5},
+    {"src": "assets/ice_stopped.png", "x": 228, "y": 240, "scale": 3},
+    {"src": "brand/hero_idle.png", "x": 190, "y": 350, "scale": 4}
+  ],
+  "title": ["남극 물고기는", "왜 안 얼까?"],
+  "highlight": ["안 얼까"],
+  "title_y": 108,
+  "size": 36
+}

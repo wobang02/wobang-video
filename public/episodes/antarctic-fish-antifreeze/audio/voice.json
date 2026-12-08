@@ -1,0 +1,85 @@
+{
+  "voice": "ko-KR-SunHiNeural",
+  "rate": "+12%",
+  "engine": "edge-tts",
+  "clips": {
+    "hook_0": {
+      "file": "hook_0.mp3",
+      "say": "얼음 바다 속 물고기는 왜 얼지 않을까요?",
+      "hash": "58ac4847e58c",
+      "sec": 3.48
+    },
+    "basics_0": {
+      "file": "basics_0.mp3",
+      "say": "물은 영 도에서 얼지만,",
+      "hash": "8433402c792d",
+      "sec": 2.328
+    },
+    "basics_1": {
+      "file": "basics_1.mp3",
+      "say": "바닷물은 소금 때문에 약 영하 일 점 구 도에서 얼어요.",
+      "hash": "33c3afde976f",
+      "sec": 4.128
+    },
+    "twist_0": {
+      "file": "twist_0.mp3",
+      "say": "남극 바다는 일 년 내내 그 온도 근처예요.",
+      "hash": "c18a88f2ce7e",
+      "sec": 3.528
+    },
+    "twist_1": {
+      "file": "twist_1.mp3",
+      "say": "그런데 물고기 피는 덜 짜서 약 영하 일 도면 얼어야 해요.",
+      "hash": "900b86c288a4",
+      "sec": 4.368
+    },
+    "explain_0": {
+      "file": "explain_0.mp3",
+      "say": "비밀은 피 속에 있는 특별한 단백질이에요.",
+      "hash": "46c336d4d9da",
+      "sec": 3.432
+    },
+    "explain_1": {
+      "file": "explain_1.mp3",
+      "say": "노토테니아류 물고기 대부분이 갖고 있죠.",
+      "hash": "c75ee27358e8",
+      "sec": 3.288
+    },
+    "explain_2": {
+      "file": "explain_2.mp3",
+      "say": "작은 얼음 알갱이는 몸속에 들어오기도 해요.",
+      "hash": "40dcae1d10dc",
+      "sec": 3.432
+    },
+    "explain_3": {
+      "file": "explain_3.mp3",
+      "say": "그러면 단백질이 얼음에 붙어 더 자라지 못하게 막아요.",
+      "hash": "d6416b2f4341",
+      "sec": 4.272
+    },
+    "explain_4": {
+      "file": "explain_4.mp3",
+      "say": "그래서 몸속이 어는 온도가 바닷물보다 낮아져요.",
+      "hash": "2fad32236c7c",
+      "sec": 3.744
+    },
+    "answer_0": {
+      "file": "answer_0.mp3",
+      "say": "정리하면, 단백질이 얼음 성장을 막아 줘요.",
+      "hash": "6017b65e502a",
+      "sec": 3.912
+    },
+    "answer_1": {
+      "file": "answer_1.mp3",
+      "say": "얼음이 안 생기는 게 아니라 자라지 못하는 거예요.",
+      "hash": "8fef7fe3051f",
+      "sec": 3.576
+    },
+    "ending_0": {
+      "file": "ending_0.mp3",
+      "say": "오늘도 교과서 너머로!",
+      "hash": "75f7610d2579",
+      "sec": 2.304
+    }
+  }
+}
