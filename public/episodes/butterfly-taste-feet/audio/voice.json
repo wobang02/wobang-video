@@ -1,0 +1,85 @@
+{
+  "voice": "ko-KR-SunHiNeural",
+  "rate": "+12%",
+  "engine": "edge-tts",
+  "clips": {
+    "hook_0": {
+      "file": "hook_0.mp3",
+      "say": "나비는 발로 맛을 느낀다고?",
+      "hash": "62a9d4270048",
+      "sec": 2.592
+    },
+    "basics_0": {
+      "file": "basics_0.mp3",
+      "say": "과학 시간에 배추흰나비 길러 봤죠?",
+      "hash": "6ad36f8e9d82",
+      "sec": 2.976
+    },
+    "basics_1": {
+      "file": "basics_1.mp3",
+      "say": "배추나 무 잎에 알을 낳고, 애벌레가 그 잎을 먹어요.",
+      "hash": "0fc3dc261d1e",
+      "sec": 4.104
+    },
+    "twist_0": {
+      "file": "twist_0.mp3",
+      "say": "그런데 애벌레는 아무 잎이나 먹지 못해요.",
+      "hash": "65d74b781e6e",
+      "sec": 3.336
+    },
+    "twist_1": {
+      "file": "twist_1.mp3",
+      "say": "엄마 나비는 맞는 잎을 어떻게 알아볼까요?",
+      "hash": "3974e44832fd",
+      "sec": 3.312
+    },
+    "explain_0": {
+      "file": "explain_0.mp3",
+      "say": "나비 다리 끝에는 맛을 느끼는 작은 털이 있어요.",
+      "hash": "5e2e5eebc884",
+      "sec": 3.72
+    },
+    "explain_1": {
+      "file": "explain_1.mp3",
+      "say": "암컷은 알을 낳기 전에 앞다리로 잎을 톡톡 두드려요.",
+      "hash": "f8f3adfc6fc6",
+      "sec": 3.984
+    },
+    "explain_2": {
+      "file": "explain_2.mp3",
+      "say": "그렇게 잎의 성분을 발끝으로 맛보는 거예요.",
+      "hash": "edcd124047a1",
+      "sec": 3.288
+    },
+    "explain_3": {
+      "file": "explain_3.mp3",
+      "say": "배추 같은 식물에는 쓴맛 성분이 들어 있는데요.",
+      "hash": "97bbc1343ece",
+      "sec": 3.504
+    },
+    "explain_4": {
+      "file": "explain_4.mp3",
+      "say": "이 성분을 다른 잎에 바르면 거기에도 알을 낳았대요.",
+      "hash": "6d100aec3b3b",
+      "sec": 4.008
+    },
+    "answer_0": {
+      "file": "answer_0.mp3",
+      "say": "엄마 나비는 발끝으로 맛보고 애벌레 먹이를 골라요.",
+      "hash": "30087a7c4498",
+      "sec": 3.984
+    },
+    "answer_1": {
+      "file": "answer_1.mp3",
+      "say": "물론 입으로도 맛을 느껴요.",
+      "hash": "bcada4727cf8",
+      "sec": 2.616
+    },
+    "ending_0": {
+      "file": "ending_0.mp3",
+      "say": "오늘도 교과서 너머로!",
+      "hash": "75f7610d2579",
+      "sec": 2.304
+    }
+  }
+}

@@ -1,0 +1,5235 @@
+{
+  "episode": "butterfly-taste-feet",
+  "fps": 30,
+  "durationInFrames": 1528,
+  "knowledge": "암컷 나비는 발끝으로 잎을 맛보고\n애벌레가 먹을 잎에 알을 낳는다",
+  "topic": "나비는 발로 맛을 느낀다고?",
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "dur": 94,
+      "bg": "episodes/butterfly-taste-feet/assets/bg_garden.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/leaf_perch.png",
+          "x": 95,
+          "y": 240,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/bfly_up.png",
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": -1
+            },
+            {
+              "x": -30,
+              "y": 90,
+              "f": 0
+            },
+            {
+              "opacity": 0,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 1
+            },
+            {
+              "opacity": 1,
+              "f": 4
+            },
+            {
+              "opacity": 0,
+              "f": 5
+            },
+            {
+              "opacity": 0,
+              "f": 8
+            },
+            {
+              "opacity": 1,
+              "f": 9
+            },
+            {
+              "opacity": 1,
+              "f": 12
+            },
+            {
+              "opacity": 0,
+              "f": 13
+            },
+            {
+              "opacity": 0,
+              "f": 16
+            },
+            {
+              "opacity": 1,
+              "f": 17
+            },
+            {
+              "x": 50,
+              "y": 115,
+              "f": 18
+            },
+            {
+              "opacity": 1,
+              "f": 19
+            },
+            {
+              "opacity": 0,
+              "f": 20
+            },
+            {
+              "opacity": 0,
+              "f": 23
+            },
+            {
+              "opacity": 1,
+              "f": 24
+            },
+            {
+              "opacity": 1,
+              "f": 27
+            },
+            {
+              "opacity": 0,
+              "f": 28
+            },
+            {
+              "opacity": 0,
+              "f": 31
+            },
+            {
+              "opacity": 1,
+              "f": 32
+            },
+            {
+              "x": 95,
+              "y": 188,
+              "f": 36
+            },
+            {
+              "opacity": 1,
+              "f": 36
+            },
+            {
+              "opacity": 0,
+              "f": 37
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/bfly_mid.png",
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": -1
+            },
+            {
+              "x": -30,
+              "y": 90,
+              "f": 0
+            },
+            {
+              "opacity": 0,
+              "f": 0
+            },
+            {
+              "opacity": 0,
+              "f": 1
+            },
+            {
+              "opacity": 0,
+              "f": 4
+            },
+            {
+              "opacity": 1,
+              "f": 5
+            },
+            {
+              "opacity": 1,
+              "f": 8
+            },
+            {
+              "opacity": 0,
+              "f": 9
+            },
+            {
+              "opacity": 0,
+              "f": 12
+            },
+            {
+              "opacity": 1,
+              "f": 13
+            },
+            {
+              "opacity": 1,
+              "f": 16
+            },
+            {
+              "opacity": 0,
+              "f": 17
+            },
+            {
+              "x": 50,
+              "y": 115,
+              "f": 18
+            },
+            {
+              "opacity": 0,
+              "f": 19
+            },
+            {
+              "opacity": 1,
+              "f": 20
+            },
+            {
+              "opacity": 1,
+              "f": 23
+            },
+            {
+              "opacity": 0,
+              "f": 24
+            },
+            {
+              "opacity": 0,
+              "f": 27
+            },
+            {
+              "opacity": 1,
+              "f": 28
+            },
+            {
+              "opacity": 1,
+              "f": 31
+            },
+            {
+              "opacity": 0,
+              "f": 32
+            },
+            {
+              "x": 95,
+              "y": 188,
+              "f": 36
+            },
+            {
+              "opacity": 0,
+              "f": 36
+            },
+            {
+              "opacity": 0,
+              "f": 37
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/bfly_perch.png",
+          "x": 95,
+          "y": 188,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 35
+            },
+            {
+              "opacity": 0,
+              "f": 36
+            },
+            {
+              "opacity": 1,
+              "f": 37
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/bfly_perch_glow.png",
+          "x": 95,
+          "y": 188,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 36
+            },
+            {
+              "opacity": 0,
+              "f": 39
+            },
+            {
+              "opacity": 1,
+              "f": 40
+            },
+            {
+              "opacity": 1,
+              "f": 45
+            },
+            {
+              "opacity": 0,
+              "f": 46
+            },
+            {
+              "opacity": 0,
+              "f": 49
+            },
+            {
+              "opacity": 1,
+              "f": 50
+            },
+            {
+              "opacity": 1,
+              "f": 55
+            },
+            {
+              "opacity": 0,
+              "f": 56
+            },
+            {
+              "opacity": 0,
+              "f": 60
+            },
+            {
+              "opacity": 1,
+              "f": 61
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 215,
+          "y": 220,
+          "scale": 3,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 215,
+          "y": 166,
+          "scale": 2,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 61
+            },
+            {
+              "scale": 3.0,
+              "f": 66
+            },
+            {
+              "scale": 2,
+              "f": 70
+            }
+          ],
+          "loop": "float"
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 61,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "basics",
+      "from": 94,
+      "dur": 244,
+      "bg": "episodes/butterfly-taste-feet/assets/bg_classroom.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/rear_box.png",
+          "x": 190,
+          "y": 186,
+          "scale": 1,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 14
+            },
+            {
+              "scale": 3.0,
+              "f": 19
+            },
+            {
+              "scale": 2,
+              "f": 23
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 55,
+          "y": 226,
+          "scale": 3,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/bfly_up.png",
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 25
+            },
+            {
+              "x": 190,
+              "y": 150,
+              "f": 26
+            },
+            {
+              "opacity": 0,
+              "f": 26
+            },
+            {
+              "opacity": 1,
+              "f": 27
+            },
+            {
+              "opacity": 1,
+              "f": 30
+            },
+            {
+              "opacity": 0,
+              "f": 31
+            },
+            {
+              "opacity": 0,
+              "f": 34
+            },
+            {
+              "opacity": 1,
+              "f": 35
+            },
+            {
+              "opacity": 1,
+              "f": 38
+            },
+            {
+              "opacity": 0,
+              "f": 39
+            },
+            {
+              "x": 120,
+              "y": 125,
+              "f": 41
+            },
+            {
+              "opacity": 0,
+              "f": 42
+            },
+            {
+              "opacity": 1,
+              "f": 43
+            },
+            {
+              "opacity": 1,
+              "f": 45
+            },
+            {
+              "opacity": 0,
+              "f": 46
+            },
+            {
+              "opacity": 0,
+              "f": 49
+            },
+            {
+              "opacity": 1,
+              "f": 50
+            },
+            {
+              "opacity": 1,
+              "f": 53
+            },
+            {
+              "opacity": 0,
+              "f": 54
+            },
+            {
+              "opacity": 0,
+              "f": 57
+            },
+            {
+              "opacity": 1,
+              "f": 58
+            },
+            {
+              "x": 80,
+              "y": 115,
+              "f": 59
+            },
+            {
+              "opacity": 1,
+              "f": 61
+            },
+            {
+              "opacity": 0,
+              "f": 62
+            },
+            {
+              "opacity": 0,
+              "f": 65
+            },
+            {
+              "opacity": 1,
+              "f": 66
+            },
+            {
+              "opacity": 1,
+              "f": 69
+            },
+            {
+              "opacity": 0,
+              "f": 70
+            },
+            {
+              "opacity": 0,
+              "f": 73
+            },
+            {
+              "opacity": 1,
+              "f": 74
+            },
+            {
+              "opacity": 1,
+              "f": 77
+            },
+            {
+              "opacity": 0,
+              "f": 78
+            },
+            {
+              "opacity": 0,
+              "f": 81
+            },
+            {
+              "opacity": 1,
+              "f": 82
+            },
+            {
+              "x": 90,
+              "y": 110,
+              "f": 83
+            },
+            {
+              "opacity": 1,
+              "f": 84
+            },
+            {
+              "opacity": 0,
+              "f": 85
+            },
+            {
+              "opacity": 0,
+              "f": 88
+            },
+            {
+              "opacity": 1,
+              "f": 89
+            },
+            {
+              "opacity": 1,
+              "f": 92
+            },
+            {
+              "opacity": 0,
+              "f": 93
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/bfly_mid.png",
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 25
+            },
+            {
+              "x": 190,
+              "y": 150,
+              "f": 26
+            },
+            {
+              "opacity": 0,
+              "f": 26
+            },
+            {
+              "opacity": 0,
+              "f": 27
+            },
+            {
+              "opacity": 0,
+              "f": 30
+            },
+            {
+              "opacity": 1,
+              "f": 31
+            },
+            {
+              "opacity": 1,
+              "f": 34
+            },
+            {
+              "opacity": 0,
+              "f": 35
+            },
+            {
+              "opacity": 0,
+              "f": 38
+            },
+            {
+              "opacity": 1,
+              "f": 39
+            },
+            {
+              "x": 120,
+              "y": 125,
+              "f": 41
+            },
+            {
+              "opacity": 1,
+              "f": 42
+            },
+            {
+              "opacity": 0,
+              "f": 43
+            },
+            {
+              "opacity": 0,
+              "f": 45
+            },
+            {
+              "opacity": 1,
+              "f": 46
+            },
+            {
+              "opacity": 1,
+              "f": 49
+            },
+            {
+              "opacity": 0,
+              "f": 50
+            },
+            {
+              "opacity": 0,
+              "f": 53
+            },
+            {
+              "opacity": 1,
+              "f": 54
+            },
+            {
+              "opacity": 1,
+              "f": 57
+            },
+            {
+              "opacity": 0,
+              "f": 58
+            },
+            {
+              "x": 80,
+              "y": 115,
+              "f": 59
+            },
+            {
+              "opacity": 0,
+              "f": 61
+            },
+            {
+              "opacity": 1,
+              "f": 62
+            },
+            {
+              "opacity": 1,
+              "f": 65
+            },
+            {
+              "opacity": 0,
+              "f": 66
+            },
+            {
+              "opacity": 0,
+              "f": 69
+            },
+            {
+              "opacity": 1,
+              "f": 70
+            },
+            {
+              "opacity": 1,
+              "f": 73
+            },
+            {
+              "opacity": 0,
+              "f": 74
+            },
+            {
+              "opacity": 0,
+              "f": 77
+            },
+            {
+              "opacity": 1,
+              "f": 78
+            },
+            {
+              "opacity": 1,
+              "f": 81
+            },
+            {
+              "opacity": 0,
+              "f": 82
+            },
+            {
+              "x": 90,
+              "y": 110,
+              "f": 83
+            },
+            {
+              "opacity": 0,
+              "f": 84
+            },
+            {
+              "opacity": 1,
+              "f": 85
+            },
+            {
+              "opacity": 1,
+              "f": 88
+            },
+            {
+              "opacity": 0,
+              "f": 89
+            },
+            {
+              "opacity": 0,
+              "f": 92
+            },
+            {
+              "opacity": 0,
+              "f": 93
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/plate_small.png",
+          "x": 195,
+          "y": 100,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 53
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 59
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "배추흰나비",
+          "x": 195,
+          "y": 100,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 53
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 59
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/bg_soft.png",
+          "x": 135,
+          "y": 240,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 81
+            },
+            {
+              "opacity": 1,
+              "f": 90
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/leaf_big.png",
+          "x": 135,
+          "y": 140,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 83
+            },
+            {
+              "opacity": 1,
+              "f": 92
+            },
+            {
+              "opacity": 1,
+              "f": 195
+            },
+            {
+              "opacity": 0,
+              "f": 196
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/leaf_big_eaten1.png",
+          "x": 135,
+          "y": 140,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 192
+            },
+            {
+              "opacity": 0,
+              "f": 195
+            },
+            {
+              "opacity": 1,
+              "f": 196
+            },
+            {
+              "opacity": 1,
+              "f": 216
+            },
+            {
+              "opacity": 0,
+              "f": 217
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/leaf_big_eaten2.png",
+          "x": 135,
+          "y": 140,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 213
+            },
+            {
+              "opacity": 0,
+              "f": 216
+            },
+            {
+              "opacity": 1,
+              "f": 217
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/egg.png",
+          "x": 140,
+          "y": 155,
+          "scale": 1,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 144
+            },
+            {
+              "scale": 3.0,
+              "f": 148
+            },
+            {
+              "scale": 2,
+              "f": 153
+            },
+            {
+              "opacity": 1,
+              "f": 168
+            },
+            {
+              "opacity": 0,
+              "f": 172
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/caterpillar.png",
+          "x": 0,
+          "y": 0,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 168
+            },
+            {
+              "x": 144,
+              "y": 155,
+              "f": 171
+            },
+            {
+              "opacity": 0,
+              "f": 171
+            },
+            {
+              "opacity": 1,
+              "f": 172
+            },
+            {
+              "opacity": 1,
+              "f": 177
+            },
+            {
+              "opacity": 0,
+              "f": 178
+            },
+            {
+              "opacity": 0,
+              "f": 183
+            },
+            {
+              "opacity": 1,
+              "f": 184
+            },
+            {
+              "x": 170,
+              "y": 117,
+              "f": 189
+            },
+            {
+              "opacity": 1,
+              "f": 189
+            },
+            {
+              "opacity": 0,
+              "f": 190
+            },
+            {
+              "opacity": 0,
+              "f": 195
+            },
+            {
+              "opacity": 1,
+              "f": 196
+            },
+            {
+              "x": 170,
+              "y": 117,
+              "f": 198
+            },
+            {
+              "opacity": 1,
+              "f": 201
+            },
+            {
+              "opacity": 0,
+              "f": 202
+            },
+            {
+              "opacity": 0,
+              "f": 207
+            },
+            {
+              "x": 176,
+              "y": 149,
+              "f": 208
+            },
+            {
+              "opacity": 1,
+              "f": 208
+            },
+            {
+              "opacity": 1,
+              "f": 213
+            },
+            {
+              "opacity": 0,
+              "f": 214
+            },
+            {
+              "opacity": 0,
+              "f": 219
+            },
+            {
+              "opacity": 1,
+              "f": 220
+            },
+            {
+              "opacity": 1,
+              "f": 225
+            },
+            {
+              "opacity": 0,
+              "f": 226
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/caterpillar_b.png",
+          "x": 0,
+          "y": 0,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 168
+            },
+            {
+              "x": 144,
+              "y": 155,
+              "f": 171
+            },
+            {
+              "opacity": 0,
+              "f": 171
+            },
+            {
+              "opacity": 0,
+              "f": 172
+            },
+            {
+              "opacity": 0,
+              "f": 177
+            },
+            {
+              "opacity": 1,
+              "f": 178
+            },
+            {
+              "opacity": 1,
+              "f": 183
+            },
+            {
+              "opacity": 0,
+              "f": 184
+            },
+            {
+              "x": 170,
+              "y": 117,
+              "f": 189
+            },
+            {
+              "opacity": 0,
+              "f": 189
+            },
+            {
+              "opacity": 1,
+              "f": 190
+            },
+            {
+              "opacity": 1,
+              "f": 195
+            },
+            {
+              "opacity": 0,
+              "f": 196
+            },
+            {
+              "x": 170,
+              "y": 117,
+              "f": 198
+            },
+            {
+              "opacity": 0,
+              "f": 201
+            },
+            {
+              "opacity": 1,
+              "f": 202
+            },
+            {
+              "opacity": 1,
+              "f": 207
+            },
+            {
+              "x": 176,
+              "y": 149,
+              "f": 208
+            },
+            {
+              "opacity": 0,
+              "f": 208
+            },
+            {
+              "opacity": 0,
+              "f": 213
+            },
+            {
+              "opacity": 1,
+              "f": 214
+            },
+            {
+              "opacity": 1,
+              "f": 219
+            },
+            {
+              "opacity": 0,
+              "f": 220
+            },
+            {
+              "opacity": 0,
+              "f": 225
+            },
+            {
+              "opacity": 1,
+              "f": 226
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/icon_egg.png",
+          "x": 42,
+          "y": 248,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 114
+            },
+            {
+              "opacity": 0.35,
+              "f": 122
+            },
+            {
+              "opacity": 0.35,
+              "f": 144
+            },
+            {
+              "opacity": 1,
+              "f": 150
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "알",
+          "x": 42,
+          "y": 278,
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 114
+            },
+            {
+              "opacity": 0.35,
+              "f": 122
+            },
+            {
+              "opacity": 0.35,
+              "f": 144
+            },
+            {
+              "opacity": 1,
+              "f": 150
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/icon_larva.png",
+          "x": 104,
+          "y": 248,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 117
+            },
+            {
+              "opacity": 0.35,
+              "f": 124
+            },
+            {
+              "opacity": 0.35,
+              "f": 171
+            },
+            {
+              "opacity": 1,
+              "f": 177
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "애벌레",
+          "x": 104,
+          "y": 278,
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 117
+            },
+            {
+              "opacity": 0.35,
+              "f": 124
+            },
+            {
+              "opacity": 0.35,
+              "f": 171
+            },
+            {
+              "opacity": 1,
+              "f": 177
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/icon_pupa.png",
+          "x": 166,
+          "y": 248,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 120
+            },
+            {
+              "opacity": 0.35,
+              "f": 128
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "번데기",
+          "x": 166,
+          "y": 278,
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 120
+            },
+            {
+              "opacity": 0.35,
+              "f": 128
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/icon_adult.png",
+          "x": 228,
+          "y": 248,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 123
+            },
+            {
+              "opacity": 0.35,
+              "f": 130
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "나비",
+          "x": 228,
+          "y": 278,
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 123
+            },
+            {
+              "opacity": 0.35,
+              "f": 130
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/mini_arrow.png",
+          "x": 73,
+          "y": 248,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 123
+            },
+            {
+              "opacity": 0.6,
+              "f": 130
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/mini_arrow.png",
+          "x": 135,
+          "y": 248,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 123
+            },
+            {
+              "opacity": 0.6,
+              "f": 130
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/mini_arrow.png",
+          "x": 197,
+          "y": 248,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 123
+            },
+            {
+              "opacity": 0.6,
+              "f": 130
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 175,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "from": 338,
+      "dur": 231,
+      "bg": "episodes/butterfly-taste-feet/assets/bg_soft.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/leaf_cabbage.png",
+          "x": 50,
+          "y": 190,
+          "scale": 1,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 11
+            },
+            {
+              "scale": 3.0,
+              "f": 15
+            },
+            {
+              "scale": 2,
+              "f": 20
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/leaf_round.png",
+          "x": 135,
+          "y": 150,
+          "scale": 1,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 15
+            },
+            {
+              "scale": 3.0,
+              "f": 20
+            },
+            {
+              "scale": 2,
+              "f": 24
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/leaf_long.png",
+          "x": 220,
+          "y": 190,
+          "scale": 1,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 20
+            },
+            {
+              "scale": 3.0,
+              "f": 24
+            },
+            {
+              "scale": 2,
+              "f": 29
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/caterpillar.png",
+          "x": 0,
+          "y": 0,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 105,
+              "y": 262,
+              "f": 20
+            },
+            {
+              "opacity": 1,
+              "f": 20
+            },
+            {
+              "opacity": 1,
+              "f": 26
+            },
+            {
+              "opacity": 0,
+              "f": 27
+            },
+            {
+              "opacity": 0,
+              "f": 32
+            },
+            {
+              "opacity": 1,
+              "f": 33
+            },
+            {
+              "opacity": 1,
+              "f": 38
+            },
+            {
+              "opacity": 0,
+              "f": 39
+            },
+            {
+              "opacity": 0,
+              "f": 44
+            },
+            {
+              "opacity": 1,
+              "f": 45
+            },
+            {
+              "opacity": 1,
+              "f": 50
+            },
+            {
+              "opacity": 0,
+              "f": 51
+            },
+            {
+              "opacity": 0,
+              "f": 56
+            },
+            {
+              "opacity": 1,
+              "f": 57
+            },
+            {
+              "opacity": 1,
+              "f": 62
+            },
+            {
+              "opacity": 0,
+              "f": 63
+            },
+            {
+              "opacity": 0,
+              "f": 68
+            },
+            {
+              "opacity": 1,
+              "f": 69
+            },
+            {
+              "x": 135,
+              "y": 262,
+              "f": 71
+            },
+            {
+              "opacity": 1,
+              "f": 72
+            },
+            {
+              "opacity": 1,
+              "f": 73
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/caterpillar_b.png",
+          "x": 0,
+          "y": 0,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 105,
+              "y": 262,
+              "f": 20
+            },
+            {
+              "opacity": 0,
+              "f": 20
+            },
+            {
+              "opacity": 0,
+              "f": 26
+            },
+            {
+              "opacity": 1,
+              "f": 27
+            },
+            {
+              "opacity": 1,
+              "f": 32
+            },
+            {
+              "opacity": 0,
+              "f": 33
+            },
+            {
+              "opacity": 0,
+              "f": 38
+            },
+            {
+              "opacity": 1,
+              "f": 39
+            },
+            {
+              "opacity": 1,
+              "f": 44
+            },
+            {
+              "opacity": 0,
+              "f": 45
+            },
+            {
+              "opacity": 0,
+              "f": 50
+            },
+            {
+              "opacity": 1,
+              "f": 51
+            },
+            {
+              "opacity": 1,
+              "f": 56
+            },
+            {
+              "opacity": 0,
+              "f": 57
+            },
+            {
+              "opacity": 0,
+              "f": 62
+            },
+            {
+              "opacity": 1,
+              "f": 63
+            },
+            {
+              "opacity": 1,
+              "f": 68
+            },
+            {
+              "opacity": 0,
+              "f": 69
+            },
+            {
+              "x": 135,
+              "y": 262,
+              "f": 71
+            },
+            {
+              "opacity": 0,
+              "f": 72
+            },
+            {
+              "opacity": 0,
+              "f": 73
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/red_x.png",
+          "x": 135,
+          "y": 150,
+          "scale": 1,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 91
+            },
+            {
+              "scale": 3.0,
+              "f": 96
+            },
+            {
+              "scale": 2,
+              "f": 100
+            },
+            {
+              "opacity": 1,
+              "f": 112
+            },
+            {
+              "opacity": 0,
+              "f": 121
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/red_x.png",
+          "x": 220,
+          "y": 190,
+          "scale": 1,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 94
+            },
+            {
+              "scale": 3.0,
+              "f": 99
+            },
+            {
+              "scale": 2,
+              "f": 103
+            },
+            {
+              "opacity": 1,
+              "f": 112
+            },
+            {
+              "opacity": 0,
+              "f": 121
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/bfly_up.png",
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 114
+            },
+            {
+              "x": 20,
+              "y": 90,
+              "f": 115
+            },
+            {
+              "opacity": 0,
+              "f": 115
+            },
+            {
+              "opacity": 1,
+              "f": 116
+            },
+            {
+              "opacity": 1,
+              "f": 119
+            },
+            {
+              "opacity": 0,
+              "f": 120
+            },
+            {
+              "opacity": 0,
+              "f": 123
+            },
+            {
+              "opacity": 1,
+              "f": 124
+            },
+            {
+              "opacity": 1,
+              "f": 127
+            },
+            {
+              "opacity": 0,
+              "f": 128
+            },
+            {
+              "opacity": 0,
+              "f": 131
+            },
+            {
+              "opacity": 1,
+              "f": 132
+            },
+            {
+              "opacity": 1,
+              "f": 134
+            },
+            {
+              "opacity": 0,
+              "f": 135
+            },
+            {
+              "opacity": 0,
+              "f": 138
+            },
+            {
+              "opacity": 1,
+              "f": 139
+            },
+            {
+              "x": 120,
+              "y": 100,
+              "f": 142
+            },
+            {
+              "opacity": 1,
+              "f": 142
+            },
+            {
+              "opacity": 0,
+              "f": 143
+            },
+            {
+              "opacity": 0,
+              "f": 146
+            },
+            {
+              "opacity": 1,
+              "f": 147
+            },
+            {
+              "opacity": 1,
+              "f": 150
+            },
+            {
+              "opacity": 0,
+              "f": 151
+            },
+            {
+              "opacity": 0,
+              "f": 154
+            },
+            {
+              "opacity": 1,
+              "f": 155
+            },
+            {
+              "opacity": 1,
+              "f": 158
+            },
+            {
+              "opacity": 0,
+              "f": 159
+            },
+            {
+              "opacity": 0,
+              "f": 162
+            },
+            {
+              "opacity": 1,
+              "f": 163
+            },
+            {
+              "x": 225,
+              "y": 90,
+              "f": 166
+            },
+            {
+              "opacity": 1,
+              "f": 166
+            },
+            {
+              "opacity": 0,
+              "f": 167
+            },
+            {
+              "opacity": 0,
+              "f": 170
+            },
+            {
+              "opacity": 1,
+              "f": 171
+            },
+            {
+              "opacity": 1,
+              "f": 173
+            },
+            {
+              "opacity": 0,
+              "f": 174
+            },
+            {
+              "opacity": 0,
+              "f": 177
+            },
+            {
+              "opacity": 1,
+              "f": 178
+            },
+            {
+              "opacity": 1,
+              "f": 181
+            },
+            {
+              "opacity": 0,
+              "f": 182
+            },
+            {
+              "opacity": 0,
+              "f": 185
+            },
+            {
+              "opacity": 1,
+              "f": 186
+            },
+            {
+              "opacity": 1,
+              "f": 189
+            },
+            {
+              "x": 135,
+              "y": 85,
+              "f": 190
+            },
+            {
+              "opacity": 0,
+              "f": 190
+            },
+            {
+              "opacity": 0,
+              "f": 193
+            },
+            {
+              "opacity": 1,
+              "f": 194
+            },
+            {
+              "opacity": 1,
+              "f": 197
+            },
+            {
+              "opacity": 0,
+              "f": 198
+            },
+            {
+              "opacity": 0,
+              "f": 201
+            },
+            {
+              "opacity": 1,
+              "f": 202
+            },
+            {
+              "opacity": 1,
+              "f": 205
+            },
+            {
+              "opacity": 0,
+              "f": 206
+            },
+            {
+              "opacity": 0,
+              "f": 209
+            },
+            {
+              "opacity": 1,
+              "f": 210
+            },
+            {
+              "opacity": 1,
+              "f": 212
+            },
+            {
+              "opacity": 0,
+              "f": 213
+            },
+            {
+              "opacity": 0,
+              "f": 216
+            },
+            {
+              "opacity": 1,
+              "f": 217
+            },
+            {
+              "x": 135,
+              "y": 90,
+              "f": 220
+            },
+            {
+              "opacity": 1,
+              "f": 220
+            },
+            {
+              "opacity": 0,
+              "f": 221
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/bfly_mid.png",
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 114
+            },
+            {
+              "x": 20,
+              "y": 90,
+              "f": 115
+            },
+            {
+              "opacity": 0,
+              "f": 115
+            },
+            {
+              "opacity": 0,
+              "f": 116
+            },
+            {
+              "opacity": 0,
+              "f": 119
+            },
+            {
+              "opacity": 1,
+              "f": 120
+            },
+            {
+              "opacity": 1,
+              "f": 123
+            },
+            {
+              "opacity": 0,
+              "f": 124
+            },
+            {
+              "opacity": 0,
+              "f": 127
+            },
+            {
+              "opacity": 1,
+              "f": 128
+            },
+            {
+              "opacity": 1,
+              "f": 131
+            },
+            {
+              "opacity": 0,
+              "f": 132
+            },
+            {
+              "opacity": 0,
+              "f": 134
+            },
+            {
+              "opacity": 1,
+              "f": 135
+            },
+            {
+              "opacity": 1,
+              "f": 138
+            },
+            {
+              "opacity": 0,
+              "f": 139
+            },
+            {
+              "x": 120,
+              "y": 100,
+              "f": 142
+            },
+            {
+              "opacity": 0,
+              "f": 142
+            },
+            {
+              "opacity": 1,
+              "f": 143
+            },
+            {
+              "opacity": 1,
+              "f": 146
+            },
+            {
+              "opacity": 0,
+              "f": 147
+            },
+            {
+              "opacity": 0,
+              "f": 150
+            },
+            {
+              "opacity": 1,
+              "f": 151
+            },
+            {
+              "opacity": 1,
+              "f": 154
+            },
+            {
+              "opacity": 0,
+              "f": 155
+            },
+            {
+              "opacity": 0,
+              "f": 158
+            },
+            {
+              "opacity": 1,
+              "f": 159
+            },
+            {
+              "opacity": 1,
+              "f": 162
+            },
+            {
+              "opacity": 0,
+              "f": 163
+            },
+            {
+              "x": 225,
+              "y": 90,
+              "f": 166
+            },
+            {
+              "opacity": 0,
+              "f": 166
+            },
+            {
+              "opacity": 1,
+              "f": 167
+            },
+            {
+              "opacity": 1,
+              "f": 170
+            },
+            {
+              "opacity": 0,
+              "f": 171
+            },
+            {
+              "opacity": 0,
+              "f": 173
+            },
+            {
+              "opacity": 1,
+              "f": 174
+            },
+            {
+              "opacity": 1,
+              "f": 177
+            },
+            {
+              "opacity": 0,
+              "f": 178
+            },
+            {
+              "opacity": 0,
+              "f": 181
+            },
+            {
+              "opacity": 1,
+              "f": 182
+            },
+            {
+              "opacity": 1,
+              "f": 185
+            },
+            {
+              "opacity": 0,
+              "f": 186
+            },
+            {
+              "opacity": 0,
+              "f": 189
+            },
+            {
+              "x": 135,
+              "y": 85,
+              "f": 190
+            },
+            {
+              "opacity": 1,
+              "f": 190
+            },
+            {
+              "opacity": 1,
+              "f": 193
+            },
+            {
+              "opacity": 0,
+              "f": 194
+            },
+            {
+              "opacity": 0,
+              "f": 197
+            },
+            {
+              "opacity": 1,
+              "f": 198
+            },
+            {
+              "opacity": 1,
+              "f": 201
+            },
+            {
+              "opacity": 0,
+              "f": 202
+            },
+            {
+              "opacity": 0,
+              "f": 205
+            },
+            {
+              "opacity": 1,
+              "f": 206
+            },
+            {
+              "opacity": 1,
+              "f": 209
+            },
+            {
+              "opacity": 0,
+              "f": 210
+            },
+            {
+              "opacity": 0,
+              "f": 212
+            },
+            {
+              "opacity": 1,
+              "f": 213
+            },
+            {
+              "opacity": 1,
+              "f": 216
+            },
+            {
+              "opacity": 0,
+              "f": 217
+            },
+            {
+              "x": 135,
+              "y": 90,
+              "f": 220
+            },
+            {
+              "opacity": 0,
+              "f": 220
+            },
+            {
+              "opacity": 0,
+              "f": 221
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 50,
+          "y": 115,
+          "scale": 2,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 198
+            },
+            {
+              "scale": 3.0,
+              "f": 202
+            },
+            {
+              "scale": 2,
+              "f": 207
+            }
+          ],
+          "loop": "float"
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 220,
+          "y": 115,
+          "scale": 2,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 205
+            },
+            {
+              "scale": 3.0,
+              "f": 210
+            },
+            {
+              "scale": 2,
+              "f": 214
+            }
+          ],
+          "loop": "float"
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 429,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 536,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 543,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "explain",
+      "from": 569,
+      "dur": 609,
+      "bg": "episodes/butterfly-taste-feet/assets/bg_soft.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/leaf_perch.png",
+          "x": 60,
+          "y": 130,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 11
+            },
+            {
+              "opacity": 1,
+              "f": 19
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/bfly_perch.png",
+          "x": 60,
+          "y": 85,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 11
+            },
+            {
+              "opacity": 1,
+              "f": 19
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 86,
+          "y1": 124,
+          "x2": 104,
+          "y2": 140,
+          "color": "y",
+          "keys": [
+            {
+              "p": 0,
+              "f": 20
+            },
+            {
+              "p": 1,
+              "f": 29
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/lens_leg.png",
+          "x": 150,
+          "y": 185,
+          "scale": 1,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 23
+            },
+            {
+              "scale": 1,
+              "f": 33
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/lens_leg_on.png",
+          "x": 150,
+          "y": 185,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 101
+            },
+            {
+              "opacity": 0,
+              "f": 103
+            },
+            {
+              "opacity": 1,
+              "f": 104
+            },
+            {
+              "opacity": 1,
+              "f": 121
+            },
+            {
+              "opacity": 0,
+              "f": 130
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/hair_glow.png",
+          "x": 106,
+          "y": 157,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 59
+            },
+            {
+              "opacity": 0,
+              "f": 62
+            },
+            {
+              "opacity": 1,
+              "f": 63
+            },
+            {
+              "opacity": 1,
+              "f": 71
+            },
+            {
+              "opacity": 0,
+              "f": 72
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/hair_glow.png",
+          "x": 113,
+          "y": 162,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 62
+            },
+            {
+              "opacity": 0,
+              "f": 65
+            },
+            {
+              "opacity": 1,
+              "f": 66
+            },
+            {
+              "opacity": 1,
+              "f": 74
+            },
+            {
+              "opacity": 0,
+              "f": 75
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/hair_glow.png",
+          "x": 124,
+          "y": 181,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 65
+            },
+            {
+              "opacity": 0,
+              "f": 68
+            },
+            {
+              "opacity": 1,
+              "f": 69
+            },
+            {
+              "opacity": 1,
+              "f": 77
+            },
+            {
+              "opacity": 0,
+              "f": 78
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/hair_glow.png",
+          "x": 132,
+          "y": 186,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 68
+            },
+            {
+              "opacity": 0,
+              "f": 71
+            },
+            {
+              "opacity": 1,
+              "f": 72
+            },
+            {
+              "opacity": 1,
+              "f": 80
+            },
+            {
+              "opacity": 0,
+              "f": 81
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/hair_glow.png",
+          "x": 140,
+          "y": 202,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 71
+            },
+            {
+              "opacity": 0,
+              "f": 74
+            },
+            {
+              "opacity": 1,
+              "f": 75
+            },
+            {
+              "opacity": 1,
+              "f": 83
+            },
+            {
+              "opacity": 0,
+              "f": 84
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/hair_glow.png",
+          "x": 148,
+          "y": 207,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 74
+            },
+            {
+              "opacity": 0,
+              "f": 77
+            },
+            {
+              "opacity": 1,
+              "f": 78
+            },
+            {
+              "opacity": 1,
+              "f": 86
+            },
+            {
+              "opacity": 0,
+              "f": 87
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/hair_glow.png",
+          "x": 157,
+          "y": 220,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 77
+            },
+            {
+              "opacity": 0,
+              "f": 80
+            },
+            {
+              "opacity": 1,
+              "f": 81
+            },
+            {
+              "opacity": 1,
+              "f": 89
+            },
+            {
+              "opacity": 0,
+              "f": 90
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/hair_glow.png",
+          "x": 165,
+          "y": 224,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 80
+            },
+            {
+              "opacity": 0,
+              "f": 83
+            },
+            {
+              "opacity": 1,
+              "f": 84
+            },
+            {
+              "opacity": 1,
+              "f": 92
+            },
+            {
+              "opacity": 0,
+              "f": 93
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/hair_glow.png",
+          "x": 125,
+          "y": 134,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 83
+            },
+            {
+              "opacity": 0,
+              "f": 86
+            },
+            {
+              "opacity": 1,
+              "f": 87
+            },
+            {
+              "opacity": 1,
+              "f": 95
+            },
+            {
+              "opacity": 0,
+              "f": 96
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/hair_glow.png",
+          "x": 141,
+          "y": 159,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 86
+            },
+            {
+              "opacity": 0,
+              "f": 89
+            },
+            {
+              "opacity": 1,
+              "f": 90
+            },
+            {
+              "opacity": 1,
+              "f": 98
+            },
+            {
+              "opacity": 0,
+              "f": 99
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/hair_glow.png",
+          "x": 157,
+          "y": 184,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 89
+            },
+            {
+              "opacity": 0,
+              "f": 92
+            },
+            {
+              "opacity": 1,
+              "f": 93
+            },
+            {
+              "opacity": 1,
+              "f": 101
+            },
+            {
+              "opacity": 0,
+              "f": 102
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/hair_glow.png",
+          "x": 172,
+          "y": 206,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 92
+            },
+            {
+              "opacity": 0,
+              "f": 95
+            },
+            {
+              "opacity": 1,
+              "f": 96
+            },
+            {
+              "opacity": 1,
+              "f": 104
+            },
+            {
+              "opacity": 0,
+              "f": 105
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/plate_small.png",
+          "x": 150,
+          "y": 274,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 103
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 109
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "맛 감각털",
+          "x": 150,
+          "y": 274,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 103
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 109
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/bg_soft.png",
+          "x": 135,
+          "y": 240,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 121
+            },
+            {
+              "opacity": 1,
+              "f": 130
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/leaf_perch.png",
+          "x": 135,
+          "y": 235,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 121
+            },
+            {
+              "opacity": 1,
+              "f": 130
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/bfly_up.png",
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 129
+            },
+            {
+              "x": 30,
+              "y": 105,
+              "f": 130
+            },
+            {
+              "opacity": 0,
+              "f": 130
+            },
+            {
+              "opacity": 1,
+              "f": 131
+            },
+            {
+              "opacity": 1,
+              "f": 134
+            },
+            {
+              "opacity": 0,
+              "f": 135
+            },
+            {
+              "opacity": 0,
+              "f": 138
+            },
+            {
+              "opacity": 1,
+              "f": 139
+            },
+            {
+              "opacity": 1,
+              "f": 142
+            },
+            {
+              "opacity": 0,
+              "f": 143
+            },
+            {
+              "opacity": 0,
+              "f": 146
+            },
+            {
+              "opacity": 1,
+              "f": 147
+            },
+            {
+              "opacity": 1,
+              "f": 150
+            },
+            {
+              "opacity": 0,
+              "f": 151
+            },
+            {
+              "opacity": 0,
+              "f": 153
+            },
+            {
+              "opacity": 1,
+              "f": 154
+            },
+            {
+              "x": 135,
+              "y": 157,
+              "f": 157
+            },
+            {
+              "opacity": 1,
+              "f": 157
+            },
+            {
+              "opacity": 0,
+              "f": 158
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/bfly_mid.png",
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 129
+            },
+            {
+              "x": 30,
+              "y": 105,
+              "f": 130
+            },
+            {
+              "opacity": 0,
+              "f": 130
+            },
+            {
+              "opacity": 0,
+              "f": 131
+            },
+            {
+              "opacity": 0,
+              "f": 134
+            },
+            {
+              "opacity": 1,
+              "f": 135
+            },
+            {
+              "opacity": 1,
+              "f": 138
+            },
+            {
+              "opacity": 0,
+              "f": 139
+            },
+            {
+              "opacity": 0,
+              "f": 142
+            },
+            {
+              "opacity": 1,
+              "f": 143
+            },
+            {
+              "opacity": 1,
+              "f": 146
+            },
+            {
+              "opacity": 0,
+              "f": 147
+            },
+            {
+              "opacity": 0,
+              "f": 150
+            },
+            {
+              "opacity": 1,
+              "f": 151
+            },
+            {
+              "opacity": 1,
+              "f": 153
+            },
+            {
+              "opacity": 0,
+              "f": 154
+            },
+            {
+              "x": 135,
+              "y": 157,
+              "f": 157
+            },
+            {
+              "opacity": 0,
+              "f": 157
+            },
+            {
+              "opacity": 0,
+              "f": 158
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/bfly_perch.png",
+          "x": 135,
+          "y": 157,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 156
+            },
+            {
+              "opacity": 0,
+              "f": 157
+            },
+            {
+              "opacity": 1,
+              "f": 158
+            },
+            {
+              "opacity": 1,
+              "f": 181
+            },
+            {
+              "opacity": 0,
+              "f": 182
+            },
+            {
+              "opacity": 0,
+              "f": 185
+            },
+            {
+              "opacity": 1,
+              "f": 186
+            },
+            {
+              "opacity": 1,
+              "f": 194
+            },
+            {
+              "opacity": 0,
+              "f": 195
+            },
+            {
+              "opacity": 0,
+              "f": 199
+            },
+            {
+              "opacity": 1,
+              "f": 200
+            },
+            {
+              "opacity": 1,
+              "f": 208
+            },
+            {
+              "opacity": 0,
+              "f": 209
+            },
+            {
+              "opacity": 0,
+              "f": 212
+            },
+            {
+              "opacity": 1,
+              "f": 213
+            },
+            {
+              "opacity": 1,
+              "f": 225
+            },
+            {
+              "opacity": 0,
+              "f": 226
+            },
+            {
+              "opacity": 0,
+              "f": 230
+            },
+            {
+              "opacity": 1,
+              "f": 231
+            },
+            {
+              "opacity": 1,
+              "f": 233
+            },
+            {
+              "opacity": 0,
+              "f": 234
+            },
+            {
+              "opacity": 0,
+              "f": 237
+            },
+            {
+              "opacity": 1,
+              "f": 238
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/bfly_tap.png",
+          "x": 135,
+          "y": 157,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 157
+            },
+            {
+              "opacity": 0,
+              "f": 181
+            },
+            {
+              "opacity": 1,
+              "f": 182
+            },
+            {
+              "opacity": 1,
+              "f": 185
+            },
+            {
+              "opacity": 0,
+              "f": 186
+            },
+            {
+              "opacity": 0,
+              "f": 194
+            },
+            {
+              "opacity": 1,
+              "f": 195
+            },
+            {
+              "opacity": 1,
+              "f": 199
+            },
+            {
+              "opacity": 0,
+              "f": 200
+            },
+            {
+              "opacity": 0,
+              "f": 208
+            },
+            {
+              "opacity": 1,
+              "f": 209
+            },
+            {
+              "opacity": 1,
+              "f": 212
+            },
+            {
+              "opacity": 0,
+              "f": 213
+            },
+            {
+              "opacity": 0,
+              "f": 225
+            },
+            {
+              "opacity": 1,
+              "f": 226
+            },
+            {
+              "opacity": 1,
+              "f": 230
+            },
+            {
+              "opacity": 0,
+              "f": 231
+            },
+            {
+              "opacity": 0,
+              "f": 233
+            },
+            {
+              "opacity": 1,
+              "f": 234
+            },
+            {
+              "opacity": 1,
+              "f": 237
+            },
+            {
+              "opacity": 0,
+              "f": 238
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/ripple.png",
+          "x": 174,
+          "y": 215,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 184
+            },
+            {
+              "scale": 2,
+              "opacity": 1,
+              "f": 185
+            },
+            {
+              "scale": 4,
+              "opacity": 0,
+              "f": 194
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/ripple.png",
+          "x": 174,
+          "y": 215,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 198
+            },
+            {
+              "scale": 2,
+              "opacity": 1,
+              "f": 199
+            },
+            {
+              "scale": 4,
+              "opacity": 0,
+              "f": 208
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/ripple.png",
+          "x": 174,
+          "y": 215,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 211
+            },
+            {
+              "scale": 2,
+              "opacity": 1,
+              "f": 212
+            },
+            {
+              "scale": 4,
+              "opacity": 0,
+              "f": 222
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/ripple.png",
+          "x": 174,
+          "y": 215,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 229
+            },
+            {
+              "scale": 2,
+              "opacity": 1,
+              "f": 230
+            },
+            {
+              "scale": 4,
+              "opacity": 0,
+              "f": 239
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/ripple.png",
+          "x": 174,
+          "y": 215,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 236
+            },
+            {
+              "scale": 2,
+              "opacity": 1,
+              "f": 237
+            },
+            {
+              "scale": 4,
+              "opacity": 0,
+              "f": 246
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/bg_soft.png",
+          "x": 135,
+          "y": 240,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 248
+            },
+            {
+              "opacity": 1,
+              "f": 257
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/lens_leg.png",
+          "x": 135,
+          "y": 160,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 251
+            },
+            {
+              "opacity": 1,
+              "f": 260
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/lens_leg_on.png",
+          "x": 135,
+          "y": 160,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 309
+            },
+            {
+              "opacity": 1,
+              "f": 315
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/taste_dot.png",
+          "x": 0,
+          "y": 0,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 268
+            },
+            {
+              "x": 120,
+              "y": 205,
+              "f": 269
+            },
+            {
+              "opacity": 0,
+              "f": 269
+            },
+            {
+              "opacity": 1,
+              "f": 270
+            },
+            {
+              "x": 142,
+              "y": 195,
+              "f": 299
+            },
+            {
+              "opacity": 1,
+              "f": 299
+            },
+            {
+              "opacity": 0,
+              "f": 300
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/taste_dot.png",
+          "x": 0,
+          "y": 0,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 272
+            },
+            {
+              "x": 160,
+              "y": 206,
+              "f": 273
+            },
+            {
+              "opacity": 0,
+              "f": 273
+            },
+            {
+              "opacity": 1,
+              "f": 274
+            },
+            {
+              "x": 150,
+              "y": 199,
+              "f": 303
+            },
+            {
+              "opacity": 1,
+              "f": 303
+            },
+            {
+              "opacity": 0,
+              "f": 304
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/taste_dot.png",
+          "x": 0,
+          "y": 0,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 275
+            },
+            {
+              "x": 138,
+              "y": 209,
+              "f": 276
+            },
+            {
+              "opacity": 0,
+              "f": 276
+            },
+            {
+              "opacity": 1,
+              "f": 277
+            },
+            {
+              "x": 133,
+              "y": 182,
+              "f": 306
+            },
+            {
+              "opacity": 1,
+              "f": 306
+            },
+            {
+              "opacity": 0,
+              "f": 307
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/taste_dot.png",
+          "x": 0,
+          "y": 0,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 279
+            },
+            {
+              "x": 105,
+              "y": 204,
+              "f": 280
+            },
+            {
+              "opacity": 0,
+              "f": 280
+            },
+            {
+              "opacity": 1,
+              "f": 281
+            },
+            {
+              "x": 125,
+              "y": 177,
+              "f": 310
+            },
+            {
+              "opacity": 1,
+              "f": 310
+            },
+            {
+              "opacity": 0,
+              "f": 311
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/taste_dot.png",
+          "x": 0,
+          "y": 0,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 282
+            },
+            {
+              "x": 175,
+              "y": 207,
+              "f": 283
+            },
+            {
+              "opacity": 0,
+              "f": 283
+            },
+            {
+              "opacity": 1,
+              "f": 284
+            },
+            {
+              "x": 157,
+              "y": 181,
+              "f": 313
+            },
+            {
+              "opacity": 1,
+              "f": 313
+            },
+            {
+              "opacity": 0,
+              "f": 314
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/taste_dot.png",
+          "x": 0,
+          "y": 0,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 286
+            },
+            {
+              "x": 152,
+              "y": 211,
+              "f": 287
+            },
+            {
+              "opacity": 0,
+              "f": 287
+            },
+            {
+              "opacity": 1,
+              "f": 288
+            },
+            {
+              "x": 142,
+              "y": 159,
+              "f": 317
+            },
+            {
+              "opacity": 1,
+              "f": 317
+            },
+            {
+              "opacity": 0,
+              "f": 318
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/plate_small.png",
+          "x": 135,
+          "y": 262,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 317
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 323
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "닿아야 느껴요",
+          "x": 135,
+          "y": 262,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 317
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 323
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/bg_soft.png",
+          "x": 135,
+          "y": 240,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 336
+            },
+            {
+              "opacity": 1,
+              "f": 344
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/leaf_cabbage.png",
+          "x": 135,
+          "y": 160,
+          "scale": 1,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 339
+            },
+            {
+              "scale": 4.5,
+              "f": 344
+            },
+            {
+              "scale": 3,
+              "f": 349
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/taste_dot.png",
+          "x": 110,
+          "y": 130,
+          "scale": 1,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 393
+            },
+            {
+              "scale": 3.0,
+              "f": 397
+            },
+            {
+              "scale": 2,
+              "f": 402
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/taste_dot.png",
+          "x": 160,
+          "y": 125,
+          "scale": 1,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 395
+            },
+            {
+              "scale": 3.0,
+              "f": 400
+            },
+            {
+              "scale": 2,
+              "f": 404
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/taste_dot.png",
+          "x": 125,
+          "y": 170,
+          "scale": 1,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 398
+            },
+            {
+              "scale": 3.0,
+              "f": 402
+            },
+            {
+              "scale": 2,
+              "f": 407
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/taste_dot.png",
+          "x": 150,
+          "y": 185,
+          "scale": 1,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 400
+            },
+            {
+              "scale": 3.0,
+              "f": 405
+            },
+            {
+              "scale": 2,
+              "f": 409
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/taste_dot.png",
+          "x": 100,
+          "y": 190,
+          "scale": 1,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 403
+            },
+            {
+              "scale": 3.0,
+              "f": 407
+            },
+            {
+              "scale": 2,
+              "f": 412
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/taste_dot.png",
+          "x": 170,
+          "y": 160,
+          "scale": 1,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 405
+            },
+            {
+              "scale": 3.0,
+              "f": 409
+            },
+            {
+              "scale": 2,
+              "f": 414
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/taste_dot.png",
+          "x": 135,
+          "y": 110,
+          "scale": 1,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 407
+            },
+            {
+              "scale": 3.0,
+              "f": 412
+            },
+            {
+              "scale": 2,
+              "f": 416
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 175,
+          "y": 105,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 405
+            },
+            {
+              "opacity": 1,
+              "f": 411
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 95,
+          "y": 150,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 408
+            },
+            {
+              "opacity": 1,
+              "f": 414
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/plate_wide.png",
+          "x": 135,
+          "y": 262,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 411
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 417
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "배추의 쓴맛 성분",
+          "x": 135,
+          "y": 262,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 411
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 417
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/bg_soft.png",
+          "x": 135,
+          "y": 240,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 466
+            },
+            {
+              "opacity": 1,
+              "f": 475
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/leaf_perch_other.png",
+          "x": 135,
+          "y": 235,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 466
+            },
+            {
+              "opacity": 1,
+              "f": 475
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/leaf_paint.png",
+          "x": 135,
+          "y": 235,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 493
+            },
+            {
+              "opacity": 1,
+              "f": 523
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/brush.png",
+          "x": 0,
+          "y": 0,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 478
+            },
+            {
+              "x": 50,
+              "y": 190,
+              "f": 484
+            },
+            {
+              "opacity": 1,
+              "f": 484
+            },
+            {
+              "x": 205,
+              "y": 190,
+              "f": 523
+            },
+            {
+              "opacity": 1,
+              "f": 523
+            },
+            {
+              "opacity": 0,
+              "f": 531
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/bfly_up.png",
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 528
+            },
+            {
+              "x": 240,
+              "y": 105,
+              "f": 529
+            },
+            {
+              "opacity": 0,
+              "f": 529
+            },
+            {
+              "opacity": 1,
+              "f": 530
+            },
+            {
+              "opacity": 1,
+              "f": 533
+            },
+            {
+              "opacity": 0,
+              "f": 534
+            },
+            {
+              "opacity": 0,
+              "f": 537
+            },
+            {
+              "opacity": 1,
+              "f": 538
+            },
+            {
+              "opacity": 1,
+              "f": 541
+            },
+            {
+              "opacity": 0,
+              "f": 542
+            },
+            {
+              "opacity": 0,
+              "f": 545
+            },
+            {
+              "opacity": 1,
+              "f": 546
+            },
+            {
+              "x": 135,
+              "y": 157,
+              "f": 550
+            },
+            {
+              "opacity": 1,
+              "f": 550
+            },
+            {
+              "opacity": 0,
+              "f": 551
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/bfly_mid.png",
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 528
+            },
+            {
+              "x": 240,
+              "y": 105,
+              "f": 529
+            },
+            {
+              "opacity": 0,
+              "f": 529
+            },
+            {
+              "opacity": 0,
+              "f": 530
+            },
+            {
+              "opacity": 0,
+              "f": 533
+            },
+            {
+              "opacity": 1,
+              "f": 534
+            },
+            {
+              "opacity": 1,
+              "f": 537
+            },
+            {
+              "opacity": 0,
+              "f": 538
+            },
+            {
+              "opacity": 0,
+              "f": 541
+            },
+            {
+              "opacity": 1,
+              "f": 542
+            },
+            {
+              "opacity": 1,
+              "f": 545
+            },
+            {
+              "opacity": 0,
+              "f": 546
+            },
+            {
+              "x": 135,
+              "y": 157,
+              "f": 550
+            },
+            {
+              "opacity": 0,
+              "f": 550
+            },
+            {
+              "opacity": 0,
+              "f": 551
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/bfly_perch.png",
+          "x": 135,
+          "y": 157,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 549
+            },
+            {
+              "opacity": 0,
+              "f": 550
+            },
+            {
+              "opacity": 1,
+              "f": 551
+            },
+            {
+              "opacity": 1,
+              "f": 557
+            },
+            {
+              "opacity": 0,
+              "f": 558
+            },
+            {
+              "opacity": 0,
+              "f": 562
+            },
+            {
+              "opacity": 1,
+              "f": 563
+            },
+            {
+              "opacity": 1,
+              "f": 567
+            },
+            {
+              "opacity": 0,
+              "f": 568
+            },
+            {
+              "opacity": 0,
+              "f": 571
+            },
+            {
+              "opacity": 1,
+              "f": 572
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/bfly_tap.png",
+          "x": 135,
+          "y": 157,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 550
+            },
+            {
+              "opacity": 0,
+              "f": 557
+            },
+            {
+              "opacity": 1,
+              "f": 558
+            },
+            {
+              "opacity": 1,
+              "f": 562
+            },
+            {
+              "opacity": 0,
+              "f": 563
+            },
+            {
+              "opacity": 0,
+              "f": 567
+            },
+            {
+              "opacity": 1,
+              "f": 568
+            },
+            {
+              "opacity": 1,
+              "f": 571
+            },
+            {
+              "opacity": 0,
+              "f": 572
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/ripple.png",
+          "x": 174,
+          "y": 215,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 561
+            },
+            {
+              "scale": 2,
+              "opacity": 1,
+              "f": 562
+            },
+            {
+              "scale": 4,
+              "opacity": 0,
+              "f": 571
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/ripple.png",
+          "x": 174,
+          "y": 215,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 570
+            },
+            {
+              "scale": 2,
+              "opacity": 1,
+              "f": 571
+            },
+            {
+              "scale": 4,
+              "opacity": 0,
+              "f": 580
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/egg.png",
+          "x": 150,
+          "y": 260,
+          "scale": 1,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 575
+            },
+            {
+              "scale": 4.5,
+              "f": 580
+            },
+            {
+              "scale": 3,
+              "f": 584
+            }
+          ],
+          "rot": 180
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/plate_wide.png",
+          "x": 135,
+          "y": 70,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 575
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 581
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "다른 잎 + 성분 → 알 O",
+          "x": 135,
+          "y": 70,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 575
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 581
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 672,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 799,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 806,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 905,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 1144,
+          "volume": 0.2
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "from": 1178,
+      "dur": 230,
+      "bg": "episodes/butterfly-taste-feet/assets/bg_classroom.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/checklist.png",
+          "x": 135,
+          "y": 106,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 35
+            },
+            {
+              "opacity": 1,
+              "f": 41
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "+ 발끝으로 맛보기",
+          "x": 125,
+          "y": 92,
+          "size": 12,
+          "color": "B",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 41
+            },
+            {
+              "opacity": 1,
+              "f": 49
+            }
+          ],
+          "font": "sans"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/check_green.png",
+          "x": 212,
+          "y": 92,
+          "scale": 1,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 68
+            },
+            {
+              "scale": 3.0,
+              "f": 72
+            },
+            {
+              "scale": 2,
+              "f": 77
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "+ 애벌레 먹이 고르기",
+          "x": 125,
+          "y": 120,
+          "size": 12,
+          "color": "B",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 80
+            },
+            {
+              "opacity": 1,
+              "f": 87
+            }
+          ],
+          "font": "sans"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/check_green.png",
+          "x": 212,
+          "y": 120,
+          "scale": 1,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 111
+            },
+            {
+              "scale": 3.0,
+              "f": 115
+            },
+            {
+              "scale": 2,
+              "f": 120
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/leaf_cabbage.png",
+          "x": 72,
+          "y": 176,
+          "scale": 1,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 11
+            },
+            {
+              "scale": 2.25,
+              "f": 15
+            },
+            {
+              "scale": 1.5,
+              "f": 20
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/egg.png",
+          "x": 72,
+          "y": 172,
+          "scale": 1,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 20
+            },
+            {
+              "scale": 2.25,
+              "f": 24
+            },
+            {
+              "scale": 1.5,
+              "f": 29
+            },
+            {
+              "opacity": 1,
+              "f": 53
+            },
+            {
+              "opacity": 0,
+              "f": 57
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/caterpillar.png",
+          "x": 0,
+          "y": 0,
+          "scale": 1.5,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 55
+            },
+            {
+              "x": 62,
+              "y": 180,
+              "f": 56
+            },
+            {
+              "opacity": 0,
+              "f": 56
+            },
+            {
+              "opacity": 1,
+              "f": 57
+            },
+            {
+              "opacity": 1,
+              "f": 62
+            },
+            {
+              "opacity": 0,
+              "f": 63
+            },
+            {
+              "opacity": 0,
+              "f": 68
+            },
+            {
+              "opacity": 1,
+              "f": 69
+            },
+            {
+              "opacity": 1,
+              "f": 74
+            },
+            {
+              "opacity": 0,
+              "f": 75
+            },
+            {
+              "opacity": 0,
+              "f": 80
+            },
+            {
+              "opacity": 1,
+              "f": 81
+            },
+            {
+              "opacity": 1,
+              "f": 86
+            },
+            {
+              "opacity": 0,
+              "f": 87
+            },
+            {
+              "opacity": 0,
+              "f": 92
+            },
+            {
+              "opacity": 1,
+              "f": 93
+            },
+            {
+              "opacity": 1,
+              "f": 98
+            },
+            {
+              "opacity": 0,
+              "f": 99
+            },
+            {
+              "opacity": 0,
+              "f": 104
+            },
+            {
+              "opacity": 1,
+              "f": 105
+            },
+            {
+              "opacity": 1,
+              "f": 110
+            },
+            {
+              "opacity": 0,
+              "f": 111
+            },
+            {
+              "opacity": 0,
+              "f": 116
+            },
+            {
+              "opacity": 1,
+              "f": 117
+            },
+            {
+              "opacity": 1,
+              "f": 122
+            },
+            {
+              "opacity": 0,
+              "f": 123
+            },
+            {
+              "opacity": 0,
+              "f": 128
+            },
+            {
+              "opacity": 1,
+              "f": 129
+            },
+            {
+              "x": 84,
+              "y": 176,
+              "f": 131
+            },
+            {
+              "opacity": 1,
+              "f": 134
+            },
+            {
+              "opacity": 0,
+              "f": 135
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/caterpillar_b.png",
+          "x": 0,
+          "y": 0,
+          "scale": 1.5,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 55
+            },
+            {
+              "x": 62,
+              "y": 180,
+              "f": 56
+            },
+            {
+              "opacity": 0,
+              "f": 56
+            },
+            {
+              "opacity": 0,
+              "f": 57
+            },
+            {
+              "opacity": 0,
+              "f": 62
+            },
+            {
+              "opacity": 1,
+              "f": 63
+            },
+            {
+              "opacity": 1,
+              "f": 68
+            },
+            {
+              "opacity": 0,
+              "f": 69
+            },
+            {
+              "opacity": 0,
+              "f": 74
+            },
+            {
+              "opacity": 1,
+              "f": 75
+            },
+            {
+              "opacity": 1,
+              "f": 80
+            },
+            {
+              "opacity": 0,
+              "f": 81
+            },
+            {
+              "opacity": 0,
+              "f": 86
+            },
+            {
+              "opacity": 1,
+              "f": 87
+            },
+            {
+              "opacity": 1,
+              "f": 92
+            },
+            {
+              "opacity": 0,
+              "f": 93
+            },
+            {
+              "opacity": 0,
+              "f": 98
+            },
+            {
+              "opacity": 1,
+              "f": 99
+            },
+            {
+              "opacity": 1,
+              "f": 104
+            },
+            {
+              "opacity": 0,
+              "f": 105
+            },
+            {
+              "opacity": 0,
+              "f": 110
+            },
+            {
+              "opacity": 1,
+              "f": 111
+            },
+            {
+              "opacity": 1,
+              "f": 116
+            },
+            {
+              "opacity": 0,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 122
+            },
+            {
+              "opacity": 1,
+              "f": 123
+            },
+            {
+              "opacity": 1,
+              "f": 128
+            },
+            {
+              "opacity": 0,
+              "f": 129
+            },
+            {
+              "x": 84,
+              "y": 176,
+              "f": 131
+            },
+            {
+              "opacity": 0,
+              "f": 134
+            },
+            {
+              "opacity": 1,
+              "f": 135
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 215,
+          "y": 226,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 107
+            },
+            {
+              "opacity": 1,
+              "f": 111
+            },
+            {
+              "opacity": 0,
+              "f": 112
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "cheer",
+          "x": 215,
+          "y": 226,
+          "scale": 3,
+          "loop": "bob",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 107
+            },
+            {
+              "opacity": 0,
+              "f": 111
+            },
+            {
+              "opacity": 1,
+              "f": 112
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/bg_garden.png",
+          "x": 135,
+          "y": 240,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 130
+            },
+            {
+              "opacity": 1,
+              "f": 140
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/flower.png",
+          "x": 120,
+          "y": 196,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 130
+            },
+            {
+              "opacity": 1,
+              "f": 140
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/bfly_up.png",
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 134
+            },
+            {
+              "x": 240,
+              "y": 70,
+              "f": 135
+            },
+            {
+              "opacity": 0,
+              "f": 135
+            },
+            {
+              "opacity": 1,
+              "f": 136
+            },
+            {
+              "opacity": 1,
+              "f": 139
+            },
+            {
+              "opacity": 0,
+              "f": 140
+            },
+            {
+              "opacity": 0,
+              "f": 143
+            },
+            {
+              "opacity": 1,
+              "f": 144
+            },
+            {
+              "opacity": 1,
+              "f": 147
+            },
+            {
+              "opacity": 0,
+              "f": 148
+            },
+            {
+              "opacity": 0,
+              "f": 151
+            },
+            {
+              "opacity": 1,
+              "f": 152
+            },
+            {
+              "x": 110,
+              "y": 118,
+              "f": 156
+            },
+            {
+              "opacity": 1,
+              "f": 156
+            },
+            {
+              "opacity": 0,
+              "f": 157
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/bfly_mid.png",
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 134
+            },
+            {
+              "x": 240,
+              "y": 70,
+              "f": 135
+            },
+            {
+              "opacity": 0,
+              "f": 135
+            },
+            {
+              "opacity": 0,
+              "f": 136
+            },
+            {
+              "opacity": 0,
+              "f": 139
+            },
+            {
+              "opacity": 1,
+              "f": 140
+            },
+            {
+              "opacity": 1,
+              "f": 143
+            },
+            {
+              "opacity": 0,
+              "f": 144
+            },
+            {
+              "opacity": 0,
+              "f": 147
+            },
+            {
+              "opacity": 1,
+              "f": 148
+            },
+            {
+              "opacity": 1,
+              "f": 151
+            },
+            {
+              "opacity": 0,
+              "f": 152
+            },
+            {
+              "x": 110,
+              "y": 118,
+              "f": 156
+            },
+            {
+              "opacity": 0,
+              "f": 156
+            },
+            {
+              "opacity": 0,
+              "f": 157
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/bfly_coil.png",
+          "x": 110,
+          "y": 118,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 155
+            },
+            {
+              "opacity": 0,
+              "f": 156
+            },
+            {
+              "opacity": 1,
+              "f": 157
+            },
+            {
+              "opacity": 1,
+              "f": 168
+            },
+            {
+              "opacity": 0,
+              "f": 169
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/bfly_sip.png",
+          "x": 110,
+          "y": 118,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 168
+            },
+            {
+              "opacity": 0,
+              "f": 169
+            },
+            {
+              "opacity": 1,
+              "f": 170
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 220,
+          "y": 220,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 130
+            },
+            {
+              "opacity": 1,
+              "f": 140
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 148,
+          "y": 156,
+          "scale": 1,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 197
+            },
+            {
+              "scale": 4.5,
+              "f": 202
+            },
+            {
+              "scale": 3,
+              "f": 206
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/butterfly-taste-feet/assets/plate_wide.png",
+          "x": 135,
+          "y": 66,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 174
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 180
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "입으로도 맛봐요",
+          "x": 135,
+          "y": 66,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 174
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 180
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 1289,
+          "volume": 0.2
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 1375,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "from": 1408,
+      "dur": 120,
+      "bg": "episodes/butterfly-taste-feet/assets/bg_garden.png",
+      "objects": [],
+      "sfx": []
+    }
+  ],
+  "lines": [
+    {
+      "scene": "hook",
+      "from": 3,
+      "dur": 88,
+      "text": "나비는 발로 맛을 느낀다고?",
+      "hl": [
+        "발로 맛을"
+      ],
+      "audio": "episodes/butterfly-taste-feet/audio/hook_0.mp3",
+      "speechDur": 78
+    },
+    {
+      "scene": "basics",
+      "from": 105,
+      "dur": 97,
+      "text": "과학 시간에 배추흰나비\n길러 봤죠?",
+      "hl": [
+        "배추흰나비"
+      ],
+      "audio": "episodes/butterfly-taste-feet/audio/basics_0.mp3",
+      "speechDur": 89
+    },
+    {
+      "scene": "basics",
+      "from": 202,
+      "dur": 133,
+      "text": "배추나 무 잎에 알을 낳고,\n애벌레가 그 잎을 먹어요.",
+      "hl": [
+        "알을 낳고"
+      ],
+      "audio": "episodes/butterfly-taste-feet/audio/basics_1.mp3",
+      "speechDur": 123
+    },
+    {
+      "scene": "twist",
+      "from": 349,
+      "dur": 107,
+      "text": "그런데 애벌레는\n아무 잎이나 먹지 못해요.",
+      "hl": [
+        "아무 잎이나"
+      ],
+      "audio": "episodes/butterfly-taste-feet/audio/twist_0.mp3",
+      "speechDur": 100
+    },
+    {
+      "scene": "twist",
+      "from": 456,
+      "dur": 110,
+      "text": "엄마 나비는 맞는 잎을\n어떻게 알아볼까요?",
+      "hl": [
+        "맞는 잎"
+      ],
+      "audio": "episodes/butterfly-taste-feet/audio/twist_1.mp3",
+      "speechDur": 99
+    },
+    {
+      "scene": "explain",
+      "from": 580,
+      "dur": 119,
+      "text": "나비 다리 끝에는\n맛을 느끼는 작은 털이 있어요.",
+      "hl": [
+        "작은 털"
+      ],
+      "audio": "episodes/butterfly-taste-feet/audio/explain_0.mp3",
+      "speechDur": 112
+    },
+    {
+      "scene": "explain",
+      "from": 699,
+      "dur": 127,
+      "text": "암컷은 알을 낳기 전에\n앞다리로 잎을 톡톡 두드려요.",
+      "hl": [
+        "톡톡"
+      ],
+      "audio": "episodes/butterfly-taste-feet/audio/explain_1.mp3",
+      "speechDur": 120
+    },
+    {
+      "scene": "explain",
+      "from": 826,
+      "dur": 106,
+      "text": "그렇게 잎의 성분을\n발끝으로 맛보는 거예요.",
+      "hl": [
+        "발끝으로 맛보는"
+      ],
+      "audio": "episodes/butterfly-taste-feet/audio/explain_2.mp3",
+      "speechDur": 99
+    },
+    {
+      "scene": "explain",
+      "from": 932,
+      "dur": 112,
+      "text": "배추 같은 식물에는\n쓴맛 성분이 들어 있는데요.",
+      "hl": [
+        "쓴맛 성분"
+      ],
+      "audio": "episodes/butterfly-taste-feet/audio/explain_3.mp3",
+      "speechDur": 105
+    },
+    {
+      "scene": "explain",
+      "from": 1044,
+      "dur": 131,
+      "text": "이 성분을 다른 잎에 바르면\n거기에도 알을 낳았대요.",
+      "hl": [
+        "다른 잎"
+      ],
+      "audio": "episodes/butterfly-taste-feet/audio/explain_4.mp3",
+      "speechDur": 120
+    },
+    {
+      "scene": "answer",
+      "from": 1189,
+      "dur": 127,
+      "text": "엄마 나비는 발끝으로 맛보고\n애벌레 먹이를 골라요.",
+      "hl": [
+        "애벌레 먹이"
+      ],
+      "audio": "episodes/butterfly-taste-feet/audio/answer_0.mp3",
+      "speechDur": 120
+    },
+    {
+      "scene": "answer",
+      "from": 1316,
+      "dur": 89,
+      "text": "물론 입으로도\n맛을 느껴요.",
+      "hl": [
+        "입으로도"
+      ],
+      "audio": "episodes/butterfly-taste-feet/audio/answer_1.mp3",
+      "speechDur": 78
+    },
+    {
+      "scene": "ending",
+      "from": 1438,
+      "dur": 87,
+      "text": "오늘도 교과서 너머로!",
+      "hl": [],
+      "audio": "episodes/butterfly-taste-feet/audio/ending_0.mp3",
+      "speechDur": 69
+    }
+  ]
+}

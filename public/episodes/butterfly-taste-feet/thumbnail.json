@@ -1,0 +1,13 @@
+{
+  "bg": "assets/bg_garden.png",
+  "dim": 100,
+  "sprites": [
+    {"src": "assets/leaf_perch.png", "x": 115, "y": 392, "scale": 3},
+    {"src": "assets/bfly_perch_glow.png", "x": 115, "y": 312, "scale": 4},
+    {"src": "brand/hero_idle.png", "x": 228, "y": 372, "scale": 3}
+  ],
+  "title": ["나비는", "발로 맛을", "느낀다고?"],
+  "highlight": ["발로"],
+  "title_y": 76,
+  "size": 36
+}
