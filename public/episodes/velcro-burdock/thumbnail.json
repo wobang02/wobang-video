@@ -1,0 +1,14 @@
+{
+  "bg": "assets/bg_trail.png",
+  "dim": 100,
+  "sprites": [
+    {"src": "assets/dog.png", "x": 82, "y": 338, "scale": 4},
+    {"src": "assets/burr_big.png", "x": 120, "y": 252, "scale": 2},
+    {"src": "assets/burr_small.png", "x": 70, "y": 318, "scale": 3},
+    {"src": "brand/hero_idle.png", "x": 206, "y": 330, "scale": 4}
+  ],
+  "title": ["강아지 털의", "잡초 열매가", "발명품?"],
+  "highlight": ["발명품"],
+  "title_y": 76,
+  "size": 36
+}

@@ -1,0 +1,3219 @@
+{
+  "episode": "velcro-burdock",
+  "fps": 30,
+  "durationInFrames": 1608,
+  "knowledge": "찍찍이는 우엉 열매의\n갈고리를 본떠 만들었다",
+  "topic": "강아지 털에 붙은 잡초 열매가 발명품이 되었다고?",
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "dur": 130,
+      "bg": "episodes/velcro-burdock/assets/bg_trail.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/dog.png",
+          "y": 236,
+          "scale": 2,
+          "keys": [
+            {
+              "x": -30,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 0
+            },
+            {
+              "opacity": 0,
+              "f": 1
+            },
+            {
+              "opacity": 0,
+              "f": 5
+            },
+            {
+              "opacity": 1,
+              "f": 6
+            },
+            {
+              "opacity": 1,
+              "f": 9
+            },
+            {
+              "opacity": 0,
+              "f": 11
+            },
+            {
+              "opacity": 0,
+              "f": 13
+            },
+            {
+              "opacity": 1,
+              "f": 15
+            },
+            {
+              "opacity": 1,
+              "f": 18
+            },
+            {
+              "opacity": 0,
+              "f": 19
+            },
+            {
+              "opacity": 0,
+              "f": 23
+            },
+            {
+              "opacity": 1,
+              "f": 24
+            },
+            {
+              "opacity": 1,
+              "f": 27
+            },
+            {
+              "opacity": 0,
+              "f": 29
+            },
+            {
+              "opacity": 0,
+              "f": 31
+            },
+            {
+              "opacity": 1,
+              "f": 33
+            },
+            {
+              "opacity": 1,
+              "f": 36
+            },
+            {
+              "opacity": 0,
+              "f": 37
+            },
+            {
+              "x": 95,
+              "f": 39
+            },
+            {
+              "opacity": 0,
+              "f": 41
+            },
+            {
+              "opacity": 1,
+              "f": 42
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/dog_walk.png",
+          "y": 236,
+          "scale": 2,
+          "keys": [
+            {
+              "x": -30,
+              "f": 0
+            },
+            {
+              "opacity": 0,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 1
+            },
+            {
+              "opacity": 1,
+              "f": 5
+            },
+            {
+              "opacity": 0,
+              "f": 6
+            },
+            {
+              "opacity": 0,
+              "f": 9
+            },
+            {
+              "opacity": 1,
+              "f": 11
+            },
+            {
+              "opacity": 1,
+              "f": 13
+            },
+            {
+              "opacity": 0,
+              "f": 15
+            },
+            {
+              "opacity": 0,
+              "f": 18
+            },
+            {
+              "opacity": 1,
+              "f": 19
+            },
+            {
+              "opacity": 1,
+              "f": 23
+            },
+            {
+              "opacity": 0,
+              "f": 24
+            },
+            {
+              "opacity": 0,
+              "f": 27
+            },
+            {
+              "opacity": 1,
+              "f": 29
+            },
+            {
+              "opacity": 1,
+              "f": 31
+            },
+            {
+              "opacity": 0,
+              "f": 33
+            },
+            {
+              "opacity": 0,
+              "f": 36
+            },
+            {
+              "opacity": 1,
+              "f": 37
+            },
+            {
+              "x": 95,
+              "f": 39
+            },
+            {
+              "opacity": 1,
+              "f": 41
+            },
+            {
+              "opacity": 0,
+              "f": 42
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/burr_small.png",
+          "y": 229,
+          "scale": 1,
+          "keys": [
+            {
+              "x": -43,
+              "f": 0
+            },
+            {
+              "x": 82,
+              "f": 39
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/burr_small.png",
+          "y": 227,
+          "scale": 1,
+          "keys": [
+            {
+              "x": -31,
+              "f": 0
+            },
+            {
+              "x": 94,
+              "f": 39
+            },
+            {
+              "opacity": 1,
+              "f": 42
+            },
+            {
+              "opacity": 0,
+              "f": 43
+            },
+            {
+              "opacity": 0,
+              "f": 48
+            },
+            {
+              "opacity": 1,
+              "f": 49
+            },
+            {
+              "opacity": 1,
+              "f": 54
+            },
+            {
+              "opacity": 0,
+              "f": 55
+            },
+            {
+              "opacity": 0,
+              "f": 60
+            },
+            {
+              "opacity": 1,
+              "f": 61
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/burr_small.png",
+          "y": 233,
+          "scale": 1,
+          "keys": [
+            {
+              "x": -21,
+              "f": 0
+            },
+            {
+              "x": 104,
+              "f": 39
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/burr_small.png",
+          "y": 237,
+          "scale": 1,
+          "keys": [
+            {
+              "x": -39,
+              "f": 0
+            },
+            {
+              "x": 86,
+              "f": 39
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 94,
+          "y1": 221,
+          "x2": 95,
+          "y2": 178,
+          "color": "y",
+          "keys": [
+            {
+              "p": 0,
+              "f": 61
+            },
+            {
+              "p": 1,
+              "f": 71
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/pop.png",
+          "x": 95,
+          "y": 150,
+          "keys": [
+            {
+              "scale": 0,
+              "opacity": 1,
+              "f": 66
+            },
+            {
+              "scale": 4,
+              "f": 72
+            },
+            {
+              "scale": 5,
+              "opacity": 0,
+              "f": 78
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/burr_big.png",
+          "x": 95,
+          "y": 150,
+          "loop": "float",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 67
+            },
+            {
+              "scale": 3,
+              "f": 72
+            },
+            {
+              "scale": 2,
+              "f": 77
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 205,
+          "y": 220,
+          "scale": 3,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 205,
+          "y": 168,
+          "loop": "float",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 93
+            },
+            {
+              "scale": 3,
+              "f": 97
+            },
+            {
+              "scale": 2,
+              "f": 102
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 97,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "basics",
+      "from": 130,
+      "dur": 173,
+      "bg": "episodes/velcro-burdock/assets/bg_classroom.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/plant_icon.png",
+          "x": 62,
+          "y": 135,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 16
+            },
+            {
+              "scale": 3,
+              "f": 20
+            },
+            {
+              "scale": 2,
+              "f": 25
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/arrow_chalk.png",
+          "y": 135,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 110,
+              "opacity": 0,
+              "f": 55
+            },
+            {
+              "x": 135,
+              "opacity": 1,
+              "f": 66
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/box_icon.png",
+          "x": 208,
+          "y": 135,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 79
+            },
+            {
+              "scale": 3,
+              "f": 84
+            },
+            {
+              "scale": 2,
+              "f": 88
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/plate_wide.png",
+          "x": 135,
+          "y": 188,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 100
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 106
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "식물 → 생활용품",
+          "x": 135,
+          "y": 188,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 100
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 106
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 225,
+          "y": 226,
+          "scale": 3,
+          "keys": []
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 185,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "from": 303,
+      "dur": 303,
+      "bg": "episodes/velcro-burdock/assets/bg_mountain.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/engineer.png",
+          "y": 224,
+          "scale": 2,
+          "loop": "bob",
+          "keys": [
+            {
+              "x": -20,
+              "f": 11
+            },
+            {
+              "x": 170,
+              "f": 140
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/dog.png",
+          "y": 236,
+          "scale": 2,
+          "keys": [
+            {
+              "x": -70,
+              "f": 11
+            },
+            {
+              "opacity": 1,
+              "f": 11
+            },
+            {
+              "opacity": 0,
+              "f": 13
+            },
+            {
+              "opacity": 0,
+              "f": 15
+            },
+            {
+              "opacity": 1,
+              "f": 17
+            },
+            {
+              "opacity": 1,
+              "f": 20
+            },
+            {
+              "opacity": 0,
+              "f": 21
+            },
+            {
+              "opacity": 0,
+              "f": 25
+            },
+            {
+              "opacity": 1,
+              "f": 26
+            },
+            {
+              "opacity": 1,
+              "f": 29
+            },
+            {
+              "opacity": 0,
+              "f": 31
+            },
+            {
+              "opacity": 0,
+              "f": 33
+            },
+            {
+              "opacity": 1,
+              "f": 35
+            },
+            {
+              "opacity": 1,
+              "f": 38
+            },
+            {
+              "opacity": 0,
+              "f": 39
+            },
+            {
+              "opacity": 0,
+              "f": 43
+            },
+            {
+              "opacity": 1,
+              "f": 44
+            },
+            {
+              "opacity": 1,
+              "f": 47
+            },
+            {
+              "opacity": 0,
+              "f": 49
+            },
+            {
+              "opacity": 0,
+              "f": 51
+            },
+            {
+              "opacity": 1,
+              "f": 53
+            },
+            {
+              "opacity": 1,
+              "f": 56
+            },
+            {
+              "opacity": 0,
+              "f": 57
+            },
+            {
+              "opacity": 0,
+              "f": 61
+            },
+            {
+              "opacity": 1,
+              "f": 62
+            },
+            {
+              "opacity": 1,
+              "f": 65
+            },
+            {
+              "opacity": 0,
+              "f": 67
+            },
+            {
+              "opacity": 0,
+              "f": 69
+            },
+            {
+              "opacity": 1,
+              "f": 71
+            },
+            {
+              "opacity": 1,
+              "f": 74
+            },
+            {
+              "opacity": 0,
+              "f": 75
+            },
+            {
+              "opacity": 0,
+              "f": 79
+            },
+            {
+              "opacity": 1,
+              "f": 80
+            },
+            {
+              "opacity": 1,
+              "f": 83
+            },
+            {
+              "opacity": 0,
+              "f": 85
+            },
+            {
+              "opacity": 0,
+              "f": 87
+            },
+            {
+              "opacity": 1,
+              "f": 89
+            },
+            {
+              "opacity": 1,
+              "f": 92
+            },
+            {
+              "opacity": 0,
+              "f": 93
+            },
+            {
+              "opacity": 0,
+              "f": 97
+            },
+            {
+              "opacity": 1,
+              "f": 98
+            },
+            {
+              "opacity": 1,
+              "f": 101
+            },
+            {
+              "opacity": 0,
+              "f": 103
+            },
+            {
+              "opacity": 0,
+              "f": 105
+            },
+            {
+              "opacity": 1,
+              "f": 107
+            },
+            {
+              "opacity": 1,
+              "f": 110
+            },
+            {
+              "opacity": 0,
+              "f": 111
+            },
+            {
+              "opacity": 0,
+              "f": 115
+            },
+            {
+              "opacity": 1,
+              "f": 116
+            },
+            {
+              "opacity": 1,
+              "f": 119
+            },
+            {
+              "opacity": 0,
+              "f": 121
+            },
+            {
+              "opacity": 0,
+              "f": 123
+            },
+            {
+              "opacity": 1,
+              "f": 125
+            },
+            {
+              "opacity": 1,
+              "f": 128
+            },
+            {
+              "opacity": 0,
+              "f": 129
+            },
+            {
+              "opacity": 0,
+              "f": 133
+            },
+            {
+              "opacity": 1,
+              "f": 134
+            },
+            {
+              "opacity": 1,
+              "f": 137
+            },
+            {
+              "opacity": 0,
+              "f": 139
+            },
+            {
+              "x": 115,
+              "f": 140
+            },
+            {
+              "opacity": 0,
+              "f": 141
+            },
+            {
+              "opacity": 1,
+              "f": 143
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/dog_walk.png",
+          "y": 236,
+          "scale": 2,
+          "keys": [
+            {
+              "x": -70,
+              "f": 11
+            },
+            {
+              "opacity": 0,
+              "f": 11
+            },
+            {
+              "opacity": 1,
+              "f": 13
+            },
+            {
+              "opacity": 1,
+              "f": 15
+            },
+            {
+              "opacity": 0,
+              "f": 17
+            },
+            {
+              "opacity": 0,
+              "f": 20
+            },
+            {
+              "opacity": 1,
+              "f": 21
+            },
+            {
+              "opacity": 1,
+              "f": 25
+            },
+            {
+              "opacity": 0,
+              "f": 26
+            },
+            {
+              "opacity": 0,
+              "f": 29
+            },
+            {
+              "opacity": 1,
+              "f": 31
+            },
+            {
+              "opacity": 1,
+              "f": 33
+            },
+            {
+              "opacity": 0,
+              "f": 35
+            },
+            {
+              "opacity": 0,
+              "f": 38
+            },
+            {
+              "opacity": 1,
+              "f": 39
+            },
+            {
+              "opacity": 1,
+              "f": 43
+            },
+            {
+              "opacity": 0,
+              "f": 44
+            },
+            {
+              "opacity": 0,
+              "f": 47
+            },
+            {
+              "opacity": 1,
+              "f": 49
+            },
+            {
+              "opacity": 1,
+              "f": 51
+            },
+            {
+              "opacity": 0,
+              "f": 53
+            },
+            {
+              "opacity": 0,
+              "f": 56
+            },
+            {
+              "opacity": 1,
+              "f": 57
+            },
+            {
+              "opacity": 1,
+              "f": 61
+            },
+            {
+              "opacity": 0,
+              "f": 62
+            },
+            {
+              "opacity": 0,
+              "f": 65
+            },
+            {
+              "opacity": 1,
+              "f": 67
+            },
+            {
+              "opacity": 1,
+              "f": 69
+            },
+            {
+              "opacity": 0,
+              "f": 71
+            },
+            {
+              "opacity": 0,
+              "f": 74
+            },
+            {
+              "opacity": 1,
+              "f": 75
+            },
+            {
+              "opacity": 1,
+              "f": 79
+            },
+            {
+              "opacity": 0,
+              "f": 80
+            },
+            {
+              "opacity": 0,
+              "f": 83
+            },
+            {
+              "opacity": 1,
+              "f": 85
+            },
+            {
+              "opacity": 1,
+              "f": 87
+            },
+            {
+              "opacity": 0,
+              "f": 89
+            },
+            {
+              "opacity": 0,
+              "f": 92
+            },
+            {
+              "opacity": 1,
+              "f": 93
+            },
+            {
+              "opacity": 1,
+              "f": 97
+            },
+            {
+              "opacity": 0,
+              "f": 98
+            },
+            {
+              "opacity": 0,
+              "f": 101
+            },
+            {
+              "opacity": 1,
+              "f": 103
+            },
+            {
+              "opacity": 1,
+              "f": 105
+            },
+            {
+              "opacity": 0,
+              "f": 107
+            },
+            {
+              "opacity": 0,
+              "f": 110
+            },
+            {
+              "opacity": 1,
+              "f": 111
+            },
+            {
+              "opacity": 1,
+              "f": 115
+            },
+            {
+              "opacity": 0,
+              "f": 116
+            },
+            {
+              "opacity": 0,
+              "f": 119
+            },
+            {
+              "opacity": 1,
+              "f": 121
+            },
+            {
+              "opacity": 1,
+              "f": 123
+            },
+            {
+              "opacity": 0,
+              "f": 125
+            },
+            {
+              "opacity": 0,
+              "f": 128
+            },
+            {
+              "opacity": 1,
+              "f": 129
+            },
+            {
+              "opacity": 1,
+              "f": 133
+            },
+            {
+              "opacity": 0,
+              "f": 134
+            },
+            {
+              "opacity": 0,
+              "f": 137
+            },
+            {
+              "opacity": 1,
+              "f": 139
+            },
+            {
+              "x": 115,
+              "f": 140
+            },
+            {
+              "opacity": 1,
+              "f": 141
+            },
+            {
+              "opacity": 0,
+              "f": 143
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/burr_small.png",
+          "y": 229,
+          "scale": 1,
+          "keys": [
+            {
+              "x": -83,
+              "f": 11
+            },
+            {
+              "scale": 0,
+              "f": 89
+            },
+            {
+              "scale": 1,
+              "f": 93
+            },
+            {
+              "x": 102,
+              "f": 140
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/burr_small.png",
+          "y": 227,
+          "scale": 1,
+          "keys": [
+            {
+              "x": -71,
+              "f": 11
+            },
+            {
+              "scale": 0,
+              "f": 93
+            },
+            {
+              "scale": 1,
+              "f": 98
+            },
+            {
+              "x": 114,
+              "f": 140
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/burr_small.png",
+          "y": 233,
+          "scale": 1,
+          "keys": [
+            {
+              "x": -61,
+              "f": 11
+            },
+            {
+              "scale": 0,
+              "f": 98
+            },
+            {
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "x": 124,
+              "f": 140
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/burr_small.png",
+          "y": 237,
+          "scale": 1,
+          "keys": [
+            {
+              "x": -79,
+              "f": 11
+            },
+            {
+              "scale": 0,
+              "f": 103
+            },
+            {
+              "scale": 1,
+              "f": 107
+            },
+            {
+              "x": 106,
+              "f": 140
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/plate_small.png",
+          "x": 135,
+          "y": 70,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 52
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 58
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1941 · 스위스",
+          "x": 135,
+          "y": 70,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 52
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 58
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/bg_closeup.png",
+          "x": 135,
+          "y": 240,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 145
+            },
+            {
+              "opacity": 1,
+              "f": 151
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/fur_closeup.png",
+          "y": 170,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 145
+            },
+            {
+              "opacity": 1,
+              "f": 151
+            },
+            {
+              "x": 205,
+              "f": 202
+            },
+            {
+              "x": 199,
+              "f": 206
+            },
+            {
+              "x": 211,
+              "f": 211
+            },
+            {
+              "x": 199,
+              "f": 216
+            },
+            {
+              "x": 211,
+              "f": 220
+            },
+            {
+              "x": 201,
+              "f": 224
+            },
+            {
+              "x": 205,
+              "f": 229
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/burr_big.png",
+          "x": 50,
+          "y": 110,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 152
+            },
+            {
+              "scale": 1.5,
+              "f": 157
+            },
+            {
+              "scale": 1,
+              "f": 161
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/burr_big.png",
+          "x": 88,
+          "y": 165,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 158
+            },
+            {
+              "scale": 1.5,
+              "f": 163
+            },
+            {
+              "scale": 1,
+              "f": 167
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/burr_big.png",
+          "x": 58,
+          "y": 214,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 164
+            },
+            {
+              "scale": 1.5,
+              "f": 169
+            },
+            {
+              "scale": 1,
+              "f": 173
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/burr_big.png",
+          "y": 120,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 170
+            },
+            {
+              "scale": 1.5,
+              "f": 175
+            },
+            {
+              "scale": 1,
+              "f": 179
+            },
+            {
+              "x": 185,
+              "rot": 0,
+              "f": 202
+            },
+            {
+              "x": 179,
+              "rot": -12,
+              "f": 206
+            },
+            {
+              "x": 191,
+              "rot": 12,
+              "f": 211
+            },
+            {
+              "x": 179,
+              "rot": -12,
+              "f": 216
+            },
+            {
+              "x": 191,
+              "rot": 12,
+              "f": 220
+            },
+            {
+              "x": 181,
+              "rot": -8,
+              "f": 224
+            },
+            {
+              "x": 185,
+              "rot": 0,
+              "f": 229
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/burr_big.png",
+          "y": 175,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 176
+            },
+            {
+              "scale": 1.5,
+              "f": 181
+            },
+            {
+              "scale": 1,
+              "f": 185
+            },
+            {
+              "x": 228,
+              "rot": 0,
+              "f": 202
+            },
+            {
+              "x": 222,
+              "rot": -12,
+              "f": 206
+            },
+            {
+              "x": 234,
+              "rot": 12,
+              "f": 211
+            },
+            {
+              "x": 222,
+              "rot": -12,
+              "f": 216
+            },
+            {
+              "x": 234,
+              "rot": 12,
+              "f": 220
+            },
+            {
+              "x": 224,
+              "rot": -8,
+              "f": 224
+            },
+            {
+              "x": 228,
+              "rot": 0,
+              "f": 229
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/burr_big.png",
+          "y": 215,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 182
+            },
+            {
+              "scale": 1.5,
+              "f": 187
+            },
+            {
+              "scale": 1,
+              "f": 191
+            },
+            {
+              "x": 175,
+              "rot": 0,
+              "f": 202
+            },
+            {
+              "x": 169,
+              "rot": -12,
+              "f": 206
+            },
+            {
+              "x": 181,
+              "rot": 12,
+              "f": 211
+            },
+            {
+              "x": 169,
+              "rot": -12,
+              "f": 216
+            },
+            {
+              "x": 181,
+              "rot": 12,
+              "f": 220
+            },
+            {
+              "x": 171,
+              "rot": -8,
+              "f": 224
+            },
+            {
+              "x": 175,
+              "rot": 0,
+              "f": 229
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 120,
+          "y": 72,
+          "loop": "float",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 266
+            },
+            {
+              "scale": 3,
+              "f": 271
+            },
+            {
+              "scale": 2,
+              "f": 276
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 205,
+          "y": 72,
+          "loop": "float",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 274
+            },
+            {
+              "scale": 3,
+              "f": 278
+            },
+            {
+              "scale": 2,
+              "f": 283
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 355,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 448,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 571,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 579,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "explain",
+      "from": 606,
+      "dur": 612,
+      "bg": "episodes/velcro-burdock/assets/bg_lab.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/microscope.png",
+          "x": 135,
+          "y": 160,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 13
+            },
+            {
+              "scale": 4,
+              "f": 18
+            },
+            {
+              "scale": 3,
+              "f": 22
+            },
+            {
+              "x": 135,
+              "y": 160,
+              "scale": 3,
+              "f": 37
+            },
+            {
+              "x": 40,
+              "y": 250,
+              "scale": 2,
+              "f": 49
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/lens_hooks.png",
+          "x": 135,
+          "y": 160,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 40
+            },
+            {
+              "scale": 1,
+              "f": 50
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/plate_small.png",
+          "x": 150,
+          "y": 258,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 88
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 94
+            },
+            {
+              "opacity": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 126
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "갈고리 × 수천",
+          "x": 150,
+          "y": 258,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 88
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 94
+            },
+            {
+              "opacity": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 126
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/lens_caught.png",
+          "x": 135,
+          "y": 160,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 147
+            },
+            {
+              "opacity": 1,
+              "f": 165
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/plate_small.png",
+          "x": 150,
+          "y": 258,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 204
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 210
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "옷감·털에 걸림",
+          "x": 150,
+          "y": 258,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 204
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 210
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/bg_trail.png",
+          "x": 135,
+          "y": 240,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 231
+            },
+            {
+              "opacity": 1,
+              "f": 239
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/dog.png",
+          "y": 236,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 235
+            },
+            {
+              "opacity": 1,
+              "f": 238
+            },
+            {
+              "x": -30,
+              "f": 239
+            },
+            {
+              "opacity": 1,
+              "f": 239
+            },
+            {
+              "opacity": 0,
+              "f": 241
+            },
+            {
+              "opacity": 0,
+              "f": 244
+            },
+            {
+              "opacity": 1,
+              "f": 245
+            },
+            {
+              "opacity": 1,
+              "f": 249
+            },
+            {
+              "opacity": 0,
+              "f": 250
+            },
+            {
+              "opacity": 0,
+              "f": 253
+            },
+            {
+              "opacity": 1,
+              "f": 255
+            },
+            {
+              "opacity": 1,
+              "f": 257
+            },
+            {
+              "opacity": 0,
+              "f": 259
+            },
+            {
+              "opacity": 0,
+              "f": 262
+            },
+            {
+              "opacity": 1,
+              "f": 263
+            },
+            {
+              "opacity": 1,
+              "f": 267
+            },
+            {
+              "opacity": 0,
+              "f": 268
+            },
+            {
+              "opacity": 0,
+              "f": 271
+            },
+            {
+              "opacity": 1,
+              "f": 273
+            },
+            {
+              "opacity": 1,
+              "f": 275
+            },
+            {
+              "opacity": 0,
+              "f": 277
+            },
+            {
+              "x": 187,
+              "f": 280
+            },
+            {
+              "opacity": 0,
+              "f": 280
+            },
+            {
+              "opacity": 1,
+              "f": 281
+            },
+            {
+              "opacity": 1,
+              "f": 285
+            },
+            {
+              "opacity": 0,
+              "f": 286
+            },
+            {
+              "opacity": 0,
+              "f": 289
+            },
+            {
+              "opacity": 1,
+              "f": 291
+            },
+            {
+              "x": 187,
+              "f": 293
+            },
+            {
+              "opacity": 1,
+              "f": 293
+            },
+            {
+              "opacity": 0,
+              "f": 295
+            },
+            {
+              "opacity": 0,
+              "f": 298
+            },
+            {
+              "opacity": 1,
+              "f": 299
+            },
+            {
+              "opacity": 1,
+              "f": 303
+            },
+            {
+              "opacity": 0,
+              "f": 304
+            },
+            {
+              "opacity": 0,
+              "f": 307
+            },
+            {
+              "opacity": 1,
+              "f": 309
+            },
+            {
+              "opacity": 1,
+              "f": 311
+            },
+            {
+              "opacity": 0,
+              "f": 313
+            },
+            {
+              "x": 310,
+              "f": 316
+            },
+            {
+              "opacity": 0,
+              "f": 316
+            },
+            {
+              "opacity": 1,
+              "f": 317
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/dog_walk.png",
+          "y": 236,
+          "scale": 2,
+          "keys": [
+            {
+              "x": -30,
+              "f": 239
+            },
+            {
+              "opacity": 0,
+              "f": 239
+            },
+            {
+              "opacity": 1,
+              "f": 241
+            },
+            {
+              "opacity": 1,
+              "f": 244
+            },
+            {
+              "opacity": 0,
+              "f": 245
+            },
+            {
+              "opacity": 0,
+              "f": 249
+            },
+            {
+              "opacity": 1,
+              "f": 250
+            },
+            {
+              "opacity": 1,
+              "f": 253
+            },
+            {
+              "opacity": 0,
+              "f": 255
+            },
+            {
+              "opacity": 0,
+              "f": 257
+            },
+            {
+              "opacity": 1,
+              "f": 259
+            },
+            {
+              "opacity": 1,
+              "f": 262
+            },
+            {
+              "opacity": 0,
+              "f": 263
+            },
+            {
+              "opacity": 0,
+              "f": 267
+            },
+            {
+              "opacity": 1,
+              "f": 268
+            },
+            {
+              "opacity": 1,
+              "f": 271
+            },
+            {
+              "opacity": 0,
+              "f": 273
+            },
+            {
+              "opacity": 0,
+              "f": 275
+            },
+            {
+              "opacity": 1,
+              "f": 277
+            },
+            {
+              "x": 187,
+              "f": 280
+            },
+            {
+              "opacity": 1,
+              "f": 280
+            },
+            {
+              "opacity": 0,
+              "f": 281
+            },
+            {
+              "opacity": 0,
+              "f": 285
+            },
+            {
+              "opacity": 1,
+              "f": 286
+            },
+            {
+              "opacity": 1,
+              "f": 289
+            },
+            {
+              "opacity": 0,
+              "f": 291
+            },
+            {
+              "x": 187,
+              "f": 293
+            },
+            {
+              "opacity": 0,
+              "f": 293
+            },
+            {
+              "opacity": 1,
+              "f": 295
+            },
+            {
+              "opacity": 1,
+              "f": 298
+            },
+            {
+              "opacity": 0,
+              "f": 299
+            },
+            {
+              "opacity": 0,
+              "f": 303
+            },
+            {
+              "opacity": 1,
+              "f": 304
+            },
+            {
+              "opacity": 1,
+              "f": 307
+            },
+            {
+              "opacity": 0,
+              "f": 309
+            },
+            {
+              "opacity": 0,
+              "f": 311
+            },
+            {
+              "opacity": 1,
+              "f": 313
+            },
+            {
+              "x": 310,
+              "f": 316
+            },
+            {
+              "opacity": 1,
+              "f": 316
+            },
+            {
+              "opacity": 0,
+              "f": 317
+            },
+            {
+              "opacity": 0,
+              "f": 321
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/burr_small.png",
+          "y": 229,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 235
+            },
+            {
+              "opacity": 1,
+              "f": 238
+            },
+            {
+              "x": -43,
+              "f": 239
+            },
+            {
+              "x": 174,
+              "f": 280
+            },
+            {
+              "x": 174,
+              "f": 293
+            },
+            {
+              "x": 297,
+              "f": 316
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/burr_small.png",
+          "y": 227,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 235
+            },
+            {
+              "opacity": 1,
+              "f": 238
+            },
+            {
+              "x": -31,
+              "f": 239
+            },
+            {
+              "x": 186,
+              "f": 280
+            },
+            {
+              "x": 186,
+              "f": 293
+            },
+            {
+              "x": 309,
+              "f": 316
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/burr_small.png",
+          "y": 233,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 235
+            },
+            {
+              "opacity": 1,
+              "f": 238
+            },
+            {
+              "x": -21,
+              "f": 239
+            },
+            {
+              "x": 196,
+              "f": 280
+            },
+            {
+              "x": 196,
+              "f": 293
+            },
+            {
+              "x": 319,
+              "f": 316
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/burr_small.png",
+          "y": 237,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 235
+            },
+            {
+              "opacity": 1,
+              "f": 238
+            },
+            {
+              "x": -39,
+              "f": 239
+            },
+            {
+              "x": 178,
+              "f": 280
+            },
+            {
+              "y": 237,
+              "f": 283
+            },
+            {
+              "y": 252,
+              "f": 292
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/sprout.png",
+          "x": 178,
+          "y": 246,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 304
+            },
+            {
+              "scale": 3,
+              "f": 313
+            },
+            {
+              "scale": 2,
+              "f": 317
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 30,
+          "y1": 262,
+          "x2": 179,
+          "y2": 262,
+          "color": "y",
+          "keys": [
+            {
+              "p": 0,
+              "f": 244
+            },
+            {
+              "p": 1,
+              "f": 280
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/plate_small.png",
+          "x": 135,
+          "y": 120,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 286
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 292
+            },
+            {
+              "opacity": 1,
+              "f": 325
+            },
+            {
+              "opacity": 0,
+              "f": 334
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "씨앗 이동",
+          "x": 135,
+          "y": 120,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 286
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 292
+            },
+            {
+              "opacity": 1,
+              "f": 325
+            },
+            {
+              "opacity": 0,
+              "f": 334
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/bg_classroom.png",
+          "x": 135,
+          "y": 240,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 327
+            },
+            {
+              "opacity": 1,
+              "f": 335
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/burr_big.png",
+          "x": 55,
+          "y": 140,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 357
+            },
+            {
+              "scale": 3,
+              "f": 362
+            },
+            {
+              "scale": 2,
+              "f": 366
+            },
+            {
+              "opacity": 1,
+              "f": 474
+            },
+            {
+              "opacity": 0,
+              "f": 483
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/arrow.png",
+          "y": 140,
+          "scale": 1,
+          "keys": [
+            {
+              "x": 80,
+              "opacity": 0,
+              "f": 384
+            },
+            {
+              "x": 100,
+              "opacity": 1,
+              "f": 393
+            },
+            {
+              "opacity": 1,
+              "f": 474
+            },
+            {
+              "opacity": 0,
+              "f": 483
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/plate_small.png",
+          "x": 135,
+          "y": 92,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 446
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 452
+            },
+            {
+              "opacity": 1,
+              "f": 474
+            },
+            {
+              "opacity": 0,
+              "f": 483
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "본뜨기",
+          "x": 135,
+          "y": 92,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 446
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 452
+            },
+            {
+              "opacity": 1,
+              "f": 474
+            },
+            {
+              "opacity": 0,
+              "f": 483
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/velcro_hook.png",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 411
+            },
+            {
+              "x": 180,
+              "y": 125,
+              "f": 411
+            },
+            {
+              "scale": 1.5,
+              "f": 415
+            },
+            {
+              "scale": 1,
+              "f": 420
+            },
+            {
+              "x": 180,
+              "y": 125,
+              "f": 480
+            },
+            {
+              "x": 120,
+              "y": 95,
+              "f": 489
+            },
+            {
+              "x": 120,
+              "y": 95,
+              "f": 513
+            },
+            {
+              "x": 120,
+              "y": 100,
+              "f": 528
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/velcro_loop.png",
+          "keys": [
+            {
+              "x": 180,
+              "y": 155,
+              "f": 411
+            },
+            {
+              "scale": 0,
+              "f": 420
+            },
+            {
+              "scale": 1.5,
+              "f": 424
+            },
+            {
+              "scale": 1,
+              "f": 429
+            },
+            {
+              "x": 180,
+              "y": 155,
+              "f": 480
+            },
+            {
+              "x": 120,
+              "y": 155,
+              "f": 489
+            },
+            {
+              "x": 120,
+              "y": 155,
+              "f": 513
+            },
+            {
+              "x": 120,
+              "y": 119,
+              "f": 528
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "갈고리 면",
+          "x": 214,
+          "y": 95,
+          "size": 10,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 486
+            },
+            {
+              "opacity": 1,
+              "f": 495
+            },
+            {
+              "y": 95,
+              "f": 513
+            },
+            {
+              "y": 100,
+              "f": 528
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "고리 면",
+          "x": 214,
+          "y": 155,
+          "size": 10,
+          "color": "c",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 501
+            },
+            {
+              "opacity": 1,
+              "f": 510
+            },
+            {
+              "y": 155,
+              "f": 513
+            },
+            {
+              "y": 119,
+              "f": 528
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/velcro_zoom.png",
+          "x": 120,
+          "y": 176,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 543
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 552
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/plate_wide.png",
+          "x": 135,
+          "y": 246,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 578
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 584
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "풀(접착제) X · 걸림 O",
+          "x": 135,
+          "y": 246,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 578
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 584
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 696,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 813,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 933,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 1054,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 1184,
+          "volume": 0.2
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "from": 1218,
+      "dur": 270,
+      "bg": "episodes/velcro-burdock/assets/bg_classroom.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/velcro_hook.png",
+          "x": 182,
+          "y": 112,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 16
+            },
+            {
+              "scale": 1.5,
+              "f": 20
+            },
+            {
+              "scale": 1,
+              "f": 25
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/velcro_loop.png",
+          "x": 182,
+          "y": 130,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 20
+            },
+            {
+              "scale": 1.5,
+              "f": 25
+            },
+            {
+              "scale": 1,
+              "f": 30
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/burr_big.png",
+          "x": 50,
+          "y": 121,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 37
+            },
+            {
+              "scale": 3,
+              "f": 42
+            },
+            {
+              "scale": 2,
+              "f": 46
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/arrow.png",
+          "y": 121,
+          "keys": [
+            {
+              "x": 88,
+              "opacity": 0,
+              "f": 55
+            },
+            {
+              "x": 101,
+              "opacity": 1,
+              "f": 64
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/checklist.png",
+          "x": 135,
+          "y": 180,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 61
+            },
+            {
+              "opacity": 1,
+              "f": 70
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "+ 갈고리 면",
+          "x": 120,
+          "y": 166,
+          "size": 12,
+          "color": "B",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 67
+            },
+            {
+              "opacity": 1,
+              "f": 76
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "+ 고리 면",
+          "x": 120,
+          "y": 194,
+          "size": 12,
+          "color": "B",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 85
+            },
+            {
+              "opacity": 1,
+              "f": 94
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/check_green.png",
+          "x": 200,
+          "y": 166,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 76
+            },
+            {
+              "scale": 3,
+              "f": 80
+            },
+            {
+              "scale": 2,
+              "f": 85
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/check_green.png",
+          "x": 200,
+          "y": 194,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 94
+            },
+            {
+              "scale": 3,
+              "f": 98
+            },
+            {
+              "scale": 2,
+              "f": 103
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/bg_trail.png",
+          "x": 135,
+          "y": 240,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 114
+            },
+            {
+              "opacity": 1,
+              "f": 123
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/dog.png",
+          "y": 236,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 85,
+              "f": 10
+            },
+            {
+              "opacity": 0,
+              "f": 114
+            },
+            {
+              "opacity": 1,
+              "f": 123
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/burr_small.png",
+          "y": 229,
+          "scale": 1,
+          "keys": [
+            {
+              "x": 72,
+              "f": 10
+            },
+            {
+              "opacity": 0,
+              "f": 114
+            },
+            {
+              "opacity": 1,
+              "f": 123
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/burr_small.png",
+          "y": 227,
+          "scale": 1,
+          "keys": [
+            {
+              "x": 84,
+              "f": 10
+            },
+            {
+              "opacity": 0,
+              "f": 114
+            },
+            {
+              "opacity": 1,
+              "f": 123
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/burr_small.png",
+          "y": 233,
+          "scale": 1,
+          "keys": [
+            {
+              "x": 94,
+              "f": 10
+            },
+            {
+              "opacity": 0,
+              "f": 114
+            },
+            {
+              "opacity": 1,
+              "f": 123
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/burr_small.png",
+          "y": 237,
+          "scale": 1,
+          "keys": [
+            {
+              "x": 76,
+              "f": 10
+            },
+            {
+              "opacity": 0,
+              "f": 114
+            },
+            {
+              "opacity": 1,
+              "f": 123
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 190,
+          "y": 220,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 114
+            },
+            {
+              "opacity": 1,
+              "f": 123
+            },
+            {
+              "opacity": 1,
+              "f": 201
+            },
+            {
+              "opacity": 0,
+              "f": 202
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "cheer",
+          "x": 190,
+          "y": 220,
+          "scale": 3,
+          "loop": "bob",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 201
+            },
+            {
+              "opacity": 1,
+              "f": 202
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/burr_big.png",
+          "x": 135,
+          "y": 152,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 150
+            },
+            {
+              "scale": 3,
+              "f": 155
+            },
+            {
+              "scale": 2,
+              "f": 159
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/bulb_off.png",
+          "x": 135,
+          "y": 92,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 168
+            },
+            {
+              "opacity": 1,
+              "f": 177
+            },
+            {
+              "opacity": 1,
+              "f": 236
+            },
+            {
+              "opacity": 0,
+              "f": 238
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/velcro-burdock/assets/bulb_on.png",
+          "x": 135,
+          "y": 92,
+          "scale": 2,
+          "loop": "pulse",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 236
+            },
+            {
+              "opacity": 1,
+              "f": 238
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 105,
+          "y": 80,
+          "scale": 2,
+          "loop": "twinkle",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 236
+            },
+            {
+              "opacity": 1,
+              "f": 240
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 165,
+          "y": 80,
+          "scale": 2,
+          "loop": "twinkle",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 236
+            },
+            {
+              "opacity": 1,
+              "f": 240
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 1332,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 1454,
+          "volume": 0.2
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "from": 1488,
+      "dur": 120,
+      "bg": "episodes/velcro-burdock/assets/bg_trail.png",
+      "objects": [],
+      "sfx": []
+    }
+  ],
+  "lines": [
+    {
+      "scene": "hook",
+      "from": 3,
+      "dur": 124,
+      "text": "강아지 털에 붙은 잡초 열매가\n발명품이 되었다고?",
+      "hl": [
+        "잡초 열매",
+        "발명품"
+      ],
+      "audio": "episodes/velcro-burdock/audio/hook_0.mp3",
+      "speechDur": 113
+    },
+    {
+      "scene": "basics",
+      "from": 140,
+      "dur": 160,
+      "text": "과학 시간에 배웠죠?\n식물을 본떠 만든 물건이 있어요.",
+      "hl": [
+        "식물을 본떠"
+      ],
+      "audio": "episodes/velcro-burdock/audio/basics_0.mp3",
+      "speechDur": 150
+    },
+    {
+      "scene": "twist",
+      "from": 314,
+      "dur": 161,
+      "text": "1941년, 스위스의 한 기술자가\n개와 산에 다녀왔는데요.",
+      "hl": [
+        "1941년"
+      ],
+      "audio": "episodes/velcro-burdock/audio/twist_0.mp3",
+      "speechDur": 154
+    },
+    {
+      "scene": "twist",
+      "from": 475,
+      "dur": 128,
+      "text": "바지와 개 털에 우엉 열매가\n왜 이렇게 꽉 붙었을까요?",
+      "hl": [
+        "우엉 열매"
+      ],
+      "audio": "episodes/velcro-burdock/audio/twist_1.mp3",
+      "speechDur": 117
+    },
+    {
+      "scene": "explain",
+      "from": 616,
+      "dur": 107,
+      "text": "현미경으로 보니\n작은 갈고리가 수천 개!",
+      "hl": [
+        "갈고리"
+      ],
+      "audio": "episodes/velcro-burdock/audio/explain_0.mp3",
+      "speechDur": 99
+    },
+    {
+      "scene": "explain",
+      "from": 723,
+      "dur": 118,
+      "text": "그 갈고리가 옷감과 개털에\n걸려 있었던 거예요.",
+      "hl": [
+        "걸려"
+      ],
+      "audio": "episodes/velcro-burdock/audio/explain_1.mp3",
+      "speechDur": 110
+    },
+    {
+      "scene": "explain",
+      "from": 841,
+      "dur": 119,
+      "text": "동물 털에 걸려서\n씨앗을 멀리 옮기는 장치예요.",
+      "hl": [
+        "씨앗"
+      ],
+      "audio": "episodes/velcro-burdock/audio/explain_2.mp3",
+      "speechDur": 112
+    },
+    {
+      "scene": "explain",
+      "from": 960,
+      "dur": 120,
+      "text": "그는 이 갈고리를 본떠\n찍찍이를 만들었어요.",
+      "hl": [
+        "찍찍이"
+      ],
+      "audio": "episodes/velcro-burdock/audio/explain_3.mp3",
+      "speechDur": 113
+    },
+    {
+      "scene": "explain",
+      "from": 1080,
+      "dur": 135,
+      "text": "갈고리 면과 고리 면을 맞대면\n풀 없이도 걸려서 붙어요.",
+      "hl": [
+        "갈고리 면과 고리 면",
+        "풀 없이도"
+      ],
+      "audio": "episodes/velcro-burdock/audio/explain_4.mp3",
+      "speechDur": 124
+    },
+    {
+      "scene": "answer",
+      "from": 1228,
+      "dur": 131,
+      "text": "찍찍이는 우엉 열매의\n갈고리를 본뜬 발명품이에요.",
+      "hl": [
+        "찍찍이",
+        "갈고리"
+      ],
+      "audio": "episodes/velcro-burdock/audio/answer_0.mp3",
+      "speechDur": 124
+    },
+    {
+      "scene": "answer",
+      "from": 1359,
+      "dur": 126,
+      "text": "산책길에 붙은 열매 하나가\n발명의 시작이었어요.",
+      "hl": [
+        "발명의 시작"
+      ],
+      "audio": "episodes/velcro-burdock/audio/answer_1.mp3",
+      "speechDur": 115
+    },
+    {
+      "scene": "ending",
+      "from": 1518,
+      "dur": 87,
+      "text": "오늘도 교과서 너머로!",
+      "hl": [],
+      "audio": "episodes/velcro-burdock/audio/ending_0.mp3",
+      "speechDur": 69
+    }
+  ]
+}

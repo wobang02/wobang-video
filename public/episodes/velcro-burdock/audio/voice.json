@@ -1,0 +1,79 @@
+{
+  "voice": "ko-KR-SunHiNeural",
+  "rate": "+12%",
+  "engine": "edge-tts",
+  "clips": {
+    "hook_0": {
+      "file": "hook_0.mp3",
+      "say": "강아지 털에 붙은 잡초 열매가 발명품이 되었다고?",
+      "hash": "d9d33cacfe3f",
+      "sec": 3.768
+    },
+    "basics_0": {
+      "file": "basics_0.mp3",
+      "say": "과학 시간에 배웠죠? 식물을 본떠 만든 물건이 있어요.",
+      "hash": "b80ad8189fe9",
+      "sec": 4.992
+    },
+    "twist_0": {
+      "file": "twist_0.mp3",
+      "say": "천구백사십일 년, 스위스의 한 기술자가 개와 산에 다녀왔는데요.",
+      "hash": "42846e80399f",
+      "sec": 5.136
+    },
+    "twist_1": {
+      "file": "twist_1.mp3",
+      "say": "바지와 개 털에 우엉 열매가 왜 이렇게 꽉 붙었을까요?",
+      "hash": "b18c154fcaf9",
+      "sec": 3.888
+    },
+    "explain_0": {
+      "file": "explain_0.mp3",
+      "say": "현미경으로 보니 작은 갈고리가 수천 개!",
+      "hash": "7106eff1bc87",
+      "sec": 3.312
+    },
+    "explain_1": {
+      "file": "explain_1.mp3",
+      "say": "그 갈고리가 옷감과 개털에 걸려 있었던 거예요.",
+      "hash": "378344db9dc0",
+      "sec": 3.672
+    },
+    "explain_2": {
+      "file": "explain_2.mp3",
+      "say": "동물 털에 걸려서 씨앗을 멀리 옮기는 장치예요.",
+      "hash": "be48ae52ee95",
+      "sec": 3.72
+    },
+    "explain_3": {
+      "file": "explain_3.mp3",
+      "say": "그는 이 갈고리를 본떠 찍찍이를 만들었어요.",
+      "hash": "db992295c9c1",
+      "sec": 3.768
+    },
+    "explain_4": {
+      "file": "explain_4.mp3",
+      "say": "갈고리 면과 고리 면을 맞대면 풀 없이도 걸려서 붙어요.",
+      "hash": "6bf2e9f4a375",
+      "sec": 4.128
+    },
+    "answer_0": {
+      "file": "answer_0.mp3",
+      "say": "찍찍이는 우엉 열매의 갈고리를 본뜬 발명품이에요.",
+      "hash": "a510c768ea2d",
+      "sec": 4.128
+    },
+    "answer_1": {
+      "file": "answer_1.mp3",
+      "say": "산책길에 붙은 열매 하나가 발명의 시작이었어요.",
+      "hash": "5efc6527aeb9",
+      "sec": 3.84
+    },
+    "ending_0": {
+      "file": "ending_0.mp3",
+      "say": "오늘도 교과서 너머로!",
+      "hash": "75f7610d2579",
+      "sec": 2.304
+    }
+  }
+}
