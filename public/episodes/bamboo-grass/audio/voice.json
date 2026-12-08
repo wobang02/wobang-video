@@ -1,0 +1,85 @@
+{
+  "voice": "ko-KR-SunHiNeural",
+  "rate": "+12%",
+  "engine": "edge-tts",
+  "clips": {
+    "hook_0": {
+      "file": "hook_0.mp3",
+      "say": "대나무, 나무일까 풀일까?",
+      "hash": "0b9a9893a4db",
+      "sec": 2.712
+    },
+    "basics_0": {
+      "file": "basics_0.mp3",
+      "say": "식물은 생김새를 기준으로 나눠 볼 수 있죠.",
+      "hash": "97f50fafbb3d",
+      "sec": 3.528
+    },
+    "basics_1": {
+      "file": "basics_1.mp3",
+      "say": "나무는 해마다 굵어지면서 나이테가 생겨요.",
+      "hash": "64b180ff7a5e",
+      "sec": 3.48
+    },
+    "twist_0": {
+      "file": "twist_0.mp3",
+      "say": "대나무도 줄기가 단단해서 '나무'라고 불러요.",
+      "hash": "53e4186c9b5d",
+      "sec": 3.408
+    },
+    "twist_1": {
+      "file": "twist_1.mp3",
+      "say": "그런데 대나무를 잘라 보면 나이테가 없어요. 왜일까요?",
+      "hash": "0db04cea6f8d",
+      "sec": 4.968
+    },
+    "explain_0": {
+      "file": "explain_0.mp3",
+      "say": "나무에는 줄기를 굵게 만드는 형성층이 있어요.",
+      "hash": "d023c95e179c",
+      "sec": 3.816
+    },
+    "explain_1": {
+      "file": "explain_1.mp3",
+      "say": "그런데 대나무에는 이 형성층이 없어요.",
+      "hash": "91f67fe81d99",
+      "sec": 3.288
+    },
+    "explain_2": {
+      "file": "explain_2.mp3",
+      "say": "그래서 땅에서 나온 굵기 그대로 평생 살아요.",
+      "hash": "c0073a47d7d3",
+      "sec": 3.552
+    },
+    "explain_3": {
+      "file": "explain_3.mp3",
+      "say": "대신 키는 빨리 커서 몇 달 만에 다 자라요.",
+      "hash": "094e4c5c9aba",
+      "sec": 3.408
+    },
+    "explain_4": {
+      "file": "explain_4.mp3",
+      "say": "가장 빠를 때, 어떤 대나무는 하루에 일 미터 가까이 자라요.",
+      "hash": "0f7a2929392d",
+      "sec": 4.584
+    },
+    "answer_0": {
+      "file": "answer_0.mp3",
+      "say": "대나무는 벼와 같은 벼과 식물이에요.",
+      "hash": "27d6e3685b74",
+      "sec": 3.072
+    },
+    "answer_1": {
+      "file": "answer_1.mp3",
+      "say": "그래서 '나무처럼 단단한 커다란 풀'이라고 해요.",
+      "hash": "7613bdc4397c",
+      "sec": 3.648
+    },
+    "ending_0": {
+      "file": "ending_0.mp3",
+      "say": "오늘도 교과서 너머로!",
+      "hash": "75f7610d2579",
+      "sec": 2.304
+    }
+  }
+}

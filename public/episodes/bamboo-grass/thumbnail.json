@@ -1,0 +1,13 @@
+{
+  "bg": "assets/bg_bamboo.png",
+  "dim": 90,
+  "sprites": [
+    {"src": "assets/bamboo_cut.png", "x": 62, "y": 290, "scale": 2},
+    {"src": "assets/tree_ring_3.png", "x": 208, "y": 290, "scale": 2},
+    {"src": "brand/hero_idle.png", "x": 135, "y": 330, "scale": 4}
+  ],
+  "title": ["대나무는", "나무일까", "풀일까?"],
+  "highlight": ["대나무"],
+  "title_y": 76,
+  "size": 36
+}

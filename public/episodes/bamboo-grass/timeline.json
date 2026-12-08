@@ -1,0 +1,2061 @@
+{
+  "episode": "bamboo-grass",
+  "fps": 30,
+  "durationInFrames": 1589,
+  "knowledge": "대나무는 형성층이 없는 벼과 식물,\n나무처럼 단단한 커다란 풀이다",
+  "topic": "대나무는 나무일까, 풀일까?",
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "dur": 98,
+      "bg": "episodes/bamboo-grass/assets/bg_hill.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/icon_tree.png",
+          "x": 55,
+          "y": 150,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 5
+            },
+            {
+              "opacity": 1,
+              "f": 20
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/icon_grass.png",
+          "x": 215,
+          "y": 150,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 5
+            },
+            {
+              "opacity": 1,
+              "f": 20
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/bamboo_h3.png",
+          "x": 135,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 380,
+              "rot": 0,
+              "f": 0
+            },
+            {
+              "y": 144,
+              "f": 20
+            },
+            {
+              "rot": 0,
+              "f": 27
+            },
+            {
+              "rot": -4,
+              "f": 36
+            },
+            {
+              "rot": -4,
+              "f": 54
+            },
+            {
+              "rot": 4,
+              "f": 63
+            },
+            {
+              "rot": 4,
+              "f": 78
+            },
+            {
+              "rot": 0,
+              "f": 87
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/hill_front.png",
+          "x": 135,
+          "y": 240,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "나무",
+          "x": 55,
+          "y": 105,
+          "size": 14,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 27
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 36
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "풀",
+          "x": 215,
+          "y": 105,
+          "size": 14,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 54
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 63
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 215,
+          "y": 238,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 215,
+          "y": 196,
+          "loop": "float",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 75
+            },
+            {
+              "scale": 3,
+              "f": 83
+            },
+            {
+              "scale": 2,
+              "f": 87
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 85,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "basics",
+      "from": 98,
+      "dur": 242,
+      "bg": "episodes/bamboo-grass/assets/bg_note.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/panel.png",
+          "y": 140,
+          "keys": [
+            {
+              "x": -60,
+              "opacity": 1,
+              "f": 13
+            },
+            {
+              "x": 80,
+              "f": 31
+            },
+            {
+              "opacity": 1,
+              "f": 124
+            },
+            {
+              "opacity": 0,
+              "f": 133
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/icon_tree.png",
+          "y": 136,
+          "scale": 3,
+          "keys": [
+            {
+              "x": -60,
+              "opacity": 1,
+              "f": 13
+            },
+            {
+              "x": 80,
+              "f": 31
+            },
+            {
+              "opacity": 1,
+              "f": 124
+            },
+            {
+              "opacity": 0,
+              "f": 133
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/panel.png",
+          "y": 140,
+          "keys": [
+            {
+              "x": 330,
+              "opacity": 1,
+              "f": 19
+            },
+            {
+              "x": 195,
+              "f": 37
+            },
+            {
+              "opacity": 1,
+              "f": 124
+            },
+            {
+              "opacity": 0,
+              "f": 133
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/icon_grass.png",
+          "y": 136,
+          "scale": 4,
+          "keys": [
+            {
+              "x": 330,
+              "opacity": 1,
+              "f": 19
+            },
+            {
+              "x": 195,
+              "f": 37
+            },
+            {
+              "opacity": 1,
+              "f": 124
+            },
+            {
+              "opacity": 0,
+              "f": 133
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "나무",
+          "x": 80,
+          "y": 214,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 34
+            },
+            {
+              "opacity": 1,
+              "f": 40
+            },
+            {
+              "opacity": 1,
+              "f": 124
+            },
+            {
+              "opacity": 0,
+              "f": 133
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "풀",
+          "x": 195,
+          "y": 214,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 40
+            },
+            {
+              "opacity": 1,
+              "f": 46
+            },
+            {
+              "opacity": 1,
+              "f": 124
+            },
+            {
+              "opacity": 0,
+              "f": 133
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "분류 기준: 생김새",
+          "x": 138,
+          "y": 248,
+          "size": 13,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 46
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 58
+            },
+            {
+              "opacity": 1,
+              "f": 124
+            },
+            {
+              "opacity": 0,
+              "f": 133
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/tree_ring_0.png",
+          "x": 138,
+          "y": 150,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 1,
+              "f": 130
+            },
+            {
+              "opacity": 1,
+              "scale": 3,
+              "f": 148
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/tree_ring_1.png",
+          "x": 138,
+          "y": 150,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 184
+            },
+            {
+              "opacity": 1,
+              "f": 187
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/tree_ring_2.png",
+          "x": 138,
+          "y": 150,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 193
+            },
+            {
+              "opacity": 1,
+              "f": 196
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/tree_ring_3.png",
+          "x": 138,
+          "y": 150,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 202
+            },
+            {
+              "opacity": 1,
+              "f": 205
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/tree_rings_glow.png",
+          "x": 138,
+          "y": 150,
+          "scale": 3,
+          "loop": "twinkle",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 208
+            },
+            {
+              "opacity": 1,
+              "f": 214
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1년 = 1테",
+          "x": 138,
+          "y": 268,
+          "size": 14,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 217
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 229
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 327,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "from": 340,
+      "dur": 282,
+      "bg": "episodes/bamboo-grass/assets/bg_bamboo.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/bamboo_h4.png",
+          "y": 144,
+          "keys": [
+            {
+              "x": 136,
+              "f": 55
+            },
+            {
+              "x": 138,
+              "f": 58
+            },
+            {
+              "x": 134,
+              "f": 61
+            },
+            {
+              "x": 138,
+              "f": 64
+            },
+            {
+              "x": 136,
+              "f": 67
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "walk",
+          "y": 238,
+          "scale": 2,
+          "keys": [
+            {
+              "x": -20,
+              "opacity": 1,
+              "f": 0
+            },
+            {
+              "x": 112,
+              "f": 52
+            },
+            {
+              "opacity": 1,
+              "f": 52
+            },
+            {
+              "opacity": 0,
+              "f": 54
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 112,
+          "y": 238,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 52
+            },
+            {
+              "opacity": 1,
+              "f": 54
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "단단!",
+          "x": 190,
+          "y": 150,
+          "size": 14,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 58
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 67
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 104,
+          "y1": 196,
+          "x2": 168,
+          "y2": 196,
+          "color": "W",
+          "width": 2,
+          "keys": [
+            {
+              "p": 0,
+              "f": 106
+            },
+            {
+              "p": 1,
+              "f": 115
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/bg_lab.png",
+          "x": 135,
+          "y": 240,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 120
+            },
+            {
+              "opacity": 1,
+              "f": 132
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/bamboo_cut.png",
+          "x": 92,
+          "y": 150,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 1,
+              "f": 129
+            },
+            {
+              "opacity": 1,
+              "scale": 2,
+              "f": 147
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/bamboo_cut_glow.png",
+          "x": 92,
+          "y": 150,
+          "scale": 2,
+          "loop": "twinkle",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 180
+            },
+            {
+              "opacity": 1,
+              "f": 189
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "대나무",
+          "x": 92,
+          "y": 228,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 138
+            },
+            {
+              "opacity": 1,
+              "f": 147
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/tree_ring_3.png",
+          "x": 212,
+          "y": 150,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 150
+            },
+            {
+              "opacity": 1,
+              "f": 162
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "나무",
+          "x": 212,
+          "y": 196,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 153
+            },
+            {
+              "opacity": 1,
+              "f": 162
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "나이테 없음",
+          "x": 92,
+          "y": 250,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 186
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 198
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 92,
+          "y": 70,
+          "loop": "float",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 261
+            },
+            {
+              "scale": 4,
+              "f": 270
+            },
+            {
+              "scale": 3,
+              "f": 274
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 453,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 610,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "explain",
+      "from": 622,
+      "dur": 614,
+      "bg": "episodes/bamboo-grass/assets/bg_lab.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/stem_long_1.png",
+          "x": 135,
+          "y": 175,
+          "scale": 1.5,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 17
+            },
+            {
+              "opacity": 1,
+              "f": 122
+            },
+            {
+              "opacity": 0,
+              "f": 131
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/cambium_1.png",
+          "x": 135,
+          "y": 175,
+          "scale": 1.5,
+          "loop": "twinkle",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 26
+            },
+            {
+              "opacity": 1,
+              "f": 122
+            },
+            {
+              "opacity": 0,
+              "f": 131
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/stem_long_2.png",
+          "x": 135,
+          "y": 175,
+          "scale": 1.5,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 53
+            },
+            {
+              "opacity": 1,
+              "f": 62
+            },
+            {
+              "opacity": 1,
+              "f": 122
+            },
+            {
+              "opacity": 0,
+              "f": 131
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/cambium_2.png",
+          "x": 135,
+          "y": 175,
+          "scale": 1.5,
+          "loop": "twinkle",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 53
+            },
+            {
+              "opacity": 1,
+              "f": 62
+            },
+            {
+              "opacity": 1,
+              "f": 122
+            },
+            {
+              "opacity": 0,
+              "f": 131
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/stem_long_3.png",
+          "x": 135,
+          "y": 175,
+          "scale": 1.5,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 80
+            },
+            {
+              "opacity": 1,
+              "f": 89
+            },
+            {
+              "opacity": 1,
+              "f": 122
+            },
+            {
+              "opacity": 0,
+              "f": 131
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/cambium_3.png",
+          "x": 135,
+          "y": 175,
+          "scale": 1.5,
+          "loop": "twinkle",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 80
+            },
+            {
+              "opacity": 1,
+              "f": 89
+            },
+            {
+              "opacity": 1,
+              "f": 122
+            },
+            {
+              "opacity": 0,
+              "f": 131
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/cell.png",
+          "y": 120,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 151,
+              "opacity": 0,
+              "f": 32
+            },
+            {
+              "opacity": 1,
+              "f": 38
+            },
+            {
+              "x": 168,
+              "opacity": 1,
+              "f": 83
+            },
+            {
+              "opacity": 0,
+              "f": 95
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/cell.png",
+          "y": 120,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 119,
+              "opacity": 0,
+              "f": 32
+            },
+            {
+              "opacity": 1,
+              "f": 38
+            },
+            {
+              "x": 102,
+              "opacity": 1,
+              "f": 83
+            },
+            {
+              "opacity": 0,
+              "f": 95
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/cell.png",
+          "y": 175,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 151,
+              "opacity": 0,
+              "f": 38
+            },
+            {
+              "opacity": 1,
+              "f": 44
+            },
+            {
+              "x": 168,
+              "opacity": 1,
+              "f": 89
+            },
+            {
+              "opacity": 0,
+              "f": 101
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/cell.png",
+          "y": 175,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 119,
+              "opacity": 0,
+              "f": 38
+            },
+            {
+              "opacity": 1,
+              "f": 44
+            },
+            {
+              "x": 102,
+              "opacity": 1,
+              "f": 89
+            },
+            {
+              "opacity": 0,
+              "f": 101
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/cell.png",
+          "y": 230,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 151,
+              "opacity": 0,
+              "f": 44
+            },
+            {
+              "opacity": 1,
+              "f": 50
+            },
+            {
+              "x": 168,
+              "opacity": 1,
+              "f": 95
+            },
+            {
+              "opacity": 0,
+              "f": 107
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/cell.png",
+          "y": 230,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 119,
+              "opacity": 0,
+              "f": 44
+            },
+            {
+              "opacity": 1,
+              "f": 50
+            },
+            {
+              "x": 102,
+              "opacity": 1,
+              "f": 95
+            },
+            {
+              "opacity": 0,
+              "f": 107
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "형성층 = 줄기를 굵게",
+          "x": 135,
+          "y": 54,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 83
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 95
+            },
+            {
+              "opacity": 1,
+              "f": 122
+            },
+            {
+              "opacity": 0,
+              "f": 131
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/bamboo_long.png",
+          "x": 135,
+          "y": 175,
+          "scale": 1.5,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 125
+            },
+            {
+              "opacity": 1,
+              "f": 134
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/x_mark.png",
+          "x": 114,
+          "y": 175,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 208
+            },
+            {
+              "scale": 3,
+              "f": 217
+            },
+            {
+              "scale": 2,
+              "f": 223
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/x_mark.png",
+          "x": 156,
+          "y": 175,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 211
+            },
+            {
+              "scale": 3,
+              "f": 220
+            },
+            {
+              "scale": 2,
+              "f": 226
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "형성층 없음",
+          "x": 135,
+          "y": 54,
+          "size": 13,
+          "color": "R",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 211
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 223
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/bg_hill.png",
+          "x": 135,
+          "y": 240,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 239
+            },
+            {
+              "opacity": 1,
+              "f": 251
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/shoot.png",
+          "x": 135,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 290,
+              "opacity": 0,
+              "f": 242
+            },
+            {
+              "y": 290,
+              "opacity": 1,
+              "f": 245
+            },
+            {
+              "y": 244,
+              "f": 260
+            },
+            {
+              "opacity": 1,
+              "f": 278
+            },
+            {
+              "opacity": 0,
+              "f": 284
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/bamboo_h2.png",
+          "x": 135,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 226,
+              "opacity": 0,
+              "f": 263
+            },
+            {
+              "y": 226,
+              "opacity": 1,
+              "f": 266
+            },
+            {
+              "y": 26,
+              "f": 299
+            },
+            {
+              "opacity": 1,
+              "f": 353
+            },
+            {
+              "opacity": 0,
+              "f": 362
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/hill_front.png",
+          "x": 135,
+          "y": 240,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 239
+            },
+            {
+              "opacity": 1,
+              "f": 251
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/ruler_w.png",
+          "x": 135,
+          "y": 244,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 260
+            },
+            {
+              "opacity": 1,
+              "f": 269
+            },
+            {
+              "opacity": 1,
+              "f": 353
+            },
+            {
+              "opacity": 0,
+              "f": 362
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/ruler_w.png",
+          "x": 135,
+          "y": 120,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 296
+            },
+            {
+              "opacity": 1,
+              "f": 305
+            },
+            {
+              "opacity": 1,
+              "f": 353
+            },
+            {
+              "opacity": 0,
+              "f": 362
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "굵기 그대로",
+          "x": 207,
+          "y": 120,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 299
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 311
+            },
+            {
+              "opacity": 1,
+              "f": 353
+            },
+            {
+              "opacity": 0,
+              "f": 362
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/bamboo_h1.png",
+          "x": 135,
+          "y": 144,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 359
+            },
+            {
+              "opacity": 1,
+              "f": 362
+            },
+            {
+              "opacity": 1,
+              "f": 380
+            },
+            {
+              "opacity": 0,
+              "f": 383
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/bamboo_h2.png",
+          "x": 135,
+          "y": 144,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 380
+            },
+            {
+              "opacity": 1,
+              "f": 383
+            },
+            {
+              "opacity": 1,
+              "f": 401
+            },
+            {
+              "opacity": 0,
+              "f": 404
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/bamboo_h3.png",
+          "x": 135,
+          "y": 144,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 401
+            },
+            {
+              "opacity": 1,
+              "f": 404
+            },
+            {
+              "opacity": 1,
+              "f": 422
+            },
+            {
+              "opacity": 0,
+              "f": 425
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/bamboo_h4.png",
+          "x": 135,
+          "y": 144,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 422
+            },
+            {
+              "opacity": 1,
+              "f": 425
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/calendar.png",
+          "x": 215,
+          "y": 80,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 353
+            },
+            {
+              "opacity": 1,
+              "f": 362
+            },
+            {
+              "opacity": 1,
+              "f": 463
+            },
+            {
+              "opacity": 0,
+              "f": 472
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/calendar_page.png",
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "x": 215,
+              "y": 80,
+              "rot": 0,
+              "f": 353
+            },
+            {
+              "opacity": 1,
+              "f": 362
+            },
+            {
+              "x": 215,
+              "y": 80,
+              "rot": 0,
+              "opacity": 1,
+              "f": 368
+            },
+            {
+              "x": 240,
+              "y": 55,
+              "rot": 40,
+              "opacity": 0,
+              "f": 383
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/calendar_page.png",
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "x": 215,
+              "y": 80,
+              "rot": 0,
+              "f": 353
+            },
+            {
+              "opacity": 1,
+              "f": 362
+            },
+            {
+              "x": 215,
+              "y": 80,
+              "rot": 0,
+              "opacity": 1,
+              "f": 386
+            },
+            {
+              "x": 240,
+              "y": 55,
+              "rot": 40,
+              "opacity": 0,
+              "f": 401
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/calendar_page.png",
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "x": 215,
+              "y": 80,
+              "rot": 0,
+              "f": 353
+            },
+            {
+              "opacity": 1,
+              "f": 362
+            },
+            {
+              "x": 215,
+              "y": 80,
+              "rot": 0,
+              "opacity": 1,
+              "f": 404
+            },
+            {
+              "x": 240,
+              "y": 55,
+              "rot": 40,
+              "opacity": 0,
+              "f": 419
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "몇 달 만에\n다 자람",
+          "x": 207,
+          "y": 140,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 416
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 428
+            },
+            {
+              "opacity": 1,
+              "f": 463
+            },
+            {
+              "opacity": 0,
+              "f": 472
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 108,
+          "y": 250,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 469
+            },
+            {
+              "opacity": 1,
+              "f": 481
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/ruler_v.png",
+          "x": 160,
+          "y": 180,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 475
+            },
+            {
+              "opacity": 1,
+              "f": 487
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/arrow_up.png",
+          "x": 182,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 222,
+              "opacity": 0,
+              "f": 511
+            },
+            {
+              "opacity": 1,
+              "f": 517
+            },
+            {
+              "y": 138,
+              "f": 550
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "하루에 1m 가까이",
+          "x": 205,
+          "y": 62,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 529
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 541
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "최대 기록·일부 종",
+          "x": 205,
+          "y": 80,
+          "size": 10,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 547
+            },
+            {
+              "opacity": 1,
+              "f": 559
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 748,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 855,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 968,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 1078,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "from": 1236,
+      "dur": 233,
+      "bg": "episodes/bamboo-grass/assets/bg_hill.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/rice.png",
+          "x": 90,
+          "y": 220,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 16
+            },
+            {
+              "opacity": 1,
+              "f": 28
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/bamboo_h2.png",
+          "x": 180,
+          "y": 144,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 22
+            },
+            {
+              "opacity": 1,
+              "f": 34
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "벼",
+          "x": 90,
+          "y": 276,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 28
+            },
+            {
+              "opacity": 1,
+              "f": 37
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "대나무",
+          "x": 180,
+          "y": 276,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 34
+            },
+            {
+              "opacity": 1,
+              "f": 43
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/bamboo-grass/assets/house_frame.png",
+          "x": 135,
+          "y": 188,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.6,
+              "f": 58
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 82
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "벼과",
+          "x": 135,
+          "y": 142,
+          "size": 14,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 91
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 103
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "+ 줄기는 단단 (나무처럼)",
+          "x": 135,
+          "y": 56,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 122
+            },
+            {
+              "opacity": 1,
+              "f": 131
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "+ 형성층·나이테 없음",
+          "x": 135,
+          "y": 74,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 155
+            },
+            {
+              "opacity": 1,
+              "f": 164
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "= 커다란 풀",
+          "x": 135,
+          "y": 96,
+          "size": 15,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 208
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 220
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 253,
+          "y": 238,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 209
+            },
+            {
+              "opacity": 0,
+              "f": 210
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "cheer",
+          "x": 253,
+          "y": 238,
+          "scale": 2,
+          "loop": "bob",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 209
+            },
+            {
+              "opacity": 1,
+              "f": 210
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 1339,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 1456,
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "from": 1469,
+      "dur": 120,
+      "bg": "episodes/bamboo-grass/assets/bg_hill.png",
+      "objects": [],
+      "sfx": []
+    }
+  ],
+  "lines": [
+    {
+      "scene": "hook",
+      "from": 3,
+      "dur": 92,
+      "text": "대나무,\n나무일까 풀일까?",
+      "hl": [
+        "나무",
+        "풀"
+      ],
+      "audio": "episodes/bamboo-grass/audio/hook_0.mp3",
+      "speechDur": 81
+    },
+    {
+      "scene": "basics",
+      "from": 108,
+      "dur": 114,
+      "text": "식물은 생김새를 기준으로\n나눠 볼 수 있죠.",
+      "hl": [
+        "생김새"
+      ],
+      "audio": "episodes/bamboo-grass/audio/basics_0.mp3",
+      "speechDur": 106
+    },
+    {
+      "scene": "basics",
+      "from": 222,
+      "dur": 115,
+      "text": "나무는 해마다 굵어지면서\n나이테가 생겨요.",
+      "hl": [
+        "나이테"
+      ],
+      "audio": "episodes/bamboo-grass/audio/basics_1.mp3",
+      "speechDur": 104
+    },
+    {
+      "scene": "twist",
+      "from": 350,
+      "dur": 110,
+      "text": "대나무도 줄기가 단단해서\n'나무'라고 불러요.",
+      "hl": [
+        "단단해서"
+      ],
+      "audio": "episodes/bamboo-grass/audio/twist_0.mp3",
+      "speechDur": 102
+    },
+    {
+      "scene": "twist",
+      "from": 460,
+      "dur": 159,
+      "text": "그런데 대나무를 잘라 보면\n나이테가 없어요. 왜일까요?",
+      "hl": [
+        "나이테가 없어요"
+      ],
+      "audio": "episodes/bamboo-grass/audio/twist_1.mp3",
+      "speechDur": 149
+    },
+    {
+      "scene": "explain",
+      "from": 633,
+      "dur": 122,
+      "text": "나무에는 줄기를 굵게 만드는\n형성층이 있어요.",
+      "hl": [
+        "형성층"
+      ],
+      "audio": "episodes/bamboo-grass/audio/explain_0.mp3",
+      "speechDur": 114
+    },
+    {
+      "scene": "explain",
+      "from": 755,
+      "dur": 106,
+      "text": "그런데 대나무에는\n이 형성층이 없어요.",
+      "hl": [
+        "없어요"
+      ],
+      "audio": "episodes/bamboo-grass/audio/explain_1.mp3",
+      "speechDur": 99
+    },
+    {
+      "scene": "explain",
+      "from": 861,
+      "dur": 114,
+      "text": "그래서 땅에서 나온 굵기\n그대로 평생 살아요.",
+      "hl": [
+        "그대로"
+      ],
+      "audio": "episodes/bamboo-grass/audio/explain_2.mp3",
+      "speechDur": 107
+    },
+    {
+      "scene": "explain",
+      "from": 975,
+      "dur": 110,
+      "text": "대신 키는 빨리 커서\n몇 달 만에 다 자라요.",
+      "hl": [
+        "몇 달 만에"
+      ],
+      "audio": "episodes/bamboo-grass/audio/explain_3.mp3",
+      "speechDur": 102
+    },
+    {
+      "scene": "explain",
+      "from": 1085,
+      "dur": 148,
+      "text": "가장 빠를 때, 어떤 대나무는\n하루에 1m 가까이 자라요.",
+      "hl": [
+        "하루에 1m"
+      ],
+      "audio": "episodes/bamboo-grass/audio/explain_4.mp3",
+      "speechDur": 138
+    },
+    {
+      "scene": "answer",
+      "from": 1246,
+      "dur": 100,
+      "text": "대나무는 벼와 같은\n벼과 식물이에요.",
+      "hl": [
+        "벼과 식물"
+      ],
+      "audio": "episodes/bamboo-grass/audio/answer_0.mp3",
+      "speechDur": 92
+    },
+    {
+      "scene": "answer",
+      "from": 1346,
+      "dur": 120,
+      "text": "그래서 '나무처럼 단단한\n커다란 풀'이라고 해요.",
+      "hl": [
+        "커다란 풀"
+      ],
+      "audio": "episodes/bamboo-grass/audio/answer_1.mp3",
+      "speechDur": 109
+    },
+    {
+      "scene": "ending",
+      "from": 1499,
+      "dur": 87,
+      "text": "오늘도 교과서 너머로!",
+      "hl": [],
+      "audio": "episodes/bamboo-grass/audio/ending_0.mp3",
+      "speechDur": 69
+    }
+  ]
+}
