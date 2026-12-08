@@ -1,0 +1,13 @@
+{
+  "bg": "assets/bg_forest.png",
+  "dim": 100,
+  "sprites": [
+    {"src": "assets/robot_monkey.png", "x": 78, "y": 320, "scale": 4},
+    {"src": "assets/rec_dot.png", "x": 78, "y": 252, "scale": 3},
+    {"src": "brand/hero_idle.png", "x": 192, "y": 330, "scale": 4}
+  ],
+  "title": ["동물 세계에도", "스파이가", "있다고?"],
+  "highlight": ["스파이"],
+  "title_y": 76,
+  "size": 36
+}

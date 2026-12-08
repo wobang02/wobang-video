@@ -1,0 +1,85 @@
+{
+  "voice": "ko-KR-SunHiNeural",
+  "rate": "+12%",
+  "engine": "edge-tts",
+  "clips": {
+    "hook_0": {
+      "file": "hook_0.mp3",
+      "say": "동물 세계에도 스파이가 있다고?",
+      "hash": "8b62a3a1eddf",
+      "sec": 2.76
+    },
+    "basics_0": {
+      "file": "basics_0.mp3",
+      "say": "과학 시간에 동물을 관찰하는 법을 배웠죠?",
+      "hash": "c60e6500e038",
+      "sec": 3.312
+    },
+    "twist_0": {
+      "file": "twist_0.mp3",
+      "say": "그런데 야생동물은 사람이 다가가면 놀라요.",
+      "hash": "847933cb428d",
+      "sec": 3.552
+    },
+    "twist_1": {
+      "file": "twist_1.mp3",
+      "say": "그럼 어떻게 가까이서 볼 수 있을까요?",
+      "hash": "cca089468ecc",
+      "sec": 3.12
+    },
+    "explain_0": {
+      "file": "explain_0.mp3",
+      "say": "답은 동물처럼 생긴 스파이 로봇이에요.",
+      "hash": "030529390a9c",
+      "sec": 3.264
+    },
+    "explain_1": {
+      "file": "explain_1.mp3",
+      "say": "카메라는 로봇의 눈 속에 숨겨요.",
+      "hash": "6fbf00fb70f6",
+      "sec": 2.832
+    },
+    "explain_2": {
+      "file": "explain_2.mp3",
+      "say": "겁주지 않게 아기 고릴라로 만들기도 해요.",
+      "hash": "02e4a4832c02",
+      "sec": 3.312
+    },
+    "explain_3": {
+      "file": "explain_3.mp3",
+      "say": "원숭이 무리는 아기 원숭이 로봇을 받아들였어요.",
+      "hash": "7de9e029ce9e",
+      "sec": 3.84
+    },
+    "explain_4": {
+      "file": "explain_4.mp3",
+      "say": "로봇이 떨어지자 원숭이들은 슬퍼하는 것처럼 보였어요.",
+      "hash": "5e4cb2a5363d",
+      "sec": 4.08
+    },
+    "explain_5": {
+      "file": "explain_5.mp3",
+      "say": "과학자도 써요. 킹펭귄은 로봇차에 덜 놀랐어요.",
+      "hash": "3b66e2fea949",
+      "sec": 4.872
+    },
+    "answer_0": {
+      "file": "answer_0.mp3",
+      "say": "스파이 로봇은 동물을 덜 놀라게 하며 관찰해요.",
+      "hash": "229df7f47775",
+      "sec": 3.864
+    },
+    "answer_1": {
+      "file": "answer_1.mp3",
+      "say": "로봇은 사람이 멀리서 조종해요.",
+      "hash": "0b997b0f806a",
+      "sec": 2.736
+    },
+    "ending_0": {
+      "file": "ending_0.mp3",
+      "say": "오늘도 교과서 너머로!",
+      "hash": "75f7610d2579",
+      "sec": 2.304
+    }
+  }
+}

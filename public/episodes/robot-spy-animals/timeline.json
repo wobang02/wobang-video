@@ -1,0 +1,1664 @@
+{
+  "episode": "robot-spy-animals",
+  "fps": 30,
+  "durationInFrames": 1617,
+  "knowledge": "동물 모양 스파이 로봇은\n동물을 덜 놀라게 하며 가까이서 본다",
+  "topic": "동물 세계에도 스파이가 있다고?",
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "dur": 99,
+      "bg": "episodes/robot-spy-animals/assets/bg_meadow.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/monkey_peek.png",
+          "x": 190,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 226,
+              "f": 0
+            },
+            {
+              "y": 197,
+              "f": 21
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/bush.png",
+          "x": 190,
+          "y": 230,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 184,
+          "y": 197,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 33
+            },
+            {
+              "opacity": 1,
+              "f": 35
+            },
+            {
+              "opacity": 1,
+              "f": 41
+            },
+            {
+              "opacity": 0,
+              "f": 42
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 194,
+          "y": 197,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 33
+            },
+            {
+              "opacity": 1,
+              "f": 35
+            },
+            {
+              "opacity": 1,
+              "f": 41
+            },
+            {
+              "opacity": 0,
+              "f": 42
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 95,
+          "y": 220,
+          "scale": 3,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 95,
+          "y": 168,
+          "loop": "float",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 63
+            },
+            {
+              "scale": 3,
+              "f": 69
+            },
+            {
+              "scale": 2,
+              "f": 73
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 66,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "basics",
+      "from": 99,
+      "dur": 201,
+      "bg": "episodes/robot-spy-animals/assets/bg_meadow.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/bird.png",
+          "x": 195,
+          "y": 244,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "hero",
+          "pose": "walk",
+          "y": 220,
+          "scale": 3,
+          "keys": [
+            {
+              "x": -20,
+              "opacity": 1,
+              "f": 0
+            },
+            {
+              "x": 110,
+              "opacity": 1,
+              "f": 56
+            },
+            {
+              "opacity": 0,
+              "f": 57
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 110,
+          "y": 220,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 56
+            },
+            {
+              "opacity": 1,
+              "f": 57
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/magnifier.png",
+          "keys": [
+            {
+              "x": 22,
+              "y": 222,
+              "scale": 2,
+              "f": 0
+            },
+            {
+              "x": 152,
+              "y": 222,
+              "f": 56
+            },
+            {
+              "x": 201,
+              "y": 250,
+              "scale": 2,
+              "f": 71
+            },
+            {
+              "scale": 3,
+              "f": 80
+            },
+            {
+              "scale": 2,
+              "f": 91
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/plate_small.png",
+          "x": 195,
+          "y": 150,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 89
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 95
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "관찰!",
+          "x": 195,
+          "y": 150,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 89
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 95
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 190,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "from": 300,
+      "dur": 240,
+      "bg": "episodes/robot-spy-animals/assets/bg_meadow.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/herd_far.png",
+          "x": 205,
+          "y": 248,
+          "loop": "twinkle",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 155
+            },
+            {
+              "opacity": 1,
+              "f": 167
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/bird.png",
+          "x": 195,
+          "y": 244,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 96
+            },
+            {
+              "opacity": 0,
+              "f": 97
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/exclaim.png",
+          "x": 195,
+          "y": 222,
+          "loop": "float",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 70
+            },
+            {
+              "scale": 3,
+              "f": 76
+            },
+            {
+              "scale": 2,
+              "opacity": 1,
+              "f": 80
+            },
+            {
+              "opacity": 1,
+              "f": 96
+            },
+            {
+              "opacity": 0,
+              "f": 97
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/bird_fly.png",
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "x": 195,
+              "y": 244,
+              "f": 96
+            },
+            {
+              "opacity": 1,
+              "f": 97
+            },
+            {
+              "x": -30,
+              "y": 60,
+              "f": 124
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "walk",
+          "y": 220,
+          "scale": 3,
+          "keys": [
+            {
+              "x": 110,
+              "opacity": 1,
+              "f": 34
+            },
+            {
+              "x": 135,
+              "opacity": 1,
+              "f": 70
+            },
+            {
+              "opacity": 0,
+              "f": 71
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 135,
+          "y": 220,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 70
+            },
+            {
+              "opacity": 1,
+              "f": 71
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 135,
+          "y": 168,
+          "loop": "float",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 197
+            },
+            {
+              "scale": 3,
+              "f": 200
+            },
+            {
+              "scale": 2,
+              "f": 204
+            },
+            {
+              "scale": 3,
+              "f": 207
+            },
+            {
+              "scale": 2,
+              "f": 211
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 397,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 500,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 507,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "explain",
+      "from": 540,
+      "dur": 728,
+      "bg": "episodes/robot-spy-animals/assets/bg_meadow.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/pop.png",
+          "x": 135,
+          "y": 200,
+          "keys": [
+            {
+              "scale": 0,
+              "opacity": 1,
+              "f": 52
+            },
+            {
+              "scale": 4,
+              "f": 60
+            },
+            {
+              "scale": 5,
+              "opacity": 0,
+              "f": 67
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/robot_monkey.png",
+          "x": 135,
+          "y": 206,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 55
+            },
+            {
+              "scale": 4,
+              "f": 64
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/plate_small.png",
+          "x": 135,
+          "y": 120,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 86
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 92
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "SPY ROBOT",
+          "x": 135,
+          "y": 120,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 86
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 92
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/robot_face.png",
+          "x": 135,
+          "y": 175,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 2,
+              "f": 116
+            },
+            {
+              "opacity": 1,
+              "scale": 3,
+              "f": 128
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 102,
+          "y": 166,
+          "scale": 2,
+          "loop": "twinkle",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 149
+            },
+            {
+              "opacity": 1,
+              "f": 158
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 162,
+          "y": 166,
+          "scale": 2,
+          "loop": "twinkle",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 149
+            },
+            {
+              "opacity": 1,
+              "f": 158
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/rec_dot.png",
+          "x": 196,
+          "y": 70,
+          "scale": 2,
+          "loop": "twinkle",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 149
+            },
+            {
+              "opacity": 1,
+              "f": 158
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "REC",
+          "x": 220,
+          "y": 70,
+          "size": 11,
+          "color": "R",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 149
+            },
+            {
+              "opacity": 1,
+              "f": 158
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/bg_forest.png",
+          "x": 135,
+          "y": 240,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 182
+            },
+            {
+              "opacity": 1,
+              "f": 197
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/gorilla_shadow.png",
+          "x": 70,
+          "y": 218,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 188
+            },
+            {
+              "opacity": 1,
+              "f": 200
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/mark_x.png",
+          "x": 70,
+          "y": 160,
+          "keys": [
+            {
+              "scale": 0,
+              "opacity": 1,
+              "f": 220
+            },
+            {
+              "scale": 3,
+              "f": 226
+            },
+            {
+              "opacity": 1,
+              "f": 247
+            },
+            {
+              "opacity": 0,
+              "f": 256
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/robot_gorilla.png",
+          "x": 195,
+          "y": 234,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 244
+            },
+            {
+              "scale": 2,
+              "f": 253
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/check_green.png",
+          "x": 195,
+          "y": 196,
+          "loop": "float",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 286
+            },
+            {
+              "scale": 4,
+              "f": 292
+            },
+            {
+              "scale": 3,
+              "f": 296
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/bg_tree.png",
+          "x": 135,
+          "y": 240,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 312
+            },
+            {
+              "opacity": 1,
+              "f": 324
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/langur.png",
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "x": 30,
+              "y": 149,
+              "f": 315
+            },
+            {
+              "opacity": 1,
+              "f": 327
+            },
+            {
+              "x": 30,
+              "y": 149,
+              "opacity": 1,
+              "f": 480
+            },
+            {
+              "x": 95,
+              "y": 251,
+              "f": 507
+            },
+            {
+              "opacity": 0,
+              "f": 508
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/langur.png",
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "x": 85,
+              "y": 149,
+              "rot": 0,
+              "f": 315
+            },
+            {
+              "opacity": 1,
+              "f": 327
+            },
+            {
+              "rot": 0,
+              "f": 408
+            },
+            {
+              "rot": 12,
+              "f": 417
+            },
+            {
+              "rot": 12,
+              "f": 444
+            },
+            {
+              "rot": 0,
+              "f": 456
+            },
+            {
+              "x": 85,
+              "y": 149,
+              "opacity": 1,
+              "f": 483
+            },
+            {
+              "x": 150,
+              "y": 233,
+              "f": 510
+            },
+            {
+              "opacity": 0,
+              "f": 512
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/langur.png",
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "x": 200,
+              "y": 149,
+              "f": 315
+            },
+            {
+              "opacity": 1,
+              "f": 327
+            },
+            {
+              "x": 200,
+              "y": 149,
+              "opacity": 1,
+              "f": 486
+            },
+            {
+              "x": 205,
+              "y": 251,
+              "f": 513
+            },
+            {
+              "opacity": 0,
+              "f": 514
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/langur_bow.png",
+          "x": 95,
+          "y": 251,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 507
+            },
+            {
+              "opacity": 1,
+              "f": 508
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/langur_bow.png",
+          "x": 150,
+          "y": 233,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 510
+            },
+            {
+              "opacity": 1,
+              "f": 512
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/langur_bow.png",
+          "x": 205,
+          "y": 251,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 513
+            },
+            {
+              "opacity": 1,
+              "f": 514
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/robot_monkey.png",
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "x": 255,
+              "y": 143,
+              "rot": 0,
+              "f": 324
+            },
+            {
+              "opacity": 1,
+              "f": 333
+            },
+            {
+              "x": 255,
+              "f": 333
+            },
+            {
+              "x": 142,
+              "y": 143,
+              "f": 402
+            },
+            {
+              "y": 146,
+              "f": 407
+            },
+            {
+              "y": 143,
+              "f": 411
+            },
+            {
+              "x": 142,
+              "y": 143,
+              "rot": 0,
+              "f": 447
+            },
+            {
+              "x": 150,
+              "y": 256,
+              "rot": 90,
+              "f": 468
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/plate_wide.png",
+          "x": 135,
+          "y": 80,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 510
+            },
+            {
+              "opacity": 1,
+              "f": 519
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "...처럼 보였어요",
+          "x": 135,
+          "y": 80,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 510
+            },
+            {
+              "opacity": 1,
+              "f": 519
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/bg_snow.png",
+          "x": 135,
+          "y": 240,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 607
+            },
+            {
+              "opacity": 1,
+              "f": 619
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/king_penguin.png",
+          "x": 190,
+          "y": 196,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 613
+            },
+            {
+              "opacity": 1,
+              "f": 622
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/heart.png",
+          "x": 222,
+          "y": 128,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 2,
+              "f": 616
+            },
+            {
+              "opacity": 1,
+              "f": 625
+            },
+            {
+              "scale": 3,
+              "f": 640
+            },
+            {
+              "scale": 5,
+              "f": 644
+            },
+            {
+              "scale": 3,
+              "f": 649
+            },
+            {
+              "scale": 5,
+              "f": 654
+            },
+            {
+              "scale": 3,
+              "f": 658
+            },
+            {
+              "scale": 5,
+              "f": 662
+            },
+            {
+              "scale": 3,
+              "f": 667
+            },
+            {
+              "scale": 5,
+              "f": 672
+            },
+            {
+              "scale": 2,
+              "f": 679
+            },
+            {
+              "scale": 3,
+              "f": 697
+            },
+            {
+              "scale": 2,
+              "f": 715
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/person.png",
+          "y": 211,
+          "scale": 3,
+          "keys": [
+            {
+              "x": -30,
+              "opacity": 1,
+              "f": 619
+            },
+            {
+              "x": 90,
+              "f": 640
+            },
+            {
+              "x": 90,
+              "opacity": 1,
+              "f": 667
+            },
+            {
+              "opacity": 0,
+              "f": 674
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/rover.png",
+          "y": 226,
+          "scale": 2,
+          "keys": [
+            {
+              "x": -40,
+              "f": 670
+            },
+            {
+              "x": 95,
+              "f": 691
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/plate_small.png",
+          "x": 80,
+          "y": 90,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 637
+            },
+            {
+              "opacity": 1,
+              "f": 643
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "사람 ♥♥♥",
+          "x": 80,
+          "y": 90,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 637
+            },
+            {
+              "opacity": 1,
+              "f": 643
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/plate_small.png",
+          "x": 80,
+          "y": 112,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 688
+            },
+            {
+              "opacity": 1,
+              "f": 694
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "로봇차 ♥",
+          "x": 80,
+          "y": 112,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 688
+            },
+            {
+              "opacity": 1,
+              "f": 694
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 628,
+          "volume": 0.15
+        },
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 722,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 828,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 949,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 1147,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "from": 1268,
+      "dur": 229,
+      "bg": "episodes/robot-spy-animals/assets/bg_meadow.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/checklist.png",
+          "x": 135,
+          "y": 118,
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "+ 동물 모양",
+          "x": 125,
+          "y": 90,
+          "size": 12,
+          "color": "B",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 25
+            },
+            {
+              "opacity": 1,
+              "f": 34
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "+ 눈 속 카메라",
+          "x": 125,
+          "y": 116,
+          "size": 12,
+          "color": "B",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 52
+            },
+            {
+              "opacity": 1,
+              "f": 61
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "+ 덜 놀라게",
+          "x": 125,
+          "y": 142,
+          "size": 12,
+          "color": "B",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 79
+            },
+            {
+              "opacity": 1,
+              "f": 88
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/check_green.png",
+          "x": 214,
+          "y": 90,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 104
+            },
+            {
+              "scale": 2,
+              "f": 109
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/check_green.png",
+          "x": 214,
+          "y": 116,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 106
+            },
+            {
+              "scale": 2,
+              "f": 110
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/check_green.png",
+          "x": 214,
+          "y": 142,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 108
+            },
+            {
+              "scale": 2,
+              "f": 112
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/robot_monkey.png",
+          "y": 231,
+          "keys": [
+            {
+              "scale": 0,
+              "x": 60,
+              "f": 25
+            },
+            {
+              "scale": 2,
+              "f": 34
+            },
+            {
+              "x": 60,
+              "f": 133
+            },
+            {
+              "x": 80,
+              "f": 148
+            },
+            {
+              "opacity": 1,
+              "f": 194
+            },
+            {
+              "opacity": 0,
+              "f": 195
+            },
+            {
+              "opacity": 0,
+              "f": 211
+            },
+            {
+              "opacity": 1,
+              "f": 212
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/robot_monkey_arm.png",
+          "x": 80,
+          "y": 231,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 194
+            },
+            {
+              "opacity": 1,
+              "f": 195
+            },
+            {
+              "opacity": 1,
+              "f": 211
+            },
+            {
+              "opacity": 0,
+              "f": 212
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/robot_gorilla.png",
+          "x": 135,
+          "y": 232,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 52
+            },
+            {
+              "scale": 2,
+              "opacity": 1,
+              "f": 61
+            },
+            {
+              "opacity": 1,
+              "f": 133
+            },
+            {
+              "opacity": 0,
+              "f": 142
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/rover.png",
+          "x": 212,
+          "y": 232,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 79
+            },
+            {
+              "scale": 2,
+              "opacity": 1,
+              "f": 88
+            },
+            {
+              "opacity": 1,
+              "f": 133
+            },
+            {
+              "opacity": 0,
+              "f": 142
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 205,
+          "y": 220,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 139
+            },
+            {
+              "opacity": 1,
+              "f": 151
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/bush.png",
+          "x": 205,
+          "y": 244,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 139
+            },
+            {
+              "opacity": 1,
+              "f": 151
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/robot-spy-animals/assets/remote.png",
+          "x": 176,
+          "y": 190,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 205,
+              "f": 151
+            },
+            {
+              "opacity": 1,
+              "y": 190,
+              "f": 160
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 178,
+          "y1": 172,
+          "x2": 92,
+          "y2": 210,
+          "color": "y",
+          "keys": [
+            {
+              "p": 0,
+              "f": 166
+            },
+            {
+              "p": 1,
+              "f": 193
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 1374,
+          "volume": 0.15
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 1463,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "from": 1497,
+      "dur": 120,
+      "bg": "episodes/robot-spy-animals/assets/bg_meadow.png",
+      "objects": [],
+      "sfx": []
+    }
+  ],
+  "lines": [
+    {
+      "scene": "hook",
+      "from": 3,
+      "dur": 93,
+      "text": "동물 세계에도\n스파이가 있다고?",
+      "hl": [
+        "스파이"
+      ],
+      "audio": "episodes/robot-spy-animals/audio/hook_0.mp3",
+      "speechDur": 83
+    },
+    {
+      "scene": "basics",
+      "from": 110,
+      "dur": 187,
+      "text": "과학 시간에 동물을\n관찰하는 법을 배웠죠?",
+      "hl": [
+        "관찰"
+      ],
+      "audio": "episodes/robot-spy-animals/audio/basics_0.mp3",
+      "speechDur": 99
+    },
+    {
+      "scene": "twist",
+      "from": 310,
+      "dur": 115,
+      "text": "그런데 야생동물은\n사람이 다가가면 놀라요.",
+      "hl": [
+        "놀라요"
+      ],
+      "audio": "episodes/robot-spy-animals/audio/twist_0.mp3",
+      "speechDur": 107
+    },
+    {
+      "scene": "twist",
+      "from": 425,
+      "dur": 112,
+      "text": "그럼 어떻게 가까이서\n볼 수 있을까요?",
+      "hl": [
+        "가까이서"
+      ],
+      "audio": "episodes/robot-spy-animals/audio/twist_1.mp3",
+      "speechDur": 94
+    },
+    {
+      "scene": "explain",
+      "from": 550,
+      "dur": 106,
+      "text": "답은 동물처럼 생긴\n스파이 로봇이에요.",
+      "hl": [
+        "스파이 로봇"
+      ],
+      "audio": "episodes/robot-spy-animals/audio/explain_0.mp3",
+      "speechDur": 98
+    },
+    {
+      "scene": "explain",
+      "from": 656,
+      "dur": 92,
+      "text": "카메라는 로봇의\n눈 속에 숨겨요.",
+      "hl": [
+        "눈 속"
+      ],
+      "audio": "episodes/robot-spy-animals/audio/explain_1.mp3",
+      "speechDur": 85
+    },
+    {
+      "scene": "explain",
+      "from": 748,
+      "dur": 107,
+      "text": "겁주지 않게\n아기 고릴라로 만들기도 해요.",
+      "hl": [
+        "아기 고릴라"
+      ],
+      "audio": "episodes/robot-spy-animals/audio/explain_2.mp3",
+      "speechDur": 99
+    },
+    {
+      "scene": "explain",
+      "from": 855,
+      "dur": 123,
+      "text": "원숭이 무리는 아기 원숭이\n로봇을 받아들였어요.",
+      "hl": [
+        "받아들였어요"
+      ],
+      "audio": "episodes/robot-spy-animals/audio/explain_3.mp3",
+      "speechDur": 115
+    },
+    {
+      "scene": "explain",
+      "from": 978,
+      "dur": 130,
+      "text": "로봇이 떨어지자 원숭이들은\n슬퍼하는 것처럼 보였어요.",
+      "hl": [
+        "슬퍼하는 것처럼"
+      ],
+      "audio": "episodes/robot-spy-animals/audio/explain_4.mp3",
+      "speechDur": 122
+    },
+    {
+      "scene": "explain",
+      "from": 1108,
+      "dur": 156,
+      "text": "과학자도 써요. 킹펭귄은\n로봇차에 덜 놀랐어요.",
+      "hl": [
+        "덜 놀랐어요"
+      ],
+      "audio": "episodes/robot-spy-animals/audio/explain_5.mp3",
+      "speechDur": 146
+    },
+    {
+      "scene": "answer",
+      "from": 1278,
+      "dur": 123,
+      "text": "스파이 로봇은 동물을\n덜 놀라게 하며 관찰해요.",
+      "hl": [
+        "덜 놀라게"
+      ],
+      "audio": "episodes/robot-spy-animals/audio/answer_0.mp3",
+      "speechDur": 116
+    },
+    {
+      "scene": "answer",
+      "from": 1401,
+      "dur": 93,
+      "text": "로봇은 사람이\n멀리서 조종해요.",
+      "hl": [
+        "사람이"
+      ],
+      "audio": "episodes/robot-spy-animals/audio/answer_1.mp3",
+      "speechDur": 82
+    },
+    {
+      "scene": "ending",
+      "from": 1527,
+      "dur": 87,
+      "text": "오늘도 교과서 너머로!",
+      "hl": [],
+      "audio": "episodes/robot-spy-animals/audio/ending_0.mp3",
+      "speechDur": 69
+    }
+  ]
+}
