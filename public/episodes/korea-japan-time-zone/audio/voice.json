@@ -1,0 +1,73 @@
+{
+  "voice": "ko-KR-SunHiNeural",
+  "rate": "+12%",
+  "engine": "edge-tts",
+  "clips": {
+    "hook_0": {
+      "file": "hook_0.mp3",
+      "say": "한국과 일본은 왜 시차가 없을까요?",
+      "hash": "6a48b29fdc87",
+      "sec": 3.12
+    },
+    "basics_0": {
+      "file": "basics_0.mp3",
+      "say": "지구는 한 시간에 십오 도씩 돌아서 경도 십오 도마다 한 시간 차이 나요.",
+      "hash": "b23e2eece3a0",
+      "sec": 5.088
+    },
+    "twist_0": {
+      "file": "twist_0.mp3",
+      "say": "그런데 서울은 동경 약 백이십칠 도에 있어요.",
+      "hash": "33729dafb0ac",
+      "sec": 3.744
+    },
+    "twist_1": {
+      "file": "twist_1.mp3",
+      "say": "그럼 왜 일본과 시계가 같을까요?",
+      "hash": "2fe77ff59388",
+      "sec": 3.096
+    },
+    "explain_0": {
+      "file": "explain_0.mp3",
+      "say": "두 나라 모두 동경 백삼십오 도를 기준으로 시간을 정해요.",
+      "hash": "35d2f38cf961",
+      "sec": 4.224
+    },
+    "explain_1": {
+      "file": "explain_1.mp3",
+      "say": "서울은 시계가 해보다 약 삼십 분 빨라요.",
+      "hash": "51178ffce78e",
+      "sec": 3.336
+    },
+    "explain_2": {
+      "file": "explain_2.mp3",
+      "say": "한국도 천구백팔 년엔 백이십칠 도 삼십 분 기준이었어요.",
+      "hash": "142aef81b018",
+      "sec": 4.728
+    },
+    "explain_3": {
+      "file": "explain_3.mp3",
+      "say": "천구백십이 년엔 일제가 백삼십오 도로 바꿨고, 광복 뒤엔 다시 되돌렸어요.",
+      "hash": "f16c2598016a",
+      "sec": 5.88
+    },
+    "answer_0": {
+      "file": "answer_0.mp3",
+      "say": "천구백육십일 년엔 한 시간 단위에 맞춰 백삼십오 도로 정했어요.",
+      "hash": "d0e7ea819a00",
+      "sec": 4.872
+    },
+    "answer_1": {
+      "file": "answer_1.mp3",
+      "say": "지금은 두 나라가 같은 시간대를 각자 법으로 쓰는 거예요.",
+      "hash": "42feec63f217",
+      "sec": 4.344
+    },
+    "ending_0": {
+      "file": "ending_0.mp3",
+      "say": "오늘도 교과서 너머로!",
+      "hash": "75f7610d2579",
+      "sec": 2.304
+    }
+  }
+}

@@ -1,0 +1,2141 @@
+{
+  "episode": "korea-japan-time-zone",
+  "fps": 30,
+  "durationInFrames": 1568,
+  "knowledge": "한국과 일본은 같은 동경 135도\n기준 시간을 각자 법으로 쓴다",
+  "topic": "한국과 일본은 왜 시차가 없을까?",
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "dur": 110,
+      "bg": "episodes/korea-japan-time-zone/assets/bg_night.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/korea-japan-time-zone/assets/clock_0900.png",
+          "x": 75,
+          "y": 120,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 39
+            },
+            {
+              "opacity": 0,
+              "f": 41
+            }
+          ],
+          "scale": 2
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-japan-time-zone/assets/clock_0905.png",
+          "x": 75,
+          "y": 120,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 39
+            },
+            {
+              "opacity": 1,
+              "f": 41
+            }
+          ],
+          "scale": 2
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-japan-time-zone/assets/clock_0900.png",
+          "x": 195,
+          "y": 120,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 39
+            },
+            {
+              "opacity": 0,
+              "f": 41
+            }
+          ],
+          "scale": 2
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-japan-time-zone/assets/clock_0905.png",
+          "x": 195,
+          "y": 120,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 39
+            },
+            {
+              "opacity": 1,
+              "f": 41
+            }
+          ],
+          "scale": 2
+        },
+        {
+          "type": "text",
+          "text": "서울",
+          "x": 75,
+          "y": 166,
+          "size": 12,
+          "color": "W",
+          "keys": []
+        },
+        {
+          "type": "text",
+          "text": "도쿄",
+          "x": 195,
+          "y": 166,
+          "size": 12,
+          "color": "W",
+          "keys": []
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 135,
+          "y": 238,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 135,
+          "y": 200,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 78
+            },
+            {
+              "scale": 3,
+              "f": 84
+            },
+            {
+              "scale": 2,
+              "f": 88
+            }
+          ],
+          "loop": "float"
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 78,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "basics",
+      "from": 110,
+      "dur": 190,
+      "bg": "episodes/korea-japan-time-zone/assets/bg_space.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/korea-japan-time-zone/assets/globe_0.png",
+          "x": 135,
+          "y": 150,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 2
+            },
+            {
+              "opacity": 1,
+              "f": 11
+            },
+            {
+              "opacity": 0,
+              "f": 14
+            },
+            {
+              "opacity": 0,
+              "f": 23
+            },
+            {
+              "opacity": 0,
+              "f": 26
+            },
+            {
+              "opacity": 0,
+              "f": 35
+            },
+            {
+              "opacity": 1,
+              "f": 38
+            },
+            {
+              "opacity": 1,
+              "f": 47
+            },
+            {
+              "opacity": 0,
+              "f": 50
+            },
+            {
+              "opacity": 0,
+              "f": 59
+            },
+            {
+              "opacity": 0,
+              "f": 62
+            },
+            {
+              "opacity": 0,
+              "f": 71
+            },
+            {
+              "opacity": 1,
+              "f": 74
+            }
+          ],
+          "scale": 2
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-japan-time-zone/assets/globe_1.png",
+          "x": 135,
+          "y": 150,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 2
+            },
+            {
+              "opacity": 0,
+              "f": 11
+            },
+            {
+              "opacity": 1,
+              "f": 14
+            },
+            {
+              "opacity": 1,
+              "f": 23
+            },
+            {
+              "opacity": 0,
+              "f": 26
+            },
+            {
+              "opacity": 0,
+              "f": 35
+            },
+            {
+              "opacity": 0,
+              "f": 38
+            },
+            {
+              "opacity": 0,
+              "f": 47
+            },
+            {
+              "opacity": 1,
+              "f": 50
+            },
+            {
+              "opacity": 1,
+              "f": 59
+            },
+            {
+              "opacity": 0,
+              "f": 62
+            },
+            {
+              "opacity": 0,
+              "f": 71
+            },
+            {
+              "opacity": 0,
+              "f": 74
+            }
+          ],
+          "scale": 2
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-japan-time-zone/assets/globe_2.png",
+          "x": 135,
+          "y": 150,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 2
+            },
+            {
+              "opacity": 0,
+              "f": 11
+            },
+            {
+              "opacity": 0,
+              "f": 14
+            },
+            {
+              "opacity": 0,
+              "f": 23
+            },
+            {
+              "opacity": 1,
+              "f": 26
+            },
+            {
+              "opacity": 1,
+              "f": 35
+            },
+            {
+              "opacity": 0,
+              "f": 38
+            },
+            {
+              "opacity": 0,
+              "f": 47
+            },
+            {
+              "opacity": 0,
+              "f": 50
+            },
+            {
+              "opacity": 0,
+              "f": 59
+            },
+            {
+              "opacity": 1,
+              "f": 62
+            },
+            {
+              "opacity": 1,
+              "f": 71
+            },
+            {
+              "opacity": 0,
+              "f": 74
+            }
+          ],
+          "scale": 2
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-japan-time-zone/assets/globe_band.png",
+          "x": 135,
+          "y": 150,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 89
+            },
+            {
+              "opacity": 1,
+              "f": 93
+            }
+          ],
+          "scale": 2
+        },
+        {
+          "type": "text",
+          "text": "15° = 1시간",
+          "x": 135,
+          "y": 252,
+          "size": 16,
+          "color": "y",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 95
+            },
+            {
+              "scale": 1.3,
+              "f": 101
+            },
+            {
+              "scale": 1,
+              "f": 105
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "사회 시간에 본 경선",
+          "x": 135,
+          "y": 54,
+          "size": 9,
+          "color": "w",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 131
+            },
+            {
+              "opacity": 1,
+              "f": 136
+            }
+          ]
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "id": "twist",
+      "from": 300,
+      "dur": 240,
+      "bg": "episodes/korea-japan-time-zone/assets/bg_map.png",
+      "objects": [
+        {
+          "type": "line",
+          "x1": 70,
+          "y1": 60,
+          "x2": 70,
+          "y2": 200,
+          "color": "W",
+          "width": 2,
+          "keys": [
+            {
+              "p": 0,
+              "f": 58
+            },
+            {
+              "p": 1,
+              "f": 79
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "약 127°",
+          "x": 70,
+          "y": 51,
+          "size": 10,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 67
+            },
+            {
+              "opacity": 1,
+              "f": 71
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 150,
+          "y1": 60,
+          "x2": 150,
+          "y2": 200,
+          "color": "W",
+          "width": 2,
+          "keys": [
+            {
+              "p": 0,
+              "f": 97
+            },
+            {
+              "p": 1,
+              "f": 118
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "135°",
+          "x": 150,
+          "y": 51,
+          "size": 10,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 106
+            },
+            {
+              "opacity": 1,
+              "f": 110
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-japan-time-zone/assets/dot_red.png",
+          "x": 70,
+          "y": 130,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 34
+            },
+            {
+              "opacity": 1,
+              "f": 38
+            }
+          ],
+          "scale": 2,
+          "loop": "twinkle"
+        },
+        {
+          "type": "text",
+          "text": "서울",
+          "x": 48,
+          "y": 130,
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 34
+            },
+            {
+              "opacity": 1,
+              "f": 38
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-japan-time-zone/assets/arrow_lr.png",
+          "x": 110,
+          "y": 208,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 133
+            },
+            {
+              "opacity": 1,
+              "f": 138
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "8°",
+          "x": 110,
+          "y": 220,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 136
+            },
+            {
+              "opacity": 1,
+              "f": 140
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-japan-time-zone/assets/clock_0900.png",
+          "x": 72,
+          "y": 250,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 160
+            },
+            {
+              "opacity": 1,
+              "f": 164
+            }
+          ],
+          "scale": 2
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-japan-time-zone/assets/clock_0900.png",
+          "x": 198,
+          "y": 250,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 160
+            },
+            {
+              "opacity": 1,
+              "f": 164
+            }
+          ],
+          "scale": 2
+        },
+        {
+          "type": "text",
+          "text": "서울",
+          "x": 72,
+          "y": 291,
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 160
+            },
+            {
+              "opacity": 1,
+              "f": 164
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "도쿄",
+          "x": 198,
+          "y": 291,
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 160
+            },
+            {
+              "opacity": 1,
+              "f": 164
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 135,
+          "y": 262,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 130
+            },
+            {
+              "opacity": 1,
+              "f": 134
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 135,
+          "y": 226,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 204
+            },
+            {
+              "scale": 3,
+              "f": 208
+            },
+            {
+              "scale": 2,
+              "f": 211
+            },
+            {
+              "scale": 3,
+              "f": 216
+            },
+            {
+              "scale": 2,
+              "f": 219
+            }
+          ],
+          "loop": "float"
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 504,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 511,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "explain",
+      "from": 540,
+      "dur": 600,
+      "bg": "episodes/korea-japan-time-zone/assets/bg_map.png",
+      "objects": [
+        {
+          "type": "line",
+          "x1": 150,
+          "y1": 60,
+          "x2": 150,
+          "y2": 200,
+          "color": "W",
+          "width": 2,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 19
+            },
+            {
+              "opacity": 1,
+              "f": 52
+            },
+            {
+              "opacity": 0,
+              "f": 58
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 150,
+          "y1": 60,
+          "x2": 150,
+          "y2": 200,
+          "color": "y",
+          "width": 4,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 0
+            },
+            {
+              "p": 0,
+              "f": 34
+            },
+            {
+              "p": 1,
+              "f": 58
+            },
+            {
+              "opacity": 1,
+              "f": 312
+            },
+            {
+              "opacity": 0,
+              "f": 321
+            },
+            {
+              "opacity": 0,
+              "f": 374
+            },
+            {
+              "opacity": 1,
+              "f": 382
+            },
+            {
+              "opacity": 1,
+              "f": 492
+            },
+            {
+              "opacity": 0,
+              "f": 501
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "기준선 135°",
+          "x": 150,
+          "y": 51,
+          "size": 10,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 312
+            },
+            {
+              "opacity": 0,
+              "f": 321
+            },
+            {
+              "opacity": 0,
+              "f": 374
+            },
+            {
+              "opacity": 1,
+              "f": 382
+            },
+            {
+              "opacity": 1,
+              "f": 492
+            },
+            {
+              "opacity": 0,
+              "f": 501
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 75,
+          "y1": 60,
+          "x2": 75,
+          "y2": 200,
+          "color": "y",
+          "width": 4,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 0
+            },
+            {
+              "opacity": 0,
+              "f": 312
+            },
+            {
+              "opacity": 1,
+              "f": 321
+            },
+            {
+              "opacity": 1,
+              "f": 374
+            },
+            {
+              "opacity": 0,
+              "f": 382
+            },
+            {
+              "opacity": 0,
+              "f": 492
+            },
+            {
+              "opacity": 1,
+              "f": 501
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "127°30′",
+          "x": 75,
+          "y": 51,
+          "size": 10,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 0
+            },
+            {
+              "opacity": 0,
+              "f": 312
+            },
+            {
+              "opacity": 1,
+              "f": 321
+            },
+            {
+              "opacity": 1,
+              "f": 374
+            },
+            {
+              "opacity": 0,
+              "f": 382
+            },
+            {
+              "opacity": 0,
+              "f": 492
+            },
+            {
+              "opacity": 1,
+              "f": 501
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-japan-time-zone/assets/dot_red.png",
+          "x": 70,
+          "y": 130,
+          "keys": [],
+          "scale": 2,
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-japan-time-zone/assets/arrow_r.png",
+          "x": 128,
+          "y": 150,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 64
+            },
+            {
+              "opacity": 1,
+              "f": 70
+            },
+            {
+              "opacity": 1,
+              "f": 137
+            },
+            {
+              "opacity": 0,
+              "f": 145
+            }
+          ],
+          "scale": 2,
+          "rot": 180
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-japan-time-zone/assets/arrow_r.png",
+          "x": 172,
+          "y": 150,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 64
+            },
+            {
+              "opacity": 1,
+              "f": 70
+            },
+            {
+              "opacity": 1,
+              "f": 137
+            },
+            {
+              "opacity": 0,
+              "f": 145
+            }
+          ],
+          "scale": 2
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-japan-time-zone/assets/plate.png",
+          "x": 225,
+          "y": 78,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 88
+            },
+            {
+              "opacity": 1,
+              "f": 94
+            },
+            {
+              "opacity": 1,
+              "f": 137
+            },
+            {
+              "opacity": 0,
+              "f": 145
+            }
+          ],
+          "scale": 1
+        },
+        {
+          "type": "text",
+          "text": "UTC+9",
+          "x": 225,
+          "y": 78,
+          "size": 10,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 88
+            },
+            {
+              "opacity": 1,
+              "f": 94
+            },
+            {
+              "opacity": 1,
+              "f": 137
+            },
+            {
+              "opacity": 0,
+              "f": 145
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 40,
+          "y": 250,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 137
+            },
+            {
+              "opacity": 0,
+              "f": 145
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-japan-time-zone/assets/bg_seoul.png",
+          "x": 135,
+          "y": 240,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 137
+            },
+            {
+              "opacity": 1,
+              "f": 145
+            },
+            {
+              "opacity": 1,
+              "f": 223
+            },
+            {
+              "opacity": 0,
+              "f": 231
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-japan-time-zone/assets/sun_path.png",
+          "x": 135,
+          "y": 150,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 142
+            },
+            {
+              "opacity": 1,
+              "f": 151
+            },
+            {
+              "opacity": 1,
+              "f": 223
+            },
+            {
+              "opacity": 0,
+              "f": 231
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-japan-time-zone/assets/sun.png",
+          "x": 45,
+          "y": 192,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 142
+            },
+            {
+              "x": 45,
+              "y": 192,
+              "f": 145
+            },
+            {
+              "opacity": 1,
+              "f": 151
+            },
+            {
+              "x": 72,
+              "y": 128,
+              "f": 169
+            },
+            {
+              "x": 135,
+              "y": 108,
+              "f": 193
+            },
+            {
+              "opacity": 1,
+              "f": 223
+            },
+            {
+              "opacity": 0,
+              "f": 231
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "정남",
+          "x": 135,
+          "y": 80,
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 193
+            },
+            {
+              "opacity": 1,
+              "f": 197
+            },
+            {
+              "opacity": 1,
+              "f": 223
+            },
+            {
+              "opacity": 0,
+              "f": 231
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-japan-time-zone/assets/clock_1230.png",
+          "x": 215,
+          "y": 236,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 193
+            },
+            {
+              "scale": 2.5,
+              "f": 199
+            },
+            {
+              "scale": 2,
+              "f": 203
+            },
+            {
+              "opacity": 1,
+              "f": 223
+            },
+            {
+              "opacity": 0,
+              "f": 231
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "약 12:30",
+          "x": 215,
+          "y": 276,
+          "size": 10,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 196
+            },
+            {
+              "opacity": 1,
+              "f": 201
+            },
+            {
+              "opacity": 1,
+              "f": 223
+            },
+            {
+              "opacity": 0,
+              "f": 231
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "8° × 4분 = 약 30분",
+          "x": 135,
+          "y": 162,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 202
+            },
+            {
+              "opacity": 1,
+              "f": 206
+            },
+            {
+              "opacity": 1,
+              "f": 223
+            },
+            {
+              "opacity": 0,
+              "f": 231
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-japan-time-zone/assets/cell_off.png",
+          "x": 40,
+          "y": 276,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 225
+            },
+            {
+              "opacity": 1,
+              "f": 229
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-japan-time-zone/assets/cell_on.png",
+          "x": 40,
+          "y": 276,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 282
+            },
+            {
+              "opacity": 1,
+              "f": 286
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1908\n127°30′",
+          "x": 40,
+          "y": 276,
+          "size": 8,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 225
+            },
+            {
+              "opacity": 1,
+              "f": 229
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-japan-time-zone/assets/cell_off.png",
+          "x": 100,
+          "y": 276,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 227
+            },
+            {
+              "opacity": 1,
+              "f": 231
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-japan-time-zone/assets/cell_on.png",
+          "x": 100,
+          "y": 276,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 374
+            },
+            {
+              "opacity": 1,
+              "f": 378
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1912\n135°",
+          "x": 100,
+          "y": 276,
+          "size": 8,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 227
+            },
+            {
+              "opacity": 1,
+              "f": 231
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-japan-time-zone/assets/cell_off.png",
+          "x": 160,
+          "y": 276,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 229
+            },
+            {
+              "opacity": 1,
+              "f": 234
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-japan-time-zone/assets/cell_on.png",
+          "x": 160,
+          "y": 276,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 492
+            },
+            {
+              "opacity": 1,
+              "f": 496
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1954\n127°30′",
+          "x": 160,
+          "y": 276,
+          "size": 8,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 229
+            },
+            {
+              "opacity": 1,
+              "f": 234
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-japan-time-zone/assets/cell_off.png",
+          "x": 220,
+          "y": 276,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 232
+            },
+            {
+              "opacity": 1,
+              "f": 236
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1961\n135°",
+          "x": 220,
+          "y": 276,
+          "size": 8,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 232
+            },
+            {
+              "opacity": 1,
+              "f": 236
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "walk",
+          "x": 40,
+          "y": 240,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 225
+            },
+            {
+              "opacity": 1,
+              "f": 231
+            },
+            {
+              "x": 40,
+              "f": 252
+            },
+            {
+              "x": 40,
+              "f": 374
+            },
+            {
+              "x": 100,
+              "f": 392
+            },
+            {
+              "x": 100,
+              "f": 492
+            },
+            {
+              "x": 160,
+              "f": 510
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 765,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 914,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "from": 1140,
+      "dur": 308,
+      "bg": "episodes/korea-japan-time-zone/assets/bg_map.png",
+      "objects": [
+        {
+          "type": "line",
+          "x1": 75,
+          "y1": 60,
+          "x2": 75,
+          "y2": 200,
+          "color": "y",
+          "width": 4,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 25
+            },
+            {
+              "opacity": 0,
+              "f": 34
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "127°30′",
+          "x": 75,
+          "y": 51,
+          "size": 10,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 25
+            },
+            {
+              "opacity": 0,
+              "f": 34
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 150,
+          "y1": 60,
+          "x2": 150,
+          "y2": 200,
+          "color": "y",
+          "width": 4,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 25
+            },
+            {
+              "opacity": 1,
+              "f": 34
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "기준선 135°",
+          "x": 150,
+          "y": 51,
+          "size": 10,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 25
+            },
+            {
+              "opacity": 1,
+              "f": 34
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-japan-time-zone/assets/dot_red.png",
+          "x": 70,
+          "y": 130,
+          "keys": [],
+          "scale": 2,
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-japan-time-zone/assets/tz_bands.png",
+          "x": 210,
+          "y": 136,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 64
+            },
+            {
+              "opacity": 0.95,
+              "f": 70
+            },
+            {
+              "opacity": 0.95,
+              "f": 161
+            },
+            {
+              "opacity": 0,
+              "f": 170
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1시간 단위",
+          "x": 210,
+          "y": 72,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 64
+            },
+            {
+              "opacity": 1,
+              "f": 70
+            },
+            {
+              "opacity": 1,
+              "f": 161
+            },
+            {
+              "opacity": 0,
+              "f": 170
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-japan-time-zone/assets/cell_off.png",
+          "x": 40,
+          "y": 276,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 97
+            },
+            {
+              "opacity": 0,
+              "f": 106
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-japan-time-zone/assets/cell_on.png",
+          "x": 40,
+          "y": 276,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 97
+            },
+            {
+              "opacity": 0,
+              "f": 106
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1908\n127°30′",
+          "x": 40,
+          "y": 276,
+          "size": 8,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 97
+            },
+            {
+              "opacity": 0,
+              "f": 106
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-japan-time-zone/assets/cell_off.png",
+          "x": 100,
+          "y": 276,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 97
+            },
+            {
+              "opacity": 0,
+              "f": 106
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-japan-time-zone/assets/cell_on.png",
+          "x": 100,
+          "y": 276,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 97
+            },
+            {
+              "opacity": 0,
+              "f": 106
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1912\n135°",
+          "x": 100,
+          "y": 276,
+          "size": 8,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 97
+            },
+            {
+              "opacity": 0,
+              "f": 106
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-japan-time-zone/assets/cell_off.png",
+          "x": 160,
+          "y": 276,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 97
+            },
+            {
+              "opacity": 0,
+              "f": 106
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-japan-time-zone/assets/cell_on.png",
+          "x": 160,
+          "y": 276,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 97
+            },
+            {
+              "opacity": 0,
+              "f": 106
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1954\n127°30′",
+          "x": 160,
+          "y": 276,
+          "size": 8,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 97
+            },
+            {
+              "opacity": 0,
+              "f": 106
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-japan-time-zone/assets/cell_off.png",
+          "x": 220,
+          "y": 276,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 97
+            },
+            {
+              "opacity": 0,
+              "f": 106
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-japan-time-zone/assets/cell_on.png",
+          "x": 220,
+          "y": 276,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 19
+            },
+            {
+              "opacity": 1,
+              "f": 24
+            },
+            {
+              "opacity": 1,
+              "f": 97
+            },
+            {
+              "opacity": 0,
+              "f": 106
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1961\n135°",
+          "x": 220,
+          "y": 276,
+          "size": 8,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 97
+            },
+            {
+              "opacity": 0,
+              "f": 106
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "walk",
+          "x": 160,
+          "y": 240,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 160,
+              "f": 10
+            },
+            {
+              "x": 220,
+              "f": 28
+            },
+            {
+              "opacity": 1,
+              "f": 97
+            },
+            {
+              "opacity": 0,
+              "f": 106
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-japan-time-zone/assets/doc.png",
+          "x": 40,
+          "y": 168,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 194
+            },
+            {
+              "scale": 2.5,
+              "f": 200
+            },
+            {
+              "scale": 2,
+              "f": 204
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "한국 법",
+          "x": 40,
+          "y": 194,
+          "size": 10,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 197
+            },
+            {
+              "opacity": 1,
+              "f": 202
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-japan-time-zone/assets/doc.png",
+          "x": 220,
+          "y": 150,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 212
+            },
+            {
+              "scale": 2.5,
+              "f": 218
+            },
+            {
+              "scale": 2,
+              "f": 222
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "일본 법",
+          "x": 220,
+          "y": 176,
+          "size": 10,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 215
+            },
+            {
+              "opacity": 1,
+              "f": 220
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-japan-time-zone/assets/clock_0830.png",
+          "x": 72,
+          "y": 250,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 103
+            },
+            {
+              "opacity": 1,
+              "f": 109
+            },
+            {
+              "opacity": 1,
+              "f": 133
+            },
+            {
+              "opacity": 0,
+              "f": 135
+            }
+          ],
+          "scale": 2
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-japan-time-zone/assets/clock_0900.png",
+          "x": 72,
+          "y": 250,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 133
+            },
+            {
+              "opacity": 1,
+              "f": 135
+            }
+          ],
+          "scale": 2
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/korea-japan-time-zone/assets/clock_0900.png",
+          "x": 198,
+          "y": 250,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 103
+            },
+            {
+              "opacity": 1,
+              "f": 109
+            }
+          ],
+          "scale": 2
+        },
+        {
+          "type": "text",
+          "text": "서울",
+          "x": 72,
+          "y": 291,
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 103
+            },
+            {
+              "opacity": 1,
+              "f": 109
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "도쿄",
+          "x": 198,
+          "y": 291,
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 103
+            },
+            {
+              "opacity": 1,
+              "f": 109
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 135,
+          "y": 262,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 103
+            },
+            {
+              "opacity": 1,
+              "f": 109
+            },
+            {
+              "opacity": 1,
+              "f": 272
+            },
+            {
+              "opacity": 0,
+              "f": 274
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "cheer",
+          "x": 135,
+          "y": 262,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 272
+            },
+            {
+              "opacity": 1,
+              "f": 274
+            }
+          ],
+          "loop": "bob"
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 1275,
+          "volume": 0.15
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "from": 1448,
+      "dur": 120,
+      "bg": "episodes/korea-japan-time-zone/assets/bg_space.png",
+      "objects": [],
+      "sfx": []
+    }
+  ],
+  "lines": [
+    {
+      "scene": "hook",
+      "from": 3,
+      "dur": 104,
+      "text": "한국과 일본은\n왜 시차가 없을까요?",
+      "hl": [
+        "시차"
+      ],
+      "audio": "episodes/korea-japan-time-zone/audio/hook_0.mp3",
+      "speechDur": 94
+    },
+    {
+      "scene": "basics",
+      "from": 121,
+      "dur": 176,
+      "text": "지구는 1시간에 15도씩 돌아서\n경도 15도마다 1시간 차이 나요.",
+      "hl": [
+        "15도마다 1시간"
+      ],
+      "audio": "episodes/korea-japan-time-zone/audio/basics_0.mp3",
+      "speechDur": 153
+    },
+    {
+      "scene": "twist",
+      "from": 310,
+      "dur": 120,
+      "text": "그런데 서울은\n동경 약 127도에 있어요.",
+      "hl": [
+        "약 127도"
+      ],
+      "audio": "episodes/korea-japan-time-zone/audio/twist_0.mp3",
+      "speechDur": 112
+    },
+    {
+      "scene": "twist",
+      "from": 430,
+      "dur": 107,
+      "text": "그럼 왜 일본과\n시계가 같을까요?",
+      "hl": [
+        "시계가 같을까요"
+      ],
+      "audio": "episodes/korea-japan-time-zone/audio/twist_1.mp3",
+      "speechDur": 93
+    },
+    {
+      "scene": "explain",
+      "from": 550,
+      "dur": 135,
+      "text": "두 나라 모두 동경 135도를\n기준으로 시간을 정해요.",
+      "hl": [
+        "동경 135도"
+      ],
+      "audio": "episodes/korea-japan-time-zone/audio/explain_0.mp3",
+      "speechDur": 127
+    },
+    {
+      "scene": "explain",
+      "from": 685,
+      "dur": 107,
+      "text": "서울은 시계가 해보다\n약 30분 빨라요.",
+      "hl": [
+        "약 30분"
+      ],
+      "audio": "episodes/korea-japan-time-zone/audio/explain_1.mp3",
+      "speechDur": 100
+    },
+    {
+      "scene": "explain",
+      "from": 792,
+      "dur": 150,
+      "text": "한국도 1908년엔\n127도 30분 기준이었어요.",
+      "hl": [
+        "127도 30분"
+      ],
+      "audio": "episodes/korea-japan-time-zone/audio/explain_2.mp3",
+      "speechDur": 142
+    },
+    {
+      "scene": "explain",
+      "from": 942,
+      "dur": 195,
+      "text": "1912년엔 일제가 135도로,\n광복 뒤엔 다시 되돌렸어요.",
+      "hl": [
+        "1912년",
+        "광복 뒤"
+      ],
+      "audio": "episodes/korea-japan-time-zone/audio/explain_3.mp3",
+      "speechDur": 176
+    },
+    {
+      "scene": "answer",
+      "from": 1150,
+      "dur": 154,
+      "text": "1961년엔 1시간 단위에 맞춰\n135도로 정했어요.",
+      "hl": [
+        "1961년",
+        "1시간 단위"
+      ],
+      "audio": "episodes/korea-japan-time-zone/audio/answer_0.mp3",
+      "speechDur": 146
+    },
+    {
+      "scene": "answer",
+      "from": 1304,
+      "dur": 141,
+      "text": "지금은 두 나라가 같은 시간대를\n각자 법으로 쓰는 거예요.",
+      "hl": [
+        "각자 법으로"
+      ],
+      "audio": "episodes/korea-japan-time-zone/audio/answer_1.mp3",
+      "speechDur": 130
+    },
+    {
+      "scene": "ending",
+      "from": 1478,
+      "dur": 87,
+      "text": "오늘도 교과서 너머로!",
+      "hl": [],
+      "audio": "episodes/korea-japan-time-zone/audio/ending_0.mp3",
+      "speechDur": 69
+    }
+  ]
+}

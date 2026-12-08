@@ -1,0 +1,13 @@
+{
+  "bg": "assets/bg_map.png",
+  "dim": 100,
+  "sprites": [
+    {"src": "assets/clock_0900.png", "x": 58, "y": 300, "scale": 3},
+    {"src": "assets/clock_0900.png", "x": 212, "y": 300, "scale": 3},
+    {"src": "brand/hero_idle.png", "x": 135, "y": 330, "scale": 4}
+  ],
+  "title": ["한국과 일본은", "왜 시차가", "없을까?"],
+  "highlight": ["시차"],
+  "title_y": 76,
+  "size": 36
+}
