@@ -1,0 +1,85 @@
+{
+  "voice": "ko-KR-SunHiNeural",
+  "rate": "+12%",
+  "engine": "edge-tts",
+  "clips": {
+    "hook_0": {
+      "file": "hook_0.mp3",
+      "say": "한옥은 에어컨 없이 어떻게 여름을 났을까요?",
+      "hash": "6d6ac466cfd7",
+      "sec": 3.48
+    },
+    "basics_0": {
+      "file": "basics_0.mp3",
+      "say": "과학 시간에 배웠죠? 여름엔 해가 높이 떠요.",
+      "hash": "8c80d025ebc6",
+      "sec": 4.368
+    },
+    "basics_1": {
+      "file": "basics_1.mp3",
+      "say": "겨울엔 해가 훨씬 낮게 뜨고요.",
+      "hash": "450060ce5145",
+      "sec": 2.784
+    },
+    "twist_0": {
+      "file": "twist_0.mp3",
+      "say": "그런데 한옥 지붕 끝은 왜 이렇게 길게 나왔을까요?",
+      "hash": "2c658945e478",
+      "sec": 3.936
+    },
+    "twist_1": {
+      "file": "twist_1.mp3",
+      "say": "이 지붕 끝, 처마에 비밀이 있어요.",
+      "hash": "9793b5ea1aab",
+      "sec": 3.288
+    },
+    "explain_0": {
+      "file": "explain_0.mp3",
+      "say": "서울의 한낮 해 높이는 여름에 약 칠십육 도예요.",
+      "hash": "19e5403eeb15",
+      "sec": 3.816
+    },
+    "explain_1": {
+      "file": "explain_1.mp3",
+      "say": "겨울엔 약 이십구 도로 크게 낮아져요.",
+      "hash": "6c79851d12d2",
+      "sec": 3.24
+    },
+    "explain_2": {
+      "file": "explain_2.mp3",
+      "say": "여름 한낮엔 높은 햇빛을 처마가 위에서 가려 줘요.",
+      "hash": "08fb5c497202",
+      "sec": 3.72
+    },
+    "explain_3": {
+      "file": "explain_3.mp3",
+      "say": "겨울엔 낮은 햇빛이 방 안까지 들어와요.",
+      "hash": "2bbcd0f7ae93",
+      "sec": 3.384
+    },
+    "explain_4": {
+      "file": "explain_4.mp3",
+      "say": "처마 길이는 지역과 집마다 조금씩 달라요.",
+      "hash": "1c642f2b5cd6",
+      "sec": 3.48
+    },
+    "answer_0": {
+      "file": "answer_0.mp3",
+      "say": "처마는 여름 해는 막고 겨울 해는 들여요.",
+      "hash": "717a0846727d",
+      "sec": 3.336
+    },
+    "answer_1": {
+      "file": "answer_1.mp3",
+      "say": "에어컨처럼 시원하진 않아도 방을 덜 덥게 해 줘요.",
+      "hash": "accf18bd24f0",
+      "sec": 4.032
+    },
+    "ending_0": {
+      "file": "ending_0.mp3",
+      "say": "오늘도 교과서 너머로!",
+      "hash": "75f7610d2579",
+      "sec": 2.304
+    }
+  }
+}

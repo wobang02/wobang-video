@@ -1,0 +1,2274 @@
+{
+  "episode": "hanok-eaves-sun",
+  "fps": 30,
+  "durationInFrames": 1571,
+  "knowledge": "처마는 높은 여름 해는 가리고\n낮은 겨울 해는 방 안에 들인다",
+  "topic": "한옥에는 에어컨 없이도 시원해지는 비밀이 있다?",
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "dur": 121,
+      "bg": "episodes/hanok-eaves-sun/assets/bg_summer.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/hanok.png",
+          "x": 135,
+          "y": 240,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/hanok_eave.png",
+          "x": 135,
+          "y": 240,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/sun.png",
+          "x": 60,
+          "y": 70,
+          "scale": 2,
+          "loop": "pulse",
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/haze.png",
+          "x": 26,
+          "y": 204,
+          "scale": 2,
+          "loop": "float",
+          "opacity": 0.8,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/haze.png",
+          "x": 102,
+          "y": 206,
+          "scale": 2,
+          "loop": "float",
+          "opacity": 0.8,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/aircon.png",
+          "x": 170,
+          "y": 80,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 9
+            },
+            {
+              "opacity": 1,
+              "f": 18
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/x_mark.png",
+          "x": 170,
+          "y": 80,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 33
+            },
+            {
+              "scale": 3.5,
+              "f": 41
+            },
+            {
+              "scale": 3,
+              "f": 43
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 60,
+          "y": 238,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 60,
+          "y": 198,
+          "loop": "float",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 86
+            },
+            {
+              "scale": 3,
+              "f": 92
+            },
+            {
+              "scale": 2,
+              "f": 96
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 86,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "basics",
+      "from": 121,
+      "dur": 246,
+      "bg": "episodes/hanok-eaves-sun/assets/bg_summer.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/bg_winter.png",
+          "x": 135,
+          "y": 240,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 131
+            },
+            {
+              "opacity": 1,
+              "f": 140
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/path_summer.png",
+          "x": 135,
+          "y": 240,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 118
+            },
+            {
+              "opacity": 1,
+              "f": 127
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/path_winter.png",
+          "x": 135,
+          "y": 240,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 203
+            },
+            {
+              "opacity": 1,
+              "f": 212
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/sun.png",
+          "x": 0,
+          "y": 0,
+          "scale": 2,
+          "orbit": {
+            "cx": 126,
+            "cy": 266,
+            "r": 140,
+            "sec": -15.3333,
+            "start": 0.13659
+          },
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 10
+            },
+            {
+              "opacity": 1,
+              "f": 16
+            },
+            {
+              "opacity": 1,
+              "f": 124
+            },
+            {
+              "opacity": 0,
+              "f": 125
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/sun.png",
+          "x": 126,
+          "y": 126,
+          "scale": 2,
+          "loop": "pulse",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 124
+            },
+            {
+              "opacity": 1,
+              "f": 125
+            },
+            {
+              "opacity": 1,
+              "f": 149
+            },
+            {
+              "opacity": 0.35,
+              "f": 161
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "여름: 높이",
+          "x": 126,
+          "y": 98,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 100
+            },
+            {
+              "opacity": 1,
+              "scale": 1.15,
+              "f": 106
+            },
+            {
+              "scale": 1,
+              "f": 109
+            },
+            {
+              "opacity": 0.6,
+              "f": 161
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/sun.png",
+          "x": 0,
+          "y": 0,
+          "scale": 2,
+          "orbit": {
+            "cx": 38,
+            "cy": 610.2,
+            "r": 416,
+            "sec": -23.8435,
+            "start": 0.31775
+          },
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 147
+            },
+            {
+              "opacity": 1,
+              "f": 152
+            },
+            {
+              "opacity": 1,
+              "f": 214
+            },
+            {
+              "opacity": 0,
+              "f": 215
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/sun.png",
+          "x": 38,
+          "y": 194,
+          "scale": 2,
+          "loop": "pulse",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 214
+            },
+            {
+              "opacity": 1,
+              "f": 215
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "겨울: 낮게",
+          "x": 46,
+          "y": 164,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 215
+            },
+            {
+              "opacity": 1,
+              "scale": 1.15,
+              "f": 221
+            },
+            {
+              "scale": 1,
+              "f": 224
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 222,
+          "y": 238,
+          "scale": 2,
+          "keys": []
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 125,
+          "volume": 0.3
+        },
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 252,
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "from": 367,
+      "dur": 248,
+      "bg": "episodes/hanok-eaves-sun/assets/bg_summer.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/bg_summer.png",
+          "x": 135,
+          "y": 240,
+          "keys": [
+            {
+              "x": 135,
+              "y": 240,
+              "scale": 1,
+              "f": 0
+            },
+            {
+              "x": 135,
+              "y": 240,
+              "scale": 1,
+              "f": 58
+            },
+            {
+              "x": 213,
+              "y": 290,
+              "scale": 2,
+              "f": 88
+            },
+            {
+              "x": 213,
+              "y": 290,
+              "scale": 2,
+              "f": 205
+            },
+            {
+              "x": 135,
+              "y": 240,
+              "scale": 1,
+              "f": 226
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/hanok.png",
+          "x": 135,
+          "y": 240,
+          "keys": [
+            {
+              "x": 135,
+              "y": 240,
+              "scale": 1,
+              "f": 0
+            },
+            {
+              "x": 135,
+              "y": 240,
+              "scale": 1,
+              "f": 58
+            },
+            {
+              "x": 213,
+              "y": 290,
+              "scale": 2,
+              "f": 88
+            },
+            {
+              "x": 213,
+              "y": 290,
+              "scale": 2,
+              "f": 205
+            },
+            {
+              "x": 135,
+              "y": 240,
+              "scale": 1,
+              "f": 226
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/hanok_eave.png",
+          "x": 135,
+          "y": 240,
+          "keys": [
+            {
+              "x": 135,
+              "y": 240,
+              "scale": 1,
+              "f": 0
+            },
+            {
+              "x": 135,
+              "y": 240,
+              "scale": 1,
+              "f": 58
+            },
+            {
+              "x": 213,
+              "y": 290,
+              "scale": 2,
+              "f": 88
+            },
+            {
+              "x": 213,
+              "y": 290,
+              "scale": 2,
+              "f": 205
+            },
+            {
+              "x": 135,
+              "y": 240,
+              "scale": 1,
+              "f": 226
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/hanok_eave_glow.png",
+          "x": 135,
+          "y": 240,
+          "keys": [
+            {
+              "x": 135,
+              "y": 240,
+              "scale": 1,
+              "f": 0
+            },
+            {
+              "x": 135,
+              "y": 240,
+              "scale": 1,
+              "f": 58
+            },
+            {
+              "x": 213,
+              "y": 290,
+              "scale": 2,
+              "f": 88
+            },
+            {
+              "opacity": 0,
+              "f": 88
+            },
+            {
+              "opacity": 1,
+              "f": 92
+            },
+            {
+              "opacity": 0,
+              "f": 98
+            },
+            {
+              "opacity": 1,
+              "f": 104
+            },
+            {
+              "opacity": 0,
+              "f": 110
+            },
+            {
+              "opacity": 1,
+              "f": 116
+            },
+            {
+              "opacity": 0,
+              "f": 122
+            },
+            {
+              "opacity": 0,
+              "f": 151
+            },
+            {
+              "opacity": 1,
+              "f": 157
+            },
+            {
+              "x": 213,
+              "y": 290,
+              "scale": 2,
+              "f": 205
+            },
+            {
+              "opacity": 1,
+              "f": 217
+            },
+            {
+              "x": 135,
+              "y": 240,
+              "scale": 1,
+              "f": 226
+            },
+            {
+              "opacity": 0,
+              "f": 226
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 60,
+          "y": 238,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 49
+            },
+            {
+              "opacity": 0,
+              "f": 58
+            },
+            {
+              "opacity": 0,
+              "f": 223
+            },
+            {
+              "opacity": 1,
+              "f": 232
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 60,
+          "y": 198,
+          "loop": "float",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 19
+            },
+            {
+              "scale": 3,
+              "f": 25
+            },
+            {
+              "scale": 2,
+              "f": 28
+            },
+            {
+              "opacity": 1,
+              "f": 49
+            },
+            {
+              "opacity": 0,
+              "f": 58
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "처마",
+          "x": 150,
+          "y": 88,
+          "size": 18,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 164
+            },
+            {
+              "opacity": 1,
+              "scale": 1.15,
+              "f": 170
+            },
+            {
+              "scale": 1,
+              "f": 174
+            },
+            {
+              "opacity": 1,
+              "f": 199
+            },
+            {
+              "opacity": 0,
+              "f": 208
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "!",
+          "x": 60,
+          "y": 196,
+          "size": 20,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 229
+            },
+            {
+              "opacity": 1,
+              "scale": 1.15,
+              "f": 235
+            },
+            {
+              "scale": 1,
+              "f": 238
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 367,
+          "volume": 0.3
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 531,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "explain",
+      "from": 615,
+      "dur": 583,
+      "bg": "episodes/hanok-eaves-sun/assets/bg_summer.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/bg_winter.png",
+          "x": 135,
+          "y": 240,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 115
+            },
+            {
+              "opacity": 1,
+              "f": 124
+            },
+            {
+              "opacity": 1,
+              "f": 228
+            },
+            {
+              "opacity": 0,
+              "f": 237
+            },
+            {
+              "opacity": 0,
+              "f": 347
+            },
+            {
+              "opacity": 1,
+              "f": 356
+            },
+            {
+              "opacity": 1,
+              "f": 456
+            },
+            {
+              "opacity": 0,
+              "f": 465
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 228,
+          "y": 238,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 228
+            },
+            {
+              "opacity": 0,
+              "f": 237
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 160,
+          "y1": 261,
+          "x2": 24,
+          "y2": 261,
+          "color": "K",
+          "keys": [
+            {
+              "p": 0,
+              "f": 14
+            },
+            {
+              "p": 1,
+              "f": 29
+            },
+            {
+              "opacity": 1,
+              "f": 228
+            },
+            {
+              "opacity": 0,
+              "f": 237
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 160,
+          "y1": 262,
+          "x2": 129.2,
+          "y2": 138.6,
+          "color": "y",
+          "keys": [
+            {
+              "p": 0,
+              "f": 26
+            },
+            {
+              "p": 1,
+              "f": 47
+            },
+            {
+              "opacity": 1,
+              "f": 133
+            },
+            {
+              "opacity": 0.6,
+              "f": 145
+            },
+            {
+              "opacity": 0.6,
+              "f": 228
+            },
+            {
+              "opacity": 0,
+              "f": 237
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/arc_76.png",
+          "x": 160,
+          "y": 262,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 47
+            },
+            {
+              "opacity": 1,
+              "f": 56
+            },
+            {
+              "opacity": 1,
+              "f": 133
+            },
+            {
+              "opacity": 0,
+              "f": 142
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/sun.png",
+          "x": 126,
+          "y": 126,
+          "scale": 2,
+          "loop": "pulse",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 11
+            },
+            {
+              "opacity": 1,
+              "f": 20
+            },
+            {
+              "opacity": 1,
+              "f": 133
+            },
+            {
+              "opacity": 0.35,
+              "f": 145
+            },
+            {
+              "opacity": 0.35,
+              "f": 228
+            },
+            {
+              "opacity": 0,
+              "f": 237
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "76°",
+          "x": 96,
+          "y": 150,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 56
+            },
+            {
+              "opacity": 1,
+              "f": 65
+            },
+            {
+              "opacity": 1,
+              "f": 133
+            },
+            {
+              "opacity": 0.6,
+              "f": 145
+            },
+            {
+              "opacity": 0.6,
+              "f": 228
+            },
+            {
+              "opacity": 0,
+              "f": 237
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 160,
+          "y1": 262,
+          "x2": 49.4,
+          "y2": 200.3,
+          "color": "y",
+          "keys": [
+            {
+              "p": 0,
+              "f": 151
+            },
+            {
+              "p": 1,
+              "f": 172
+            },
+            {
+              "opacity": 1,
+              "f": 228
+            },
+            {
+              "opacity": 0,
+              "f": 237
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/arc_29.png",
+          "x": 160,
+          "y": 262,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 169
+            },
+            {
+              "opacity": 1,
+              "f": 178
+            },
+            {
+              "opacity": 1,
+              "f": 228
+            },
+            {
+              "opacity": 0,
+              "f": 237
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/sun.png",
+          "x": 38,
+          "y": 194,
+          "scale": 2,
+          "loop": "pulse",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 127
+            },
+            {
+              "opacity": 1,
+              "f": 136
+            },
+            {
+              "opacity": 1,
+              "f": 228
+            },
+            {
+              "opacity": 0,
+              "f": 237
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "29°",
+          "x": 84,
+          "y": 246,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 178
+            },
+            {
+              "opacity": 1,
+              "f": 187
+            },
+            {
+              "opacity": 1,
+              "f": 228
+            },
+            {
+              "opacity": 0,
+              "f": 237
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/plate_l.png",
+          "x": 135,
+          "y": 66,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 56
+            },
+            {
+              "opacity": 1,
+              "f": 65
+            },
+            {
+              "opacity": 1,
+              "f": 228
+            },
+            {
+              "opacity": 0,
+              "f": 237
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "서울 여름 한낮 약 76°",
+          "x": 135,
+          "y": 66,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 56
+            },
+            {
+              "opacity": 1,
+              "f": 65
+            },
+            {
+              "opacity": 1,
+              "f": 118
+            },
+            {
+              "opacity": 0,
+              "f": 127
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "겨울 약 29°",
+          "x": 135,
+          "y": 66,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 163
+            },
+            {
+              "opacity": 1,
+              "f": 172
+            },
+            {
+              "opacity": 1,
+              "f": 228
+            },
+            {
+              "opacity": 0,
+              "f": 237
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/hanok.png",
+          "x": 135,
+          "y": 240,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 228
+            },
+            {
+              "opacity": 1,
+              "f": 237
+            },
+            {
+              "opacity": 1,
+              "f": 456
+            },
+            {
+              "opacity": 0,
+              "f": 465
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/hanok_eave.png",
+          "x": 135,
+          "y": 240,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 228
+            },
+            {
+              "opacity": 1,
+              "f": 237
+            },
+            {
+              "opacity": 1,
+              "f": 456
+            },
+            {
+              "opacity": 0,
+              "f": 465
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/hanok_shade_summer.png",
+          "x": 135,
+          "y": 240,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 294
+            },
+            {
+              "opacity": 1,
+              "f": 303
+            },
+            {
+              "opacity": 1,
+              "f": 347
+            },
+            {
+              "opacity": 0,
+              "f": 356
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 60,
+          "y": 238,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 237
+            },
+            {
+              "opacity": 1,
+              "f": 246
+            },
+            {
+              "opacity": 1,
+              "f": 456
+            },
+            {
+              "opacity": 0,
+              "f": 465
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 70,
+          "y1": 67,
+          "x2": 96,
+          "y2": 171,
+          "color": "y",
+          "keys": [
+            {
+              "p": 0,
+              "f": 261
+            },
+            {
+              "p": 1,
+              "f": 297
+            },
+            {
+              "opacity": 1,
+              "f": 347
+            },
+            {
+              "opacity": 0,
+              "f": 356
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 96,
+          "y1": 171,
+          "x2": 119,
+          "y2": 262,
+          "color": "o",
+          "keys": [
+            {
+              "p": 0,
+              "f": 297
+            },
+            {
+              "p": 1,
+              "f": 309
+            },
+            {
+              "opacity": 1,
+              "f": 347
+            },
+            {
+              "opacity": 0,
+              "f": 356
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 70,
+          "y1": 67,
+          "x2": 118,
+          "y2": 155,
+          "color": "y",
+          "keys": [
+            {
+              "p": 0,
+              "f": 303
+            },
+            {
+              "p": 1,
+              "f": 327
+            },
+            {
+              "opacity": 1,
+              "f": 347
+            },
+            {
+              "opacity": 0,
+              "f": 356
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/sun.png",
+          "x": 70,
+          "y": 67,
+          "scale": 2,
+          "loop": "pulse",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 240
+            },
+            {
+              "opacity": 1,
+              "f": 249
+            },
+            {
+              "opacity": 1,
+              "f": 347
+            },
+            {
+              "opacity": 0,
+              "f": 356
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/x_mark.png",
+          "x": 118,
+          "y": 152,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 327
+            },
+            {
+              "scale": 1.5,
+              "f": 331
+            },
+            {
+              "scale": 1,
+              "f": 335
+            },
+            {
+              "opacity": 1,
+              "f": 347
+            },
+            {
+              "opacity": 0,
+              "f": 356
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/plate_m.png",
+          "x": 178,
+          "y": 66,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 327
+            },
+            {
+              "opacity": 1,
+              "f": 336
+            },
+            {
+              "opacity": 1,
+              "f": 347
+            },
+            {
+              "opacity": 0,
+              "f": 356
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "햇빛 차단",
+          "x": 178,
+          "y": 66,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 327
+            },
+            {
+              "opacity": 1,
+              "scale": 1.15,
+              "f": 333
+            },
+            {
+              "scale": 1,
+              "f": 336
+            },
+            {
+              "opacity": 1,
+              "f": 347
+            },
+            {
+              "opacity": 0,
+              "f": 356
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/hanok_shade_winter.png",
+          "x": 135,
+          "y": 240,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 389
+            },
+            {
+              "opacity": 1,
+              "f": 398
+            },
+            {
+              "opacity": 1,
+              "f": 456
+            },
+            {
+              "opacity": 0,
+              "f": 465
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 24,
+          "y1": 131,
+          "x2": 96,
+          "y2": 171,
+          "color": "y",
+          "keys": [
+            {
+              "p": 0,
+              "f": 371
+            },
+            {
+              "p": 1,
+              "f": 389
+            },
+            {
+              "opacity": 1,
+              "f": 456
+            },
+            {
+              "opacity": 0,
+              "f": 465
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 96,
+          "y1": 171,
+          "x2": 209.7,
+          "y2": 234,
+          "color": "y",
+          "keys": [
+            {
+              "p": 0,
+              "f": 389
+            },
+            {
+              "p": 1,
+              "f": 404
+            },
+            {
+              "opacity": 1,
+              "f": 456
+            },
+            {
+              "opacity": 0,
+              "f": 465
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/sun.png",
+          "x": 24,
+          "y": 131,
+          "scale": 2,
+          "loop": "pulse",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 359
+            },
+            {
+              "opacity": 1,
+              "f": 368
+            },
+            {
+              "opacity": 1,
+              "f": 456
+            },
+            {
+              "opacity": 0,
+              "f": 465
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/sunpatch_tile.png",
+          "x": 179,
+          "y": 235,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 404
+            },
+            {
+              "opacity": 1,
+              "f": 407
+            },
+            {
+              "opacity": 1,
+              "f": 456
+            },
+            {
+              "opacity": 0,
+              "f": 465
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/sunpatch_tile.png",
+          "x": 185,
+          "y": 235,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 410
+            },
+            {
+              "opacity": 1,
+              "f": 413
+            },
+            {
+              "opacity": 1,
+              "f": 456
+            },
+            {
+              "opacity": 0,
+              "f": 465
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/sunpatch_tile.png",
+          "x": 191,
+          "y": 235,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 416
+            },
+            {
+              "opacity": 1,
+              "f": 419
+            },
+            {
+              "opacity": 1,
+              "f": 456
+            },
+            {
+              "opacity": 0,
+              "f": 465
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/sunpatch_tile.png",
+          "x": 197,
+          "y": 235,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 422
+            },
+            {
+              "opacity": 1,
+              "f": 425
+            },
+            {
+              "opacity": 1,
+              "f": 456
+            },
+            {
+              "opacity": 0,
+              "f": 465
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/sunpatch_tile.png",
+          "x": 203,
+          "y": 235,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 428
+            },
+            {
+              "opacity": 1,
+              "f": 431
+            },
+            {
+              "opacity": 1,
+              "f": 456
+            },
+            {
+              "opacity": 0,
+              "f": 465
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/plate_l.png",
+          "x": 135,
+          "y": 66,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 436
+            },
+            {
+              "opacity": 1,
+              "f": 444
+            },
+            {
+              "opacity": 1,
+              "f": 456
+            },
+            {
+              "opacity": 0,
+              "f": 465
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "방 안까지 햇볕",
+          "x": 135,
+          "y": 66,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 436
+            },
+            {
+              "opacity": 1,
+              "scale": 1.15,
+              "f": 442
+            },
+            {
+              "scale": 1,
+              "f": 444
+            },
+            {
+              "opacity": 1,
+              "f": 456
+            },
+            {
+              "opacity": 0,
+              "f": 465
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/hanok_s_short.png",
+          "x": 45,
+          "y": 235,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 456
+            },
+            {
+              "scale": 1.15,
+              "f": 462
+            },
+            {
+              "scale": 1,
+              "f": 465
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/hanok_s_mid.png",
+          "x": 135,
+          "y": 232,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 459
+            },
+            {
+              "scale": 1.15,
+              "f": 465
+            },
+            {
+              "scale": 1,
+              "f": 468
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/hanok_s_long.png",
+          "x": 225,
+          "y": 229,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 462
+            },
+            {
+              "scale": 1.15,
+              "f": 468
+            },
+            {
+              "scale": 1,
+              "f": 471
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/plate_l.png",
+          "x": 135,
+          "y": 66,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 510
+            },
+            {
+              "opacity": 1,
+              "f": 519
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "집마다 달라요",
+          "x": 135,
+          "y": 66,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 510
+            },
+            {
+              "opacity": 1,
+              "scale": 1.15,
+              "f": 516
+            },
+            {
+              "scale": 1,
+              "f": 519
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 616,
+          "volume": 0.3
+        },
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 730,
+          "volume": 0.3
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 942,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 1051,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 1071,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "from": 1198,
+      "dur": 253,
+      "bg": "episodes/hanok-eaves-sun/assets/bg_split.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/hanok_mini_summer.png",
+          "x": 67,
+          "y": 206,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 1
+            },
+            {
+              "scale": 1.1,
+              "f": 7
+            },
+            {
+              "scale": 1,
+              "f": 10
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/hanok_mini_winter.png",
+          "x": 202,
+          "y": 206,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 5
+            },
+            {
+              "scale": 1.1,
+              "f": 11
+            },
+            {
+              "scale": 1,
+              "f": 14
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/sun.png",
+          "x": 10,
+          "y": 134,
+          "loop": "pulse",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 7
+            },
+            {
+              "opacity": 1,
+              "f": 14
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/sun.png",
+          "x": 144,
+          "y": 203,
+          "loop": "pulse",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 11
+            },
+            {
+              "opacity": 1,
+              "f": 17
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "+ 여름 해 막기",
+          "x": 67,
+          "y": 84,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 35
+            },
+            {
+              "opacity": 1,
+              "scale": 1.15,
+              "f": 41
+            },
+            {
+              "scale": 1,
+              "f": 44
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "+ 겨울 해 들이기",
+          "x": 202,
+          "y": 84,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 71
+            },
+            {
+              "opacity": 1,
+              "scale": 1.15,
+              "f": 77
+            },
+            {
+              "scale": 1,
+              "f": 80
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/bg_summer.png",
+          "x": 135,
+          "y": 240,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 109
+            },
+            {
+              "opacity": 1,
+              "f": 118
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/hanok.png",
+          "x": 135,
+          "y": 240,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 109
+            },
+            {
+              "opacity": 1,
+              "f": 118
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/hanok_eave.png",
+          "x": 135,
+          "y": 240,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 109
+            },
+            {
+              "opacity": 1,
+              "f": 118
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/hanok_shade_summer.png",
+          "x": 135,
+          "y": 240,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 124
+            },
+            {
+              "opacity": 1,
+              "f": 133
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/aircon_gray.png",
+          "x": 60,
+          "y": 92,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 130
+            },
+            {
+              "opacity": 1,
+              "f": 139
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/wind.png",
+          "x": 0,
+          "y": 210,
+          "keys": [
+            {
+              "x": 150,
+              "opacity": 0,
+              "f": 154
+            },
+            {
+              "opacity": 1,
+              "f": 160
+            },
+            {
+              "opacity": 1,
+              "f": 184
+            },
+            {
+              "x": 255,
+              "opacity": 0,
+              "f": 190
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/hanok-eaves-sun/assets/wind.png",
+          "x": 0,
+          "y": 224,
+          "keys": [
+            {
+              "x": 140,
+              "opacity": 0,
+              "f": 163
+            },
+            {
+              "opacity": 1,
+              "f": 169
+            },
+            {
+              "opacity": 1,
+              "f": 193
+            },
+            {
+              "x": 250,
+              "opacity": 0,
+              "f": 199
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 60,
+          "y": 238,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 109
+            },
+            {
+              "opacity": 1,
+              "f": 118
+            },
+            {
+              "opacity": 1,
+              "f": 231
+            },
+            {
+              "opacity": 0,
+              "f": 240
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "cheer",
+          "x": 60,
+          "y": 238,
+          "scale": 2,
+          "loop": "bob",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 239
+            },
+            {
+              "opacity": 1,
+              "f": 240
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "덜 덥게",
+          "x": 215,
+          "y": 196,
+          "size": 16,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 217
+            },
+            {
+              "opacity": 1,
+              "scale": 1.15,
+              "f": 223
+            },
+            {
+              "scale": 1,
+              "f": 226
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 1199,
+          "volume": 0.3
+        },
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 1438,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "from": 1451,
+      "dur": 120,
+      "bg": "episodes/hanok-eaves-sun/assets/bg_summer.png",
+      "objects": [],
+      "sfx": []
+    }
+  ],
+  "lines": [
+    {
+      "scene": "hook",
+      "from": 3,
+      "dur": 115,
+      "text": "한옥은 에어컨 없이\n어떻게 여름을 났을까요?",
+      "hl": [
+        "에어컨 없이"
+      ],
+      "audio": "episodes/hanok-eaves-sun/audio/hook_0.mp3",
+      "speechDur": 104
+    },
+    {
+      "scene": "basics",
+      "from": 131,
+      "dur": 139,
+      "text": "과학 시간에 배웠죠?\n여름엔 해가 높이 떠요.",
+      "hl": [
+        "높이"
+      ],
+      "audio": "episodes/hanok-eaves-sun/audio/basics_0.mp3",
+      "speechDur": 131
+    },
+    {
+      "scene": "basics",
+      "from": 270,
+      "dur": 94,
+      "text": "겨울엔 해가\n훨씬 낮게 뜨고요.",
+      "hl": [
+        "낮게"
+      ],
+      "audio": "episodes/hanok-eaves-sun/audio/basics_1.mp3",
+      "speechDur": 84
+    },
+    {
+      "scene": "twist",
+      "from": 377,
+      "dur": 126,
+      "text": "그런데 한옥 지붕 끝은\n왜 이렇게 길게 나왔을까요?",
+      "hl": [
+        "길게"
+      ],
+      "audio": "episodes/hanok-eaves-sun/audio/twist_0.mp3",
+      "speechDur": 118
+    },
+    {
+      "scene": "twist",
+      "from": 503,
+      "dur": 109,
+      "text": "이 지붕 끝, 처마에\n비밀이 있어요.",
+      "hl": [
+        "처마"
+      ],
+      "audio": "episodes/hanok-eaves-sun/audio/twist_1.mp3",
+      "speechDur": 99
+    },
+    {
+      "scene": "explain",
+      "from": 626,
+      "dur": 122,
+      "text": "서울의 한낮 해 높이는\n여름에 약 76도예요.",
+      "hl": [
+        "약 76도"
+      ],
+      "audio": "episodes/hanok-eaves-sun/audio/explain_0.mp3",
+      "speechDur": 114
+    },
+    {
+      "scene": "explain",
+      "from": 748,
+      "dur": 104,
+      "text": "겨울엔 약 29도로\n크게 낮아져요.",
+      "hl": [
+        "약 29도"
+      ],
+      "audio": "episodes/hanok-eaves-sun/audio/explain_1.mp3",
+      "speechDur": 97
+    },
+    {
+      "scene": "explain",
+      "from": 852,
+      "dur": 119,
+      "text": "여름 한낮엔 높은 햇빛을\n처마가 위에서 가려 줘요.",
+      "hl": [
+        "가려"
+      ],
+      "audio": "episodes/hanok-eaves-sun/audio/explain_2.mp3",
+      "speechDur": 112
+    },
+    {
+      "scene": "explain",
+      "from": 971,
+      "dur": 109,
+      "text": "겨울엔 낮은 햇빛이\n방 안까지 들어와요.",
+      "hl": [
+        "방 안까지"
+      ],
+      "audio": "episodes/hanok-eaves-sun/audio/explain_3.mp3",
+      "speechDur": 102
+    },
+    {
+      "scene": "explain",
+      "from": 1080,
+      "dur": 115,
+      "text": "처마 길이는 지역과\n집마다 조금씩 달라요.",
+      "hl": [
+        "집마다"
+      ],
+      "audio": "episodes/hanok-eaves-sun/audio/explain_4.mp3",
+      "speechDur": 104
+    },
+    {
+      "scene": "answer",
+      "from": 1209,
+      "dur": 107,
+      "text": "처마는 여름 해는 막고\n겨울 해는 들여요.",
+      "hl": [
+        "막고",
+        "들여요"
+      ],
+      "audio": "episodes/hanok-eaves-sun/audio/answer_0.mp3",
+      "speechDur": 100
+    },
+    {
+      "scene": "answer",
+      "from": 1316,
+      "dur": 132,
+      "text": "에어컨처럼 시원하진 않아도\n방을 덜 덥게 해 줘요.",
+      "hl": [
+        "덜 덥게"
+      ],
+      "audio": "episodes/hanok-eaves-sun/audio/answer_1.mp3",
+      "speechDur": 121
+    },
+    {
+      "scene": "ending",
+      "from": 1481,
+      "dur": 87,
+      "text": "오늘도 교과서 너머로!",
+      "hl": [],
+      "audio": "episodes/hanok-eaves-sun/audio/ending_0.mp3",
+      "speechDur": 69
+    }
+  ]
+}

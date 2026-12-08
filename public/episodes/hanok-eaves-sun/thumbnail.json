@@ -1,0 +1,14 @@
+{
+  "bg": "assets/bg_summer.png",
+  "dim": 0,
+  "sprites": [
+    {"src": "assets/hanok.png", "x": 135, "y": 240, "scale": 1},
+    {"src": "assets/hanok_shade_summer.png", "x": 135, "y": 240, "scale": 1},
+    {"src": "assets/sun.png", "x": 44, "y": 96, "scale": 4},
+    {"src": "brand/hero_idle.png", "x": 205, "y": 199, "scale": 3}
+  ],
+  "title": ["한옥 처마는", "왜 길까?"],
+  "highlight": ["왜 길까"],
+  "title_y": 290,
+  "size": 36
+}
