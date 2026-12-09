@@ -1,0 +1,85 @@
+{
+  "voice": "ko-KR-SunHiNeural",
+  "rate": "+12%",
+  "engine": "edge-tts",
+  "clips": {
+    "hook_0": {
+      "file": "hook_0.mp3",
+      "say": "모기는 왜 나만 물까요?",
+      "hash": "4e5cd57eda93",
+      "sec": 2.592
+    },
+    "basics_0": {
+      "file": "basics_0.mp3",
+      "say": "피를 빠는 모기는 암컷뿐이에요.",
+      "hash": "15f538402f4c",
+      "sec": 2.76
+    },
+    "basics_1": {
+      "file": "basics_1.mp3",
+      "say": "알을 만드는 데 피 속 영양분이 필요하거든요.",
+      "hash": "873d69756cf2",
+      "sec": 3.432
+    },
+    "twist_0": {
+      "file": "twist_0.mp3",
+      "say": "그런데 같이 있어도 유독 더 물리는 사람이 있죠.",
+      "hash": "95952aaa0614",
+      "sec": 3.84
+    },
+    "twist_1": {
+      "file": "twist_1.mp3",
+      "say": "모기는 사람을 어떻게 고르는 걸까요?",
+      "hash": "31b38f80c7b2",
+      "sec": 3.048
+    },
+    "explain_0": {
+      "file": "explain_0.mp3",
+      "say": "모기는 멀리서 먼저 숨 속 이산화탄소를 느껴요.",
+      "hash": "7a9e9a4bde1d",
+      "sec": 3.864
+    },
+    "explain_1": {
+      "file": "explain_1.mp3",
+      "say": "그리고 체온과 몸 냄새를 함께 써서 사람을 찾아요.",
+      "hash": "bbca42ce2cac",
+      "sec": 3.912
+    },
+    "explain_2": {
+      "file": "explain_2.mp3",
+      "say": "그런데 몸 냄새는 사람마다 달라요.",
+      "hash": "c9eb9f42636d",
+      "sec": 2.952
+    },
+    "explain_3": {
+      "file": "explain_3.mp3",
+      "say": "피부 기름과 피부 세균이 나만의 냄새를 만들거든요.",
+      "hash": "2a142cfcf73a",
+      "sec": 4.032
+    },
+    "explain_4": {
+      "file": "explain_4.mp3",
+      "say": "한 연구에서 잘 물리는 사람은 카복실산이 많은 편이었어요.",
+      "hash": "0c52868428b9",
+      "sec": 4.704
+    },
+    "answer_0": {
+      "file": "answer_0.mp3",
+      "say": "정리하면, 잘 물리는 사람은 피부 냄새가 모기 취향이에요.",
+      "hash": "569e78576cfe",
+      "sec": 4.608
+    },
+    "answer_1": {
+      "file": "answer_1.mp3",
+      "say": "오형이라 잘 물린다는 말은 근거가 약해요.",
+      "hash": "fe62c7f8eb68",
+      "sec": 3.552
+    },
+    "ending_0": {
+      "file": "ending_0.mp3",
+      "say": "오늘도 교과서 너머로!",
+      "hash": "75f7610d2579",
+      "sec": 2.304
+    }
+  }
+}

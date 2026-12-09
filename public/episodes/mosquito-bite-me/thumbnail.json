@@ -1,0 +1,14 @@
+{
+  "bg": "assets/bg_room.png",
+  "dim": 110,
+  "sprites": [
+    {"src": "assets/mosq_up.png", "x": 100, "y": 306, "scale": 4},
+    {"src": "brand/hero_idle.png", "x": 205, "y": 350, "scale": 4},
+    {"src": "assets/bite.png", "x": 182, "y": 368, "scale": 3},
+    {"src": "assets/mosq_s_mid_l.png", "x": 240, "y": 236, "scale": 3}
+  ],
+  "title": ["모기는 왜", "나만 물까?"],
+  "highlight": ["나만"],
+  "title_y": 88,
+  "size": 36
+}
