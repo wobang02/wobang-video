@@ -1,0 +1,79 @@
+{
+  "voice": "ko-KR-SunHiNeural",
+  "rate": "+12%",
+  "engine": "edge-tts",
+  "clips": {
+    "hook_0": {
+      "file": "hook_0.mp3",
+      "say": "우주에 가면 키가 커진다고?",
+      "hash": "5dea88b593c9",
+      "sec": 2.616
+    },
+    "basics_0": {
+      "file": "basics_0.mp3",
+      "say": "등뼈는 작은 뼈들이 이어진 기둥이에요.",
+      "hash": "2d619bd5b589",
+      "sec": 3.192
+    },
+    "basics_1": {
+      "file": "basics_1.mp3",
+      "say": "지구에서도 아침 키가 저녁보다 한두 센티미터쯤 커요.",
+      "hash": "25230947ecb4",
+      "sec": 4.32
+    },
+    "twist_0": {
+      "file": "twist_0.mp3",
+      "say": "우주정거장에 오래 있으면 키가 최대 오 센티미터쯤 늘어요.",
+      "hash": "74374601198c",
+      "sec": 4.512
+    },
+    "twist_1": {
+      "file": "twist_1.mp3",
+      "say": "설마 뼈가 자란 걸까요?",
+      "hash": "d58936da5090",
+      "sec": 2.376
+    },
+    "explain_0": {
+      "file": "explain_0.mp3",
+      "say": "뼈는 그대로예요. 지구에선 몸무게가 척추를 눌러요.",
+      "hash": "6e4f864c6e1d",
+      "sec": 4.848
+    },
+    "explain_1": {
+      "file": "explain_1.mp3",
+      "say": "우주정거장은 중력을 거의 못 느끼는 미세중력 상태예요.",
+      "hash": "4076288bc7ba",
+      "sec": 4.296
+    },
+    "explain_2": {
+      "file": "explain_2.mp3",
+      "say": "누르던 무게가 사라지니 척추 마디 사이가 느슨해져요.",
+      "hash": "0ba8c253e460",
+      "sec": 4.032
+    },
+    "explain_3": {
+      "file": "explain_3.mp3",
+      "say": "에스자로 휜 척추도 쭉 펴지고요.",
+      "hash": "172e727ac238",
+      "sec": 2.928
+    },
+    "answer_0": {
+      "file": "answer_0.mp3",
+      "say": "뼈가 자란 게 아니라 척추가 잠깐 늘어난 거예요.",
+      "hash": "2d7f9db7c961",
+      "sec": 3.696
+    },
+    "answer_1": {
+      "file": "answer_1.mp3",
+      "say": "그래서 지구로 돌아오면 원래 키로 돌아와요.",
+      "hash": "331a2c4a5431",
+      "sec": 3.408
+    },
+    "ending_0": {
+      "file": "ending_0.mp3",
+      "say": "오늘도 교과서 너머로!",
+      "hash": "75f7610d2579",
+      "sec": 2.304
+    }
+  }
+}

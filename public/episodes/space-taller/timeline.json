@@ -1,0 +1,2244 @@
+{
+  "episode": "space-taller",
+  "fps": 30,
+  "durationInFrames": 1505,
+  "knowledge": "척추가 눌리지 않아서\n우주에선 키가 잠깐 늘어난다",
+  "topic": "우주에서도 키가 커질까?",
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "dur": 95,
+      "bg": "episodes/space-taller/assets/bg_space.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/station.png",
+          "x": 0,
+          "y": 92,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 330,
+              "f": 0
+            },
+            {
+              "x": 175,
+              "f": 95
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/ruler.png",
+          "x": 160,
+          "y": 215,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 118,
+          "y": 220,
+          "scale": 3,
+          "loop": "float",
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/marker.png",
+          "x": 182,
+          "y": 187,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 187,
+              "f": 33
+            },
+            {
+              "y": 175,
+              "f": 57
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 118,
+          "y": 168,
+          "scale": 2,
+          "loop": "float",
+          "keys": [
+            {
+              "scale": 0,
+              "f": 30
+            },
+            {
+              "scale": 3,
+              "f": 39
+            },
+            {
+              "scale": 2,
+              "f": 45
+            }
+          ]
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "id": "basics",
+      "from": 95,
+      "dur": 257,
+      "bg": "episodes/space-taller/assets/bg_board.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/spine_b1.png",
+          "x": 135,
+          "y": 170,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 14
+            },
+            {
+              "opacity": 1,
+              "f": 17
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/spine_b2.png",
+          "x": 135,
+          "y": 170,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 20
+            },
+            {
+              "opacity": 1,
+              "f": 23
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/spine_b3.png",
+          "x": 135,
+          "y": 170,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 26
+            },
+            {
+              "opacity": 1,
+              "f": 29
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/spine_b4.png",
+          "x": 135,
+          "y": 170,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 32
+            },
+            {
+              "opacity": 1,
+              "f": 35
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/spine_b5.png",
+          "x": 135,
+          "y": 170,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 38
+            },
+            {
+              "opacity": 1,
+              "f": 41
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/spine_b6.png",
+          "x": 135,
+          "y": 170,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 44
+            },
+            {
+              "opacity": 1,
+              "f": 47
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/spine_b7.png",
+          "x": 135,
+          "y": 170,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 50
+            },
+            {
+              "opacity": 1,
+              "f": 53
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/spine_b8.png",
+          "x": 135,
+          "y": 170,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 56
+            },
+            {
+              "opacity": 1,
+              "f": 59
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/spine_b9.png",
+          "x": 135,
+          "y": 170,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 62
+            },
+            {
+              "opacity": 1,
+              "f": 65
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/plate_wide.png",
+          "x": 135,
+          "y": 72,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.3,
+              "f": 16
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 22
+            },
+            {
+              "scale": 1,
+              "f": 26
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "등뼈 = 척추",
+          "x": 135,
+          "y": 72,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.3,
+              "f": 16
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 22
+            },
+            {
+              "scale": 1,
+              "f": 26
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/bg_split.png",
+          "x": 135,
+          "y": 240,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 114
+            },
+            {
+              "opacity": 1,
+              "f": 123
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/plate_small.png",
+          "x": 52,
+          "y": 104,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 123
+            },
+            {
+              "opacity": 1,
+              "f": 130
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "아침",
+          "x": 52,
+          "y": 104,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 123
+            },
+            {
+              "opacity": 1,
+              "f": 130
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/plate_small.png",
+          "x": 200,
+          "y": 104,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 123
+            },
+            {
+              "opacity": 1,
+              "f": 130
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "저녁",
+          "x": 200,
+          "y": 104,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 123
+            },
+            {
+              "opacity": 1,
+              "f": 130
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 50,
+          "y": 214,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 120
+            },
+            {
+              "opacity": 1,
+              "f": 128
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 185,
+          "y": 214,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 120
+            },
+            {
+              "opacity": 1,
+              "f": 128
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/ruler.png",
+          "x": 86,
+          "y": 206,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 120
+            },
+            {
+              "opacity": 1,
+              "f": 128
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/ruler.png",
+          "x": 221,
+          "y": 206,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 120
+            },
+            {
+              "opacity": 1,
+              "f": 128
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/marker.png",
+          "x": 108,
+          "y": 181,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 129
+            },
+            {
+              "opacity": 1,
+              "f": 136
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/marker.png",
+          "x": 243,
+          "y": 181,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 129
+            },
+            {
+              "opacity": 1,
+              "f": 136
+            },
+            {
+              "y": 181,
+              "f": 180
+            },
+            {
+              "y": 187,
+              "f": 198
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/plate_small.png",
+          "x": 200,
+          "y": 144,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.3,
+              "f": 192
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 198
+            },
+            {
+              "scale": 1,
+              "f": 202
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "-1~2cm",
+          "x": 200,
+          "y": 144,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.3,
+              "f": 192
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 198
+            },
+            {
+              "scale": 1,
+              "f": 202
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 204,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "from": 352,
+      "dur": 238,
+      "bg": "episodes/space-taller/assets/bg_station.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/ruler.png",
+          "x": 150,
+          "y": 166,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 110,
+          "y": 192,
+          "scale": 3,
+          "loop": "float",
+          "keys": []
+        },
+        {
+          "type": "line",
+          "x1": 140,
+          "y1": 157,
+          "x2": 190,
+          "y2": 157,
+          "color": "W",
+          "width": 2,
+          "keys": [
+            {
+              "p": 0,
+              "f": 82
+            },
+            {
+              "p": 1,
+              "f": 91
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/marker.png",
+          "x": 172,
+          "y": 157,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 157,
+              "f": 85
+            },
+            {
+              "y": 127,
+              "f": 115
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/arrow_up.png",
+          "x": 200,
+          "y": 143,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.6,
+              "f": 109
+            },
+            {
+              "opacity": 1,
+              "scale": 2.4,
+              "f": 115
+            },
+            {
+              "scale": 2,
+              "f": 119
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/plate_wide.png",
+          "x": 135,
+          "y": 272,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.3,
+              "f": 100
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 106
+            },
+            {
+              "scale": 1,
+              "f": 110
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "최대 약 5cm",
+          "x": 135,
+          "y": 272,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.3,
+              "f": 100
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 106
+            },
+            {
+              "scale": 1,
+              "f": 110
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 45,
+          "y": 116,
+          "scale": 4,
+          "loop": "pulse",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 1.2,
+              "f": 148
+            },
+            {
+              "opacity": 1,
+              "scale": 4.8,
+              "f": 154
+            },
+            {
+              "scale": 4,
+              "f": 158
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/arrow_up.png",
+          "x": 45,
+          "y": 160,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.6,
+              "f": 180
+            },
+            {
+              "opacity": 1,
+              "scale": 2.4,
+              "f": 186
+            },
+            {
+              "scale": 2,
+              "f": 190
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/bone.png",
+          "x": 45,
+          "y": 192,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.6,
+              "f": 165
+            },
+            {
+              "opacity": 1,
+              "scale": 2.4,
+              "f": 171
+            },
+            {
+              "scale": 2,
+              "f": 175
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 500,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "explain",
+      "from": 590,
+      "dur": 550,
+      "bg": "episodes/space-taller/assets/bg_board.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/bone.png",
+          "x": 135,
+          "y": 190,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 49
+            },
+            {
+              "opacity": 0,
+              "f": 58
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/arrow_up.png",
+          "x": 135,
+          "y": 155,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 49
+            },
+            {
+              "opacity": 0,
+              "f": 58
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 135,
+          "y": 112,
+          "scale": 4,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 49
+            },
+            {
+              "opacity": 0,
+              "f": 58
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/xmark.png",
+          "x": 135,
+          "y": 160,
+          "scale": 4,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 1.2,
+              "f": 19
+            },
+            {
+              "opacity": 1,
+              "scale": 4.8,
+              "f": 25
+            },
+            {
+              "scale": 4,
+              "f": 29
+            },
+            {
+              "opacity": 1,
+              "f": 50
+            },
+            {
+              "opacity": 0,
+              "f": 58
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/plate_wide.png",
+          "x": 135,
+          "y": 250,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.3,
+              "f": 25
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 31
+            },
+            {
+              "scale": 1,
+              "f": 35
+            },
+            {
+              "opacity": 1,
+              "f": 50
+            },
+            {
+              "opacity": 0,
+              "f": 58
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "뼈는 그대로",
+          "x": 135,
+          "y": 250,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.3,
+              "f": 25
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 31
+            },
+            {
+              "scale": 1,
+              "f": 35
+            },
+            {
+              "opacity": 1,
+              "f": 50
+            },
+            {
+              "opacity": 0,
+              "f": 58
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 92,
+          "y1": 104,
+          "x2": 200,
+          "y2": 104,
+          "color": "W",
+          "width": 1,
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 1,
+              "f": 357
+            },
+            {
+              "p": 1,
+              "f": 366
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/spine_g1_s.png",
+          "x": 135,
+          "y": 170,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 55
+            },
+            {
+              "opacity": 1,
+              "f": 57
+            },
+            {
+              "opacity": 1,
+              "f": 360
+            },
+            {
+              "opacity": 0,
+              "f": 362
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/spine_g2_s.png",
+          "x": 135,
+          "y": 170,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 360
+            },
+            {
+              "opacity": 1,
+              "f": 362
+            },
+            {
+              "opacity": 1,
+              "f": 458
+            },
+            {
+              "opacity": 0,
+              "f": 460
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/spine_g2_m.png",
+          "x": 135,
+          "y": 170,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 458
+            },
+            {
+              "opacity": 1,
+              "f": 460
+            },
+            {
+              "opacity": 1,
+              "f": 482
+            },
+            {
+              "opacity": 0,
+              "f": 484
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/spine_g2_t.png",
+          "x": 135,
+          "y": 170,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 482
+            },
+            {
+              "opacity": 1,
+              "f": 484
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/weight.png",
+          "x": 135,
+          "y": 70,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 20,
+              "opacity": 0,
+              "f": 76
+            },
+            {
+              "opacity": 1,
+              "f": 88
+            },
+            {
+              "y": 70,
+              "f": 109
+            },
+            {
+              "y": 73,
+              "f": 114
+            },
+            {
+              "y": 70,
+              "f": 118
+            },
+            {
+              "y": 70,
+              "opacity": 1,
+              "f": 312
+            },
+            {
+              "y": 52,
+              "opacity": 0,
+              "f": 330
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "몸무게",
+          "x": 135,
+          "y": 75,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "y": 25,
+              "opacity": 0,
+              "f": 76
+            },
+            {
+              "opacity": 1,
+              "f": 88
+            },
+            {
+              "y": 75,
+              "f": 109
+            },
+            {
+              "y": 78,
+              "f": 114
+            },
+            {
+              "y": 75,
+              "f": 118
+            },
+            {
+              "y": 75,
+              "opacity": 1,
+              "f": 312
+            },
+            {
+              "y": 57,
+              "opacity": 0,
+              "f": 330
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/arrow_down.png",
+          "x": 80,
+          "y": 128,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 120,
+              "f": 115
+            },
+            {
+              "opacity": 1,
+              "y": 128,
+              "f": 122
+            },
+            {
+              "opacity": 1,
+              "f": 312
+            },
+            {
+              "opacity": 0,
+              "f": 330
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/arrow_down.png",
+          "x": 80,
+          "y": 172,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 164,
+              "f": 121
+            },
+            {
+              "opacity": 1,
+              "y": 172,
+              "f": 128
+            },
+            {
+              "opacity": 1,
+              "f": 312
+            },
+            {
+              "opacity": 0,
+              "f": 330
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/arrow_down.png",
+          "x": 80,
+          "y": 216,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 208,
+              "f": 127
+            },
+            {
+              "opacity": 1,
+              "y": 216,
+              "f": 135
+            },
+            {
+              "opacity": 1,
+              "f": 312
+            },
+            {
+              "opacity": 0,
+              "f": 330
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/arrow_down.png",
+          "x": 190,
+          "y": 128,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 120,
+              "f": 115
+            },
+            {
+              "opacity": 1,
+              "y": 128,
+              "f": 122
+            },
+            {
+              "opacity": 1,
+              "f": 312
+            },
+            {
+              "opacity": 0,
+              "f": 330
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/arrow_down.png",
+          "x": 190,
+          "y": 172,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 164,
+              "f": 121
+            },
+            {
+              "opacity": 1,
+              "y": 172,
+              "f": 128
+            },
+            {
+              "opacity": 1,
+              "f": 312
+            },
+            {
+              "opacity": 0,
+              "f": 330
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/arrow_down.png",
+          "x": 190,
+          "y": 216,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 208,
+              "f": 127
+            },
+            {
+              "opacity": 1,
+              "y": 216,
+              "f": 135
+            },
+            {
+              "opacity": 1,
+              "f": 312
+            },
+            {
+              "opacity": 0,
+              "f": 330
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/bg_station.png",
+          "x": 135,
+          "y": 240,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 163
+            },
+            {
+              "opacity": 1,
+              "f": 173
+            },
+            {
+              "opacity": 1,
+              "f": 300
+            },
+            {
+              "opacity": 0,
+              "f": 310
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 110,
+          "y": 190,
+          "scale": 3,
+          "loop": "float",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 169
+            },
+            {
+              "opacity": 1,
+              "f": 177
+            },
+            {
+              "opacity": 1,
+              "f": 300
+            },
+            {
+              "opacity": 0,
+              "f": 308
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/pencil.png",
+          "x": 0,
+          "y": 0,
+          "scale": 2,
+          "loop": "float",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 175
+            },
+            {
+              "x": 40,
+              "y": 120,
+              "rot": -10,
+              "f": 175
+            },
+            {
+              "opacity": 1,
+              "f": 183
+            },
+            {
+              "opacity": 1,
+              "f": 300
+            },
+            {
+              "opacity": 0,
+              "f": 308
+            },
+            {
+              "x": 78,
+              "y": 104,
+              "rot": 35,
+              "f": 309
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/droplet.png",
+          "x": 0,
+          "y": 0,
+          "scale": 2,
+          "loop": "float",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 181
+            },
+            {
+              "x": 196,
+              "y": 190,
+              "f": 181
+            },
+            {
+              "opacity": 1,
+              "f": 189
+            },
+            {
+              "opacity": 1,
+              "f": 300
+            },
+            {
+              "opacity": 0,
+              "f": 308
+            },
+            {
+              "x": 176,
+              "y": 168,
+              "f": 309
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/droplet.png",
+          "x": 0,
+          "y": 0,
+          "scale": 2,
+          "loop": "float",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 187
+            },
+            {
+              "x": 48,
+              "y": 200,
+              "f": 187
+            },
+            {
+              "opacity": 1,
+              "f": 195
+            },
+            {
+              "opacity": 1,
+              "f": 300
+            },
+            {
+              "opacity": 0,
+              "f": 308
+            },
+            {
+              "x": 60,
+              "y": 176,
+              "f": 309
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/plate_small.png",
+          "x": 135,
+          "y": 262,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.3,
+              "f": 235
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 241
+            },
+            {
+              "scale": 1,
+              "f": 245
+            },
+            {
+              "opacity": 1,
+              "f": 300
+            },
+            {
+              "opacity": 0,
+              "f": 308
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "미세중력",
+          "x": 135,
+          "y": 262,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.3,
+              "f": 235
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 241
+            },
+            {
+              "scale": 1,
+              "f": 245
+            },
+            {
+              "opacity": 1,
+              "f": 300
+            },
+            {
+              "opacity": 0,
+              "f": 308
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/plate_wide.png",
+          "x": 135,
+          "y": 280,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 244
+            },
+            {
+              "opacity": 1,
+              "f": 251
+            },
+            {
+              "opacity": 1,
+              "f": 300
+            },
+            {
+              "opacity": 0,
+              "f": 308
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "중력을 거의 못 느낌",
+          "x": 135,
+          "y": 280,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 244
+            },
+            {
+              "opacity": 1,
+              "f": 251
+            },
+            {
+              "opacity": 1,
+              "f": 300
+            },
+            {
+              "opacity": 0,
+              "f": 308
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/marker.png",
+          "x": 175,
+          "y": 104,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 312
+            },
+            {
+              "opacity": 1,
+              "f": 320
+            },
+            {
+              "y": 104,
+              "f": 360
+            },
+            {
+              "y": 94,
+              "f": 363
+            },
+            {
+              "y": 94,
+              "f": 458
+            },
+            {
+              "y": 90,
+              "f": 461
+            },
+            {
+              "y": 90,
+              "f": 482
+            },
+            {
+              "y": 88,
+              "f": 485
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/plate_wide.png",
+          "x": 135,
+          "y": 66,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.3,
+              "f": 366
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 372
+            },
+            {
+              "scale": 1,
+              "f": 376
+            },
+            {
+              "opacity": 1,
+              "f": 446
+            },
+            {
+              "opacity": 0,
+              "f": 454
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "마디 사이가 느슨",
+          "x": 135,
+          "y": 66,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.3,
+              "f": 366
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 372
+            },
+            {
+              "scale": 1,
+              "f": 376
+            },
+            {
+              "opacity": 1,
+              "f": 446
+            },
+            {
+              "opacity": 0,
+              "f": 454
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/plate_small.png",
+          "x": 222,
+          "y": 88,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.3,
+              "f": 488
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 494
+            },
+            {
+              "scale": 1,
+              "f": 498
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "키",
+          "x": 214,
+          "y": 88,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.3,
+              "f": 488
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 494
+            },
+            {
+              "scale": 1,
+              "f": 498
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/arrow_up.png",
+          "x": 232,
+          "y": 88,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.3,
+              "f": 488
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 494
+            },
+            {
+              "scale": 1,
+              "f": 498
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 1108,
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "from": 1140,
+      "dur": 245,
+      "bg": "episodes/space-taller/assets/bg_board.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/checklist.png",
+          "x": 135,
+          "y": 150,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 10
+            },
+            {
+              "opacity": 1,
+              "f": 16
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "- 뼈가 자람",
+          "x": 144,
+          "y": 122,
+          "size": 12,
+          "color": "w",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 19
+            },
+            {
+              "opacity": 1,
+              "f": 26
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/xmark.png",
+          "x": 44,
+          "y": 122,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.3,
+              "f": 28
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 34
+            },
+            {
+              "scale": 1,
+              "f": 38
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "+ 마디 사이 느슨",
+          "x": 144,
+          "y": 150,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 49
+            },
+            {
+              "opacity": 1,
+              "f": 56
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/check.png",
+          "x": 44,
+          "y": 150,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.3,
+              "f": 58
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 64
+            },
+            {
+              "scale": 1,
+              "f": 68
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "+ S자 곡선 펴짐",
+          "x": 144,
+          "y": 178,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 79
+            },
+            {
+              "opacity": 1,
+              "f": 86
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/check.png",
+          "x": 44,
+          "y": 178,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.3,
+              "f": 88
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 94
+            },
+            {
+              "scale": 1,
+              "f": 98
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/plate_wide.png",
+          "x": 135,
+          "y": 232,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.3,
+              "f": 97
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 103
+            },
+            {
+              "scale": 1,
+              "f": 107
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "척추가 잠깐 늘어남",
+          "x": 135,
+          "y": 232,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.3,
+              "f": 97
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 103
+            },
+            {
+              "scale": 1,
+              "f": 107
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/bg_ground.png",
+          "x": 135,
+          "y": 240,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 129
+            },
+            {
+              "opacity": 1,
+              "f": 138
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/capsule.png",
+          "x": 120,
+          "y": 210,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 10,
+              "opacity": 0,
+              "f": 135
+            },
+            {
+              "opacity": 1,
+              "f": 141
+            },
+            {
+              "y": 210,
+              "f": 168
+            },
+            {
+              "opacity": 1,
+              "f": 174
+            },
+            {
+              "opacity": 0,
+              "f": 180
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/ruler.png",
+          "x": 156,
+          "y": 206,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 171
+            },
+            {
+              "opacity": 1,
+              "f": 179
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 120,
+          "y": 214,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 174
+            },
+            {
+              "opacity": 1,
+              "f": 175
+            },
+            {
+              "opacity": 1,
+              "f": 201
+            },
+            {
+              "opacity": 0,
+              "f": 203
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "cheer",
+          "x": 120,
+          "y": 214,
+          "scale": 3,
+          "loop": "bob",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 203
+            },
+            {
+              "opacity": 1,
+              "f": 204
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/marker.png",
+          "x": 178,
+          "y": 151,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 177
+            },
+            {
+              "opacity": 1,
+              "f": 185
+            },
+            {
+              "y": 151,
+              "f": 186
+            },
+            {
+              "y": 181,
+              "f": 204
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/space-taller/assets/plate_small.png",
+          "x": 214,
+          "y": 120,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.3,
+              "f": 204
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 210
+            },
+            {
+              "scale": 1,
+              "f": 214
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "원래 키",
+          "x": 214,
+          "y": 120,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.3,
+              "f": 204
+            },
+            {
+              "opacity": 1,
+              "scale": 1.2,
+              "f": 210
+            },
+            {
+              "scale": 1,
+              "f": 214
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 1262,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "from": 1385,
+      "dur": 120,
+      "bg": "episodes/space-taller/assets/bg_space.png",
+      "objects": [],
+      "sfx": []
+    }
+  ],
+  "lines": [
+    {
+      "scene": "hook",
+      "from": 3,
+      "dur": 89,
+      "text": "우주에 가면 키가 커진다고?",
+      "hl": [
+        "키가 커진다고"
+      ],
+      "audio": "episodes/space-taller/audio/hook_0.mp3",
+      "speechDur": 78
+    },
+    {
+      "scene": "basics",
+      "from": 105,
+      "dur": 104,
+      "text": "등뼈는 작은 뼈들이\n이어진 기둥이에요.",
+      "hl": [
+        "등뼈"
+      ],
+      "audio": "episodes/space-taller/audio/basics_0.mp3",
+      "speechDur": 96
+    },
+    {
+      "scene": "basics",
+      "from": 209,
+      "dur": 140,
+      "text": "지구에서도 아침 키가\n저녁보다 1~2cm쯤 커요.",
+      "hl": [
+        "1~2cm"
+      ],
+      "audio": "episodes/space-taller/audio/basics_1.mp3",
+      "speechDur": 130
+    },
+    {
+      "scene": "twist",
+      "from": 362,
+      "dur": 143,
+      "text": "우주정거장에 오래 있으면\n키가 최대 5cm쯤 늘어요.",
+      "hl": [
+        "최대 5cm"
+      ],
+      "audio": "episodes/space-taller/audio/twist_0.mp3",
+      "speechDur": 135
+    },
+    {
+      "scene": "twist",
+      "from": 505,
+      "dur": 82,
+      "text": "설마 뼈가 자란 걸까요?",
+      "hl": [
+        "뼈가 자란"
+      ],
+      "audio": "episodes/space-taller/audio/twist_1.mp3",
+      "speechDur": 71
+    },
+    {
+      "scene": "explain",
+      "from": 600,
+      "dur": 153,
+      "text": "뼈는 그대로예요. 지구에선\n몸무게가 척추를 눌러요.",
+      "hl": [
+        "그대로",
+        "눌러요"
+      ],
+      "audio": "episodes/space-taller/audio/explain_0.mp3",
+      "speechDur": 145
+    },
+    {
+      "scene": "explain",
+      "from": 753,
+      "dur": 137,
+      "text": "우주정거장은 중력을 거의\n못 느끼는 미세중력 상태예요.",
+      "hl": [
+        "미세중력"
+      ],
+      "audio": "episodes/space-taller/audio/explain_1.mp3",
+      "speechDur": 129
+    },
+    {
+      "scene": "explain",
+      "from": 890,
+      "dur": 128,
+      "text": "누르던 무게가 사라지니\n척추 마디 사이가 느슨해져요.",
+      "hl": [
+        "느슨해져요"
+      ],
+      "audio": "episodes/space-taller/audio/explain_2.mp3",
+      "speechDur": 121
+    },
+    {
+      "scene": "explain",
+      "from": 1018,
+      "dur": 119,
+      "text": "S자로 휜 척추도\n쭉 펴지고요.",
+      "hl": [
+        "쭉 펴지고요"
+      ],
+      "audio": "episodes/space-taller/audio/explain_3.mp3",
+      "speechDur": 88
+    },
+    {
+      "scene": "answer",
+      "from": 1150,
+      "dur": 119,
+      "text": "뼈가 자란 게 아니라\n척추가 잠깐 늘어난 거예요.",
+      "hl": [
+        "잠깐 늘어난"
+      ],
+      "audio": "episodes/space-taller/audio/answer_0.mp3",
+      "speechDur": 111
+    },
+    {
+      "scene": "answer",
+      "from": 1269,
+      "dur": 113,
+      "text": "그래서 지구로 돌아오면\n원래 키로 돌아와요.",
+      "hl": [
+        "원래 키"
+      ],
+      "audio": "episodes/space-taller/audio/answer_1.mp3",
+      "speechDur": 102
+    },
+    {
+      "scene": "ending",
+      "from": 1415,
+      "dur": 87,
+      "text": "오늘도 교과서 너머로!",
+      "hl": [],
+      "audio": "episodes/space-taller/audio/ending_0.mp3",
+      "speechDur": 69
+    }
+  ]
+}

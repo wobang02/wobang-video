@@ -1,0 +1,14 @@
+{
+  "bg": "assets/bg_space.png",
+  "dim": 70,
+  "sprites": [
+    {"src": "assets/station.png", "x": 182, "y": 226, "scale": 2},
+    {"src": "assets/ruler.png", "x": 96, "y": 318, "scale": 4},
+    {"src": "brand/hero_cheer.png", "x": 160, "y": 340, "scale": 5},
+    {"src": "assets/arrow_up.png", "x": 214, "y": 300, "scale": 3}
+  ],
+  "title": ["우주에서도", "키가 커질까?"],
+  "highlight": ["키"],
+  "title_y": 88,
+  "size": 36
+}
