@@ -1,0 +1,13 @@
+{
+  "bg": "assets/bg_ice.png",
+  "dim": 120,
+  "sprites": [
+    {"src": "assets/antarctica.png", "x": 120, "y": 280, "scale": 1},
+    {"src": "assets/desert.png", "x": 178, "y": 366, "scale": 1},
+    {"src": "brand/hero_cheer.png", "x": 70, "y": 360, "scale": 4}
+  ],
+  "title": ["얼음 땅 남극이", "사막이라고?"],
+  "highlight": ["사막"],
+  "title_y": 76,
+  "size": 36
+}

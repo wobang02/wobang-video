@@ -1,0 +1,2690 @@
+{
+  "episode": "antarctica-desert",
+  "fps": 30,
+  "durationInFrames": 1539,
+  "knowledge": "사막은 내리는 양으로 정한다.\n남극 내륙은 1년 물 50mm 미만.",
+  "topic": "남극은 눈으로 덮여 있는데 왜 사막일까?",
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "dur": 95,
+      "bg": "episodes/antarctica-desert/assets/bg_ice.png",
+      "objects": [
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 90,
+          "y": 234,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/sign.png",
+          "x": 180,
+          "y": -60,
+          "scale": 2,
+          "keys": [
+            {
+              "y": -60,
+              "f": 39
+            },
+            {
+              "y": 150,
+              "f": 45
+            },
+            {
+              "y": 146,
+              "f": 48
+            },
+            {
+              "y": 150,
+              "f": 51
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "사막",
+          "x": 180,
+          "y": -82,
+          "size": 20,
+          "color": "W",
+          "keys": [
+            {
+              "y": -82,
+              "f": 39
+            },
+            {
+              "y": 128,
+              "f": 45
+            },
+            {
+              "y": 124,
+              "f": 48
+            },
+            {
+              "y": 128,
+              "f": 51
+            }
+          ],
+          "font": "sans"
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 90,
+          "y": 192,
+          "scale": 0,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 79
+            },
+            {
+              "scale": 3.125,
+              "f": 83
+            },
+            {
+              "scale": 2.5,
+              "f": 87
+            }
+          ],
+          "loop": "float"
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 84,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "basics",
+      "from": 95,
+      "dur": 205,
+      "bg": "episodes/antarctica-desert/assets/bg_ice.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/desert.png",
+          "x": 135,
+          "y": 128,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 135,
+              "y": 128,
+              "scale": 2,
+              "f": 112
+            },
+            {
+              "x": 78,
+              "y": 112,
+              "scale": 1,
+              "f": 121
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/cloud.png",
+          "x": 135,
+          "y": 72,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 135,
+              "y": 72,
+              "scale": 2,
+              "f": 112
+            },
+            {
+              "x": 78,
+              "y": 84,
+              "scale": 1,
+              "f": 121
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/raindrop.png",
+          "x": 115,
+          "y": 96,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 96,
+              "f": 34
+            },
+            {
+              "opacity": 1,
+              "f": 36
+            },
+            {
+              "opacity": 1,
+              "f": 50
+            },
+            {
+              "y": 134,
+              "f": 52
+            },
+            {
+              "opacity": 0,
+              "f": 52
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/raindrop.png",
+          "x": 141,
+          "y": 96,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 96,
+              "f": 58
+            },
+            {
+              "opacity": 1,
+              "f": 60
+            },
+            {
+              "opacity": 1,
+              "f": 74
+            },
+            {
+              "y": 136,
+              "f": 76
+            },
+            {
+              "opacity": 0,
+              "f": 76
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/raindrop.png",
+          "x": 161,
+          "y": 96,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 96,
+              "f": 82
+            },
+            {
+              "opacity": 1,
+              "f": 84
+            },
+            {
+              "opacity": 1,
+              "f": 98
+            },
+            {
+              "y": 132,
+              "f": 100
+            },
+            {
+              "opacity": 0,
+              "f": 100
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/plate_wide.png",
+          "x": 135,
+          "y": 266,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 64
+            },
+            {
+              "opacity": 1,
+              "f": 70
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "비·눈이 아주 적음",
+          "x": 135,
+          "y": 266,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 64
+            },
+            {
+              "opacity": 1,
+              "f": 70
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/gauge.png",
+          "x": 205,
+          "y": 150,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 160,
+              "f": 122
+            },
+            {
+              "opacity": 1,
+              "y": 150,
+              "f": 127
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/water_desert.png",
+          "x": 205,
+          "y": 220,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 230,
+              "f": 122
+            },
+            {
+              "opacity": 1,
+              "y": 220,
+              "f": 127
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 217,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "from": 300,
+      "dur": 240,
+      "bg": "episodes/antarctica-desert/assets/bg_ice.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/antarctica_empty.png",
+          "x": 135,
+          "y": 110,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 25
+            },
+            {
+              "opacity": 0,
+              "f": 55
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/antarctica.png",
+          "x": 135,
+          "y": 110,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 25
+            },
+            {
+              "opacity": 1,
+              "f": 55
+            },
+            {
+              "opacity": 1,
+              "f": 112
+            },
+            {
+              "opacity": 0,
+              "f": 118
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/plate_wide.png",
+          "x": 135,
+          "y": 200,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 61
+            },
+            {
+              "opacity": 1,
+              "f": 67
+            },
+            {
+              "opacity": 1,
+              "f": 112
+            },
+            {
+              "opacity": 0,
+              "f": 118
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "거의 다 얼음",
+          "x": 135,
+          "y": 200,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 61
+            },
+            {
+              "opacity": 1,
+              "f": 67
+            },
+            {
+              "opacity": 1,
+              "f": 112
+            },
+            {
+              "opacity": 0,
+              "f": 118
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "walk",
+          "x": -16,
+          "y": 234,
+          "scale": 2,
+          "keys": [
+            {
+              "x": -16,
+              "opacity": 0,
+              "f": 118
+            },
+            {
+              "opacity": 1,
+              "f": 120
+            },
+            {
+              "x": 120,
+              "f": 166
+            },
+            {
+              "opacity": 1,
+              "f": 166
+            },
+            {
+              "opacity": 0,
+              "f": 168
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 120,
+          "y": 234,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 166
+            },
+            {
+              "opacity": 1,
+              "f": 168
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 104,
+          "y": 190,
+          "scale": 0,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 224
+            },
+            {
+              "scale": 3.125,
+              "f": 228
+            },
+            {
+              "scale": 2.5,
+              "f": 232
+            }
+          ],
+          "loop": "float"
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 140,
+          "y": 182,
+          "scale": 0,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 229
+            },
+            {
+              "scale": 3.125,
+              "f": 233
+            },
+            {
+              "scale": 2.5,
+              "f": 237
+            }
+          ],
+          "loop": "float"
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 418,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 529,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "explain",
+      "from": 540,
+      "dur": 624,
+      "bg": "episodes/antarctica-desert/assets/bg_ice.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/panel.png",
+          "x": 70,
+          "y": 150,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 10
+            },
+            {
+              "opacity": 1,
+              "f": 16
+            },
+            {
+              "opacity": 1,
+              "f": 121
+            },
+            {
+              "opacity": 0,
+              "f": 127
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/panel.png",
+          "x": 200,
+          "y": 150,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 10
+            },
+            {
+              "opacity": 1,
+              "f": 16
+            },
+            {
+              "opacity": 1,
+              "f": 121
+            },
+            {
+              "opacity": 0,
+              "f": 127
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "쌓인 얼음",
+          "x": 70,
+          "y": 92,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 16
+            },
+            {
+              "opacity": 1,
+              "f": 22
+            },
+            {
+              "opacity": 1,
+              "f": 121
+            },
+            {
+              "opacity": 0,
+              "f": 127
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/ice_thick.png",
+          "x": 70,
+          "y": 160,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 16
+            },
+            {
+              "opacity": 1,
+              "f": 22
+            },
+            {
+              "opacity": 1,
+              "f": 121
+            },
+            {
+              "opacity": 0,
+              "f": 127
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/x_grey.png",
+          "x": 70,
+          "y": 160,
+          "scale": 0,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 40
+            },
+            {
+              "scale": 2.5,
+              "f": 44
+            },
+            {
+              "scale": 2,
+              "f": 48
+            },
+            {
+              "opacity": 1,
+              "f": 121
+            },
+            {
+              "opacity": 0,
+              "f": 127
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/cloud.png",
+          "x": 200,
+          "y": 100,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 16
+            },
+            {
+              "opacity": 1,
+              "f": 22
+            },
+            {
+              "opacity": 1,
+              "f": 121
+            },
+            {
+              "opacity": 0,
+              "f": 127
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "새로 내리는 양",
+          "x": 200,
+          "y": 208,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 64
+            },
+            {
+              "opacity": 1,
+              "f": 70
+            },
+            {
+              "opacity": 1,
+              "f": 121
+            },
+            {
+              "opacity": 0,
+              "f": 127
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/snowflake.png",
+          "x": 188,
+          "y": 112,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 112,
+              "f": 22
+            },
+            {
+              "opacity": 1,
+              "f": 24
+            },
+            {
+              "opacity": 1,
+              "f": 52
+            },
+            {
+              "y": 190,
+              "f": 55
+            },
+            {
+              "opacity": 0,
+              "f": 55
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/snowflake.png",
+          "x": 210,
+          "y": 112,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 112,
+              "f": 37
+            },
+            {
+              "opacity": 1,
+              "f": 38
+            },
+            {
+              "opacity": 1,
+              "f": 67
+            },
+            {
+              "y": 190,
+              "f": 70
+            },
+            {
+              "opacity": 0,
+              "f": 70
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/snowflake.png",
+          "x": 196,
+          "y": 112,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 112,
+              "f": 55
+            },
+            {
+              "opacity": 1,
+              "f": 56
+            },
+            {
+              "opacity": 1,
+              "f": 85
+            },
+            {
+              "y": 190,
+              "f": 88
+            },
+            {
+              "opacity": 0,
+              "f": 88
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/snowflake.png",
+          "x": 214,
+          "y": 112,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 112,
+              "f": 73
+            },
+            {
+              "opacity": 1,
+              "f": 74
+            },
+            {
+              "opacity": 1,
+              "f": 103
+            },
+            {
+              "y": 190,
+              "f": 106
+            },
+            {
+              "opacity": 0,
+              "f": 106
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/snowflake.png",
+          "x": 190,
+          "y": 112,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 112,
+              "f": 91
+            },
+            {
+              "opacity": 1,
+              "f": 92
+            },
+            {
+              "opacity": 1,
+              "f": 121
+            },
+            {
+              "y": 190,
+              "f": 124
+            },
+            {
+              "opacity": 0,
+              "f": 124
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/frame_yellow.png",
+          "x": 200,
+          "y": 150,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 1.1,
+              "f": 67
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 73
+            },
+            {
+              "opacity": 1,
+              "f": 121
+            },
+            {
+              "opacity": 0,
+              "f": 127
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/gauge.png",
+          "x": 70,
+          "y": 172,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 124
+            },
+            {
+              "opacity": 1,
+              "f": 130
+            },
+            {
+              "opacity": 1,
+              "f": 389
+            },
+            {
+              "opacity": 0,
+              "f": 395
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/line_250.png",
+          "x": 70,
+          "y": 245,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 245,
+              "f": 136
+            },
+            {
+              "opacity": 1,
+              "f": 139
+            },
+            {
+              "y": 125.5,
+              "f": 175
+            },
+            {
+              "opacity": 1,
+              "f": 389
+            },
+            {
+              "opacity": 0,
+              "f": 395
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "250mm",
+          "x": 26,
+          "y": 125,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 172
+            },
+            {
+              "opacity": 1,
+              "f": 178
+            },
+            {
+              "opacity": 1,
+              "f": 389
+            },
+            {
+              "opacity": 0,
+              "f": 395
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/plate_wide.png",
+          "x": 135,
+          "y": 268,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 193
+            },
+            {
+              "opacity": 1,
+              "f": 199
+            },
+            {
+              "opacity": 1,
+              "f": 235
+            },
+            {
+              "opacity": 0,
+              "f": 241
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "흔히 이보다 적으면 사막",
+          "x": 135,
+          "y": 268,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 193
+            },
+            {
+              "opacity": 1,
+              "f": 199
+            },
+            {
+              "opacity": 1,
+              "f": 235
+            },
+            {
+              "opacity": 0,
+              "f": 241
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/antarctica.png",
+          "x": 192,
+          "y": 112,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 250
+            },
+            {
+              "opacity": 1,
+              "f": 255
+            },
+            {
+              "opacity": 1,
+              "f": 303
+            },
+            {
+              "opacity": 0,
+              "f": 307
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/inland.png",
+          "x": 192,
+          "y": 112,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 250
+            },
+            {
+              "opacity": 1,
+              "f": 255
+            },
+            {
+              "opacity": 0.2,
+              "f": 264
+            },
+            {
+              "opacity": 1,
+              "f": 273
+            },
+            {
+              "opacity": 0.2,
+              "f": 282
+            },
+            {
+              "opacity": 1,
+              "f": 291
+            },
+            {
+              "opacity": 1,
+              "f": 303
+            },
+            {
+              "opacity": 0,
+              "f": 307
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/plate_small.png",
+          "x": 192,
+          "y": 190,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 250
+            },
+            {
+              "opacity": 1,
+              "f": 255
+            },
+            {
+              "opacity": 1,
+              "f": 303
+            },
+            {
+              "opacity": 0,
+              "f": 307
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "남극 내륙",
+          "x": 192,
+          "y": 190,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 250
+            },
+            {
+              "opacity": 1,
+              "f": 255
+            },
+            {
+              "opacity": 1,
+              "f": 303
+            },
+            {
+              "opacity": 0,
+              "f": 307
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/gauge.png",
+          "x": 190,
+          "y": 172,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 306
+            },
+            {
+              "opacity": 1,
+              "f": 312
+            },
+            {
+              "opacity": 1,
+              "f": 389
+            },
+            {
+              "opacity": 0,
+              "f": 395
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/plate_small.png",
+          "x": 190,
+          "y": 268,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 309
+            },
+            {
+              "opacity": 1,
+              "f": 315
+            },
+            {
+              "opacity": 1,
+              "f": 389
+            },
+            {
+              "opacity": 0,
+              "f": 395
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "남극 내륙",
+          "x": 190,
+          "y": 268,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 309
+            },
+            {
+              "opacity": 1,
+              "f": 315
+            },
+            {
+              "opacity": 1,
+              "f": 389
+            },
+            {
+              "opacity": 0,
+              "f": 395
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/water_inland.png",
+          "x": 190,
+          "y": 236,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 244,
+              "f": 333
+            },
+            {
+              "opacity": 1,
+              "y": 236,
+              "f": 348
+            },
+            {
+              "opacity": 1,
+              "f": 389
+            },
+            {
+              "opacity": 0,
+              "f": 395
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "50mm\n미만",
+          "x": 226,
+          "y": 224,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 342
+            },
+            {
+              "opacity": 1,
+              "f": 348
+            },
+            {
+              "opacity": 1,
+              "f": 389
+            },
+            {
+              "opacity": 0,
+              "f": 395
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 92,
+          "y1": 125,
+          "x2": 236,
+          "y2": 125,
+          "color": "y",
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 1,
+              "f": 351
+            },
+            {
+              "p": 1,
+              "f": 372
+            },
+            {
+              "opacity": 1,
+              "f": 389
+            },
+            {
+              "opacity": 0,
+              "f": 395
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/snowflake.png",
+          "x": 184,
+          "y": 70,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 70,
+              "f": 312
+            },
+            {
+              "opacity": 1,
+              "f": 313
+            },
+            {
+              "opacity": 1,
+              "f": 330
+            },
+            {
+              "y": 236,
+              "f": 333
+            },
+            {
+              "opacity": 0,
+              "f": 333
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/snowflake.png",
+          "x": 196,
+          "y": 70,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 70,
+              "f": 321
+            },
+            {
+              "opacity": 1,
+              "f": 323
+            },
+            {
+              "opacity": 1,
+              "f": 339
+            },
+            {
+              "y": 236,
+              "f": 342
+            },
+            {
+              "opacity": 0,
+              "f": 342
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/snowflake.png",
+          "x": 189,
+          "y": 70,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 70,
+              "f": 330
+            },
+            {
+              "opacity": 1,
+              "f": 331
+            },
+            {
+              "opacity": 1,
+              "f": 348
+            },
+            {
+              "y": 236,
+              "f": 351
+            },
+            {
+              "opacity": 0,
+              "f": 351
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/sky_cold.png",
+          "x": 75,
+          "y": 150,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 392
+            },
+            {
+              "opacity": 1,
+              "f": 398
+            },
+            {
+              "opacity": 1,
+              "f": 494
+            },
+            {
+              "opacity": 0,
+              "f": 500
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/sky_warm.png",
+          "x": 200,
+          "y": 130,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 401
+            },
+            {
+              "opacity": 1,
+              "f": 407
+            },
+            {
+              "opacity": 1,
+              "f": 494
+            },
+            {
+              "opacity": 0,
+              "f": 500
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/vapor.png",
+          "x": 48,
+          "y": 118,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 410
+            },
+            {
+              "opacity": 1,
+              "f": 416
+            },
+            {
+              "opacity": 1,
+              "f": 494
+            },
+            {
+              "opacity": 0,
+              "f": 500
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/vapor.png",
+          "x": 102,
+          "y": 162,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 410
+            },
+            {
+              "opacity": 1,
+              "f": 416
+            },
+            {
+              "opacity": 1,
+              "f": 494
+            },
+            {
+              "opacity": 0,
+              "f": 500
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/vapor.png",
+          "x": 70,
+          "y": 196,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 410
+            },
+            {
+              "opacity": 1,
+              "f": 416
+            },
+            {
+              "opacity": 1,
+              "f": 494
+            },
+            {
+              "opacity": 0,
+              "f": 500
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/vapor.png",
+          "x": 176,
+          "y": 104,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 407
+            },
+            {
+              "opacity": 1,
+              "f": 413
+            },
+            {
+              "opacity": 1,
+              "f": 494
+            },
+            {
+              "opacity": 0,
+              "f": 500
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/vapor.png",
+          "x": 192,
+          "y": 112,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 407
+            },
+            {
+              "opacity": 1,
+              "f": 413
+            },
+            {
+              "opacity": 1,
+              "f": 494
+            },
+            {
+              "opacity": 0,
+              "f": 500
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/vapor.png",
+          "x": 212,
+          "y": 102,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 407
+            },
+            {
+              "opacity": 1,
+              "f": 413
+            },
+            {
+              "opacity": 1,
+              "f": 494
+            },
+            {
+              "opacity": 0,
+              "f": 500
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/vapor.png",
+          "x": 226,
+          "y": 116,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 407
+            },
+            {
+              "opacity": 1,
+              "f": 413
+            },
+            {
+              "opacity": 1,
+              "f": 494
+            },
+            {
+              "opacity": 0,
+              "f": 500
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/vapor.png",
+          "x": 182,
+          "y": 128,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 407
+            },
+            {
+              "opacity": 1,
+              "f": 413
+            },
+            {
+              "opacity": 1,
+              "f": 494
+            },
+            {
+              "opacity": 0,
+              "f": 500
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/vapor.png",
+          "x": 204,
+          "y": 132,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 407
+            },
+            {
+              "opacity": 1,
+              "f": 413
+            },
+            {
+              "opacity": 1,
+              "f": 494
+            },
+            {
+              "opacity": 0,
+              "f": 500
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/vapor.png",
+          "x": 222,
+          "y": 140,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 407
+            },
+            {
+              "opacity": 1,
+              "f": 413
+            },
+            {
+              "opacity": 1,
+              "f": 494
+            },
+            {
+              "opacity": 0,
+              "f": 500
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/vapor.png",
+          "x": 174,
+          "y": 150,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 407
+            },
+            {
+              "opacity": 1,
+              "f": 413
+            },
+            {
+              "opacity": 1,
+              "f": 494
+            },
+            {
+              "opacity": 0,
+              "f": 500
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/vapor.png",
+          "x": 196,
+          "y": 156,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 407
+            },
+            {
+              "opacity": 1,
+              "f": 413
+            },
+            {
+              "opacity": 1,
+              "f": 494
+            },
+            {
+              "opacity": 0,
+              "f": 500
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/vapor.png",
+          "x": 216,
+          "y": 158,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 407
+            },
+            {
+              "opacity": 1,
+              "f": 413
+            },
+            {
+              "opacity": 1,
+              "f": 494
+            },
+            {
+              "opacity": 0,
+              "f": 500
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/plate_small.png",
+          "x": 200,
+          "y": 180,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 404
+            },
+            {
+              "opacity": 1,
+              "f": 410
+            },
+            {
+              "opacity": 1,
+              "f": 494
+            },
+            {
+              "opacity": 0,
+              "f": 500
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "따뜻한 공기",
+          "x": 200,
+          "y": 180,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 404
+            },
+            {
+              "opacity": 1,
+              "f": 410
+            },
+            {
+              "opacity": 1,
+              "f": 494
+            },
+            {
+              "opacity": 0,
+              "f": 500
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/plate_wide.png",
+          "x": 135,
+          "y": 236,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 434
+            },
+            {
+              "opacity": 1,
+              "f": 440
+            },
+            {
+              "opacity": 1,
+              "f": 494
+            },
+            {
+              "opacity": 0,
+              "f": 500
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "차가운 공기: 수증기 아주 적음",
+          "x": 135,
+          "y": 236,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 434
+            },
+            {
+              "opacity": 1,
+              "f": 440
+            },
+            {
+              "opacity": 1,
+              "f": 494
+            },
+            {
+              "opacity": 0,
+              "f": 500
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/bedrock.png",
+          "x": 145,
+          "y": 250,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 492
+            },
+            {
+              "opacity": 1,
+              "f": 498
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/layer_snow.png",
+          "x": 145,
+          "y": 242,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 212,
+              "f": 496
+            },
+            {
+              "opacity": 1,
+              "f": 499
+            },
+            {
+              "y": 242,
+              "f": 505
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/layer_ice.png",
+          "x": 145,
+          "y": 242,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 526
+            },
+            {
+              "opacity": 1,
+              "f": 538
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/layer_snow.png",
+          "x": 145,
+          "y": 235,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 205,
+              "f": 511
+            },
+            {
+              "opacity": 1,
+              "f": 514
+            },
+            {
+              "y": 235,
+              "f": 520
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/layer_ice.png",
+          "x": 145,
+          "y": 235,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 541
+            },
+            {
+              "opacity": 1,
+              "f": 553
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/layer_snow.png",
+          "x": 145,
+          "y": 228,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 198,
+              "f": 526
+            },
+            {
+              "opacity": 1,
+              "f": 529
+            },
+            {
+              "y": 228,
+              "f": 535
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/layer_ice.png",
+          "x": 145,
+          "y": 228,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 556
+            },
+            {
+              "opacity": 1,
+              "f": 568
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/layer_snow.png",
+          "x": 145,
+          "y": 221,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 191,
+              "f": 541
+            },
+            {
+              "opacity": 1,
+              "f": 544
+            },
+            {
+              "y": 221,
+              "f": 550
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/layer_ice.png",
+          "x": 145,
+          "y": 221,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 571
+            },
+            {
+              "opacity": 1,
+              "f": 583
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/layer_snow.png",
+          "x": 145,
+          "y": 214,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 184,
+              "f": 556
+            },
+            {
+              "opacity": 1,
+              "f": 559
+            },
+            {
+              "y": 214,
+              "f": 565
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/layer_ice.png",
+          "x": 145,
+          "y": 214,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 586
+            },
+            {
+              "opacity": 1,
+              "f": 598
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/layer_snow.png",
+          "x": 145,
+          "y": 207,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 177,
+              "f": 571
+            },
+            {
+              "opacity": 1,
+              "f": 574
+            },
+            {
+              "y": 207,
+              "f": 580
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/layer_ice.png",
+          "x": 145,
+          "y": 207,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 601
+            },
+            {
+              "opacity": 1,
+              "f": 613
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/layer_snow.png",
+          "x": 145,
+          "y": 200,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 170,
+              "f": 586
+            },
+            {
+              "opacity": 1,
+              "f": 589
+            },
+            {
+              "y": 200,
+              "f": 595
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/layer_snow.png",
+          "x": 145,
+          "y": 193,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 163,
+              "f": 601
+            },
+            {
+              "opacity": 1,
+              "f": 604
+            },
+            {
+              "y": 193,
+              "f": 610
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/arrow_up.png",
+          "x": 50,
+          "y": 215,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 519
+            },
+            {
+              "opacity": 1,
+              "f": 525
+            }
+          ],
+          "loop": "float"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/plate_small.png",
+          "x": 50,
+          "y": 180,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 519
+            },
+            {
+              "opacity": 1,
+              "f": 525
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "오랫동안",
+          "x": 50,
+          "y": 180,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 519
+            },
+            {
+              "opacity": 1,
+              "f": 525
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 790,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 1036,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "from": 1164,
+      "dur": 255,
+      "bg": "episodes/antarctica-desert/assets/bg_ice.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/antarctica.png",
+          "x": 135,
+          "y": 130,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 10
+            },
+            {
+              "opacity": 1,
+              "f": 16
+            },
+            {
+              "opacity": 1,
+              "f": 122
+            },
+            {
+              "opacity": 0,
+              "f": 128
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/crown.png",
+          "x": 135,
+          "y": 62,
+          "scale": 0,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 64
+            },
+            {
+              "scale": 2.5,
+              "f": 68
+            },
+            {
+              "scale": 2,
+              "f": 72
+            },
+            {
+              "opacity": 1,
+              "f": 122
+            },
+            {
+              "opacity": 0,
+              "f": 128
+            }
+          ],
+          "loop": "float"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/plate_wide.png",
+          "x": 135,
+          "y": 206,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 70
+            },
+            {
+              "opacity": 1,
+              "f": 76
+            },
+            {
+              "opacity": 1,
+              "f": 122
+            },
+            {
+              "opacity": 0,
+              "f": 128
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "가장 큰 사막",
+          "x": 135,
+          "y": 206,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 70
+            },
+            {
+              "opacity": 1,
+              "f": 76
+            },
+            {
+              "opacity": 1,
+              "f": 122
+            },
+            {
+              "opacity": 0,
+              "f": 128
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/plate_wide.png",
+          "x": 135,
+          "y": 226,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 28
+            },
+            {
+              "opacity": 1,
+              "f": 34
+            },
+            {
+              "opacity": 1,
+              "f": 122
+            },
+            {
+              "opacity": 0,
+              "f": 128
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "추운 사막까지 치면",
+          "x": 135,
+          "y": 226,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 28
+            },
+            {
+              "opacity": 1,
+              "f": 34
+            },
+            {
+              "opacity": 1,
+              "f": 122
+            },
+            {
+              "opacity": 0,
+              "f": 128
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/checklist.png",
+          "x": 135,
+          "y": 120,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 129
+            },
+            {
+              "opacity": 1,
+              "f": 135
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/check.png",
+          "x": 44,
+          "y": 107,
+          "scale": 0,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 133
+            },
+            {
+              "scale": 2.5,
+              "f": 137
+            },
+            {
+              "scale": 2,
+              "f": 141
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "사막 = 내리는 양이 적은 곳",
+          "x": 143,
+          "y": 107,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 133
+            },
+            {
+              "opacity": 1,
+              "f": 139
+            }
+          ],
+          "font": "sans"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/antarctica-desert/assets/check.png",
+          "x": 44,
+          "y": 133,
+          "scale": 0,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 242
+            },
+            {
+              "scale": 2.5,
+              "f": 246
+            },
+            {
+              "scale": 2,
+              "f": 250
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "얼음이 많은 이유 = 안 녹고 쌓여서",
+          "x": 143,
+          "y": 133,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 242
+            },
+            {
+              "opacity": 1,
+              "f": 246
+            }
+          ],
+          "font": "sans"
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 30,
+          "y": 234,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 242
+            },
+            {
+              "opacity": 0,
+              "f": 244
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "cheer",
+          "x": 30,
+          "y": 234,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 242
+            },
+            {
+              "opacity": 1,
+              "f": 244
+            }
+          ],
+          "loop": "bob"
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 1293,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 1406,
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "from": 1419,
+      "dur": 120,
+      "bg": "episodes/antarctica-desert/assets/bg_ice.png",
+      "objects": [],
+      "sfx": []
+    }
+  ],
+  "lines": [
+    {
+      "scene": "hook",
+      "from": 3,
+      "dur": 89,
+      "text": "얼음 땅 남극이\n사막이라고?",
+      "hl": [
+        "사막"
+      ],
+      "audio": "episodes/antarctica-desert/audio/hook_0.mp3",
+      "speechDur": 78
+    },
+    {
+      "scene": "basics",
+      "from": 105,
+      "dur": 192,
+      "text": "사막은 비와 눈이\n아주 적게 내리는 곳이에요.",
+      "hl": [
+        "아주 적게"
+      ],
+      "audio": "episodes/antarctica-desert/audio/basics_0.mp3",
+      "speechDur": 110
+    },
+    {
+      "scene": "twist",
+      "from": 310,
+      "dur": 114,
+      "text": "그런데 남극은 거의 다\n얼음으로 덮여 있죠.",
+      "hl": [
+        "얼음"
+      ],
+      "audio": "episodes/antarctica-desert/audio/twist_0.mp3",
+      "speechDur": 106
+    },
+    {
+      "scene": "twist",
+      "from": 424,
+      "dur": 113,
+      "text": "눈과 얼음이 이렇게 많은데\n왜 사막일까요?",
+      "hl": [
+        "왜 사막"
+      ],
+      "audio": "episodes/antarctica-desert/audio/twist_1.mp3",
+      "speechDur": 102
+    },
+    {
+      "scene": "explain",
+      "from": 550,
+      "dur": 117,
+      "text": "사막은 쌓인 양이 아니라\n내리는 양으로 따져요.",
+      "hl": [
+        "내리는 양"
+      ],
+      "audio": "episodes/antarctica-desert/audio/explain_0.mp3",
+      "speechDur": 109
+    },
+    {
+      "scene": "explain",
+      "from": 667,
+      "dur": 128,
+      "text": "흔히 1년에 250mm보다\n적으면 사막이에요.",
+      "hl": [
+        "250mm"
+      ],
+      "audio": "episodes/antarctica-desert/audio/explain_1.mp3",
+      "speechDur": 121
+    },
+    {
+      "scene": "explain",
+      "from": 795,
+      "dur": 137,
+      "text": "남극 내륙은 눈을 녹이면\n1년에 50mm도 안 돼요.",
+      "hl": [
+        "50mm"
+      ],
+      "audio": "episodes/antarctica-desert/audio/explain_2.mp3",
+      "speechDur": 129
+    },
+    {
+      "scene": "explain",
+      "from": 932,
+      "dur": 109,
+      "text": "차가운 공기엔\n수증기가 아주 적거든요.",
+      "hl": [
+        "수증기"
+      ],
+      "audio": "episodes/antarctica-desert/audio/explain_3.mp3",
+      "speechDur": 102
+    },
+    {
+      "scene": "explain",
+      "from": 1041,
+      "dur": 120,
+      "text": "대신 눈이 녹지 않고\n오랫동안 쌓였어요.",
+      "hl": [
+        "녹지 않고"
+      ],
+      "audio": "episodes/antarctica-desert/audio/explain_4.mp3",
+      "speechDur": 109
+    },
+    {
+      "scene": "answer",
+      "from": 1174,
+      "dur": 124,
+      "text": "추운 사막까지 치면\n가장 큰 사막은 남극이에요.",
+      "hl": [
+        "가장 큰 사막"
+      ],
+      "audio": "episodes/antarctica-desert/audio/answer_0.mp3",
+      "speechDur": 117
+    },
+    {
+      "scene": "answer",
+      "from": 1298,
+      "dur": 118,
+      "text": "얼음은 많이 와서가 아니라\n안 녹아서 많은 거예요.",
+      "hl": [
+        "안 녹아서"
+      ],
+      "audio": "episodes/antarctica-desert/audio/answer_1.mp3",
+      "speechDur": 107
+    },
+    {
+      "scene": "ending",
+      "from": 1449,
+      "dur": 87,
+      "text": "오늘도 교과서 너머로!",
+      "hl": [],
+      "audio": "episodes/antarctica-desert/audio/ending_0.mp3",
+      "speechDur": 69
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "voice": "ko-KR-SunHiNeural",
+  "rate": "+12%",
+  "engine": "edge-tts",
+  "clips": {
+    "hook_0": {
+      "file": "hook_0.mp3",
+      "say": "얼음 땅 남극이 사막이라고?",
+      "hash": "1b219128a304",
+      "sec": 2.616
+    },
+    "basics_0": {
+      "file": "basics_0.mp3",
+      "say": "사막은 비와 눈이 아주 적게 내리는 곳이에요.",
+      "hash": "127c985edf69",
+      "sec": 3.672
+    },
+    "twist_0": {
+      "file": "twist_0.mp3",
+      "say": "그런데 남극은 거의 다 얼음으로 덮여 있죠.",
+      "hash": "67b21787399e",
+      "sec": 3.528
+    },
+    "twist_1": {
+      "file": "twist_1.mp3",
+      "say": "눈과 얼음이 이렇게 많은데 왜 사막일까요?",
+      "hash": "da62dc43679a",
+      "sec": 3.408
+    },
+    "explain_0": {
+      "file": "explain_0.mp3",
+      "say": "사막은 쌓인 양이 아니라 내리는 양으로 따져요.",
+      "hash": "5c0131ec206f",
+      "sec": 3.624
+    },
+    "explain_1": {
+      "file": "explain_1.mp3",
+      "say": "흔히 일 년에 이백오십 밀리미터보다 적으면 사막이에요.",
+      "hash": "6dd347669f8d",
+      "sec": 4.032
+    },
+    "explain_2": {
+      "file": "explain_2.mp3",
+      "say": "남극 내륙은 눈을 녹이면 일 년에 오십 밀리미터도 안 돼요.",
+      "hash": "f95634855e66",
+      "sec": 4.296
+    },
+    "explain_3": {
+      "file": "explain_3.mp3",
+      "say": "차가운 공기엔 수증기가 아주 적거든요.",
+      "hash": "6a31243d3c86",
+      "sec": 3.408
+    },
+    "explain_4": {
+      "file": "explain_4.mp3",
+      "say": "대신 눈이 녹지 않고 오랫동안 쌓였어요.",
+      "hash": "5d9c5b2df8b0",
+      "sec": 3.624
+    },
+    "answer_0": {
+      "file": "answer_0.mp3",
+      "say": "추운 사막까지 치면 가장 큰 사막은 남극이에요.",
+      "hash": "67ffb13194c4",
+      "sec": 3.888
+    },
+    "answer_1": {
+      "file": "answer_1.mp3",
+      "say": "얼음은 많이 와서가 아니라 안 녹아서 많은 거예요.",
+      "hash": "faf698ab52a1",
+      "sec": 3.576
+    },
+    "ending_0": {
+      "file": "ending_0.mp3",
+      "say": "오늘도 교과서 너머로!",
+      "hash": "75f7610d2579",
+      "sec": 2.304
+    }
+  }
+}
