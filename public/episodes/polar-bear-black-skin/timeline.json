@@ -1,0 +1,1951 @@
+{
+  "episode": "polar-bear-black-skin",
+  "fps": 30,
+  "durationInFrames": 1534,
+  "knowledge": "북극곰 털은 투명하고 피부는 검다.\n털 속에서 빛이 흩어져 하얗게 보인다.",
+  "topic": "북극곰의 피부는 사실 검은색이라고?",
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "dur": 96,
+      "bg": "episodes/polar-bear-black-skin/assets/bg_snow.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/polar-bear-black-skin/assets/bear.png",
+          "x": 150,
+          "y": 196,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/polar-bear-black-skin/assets/bear_hole.png",
+          "x": 134,
+          "y": 194,
+          "scale": 0,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 15
+            },
+            {
+              "scale": 2,
+              "f": 29
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 28,
+          "y": 226,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 28,
+          "y": 186,
+          "scale": 0,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 79
+            },
+            {
+              "scale": 3.125,
+              "f": 84
+            },
+            {
+              "scale": 2.5,
+              "f": 89
+            }
+          ],
+          "loop": "float"
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 84,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "basics",
+      "from": 96,
+      "dur": 210,
+      "bg": "episodes/polar-bear-black-skin/assets/bg_snow.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/polar-bear-black-skin/assets/bear.png",
+          "x": 165,
+          "y": 196,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 92
+            },
+            {
+              "opacity": 0,
+              "f": 98
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "walk",
+          "x": -16,
+          "y": 226,
+          "scale": 2,
+          "keys": [
+            {
+              "x": -16,
+              "f": 0
+            },
+            {
+              "x": 36,
+              "f": 56
+            },
+            {
+              "opacity": 1,
+              "f": 56
+            },
+            {
+              "opacity": 0,
+              "f": 57
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 36,
+          "y": 226,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 56
+            },
+            {
+              "opacity": 1,
+              "f": 57
+            },
+            {
+              "opacity": 1,
+              "f": 92
+            },
+            {
+              "opacity": 0,
+              "f": 98
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/polar-bear-black-skin/assets/plate_small.png",
+          "x": 165,
+          "y": 124,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 41
+            },
+            {
+              "opacity": 1,
+              "f": 50
+            },
+            {
+              "opacity": 1,
+              "f": 89
+            },
+            {
+              "opacity": 0,
+              "f": 95
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "하얀 털",
+          "x": 165,
+          "y": 124,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 41
+            },
+            {
+              "opacity": 1,
+              "f": 50
+            },
+            {
+              "opacity": 1,
+              "f": 89
+            },
+            {
+              "opacity": 0,
+              "f": 95
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/polar-bear-black-skin/assets/section_box.png",
+          "x": 135,
+          "y": 150,
+          "scale": 0,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 93
+            },
+            {
+              "scale": 2.2,
+              "f": 98
+            },
+            {
+              "scale": 2,
+              "f": 103
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/polar-bear-black-skin/assets/section_fur.png",
+          "x": 135,
+          "y": 118,
+          "scale": 0,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 93
+            },
+            {
+              "scale": 2.2,
+              "f": 98
+            },
+            {
+              "scale": 2,
+              "f": 103
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/polar-bear-black-skin/assets/section_skin.png",
+          "x": 135,
+          "y": 210,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 232,
+              "opacity": 0,
+              "f": 131
+            },
+            {
+              "y": 210,
+              "opacity": 1,
+              "f": 149
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/polar-bear-black-skin/assets/plate_small.png",
+          "x": 135,
+          "y": 118,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 113
+            },
+            {
+              "opacity": 1,
+              "f": 122
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "털",
+          "x": 135,
+          "y": 118,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 113
+            },
+            {
+              "opacity": 1,
+              "f": 122
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/polar-bear-black-skin/assets/plate_small.png",
+          "x": 135,
+          "y": 210,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 146
+            },
+            {
+              "opacity": 1,
+              "f": 155
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "피부",
+          "x": 135,
+          "y": 210,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 146
+            },
+            {
+              "opacity": 1,
+              "f": 155
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 194,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "from": 306,
+      "dur": 252,
+      "bg": "episodes/polar-bear-black-skin/assets/bg_snow.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/polar-bear-black-skin/assets/bear_face.png",
+          "x": 78,
+          "y": 130,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 11
+            },
+            {
+              "opacity": 1,
+              "f": 128
+            },
+            {
+              "opacity": 0,
+              "f": 137
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/polar-bear-black-skin/assets/nose_hl.png",
+          "x": 130,
+          "y": 146,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 35
+            },
+            {
+              "opacity": 1,
+              "f": 38
+            },
+            {
+              "opacity": 0,
+              "f": 43
+            },
+            {
+              "opacity": 1,
+              "f": 45
+            },
+            {
+              "opacity": 1,
+              "f": 128
+            },
+            {
+              "opacity": 0,
+              "f": 137
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "코",
+          "x": 178,
+          "y": 134,
+          "size": 14,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 38
+            },
+            {
+              "opacity": 1,
+              "f": 44
+            },
+            {
+              "opacity": 1,
+              "f": 128
+            },
+            {
+              "opacity": 0,
+              "f": 137
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/polar-bear-black-skin/assets/paw.png",
+          "x": 205,
+          "y": 226,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 262,
+              "opacity": 0,
+              "f": 56
+            },
+            {
+              "y": 226,
+              "opacity": 1,
+              "f": 68
+            },
+            {
+              "opacity": 1,
+              "f": 128
+            },
+            {
+              "opacity": 0,
+              "f": 137
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/polar-bear-black-skin/assets/paw_hl.png",
+          "x": 205,
+          "y": 242,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 71
+            },
+            {
+              "opacity": 1,
+              "f": 74
+            },
+            {
+              "opacity": 0,
+              "f": 79
+            },
+            {
+              "opacity": 1,
+              "f": 81
+            },
+            {
+              "scale": 2,
+              "f": 117
+            },
+            {
+              "scale": 2.5,
+              "f": 121
+            },
+            {
+              "scale": 2,
+              "f": 127
+            },
+            {
+              "opacity": 1,
+              "f": 128
+            },
+            {
+              "opacity": 0,
+              "f": 137
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "발바닥",
+          "x": 92,
+          "y": 236,
+          "size": 14,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 68
+            },
+            {
+              "opacity": 1,
+              "f": 74
+            },
+            {
+              "opacity": 1,
+              "f": 128
+            },
+            {
+              "opacity": 0,
+              "f": 137
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/polar-bear-black-skin/assets/bear.png",
+          "x": 150,
+          "y": 196,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 131
+            },
+            {
+              "opacity": 1,
+              "f": 140
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 28,
+          "y": 226,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 131
+            },
+            {
+              "opacity": 1,
+              "f": 140
+            },
+            {
+              "rot": 0,
+              "f": 200
+            },
+            {
+              "rot": -12,
+              "f": 212
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 118,
+          "y": 124,
+          "scale": 0,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 234
+            },
+            {
+              "scale": 3.125,
+              "f": 239
+            },
+            {
+              "scale": 2.5,
+              "f": 244
+            }
+          ],
+          "loop": "float"
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 166,
+          "y": 116,
+          "scale": 0,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 237
+            },
+            {
+              "scale": 3.125,
+              "f": 241
+            },
+            {
+              "scale": 2.5,
+              "f": 246
+            }
+          ],
+          "loop": "float"
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 427,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 545,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "explain",
+      "from": 558,
+      "dur": 582,
+      "bg": "episodes/polar-bear-black-skin/assets/bg_dark.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/polar-bear-black-skin/assets/hair_white.png",
+          "x": 135,
+          "y": 165,
+          "scale": 0,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 10
+            },
+            {
+              "scale": 1.6500000000000001,
+              "f": 20
+            },
+            {
+              "scale": 1.5,
+              "f": 25
+            },
+            {
+              "opacity": 1,
+              "f": 58
+            },
+            {
+              "opacity": 0,
+              "f": 88
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/polar-bear-black-skin/assets/hair_clear.png",
+          "x": 135,
+          "y": 165,
+          "scale": 1.5,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 58
+            },
+            {
+              "opacity": 1,
+              "f": 88
+            },
+            {
+              "rot": 0,
+              "f": 119
+            },
+            {
+              "rot": 7,
+              "f": 143
+            },
+            {
+              "rot": -7,
+              "f": 167
+            },
+            {
+              "rot": 0,
+              "f": 191
+            },
+            {
+              "opacity": 1,
+              "f": 210
+            },
+            {
+              "opacity": 0,
+              "f": 219
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/polar-bear-black-skin/assets/plate_small.png",
+          "x": 212,
+          "y": 116,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 70
+            },
+            {
+              "opacity": 1,
+              "f": 79
+            },
+            {
+              "opacity": 1,
+              "f": 210
+            },
+            {
+              "opacity": 0,
+              "f": 219
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "색소 없음",
+          "x": 212,
+          "y": 116,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 70
+            },
+            {
+              "opacity": 1,
+              "f": 79
+            },
+            {
+              "opacity": 1,
+              "f": 210
+            },
+            {
+              "opacity": 0,
+              "f": 219
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/polar-bear-black-skin/assets/plate_small.png",
+          "x": 212,
+          "y": 142,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 167
+            },
+            {
+              "opacity": 1,
+              "f": 176
+            },
+            {
+              "opacity": 1,
+              "f": 210
+            },
+            {
+              "opacity": 0,
+              "f": 219
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "투명",
+          "x": 212,
+          "y": 142,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 167
+            },
+            {
+              "opacity": 1,
+              "f": 176
+            },
+            {
+              "opacity": 1,
+              "f": 210
+            },
+            {
+              "opacity": 0,
+              "f": 219
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/polar-bear-black-skin/assets/hair_cross.png",
+          "x": 135,
+          "y": 150,
+          "scale": 0,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 216
+            },
+            {
+              "scale": 2.2,
+              "f": 225
+            },
+            {
+              "scale": 2,
+              "f": 230
+            },
+            {
+              "opacity": 1,
+              "f": 285
+            },
+            {
+              "opacity": 0,
+              "f": 294
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/polar-bear-black-skin/assets/plate_wide.png",
+          "x": 135,
+          "y": 262,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 252
+            },
+            {
+              "opacity": 1,
+              "f": 261
+            },
+            {
+              "opacity": 1,
+              "f": 285
+            },
+            {
+              "opacity": 0,
+              "f": 294
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "겉털: 속이 비었다",
+          "x": 135,
+          "y": 262,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 252
+            },
+            {
+              "opacity": 1,
+              "f": 261
+            },
+            {
+              "opacity": 1,
+              "f": 285
+            },
+            {
+              "opacity": 0,
+              "f": 294
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/polar-bear-black-skin/assets/hair_bundle.png",
+          "x": 135,
+          "y": 160,
+          "scale": 1.5,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 285
+            },
+            {
+              "opacity": 1,
+              "f": 294
+            },
+            {
+              "opacity": 1,
+              "f": 432
+            },
+            {
+              "opacity": 0,
+              "f": 441
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/polar-bear-black-skin/assets/hair_bundle_white.png",
+          "x": 135,
+          "y": 160,
+          "scale": 1.5,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 348
+            },
+            {
+              "opacity": 1,
+              "f": 402
+            },
+            {
+              "opacity": 1,
+              "f": 432
+            },
+            {
+              "opacity": 0,
+              "f": 441
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/polar-bear-black-skin/assets/scatter.png",
+          "x": 135,
+          "y": 160,
+          "scale": 1.5,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 342
+            },
+            {
+              "opacity": 1,
+              "f": 372
+            },
+            {
+              "opacity": 1,
+              "f": 432
+            },
+            {
+              "opacity": 0,
+              "f": 441
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/polar-bear-black-skin/assets/light_dot.png",
+          "x": 80,
+          "y": 50,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 80,
+              "y": 50,
+              "opacity": 0,
+              "f": 294
+            },
+            {
+              "opacity": 1,
+              "f": 297
+            },
+            {
+              "x": 80,
+              "y": 128,
+              "f": 318
+            },
+            {
+              "x": 92,
+              "y": 116,
+              "f": 329
+            },
+            {
+              "x": 74,
+              "y": 102,
+              "f": 341
+            },
+            {
+              "x": 88,
+              "y": 86,
+              "f": 352
+            },
+            {
+              "x": 60,
+              "y": 52,
+              "f": 364
+            },
+            {
+              "opacity": 1,
+              "f": 364
+            },
+            {
+              "opacity": 0,
+              "f": 373
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/polar-bear-black-skin/assets/light_dot.png",
+          "x": 110,
+          "y": 50,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 110,
+              "y": 50,
+              "opacity": 0,
+              "f": 298
+            },
+            {
+              "opacity": 1,
+              "f": 301
+            },
+            {
+              "x": 110,
+              "y": 140,
+              "f": 322
+            },
+            {
+              "x": 100,
+              "y": 126,
+              "f": 333
+            },
+            {
+              "x": 118,
+              "y": 112,
+              "f": 344
+            },
+            {
+              "x": 98,
+              "y": 92,
+              "f": 356
+            },
+            {
+              "x": 24,
+              "y": 80,
+              "f": 367
+            },
+            {
+              "opacity": 1,
+              "f": 367
+            },
+            {
+              "opacity": 0,
+              "f": 376
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/polar-bear-black-skin/assets/light_dot.png",
+          "x": 140,
+          "y": 50,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 140,
+              "y": 50,
+              "opacity": 0,
+              "f": 301
+            },
+            {
+              "opacity": 1,
+              "f": 304
+            },
+            {
+              "x": 140,
+              "y": 122,
+              "f": 325
+            },
+            {
+              "x": 152,
+              "y": 136,
+              "f": 337
+            },
+            {
+              "x": 132,
+              "y": 112,
+              "f": 348
+            },
+            {
+              "x": 150,
+              "y": 94,
+              "f": 359
+            },
+            {
+              "x": 176,
+              "y": 48,
+              "f": 371
+            },
+            {
+              "opacity": 1,
+              "f": 371
+            },
+            {
+              "opacity": 0,
+              "f": 380
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/polar-bear-black-skin/assets/light_dot.png",
+          "x": 165,
+          "y": 50,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 165,
+              "y": 50,
+              "opacity": 0,
+              "f": 305
+            },
+            {
+              "opacity": 1,
+              "f": 308
+            },
+            {
+              "x": 165,
+              "y": 134,
+              "f": 329
+            },
+            {
+              "x": 176,
+              "y": 120,
+              "f": 340
+            },
+            {
+              "x": 158,
+              "y": 106,
+              "f": 352
+            },
+            {
+              "x": 190,
+              "y": 96,
+              "f": 363
+            },
+            {
+              "x": 250,
+              "y": 84,
+              "f": 374
+            },
+            {
+              "opacity": 1,
+              "f": 374
+            },
+            {
+              "opacity": 0,
+              "f": 383
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/polar-bear-black-skin/assets/light_dot.png",
+          "x": 190,
+          "y": 50,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 190,
+              "y": 50,
+              "opacity": 0,
+              "f": 308
+            },
+            {
+              "opacity": 1,
+              "f": 311
+            },
+            {
+              "x": 190,
+              "y": 118,
+              "f": 332
+            },
+            {
+              "x": 180,
+              "y": 132,
+              "f": 344
+            },
+            {
+              "x": 196,
+              "y": 110,
+              "f": 355
+            },
+            {
+              "x": 210,
+              "y": 70,
+              "f": 367
+            },
+            {
+              "x": 240,
+              "y": 50,
+              "f": 378
+            },
+            {
+              "opacity": 1,
+              "f": 378
+            },
+            {
+              "opacity": 0,
+              "f": 387
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/polar-bear-black-skin/assets/plate_wide.png",
+          "x": 135,
+          "y": 275,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 360
+            },
+            {
+              "opacity": 1,
+              "f": 369
+            },
+            {
+              "opacity": 1,
+              "f": 432
+            },
+            {
+              "opacity": 0,
+              "f": 441
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "빛이 이리저리 흩어짐",
+          "x": 135,
+          "y": 275,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 360
+            },
+            {
+              "opacity": 1,
+              "f": 369
+            },
+            {
+              "opacity": 1,
+              "f": 432
+            },
+            {
+              "opacity": 0,
+              "f": 441
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/polar-bear-black-skin/assets/hair_clear.png",
+          "x": 135,
+          "y": 165,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 438
+            },
+            {
+              "opacity": 1,
+              "f": 447
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/polar-bear-black-skin/assets/skin_band.png",
+          "x": 135,
+          "y": 258,
+          "scale": 1.5,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 438
+            },
+            {
+              "opacity": 1,
+              "f": 447
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/polar-bear-black-skin/assets/plate_small.png",
+          "x": 212,
+          "y": 262,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 441
+            },
+            {
+              "opacity": 1,
+              "f": 450
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "검은 피부",
+          "x": 212,
+          "y": 262,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 441
+            },
+            {
+              "opacity": 1,
+              "f": 450
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 135,
+          "y1": 92,
+          "x2": 135,
+          "y2": 150,
+          "color": "y",
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 1,
+              "f": 456
+            },
+            {
+              "p": 1,
+              "f": 492
+            },
+            {
+              "opacity": 1,
+              "f": 492
+            },
+            {
+              "opacity": 0,
+              "f": 510
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/polar-bear-black-skin/assets/light_fade.png",
+          "x": 135,
+          "y": 165,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 474
+            },
+            {
+              "opacity": 1,
+              "f": 498
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/polar-bear-black-skin/assets/plate_small.png",
+          "x": 135,
+          "y": 72,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 450
+            },
+            {
+              "opacity": 1,
+              "f": 459
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "빛이 피부까지?",
+          "x": 135,
+          "y": 72,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 450
+            },
+            {
+              "opacity": 1,
+              "f": 459
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/polar-bear-black-skin/assets/x_red.png",
+          "x": 135,
+          "y": 200,
+          "scale": 0,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 542
+            },
+            {
+              "scale": 2.6,
+              "f": 546
+            },
+            {
+              "scale": 2,
+              "f": 550
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 852,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 1104,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "from": 1140,
+      "dur": 274,
+      "bg": "episodes/polar-bear-black-skin/assets/bg_snow.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/polar-bear-black-skin/assets/bear.png",
+          "x": 165,
+          "y": 196,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 36,
+          "y": 226,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 261
+            },
+            {
+              "opacity": 0,
+              "f": 262
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "cheer",
+          "x": 36,
+          "y": 226,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 261
+            },
+            {
+              "opacity": 1,
+              "f": 262
+            }
+          ],
+          "loop": "bob"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/polar-bear-black-skin/assets/checklist.png",
+          "x": 135,
+          "y": 98,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 13
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "+ 털: 투명",
+          "x": 135,
+          "y": 74,
+          "size": 12,
+          "color": "N",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 46
+            },
+            {
+              "opacity": 1,
+              "f": 55
+            }
+          ],
+          "font": "sans"
+        },
+        {
+          "type": "text",
+          "text": "+ 피부: 검은색",
+          "x": 135,
+          "y": 99,
+          "size": 12,
+          "color": "N",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.6,
+              "f": 139
+            },
+            {
+              "opacity": 1,
+              "scale": 1.15,
+              "f": 143
+            },
+            {
+              "scale": 1,
+              "f": 148
+            }
+          ],
+          "font": "sans"
+        },
+        {
+          "type": "text",
+          "text": "+ 하얀 이유: 빛이 흩어져서",
+          "x": 135,
+          "y": 123,
+          "size": 12,
+          "color": "N",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 180
+            },
+            {
+              "opacity": 1,
+              "f": 189
+            }
+          ],
+          "font": "sans"
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 149,
+          "y": 194,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 141.8,
+              "y": 189.8,
+              "opacity": 0,
+              "scale": 2,
+              "f": 180
+            },
+            {
+              "opacity": 1,
+              "f": 189
+            },
+            {
+              "x": 120,
+              "y": 177,
+              "scale": 2,
+              "f": 255
+            },
+            {
+              "x": 87,
+              "y": 158,
+              "scale": 3,
+              "f": 266
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 149,
+          "y": 194,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 156.2,
+              "y": 189.8,
+              "opacity": 0,
+              "scale": 2,
+              "f": 182
+            },
+            {
+              "opacity": 1,
+              "f": 191
+            },
+            {
+              "x": 178,
+              "y": 177,
+              "scale": 2,
+              "f": 255
+            },
+            {
+              "x": 211,
+              "y": 158,
+              "scale": 3,
+              "f": 266
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 149,
+          "y": 194,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 149,
+              "y": 189.2,
+              "opacity": 0,
+              "scale": 2,
+              "f": 185
+            },
+            {
+              "opacity": 1,
+              "f": 194
+            },
+            {
+              "x": 149,
+              "y": 175,
+              "scale": 2,
+              "f": 255
+            },
+            {
+              "x": 149,
+              "y": 152,
+              "scale": 3,
+              "f": 266
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 149,
+          "y": 194,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 141.2,
+              "y": 195.2,
+              "opacity": 0,
+              "scale": 2,
+              "f": 187
+            },
+            {
+              "opacity": 1,
+              "f": 196
+            },
+            {
+              "x": 118,
+              "y": 199,
+              "scale": 2,
+              "f": 255
+            },
+            {
+              "x": 81,
+              "y": 204,
+              "scale": 3,
+              "f": 266
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 149,
+          "y": 194,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 156.8,
+              "y": 194.6,
+              "opacity": 0,
+              "scale": 2,
+              "f": 190
+            },
+            {
+              "opacity": 1,
+              "f": 199
+            },
+            {
+              "x": 180,
+              "y": 196,
+              "scale": 2,
+              "f": 255
+            },
+            {
+              "x": 217,
+              "y": 199,
+              "scale": 3,
+              "f": 266
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 149,
+          "y": 194,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 153.8,
+              "y": 190.4,
+              "opacity": 0,
+              "scale": 2,
+              "f": 192
+            },
+            {
+              "opacity": 1,
+              "f": 201
+            },
+            {
+              "x": 168,
+              "y": 180,
+              "scale": 2,
+              "f": 255
+            },
+            {
+              "x": 191,
+              "y": 163,
+              "scale": 3,
+              "f": 266
+            }
+          ],
+          "loop": "twinkle"
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 1283,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 1401,
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "from": 1414,
+      "dur": 120,
+      "bg": "episodes/polar-bear-black-skin/assets/bg_snow.png",
+      "objects": [],
+      "sfx": []
+    }
+  ],
+  "lines": [
+    {
+      "scene": "hook",
+      "from": 3,
+      "dur": 90,
+      "text": "북극곰 피부가\n검은색이라고?",
+      "hl": [
+        "검은색"
+      ],
+      "audio": "episodes/polar-bear-black-skin/audio/hook_0.mp3",
+      "speechDur": 80
+    },
+    {
+      "scene": "basics",
+      "from": 107,
+      "dur": 93,
+      "text": "북극곰은 하얀 털로\n덮여 있죠.",
+      "hl": [
+        "하얀 털"
+      ],
+      "audio": "episodes/polar-bear-black-skin/audio/basics_0.mp3",
+      "speechDur": 86
+    },
+    {
+      "scene": "basics",
+      "from": 200,
+      "dur": 103,
+      "text": "그런데 털 아래 피부는\n검은색이에요.",
+      "hl": [
+        "검은색"
+      ],
+      "audio": "episodes/polar-bear-black-skin/audio/basics_1.mp3",
+      "speechDur": 93
+    },
+    {
+      "scene": "twist",
+      "from": 317,
+      "dur": 117,
+      "text": "털이 없는 코와 발바닥에서\n검은 피부가 보여요.",
+      "hl": [
+        "코와 발바닥"
+      ],
+      "audio": "episodes/polar-bear-black-skin/audio/twist_0.mp3",
+      "speechDur": 109
+    },
+    {
+      "scene": "twist",
+      "from": 434,
+      "dur": 121,
+      "text": "피부가 검은데, 털은\n왜 하얗게 보일까요?",
+      "hl": [
+        "하얗게"
+      ],
+      "audio": "episodes/polar-bear-black-skin/audio/twist_1.mp3",
+      "speechDur": 110
+    },
+    {
+      "scene": "explain",
+      "from": 568,
+      "dur": 103,
+      "text": "사실 북극곰 털에는\n색소가 없어요.",
+      "hl": [
+        "색소가 없어요"
+      ],
+      "audio": "episodes/polar-bear-black-skin/audio/explain_0.mp3",
+      "speechDur": 96
+    },
+    {
+      "scene": "explain",
+      "from": 671,
+      "dur": 97,
+      "text": "털 한 올을 보면\n색 없이 투명해요.",
+      "hl": [
+        "투명해요"
+      ],
+      "audio": "episodes/polar-bear-black-skin/audio/explain_1.mp3",
+      "speechDur": 89
+    },
+    {
+      "scene": "explain",
+      "from": 768,
+      "dur": 90,
+      "text": "게다가 겉털은\n속이 비어 있어요.",
+      "hl": [
+        "속이 비어"
+      ],
+      "audio": "episodes/polar-bear-black-skin/audio/explain_2.mp3",
+      "speechDur": 83
+    },
+    {
+      "scene": "explain",
+      "from": 858,
+      "dur": 132,
+      "text": "털 속 빈 공간에서 빛이\n이리저리 흩어져 되돌아와요.",
+      "hl": [
+        "흩어져"
+      ],
+      "audio": "episodes/polar-bear-black-skin/audio/explain_3.mp3",
+      "speechDur": 124
+    },
+    {
+      "scene": "explain",
+      "from": 990,
+      "dur": 147,
+      "text": "투명한 털이 햇빛을 피부로\n보낸다는 말은 틀렸대요.",
+      "hl": [
+        "틀렸대요"
+      ],
+      "audio": "episodes/polar-bear-black-skin/audio/explain_4.mp3",
+      "speechDur": 113
+    },
+    {
+      "scene": "answer",
+      "from": 1150,
+      "dur": 140,
+      "text": "정리하면, 북극곰 털은 투명하고\n피부는 검은색이에요.",
+      "hl": [
+        "투명",
+        "검은색"
+      ],
+      "audio": "episodes/polar-bear-black-skin/audio/answer_0.mp3",
+      "speechDur": 132
+    },
+    {
+      "scene": "answer",
+      "from": 1290,
+      "dur": 121,
+      "text": "털 속에서 빛이 흩어져서\n하얗게 보이는 거예요.",
+      "hl": [
+        "빛이 흩어져서"
+      ],
+      "audio": "episodes/polar-bear-black-skin/audio/answer_1.mp3",
+      "speechDur": 111
+    },
+    {
+      "scene": "ending",
+      "from": 1444,
+      "dur": 87,
+      "text": "오늘도 교과서 너머로!",
+      "hl": [],
+      "audio": "episodes/polar-bear-black-skin/audio/ending_0.mp3",
+      "speechDur": 69
+    }
+  ]
+}

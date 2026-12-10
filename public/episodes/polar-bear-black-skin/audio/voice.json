@@ -1,0 +1,85 @@
+{
+  "voice": "ko-KR-SunHiNeural",
+  "rate": "+12%",
+  "engine": "edge-tts",
+  "clips": {
+    "hook_0": {
+      "file": "hook_0.mp3",
+      "say": "북극곰 피부가 검은색이라고?",
+      "hash": "b4eea67e412c",
+      "sec": 2.664
+    },
+    "basics_0": {
+      "file": "basics_0.mp3",
+      "say": "북극곰은 하얀 털로 덮여 있죠.",
+      "hash": "c265f0ed5766",
+      "sec": 2.856
+    },
+    "basics_1": {
+      "file": "basics_1.mp3",
+      "say": "그런데 털 아래 피부는 검은색이에요.",
+      "hash": "9feaa3b3b77b",
+      "sec": 3.096
+    },
+    "twist_0": {
+      "file": "twist_0.mp3",
+      "say": "털이 없는 코와 발바닥에서 검은 피부가 보여요.",
+      "hash": "4bcd9a846ed8",
+      "sec": 3.648
+    },
+    "twist_1": {
+      "file": "twist_1.mp3",
+      "say": "피부가 검은데, 털은 왜 하얗게 보일까요?",
+      "hash": "fe55a480f7e9",
+      "sec": 3.672
+    },
+    "explain_0": {
+      "file": "explain_0.mp3",
+      "say": "사실 북극곰 털에는 색소가 없어요.",
+      "hash": "dc5f6fadf896",
+      "sec": 3.192
+    },
+    "explain_1": {
+      "file": "explain_1.mp3",
+      "say": "털 한 올을 보면 색 없이 투명해요.",
+      "hash": "c54d6de081c6",
+      "sec": 2.976
+    },
+    "explain_2": {
+      "file": "explain_2.mp3",
+      "say": "게다가 겉털은 속이 비어 있어요.",
+      "hash": "c00f9e16e1fe",
+      "sec": 2.76
+    },
+    "explain_3": {
+      "file": "explain_3.mp3",
+      "say": "털 속 빈 공간에서 빛이 이리저리 흩어져 되돌아와요.",
+      "hash": "96508fae3bea",
+      "sec": 4.128
+    },
+    "explain_4": {
+      "file": "explain_4.mp3",
+      "say": "투명한 털이 햇빛을 피부로 보낸다는 말은 틀렸대요.",
+      "hash": "aefba335bf46",
+      "sec": 3.768
+    },
+    "answer_0": {
+      "file": "answer_0.mp3",
+      "say": "정리하면, 북극곰 털은 투명하고 피부는 검은색이에요.",
+      "hash": "775abfeed9f0",
+      "sec": 4.392
+    },
+    "answer_1": {
+      "file": "answer_1.mp3",
+      "say": "털 속에서 빛이 흩어져서 하얗게 보이는 거예요.",
+      "hash": "d1f6e804a66e",
+      "sec": 3.696
+    },
+    "ending_0": {
+      "file": "ending_0.mp3",
+      "say": "오늘도 교과서 너머로!",
+      "hash": "75f7610d2579",
+      "sec": 2.304
+    }
+  }
+}

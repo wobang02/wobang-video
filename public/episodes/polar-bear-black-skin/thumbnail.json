@@ -1,0 +1,12 @@
+{
+  "bg": "assets/bg_snow.png",
+  "dim": 110,
+  "sprites": [
+    {"src": "assets/bear_face.png", "x": 120, "y": 320, "scale": 3},
+    {"src": "brand/hero_idle.png", "x": 228, "y": 262, "scale": 4}
+  ],
+  "title": ["북극곰 피부가", "검은색이라고?"],
+  "highlight": ["검은색"],
+  "title_y": 76,
+  "size": 36
+}
