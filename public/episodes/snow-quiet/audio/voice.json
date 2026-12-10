@@ -1,0 +1,73 @@
+{
+  "voice": "ko-KR-SunHiNeural",
+  "rate": "+12%",
+  "engine": "edge-tts",
+  "clips": {
+    "hook_0": {
+      "file": "hook_0.mp3",
+      "say": "눈 오는 날은 왜 조용할까요?",
+      "hash": "4e4e5f2fbfd8",
+      "sec": 2.688
+    },
+    "basics_0": {
+      "file": "basics_0.mp3",
+      "say": "소리는 벽에 부딪히면 반사돼요.",
+      "hash": "9498e18ed7b5",
+      "sec": 2.904
+    },
+    "twist_0": {
+      "file": "twist_0.mp3",
+      "say": "그런데 눈이 쌓이면 세상이 조용해지죠.",
+      "hash": "f64e88c474dd",
+      "sec": 3.312
+    },
+    "twist_1": {
+      "file": "twist_1.mp3",
+      "say": "사람이 밖에 덜 나와서 그런 것만은 아니에요.",
+      "hash": "fea6879998a6",
+      "sec": 3.456
+    },
+    "explain_0": {
+      "file": "explain_0.mp3",
+      "say": "갓 내린 눈은 얼음 알갱이 사이사이가 공기 틈이에요.",
+      "hash": "c9043c4e3943",
+      "sec": 4.08
+    },
+    "explain_1": {
+      "file": "explain_1.mp3",
+      "say": "그래서 쌓인 눈은 부피 대부분이 공기예요.",
+      "hash": "ecb5b804dddd",
+      "sec": 3.312
+    },
+    "explain_2": {
+      "file": "explain_2.mp3",
+      "say": "소리가 이 틈에 들어가면 흡음 스펀지처럼 흡수돼요.",
+      "hash": "1cb863fd68f7",
+      "sec": 4.08
+    },
+    "explain_3": {
+      "file": "explain_3.mp3",
+      "say": "갓 내린 폭신한 눈은 소리를 평균 절반 넘게 흡수해요.",
+      "hash": "3d280c76fa5f",
+      "sec": 4.272
+    },
+    "answer_0": {
+      "file": "answer_0.mp3",
+      "say": "눈 속 공기 틈이 소리를 빨아들인 거예요.",
+      "hash": "6356620d86f2",
+      "sec": 3.12
+    },
+    "answer_1": {
+      "file": "answer_1.mp3",
+      "say": "단, 녹았다 다시 언 눈은 소리를 반사해요.",
+      "hash": "d0dffda900e4",
+      "sec": 3.744
+    },
+    "ending_0": {
+      "file": "ending_0.mp3",
+      "say": "오늘도 교과서 너머로!",
+      "hash": "75f7610d2579",
+      "sec": 2.304
+    }
+  }
+}

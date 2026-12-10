@@ -1,0 +1,2974 @@
+{
+  "episode": "snow-quiet",
+  "fps": 30,
+  "durationInFrames": 1500,
+  "knowledge": "갓 내린 눈의 공기 틈이\n소리를 흡수해 조용해진다",
+  "topic": "눈이 내리면 세상이 조용해지는 이유는?",
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "dur": 97,
+      "bg": "episodes/snow-quiet/assets/bg_night_village.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake_big.png",
+          "x": 42,
+          "y": 193,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 193,
+              "f": 0
+            },
+            {
+              "y": 268,
+              "f": 97
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake.png",
+          "x": 224,
+          "y": 64,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 64,
+              "f": 0
+            },
+            {
+              "y": 268,
+              "f": 97
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake.png",
+          "x": 73,
+          "y": 78,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 78,
+              "f": 0
+            },
+            {
+              "y": 268,
+              "f": 97
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake_big.png",
+          "x": 134,
+          "y": 163,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 163,
+              "f": 0
+            },
+            {
+              "y": 268,
+              "f": 97
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake.png",
+          "x": 128,
+          "y": 145,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 145,
+              "f": 0
+            },
+            {
+              "y": 268,
+              "f": 97
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake.png",
+          "x": 209,
+          "y": 101,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 101,
+              "f": 0
+            },
+            {
+              "y": 268,
+              "f": 97
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake_big.png",
+          "x": 32,
+          "y": 172,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 172,
+              "f": 0
+            },
+            {
+              "y": 268,
+              "f": 97
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake.png",
+          "x": 15,
+          "y": 147,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 147,
+              "f": 0
+            },
+            {
+              "y": 268,
+              "f": 97
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake.png",
+          "x": 118,
+          "y": 203,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 203,
+              "f": 0
+            },
+            {
+              "y": 268,
+              "f": 97
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake_big.png",
+          "x": 203,
+          "y": 48,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 48,
+              "f": 0
+            },
+            {
+              "y": 268,
+              "f": 97
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake.png",
+          "x": 186,
+          "y": 162,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 162,
+              "f": 0
+            },
+            {
+              "y": 268,
+              "f": 97
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake.png",
+          "x": 76,
+          "y": 106,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 106,
+              "f": 0
+            },
+            {
+              "y": 268,
+              "f": 97
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake_big.png",
+          "x": 159,
+          "y": 74,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 74,
+              "f": 0
+            },
+            {
+              "y": 268,
+              "f": 97
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake.png",
+          "x": 238,
+          "y": 129,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 129,
+              "f": 0
+            },
+            {
+              "y": 268,
+              "f": 97
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 135,
+          "y": 236,
+          "scale": 3,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 135,
+          "y": 178,
+          "scale": 0,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 81
+            },
+            {
+              "scale": 3,
+              "f": 89
+            },
+            {
+              "scale": 2,
+              "f": 93
+            }
+          ],
+          "loop": "float"
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 86,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "basics",
+      "from": 97,
+      "dur": 203,
+      "bg": "episodes/snow-quiet/assets/bg_wall.png",
+      "objects": [
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 60,
+          "y": 236,
+          "scale": 3,
+          "keys": []
+        },
+        {
+          "type": "line",
+          "x1": 84,
+          "y1": 196,
+          "x2": 190,
+          "y2": 196,
+          "color": "W",
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 1,
+              "f": 26
+            },
+            {
+              "p": 1,
+              "f": 77
+            },
+            {
+              "opacity": 1,
+              "f": 107
+            },
+            {
+              "opacity": 0,
+              "f": 119
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 190,
+          "y1": 212,
+          "x2": 84,
+          "y2": 212,
+          "color": "c",
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 1,
+              "f": 77
+            },
+            {
+              "p": 1,
+              "f": 101
+            },
+            {
+              "opacity": 1,
+              "f": 107
+            },
+            {
+              "opacity": 0,
+              "f": 119
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/wave_dim.png",
+          "x": 88,
+          "y": 196,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 88,
+              "opacity": 0,
+              "f": 26
+            },
+            {
+              "opacity": 1,
+              "f": 32
+            },
+            {
+              "x": 180,
+              "opacity": 1,
+              "f": 77
+            },
+            {
+              "opacity": 0,
+              "f": 79
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/wave_left_dim.png",
+          "x": 180,
+          "y": 212,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 180,
+              "opacity": 0,
+              "f": 77
+            },
+            {
+              "opacity": 1,
+              "f": 79
+            },
+            {
+              "x": 96,
+              "opacity": 1,
+              "f": 101
+            },
+            {
+              "opacity": 0,
+              "f": 110
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 84,
+          "y1": 196,
+          "x2": 190,
+          "y2": 196,
+          "color": "W",
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 1,
+              "f": 122
+            },
+            {
+              "p": 1,
+              "f": 167
+            },
+            {
+              "opacity": 1,
+              "f": 197
+            },
+            {
+              "opacity": 0,
+              "f": 209
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 190,
+          "y1": 212,
+          "x2": 84,
+          "y2": 212,
+          "color": "c",
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 1,
+              "f": 167
+            },
+            {
+              "p": 1,
+              "f": 191
+            },
+            {
+              "opacity": 1,
+              "f": 197
+            },
+            {
+              "opacity": 0,
+              "f": 209
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/wave_dim.png",
+          "x": 88,
+          "y": 196,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 88,
+              "opacity": 0,
+              "f": 122
+            },
+            {
+              "opacity": 1,
+              "f": 128
+            },
+            {
+              "x": 180,
+              "opacity": 1,
+              "f": 167
+            },
+            {
+              "opacity": 0,
+              "f": 169
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/wave_left_dim.png",
+          "x": 180,
+          "y": 212,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 180,
+              "opacity": 0,
+              "f": 167
+            },
+            {
+              "opacity": 1,
+              "f": 169
+            },
+            {
+              "x": 96,
+              "opacity": 1,
+              "f": 191
+            },
+            {
+              "opacity": 0,
+              "f": 200
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "소리의 반사",
+          "x": 120,
+          "y": 120,
+          "size": 14,
+          "color": "y",
+          "keys": [
+            {
+              "scale": 0.5,
+              "opacity": 0,
+              "f": 77
+            },
+            {
+              "scale": 1.2,
+              "opacity": 1,
+              "f": 85
+            },
+            {
+              "scale": 1,
+              "f": 89
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 198,
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "from": 300,
+      "dur": 240,
+      "bg": "episodes/snow-quiet/assets/bg_wall_snow.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake_big.png",
+          "x": 252,
+          "y": 62,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 62,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 126
+            },
+            {
+              "y": 268,
+              "f": 240
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake.png",
+          "x": 31,
+          "y": 69,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 69,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 126
+            },
+            {
+              "y": 268,
+              "f": 240
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake.png",
+          "x": 100,
+          "y": 91,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 91,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 126
+            },
+            {
+              "y": 268,
+              "f": 240
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake_big.png",
+          "x": 196,
+          "y": 126,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 126,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 126
+            },
+            {
+              "y": 268,
+              "f": 240
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake.png",
+          "x": 72,
+          "y": 203,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 203,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 126
+            },
+            {
+              "y": 268,
+              "f": 240
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake.png",
+          "x": 62,
+          "y": 203,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 203,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 126
+            },
+            {
+              "y": 268,
+              "f": 240
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake_big.png",
+          "x": 17,
+          "y": 196,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 196,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 126
+            },
+            {
+              "y": 268,
+              "f": 240
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake.png",
+          "x": 182,
+          "y": 88,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 88,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 126
+            },
+            {
+              "y": 268,
+              "f": 240
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake.png",
+          "x": 118,
+          "y": 148,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 148,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 126
+            },
+            {
+              "y": 268,
+              "f": 240
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake_big.png",
+          "x": 213,
+          "y": 178,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 178,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 126
+            },
+            {
+              "y": 268,
+              "f": 240
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake.png",
+          "x": 251,
+          "y": 143,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 143,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 126
+            },
+            {
+              "y": 268,
+              "f": 240
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake.png",
+          "x": 147,
+          "y": 161,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 161,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 126
+            },
+            {
+              "y": 268,
+              "f": 240
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake_big.png",
+          "x": 136,
+          "y": 116,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 116,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 126
+            },
+            {
+              "y": 268,
+              "f": 240
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake.png",
+          "x": 238,
+          "y": 57,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 57,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 126
+            },
+            {
+              "y": 268,
+              "f": 240
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake.png",
+          "x": 230,
+          "y": 55,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 55,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 126
+            },
+            {
+              "y": 268,
+              "f": 240
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake_big.png",
+          "x": 101,
+          "y": 167,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 167,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 126
+            },
+            {
+              "y": 268,
+              "f": 240
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake.png",
+          "x": 246,
+          "y": 129,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 129,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 126
+            },
+            {
+              "y": 268,
+              "f": 240
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake.png",
+          "x": 240,
+          "y": 145,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 145,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 126
+            },
+            {
+              "y": 268,
+              "f": 240
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake_big.png",
+          "x": 116,
+          "y": 182,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 182,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 126
+            },
+            {
+              "y": 268,
+              "f": 240
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake.png",
+          "x": 50,
+          "y": 191,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 191,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 126
+            },
+            {
+              "y": 268,
+              "f": 240
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake.png",
+          "x": 53,
+          "y": 108,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 108,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 126
+            },
+            {
+              "y": 268,
+              "f": 240
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake_big.png",
+          "x": 67,
+          "y": 54,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 54,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 126
+            },
+            {
+              "y": 268,
+              "f": 240
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 60,
+          "y": 236,
+          "scale": 3,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/wave.png",
+          "x": 92,
+          "y": 200,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 92,
+              "opacity": 0,
+              "f": 28
+            },
+            {
+              "opacity": 1,
+              "f": 34
+            },
+            {
+              "x": 125,
+              "f": 58
+            },
+            {
+              "opacity": 1,
+              "f": 60
+            },
+            {
+              "opacity": 0,
+              "f": 61
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/wave_dim.png",
+          "x": 125,
+          "y": 200,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 125,
+              "opacity": 0,
+              "f": 60
+            },
+            {
+              "opacity": 1,
+              "f": 61
+            },
+            {
+              "x": 150,
+              "f": 82
+            },
+            {
+              "opacity": 1,
+              "f": 84
+            },
+            {
+              "opacity": 0,
+              "f": 85
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/wave_faint.png",
+          "x": 150,
+          "y": 200,
+          "scale": 1,
+          "keys": [
+            {
+              "x": 150,
+              "opacity": 0,
+              "f": 84
+            },
+            {
+              "opacity": 1,
+              "f": 85
+            },
+            {
+              "x": 165,
+              "opacity": 0.6,
+              "f": 106
+            },
+            {
+              "opacity": 0,
+              "f": 118
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/mute.png",
+          "x": 140,
+          "y": 140,
+          "scale": 3,
+          "keys": [
+            {
+              "scale": 1.5,
+              "opacity": 0,
+              "f": 111
+            },
+            {
+              "opacity": 1,
+              "f": 117
+            },
+            {
+              "scale": 3.5999999999999996,
+              "opacity": 1,
+              "f": 119
+            },
+            {
+              "scale": 3,
+              "f": 123
+            },
+            {
+              "opacity": 0,
+              "f": 126
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/bg_snow_street.png",
+          "x": 135,
+          "y": 240,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 117
+            },
+            {
+              "opacity": 1,
+              "f": 127
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/person.png",
+          "x": 110,
+          "y": 261,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 110,
+              "opacity": 0,
+              "f": 126
+            },
+            {
+              "opacity": 1,
+              "f": 132
+            },
+            {
+              "x": 48,
+              "opacity": 1,
+              "f": 177
+            },
+            {
+              "opacity": 0,
+              "f": 186
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/person.png",
+          "x": 160,
+          "y": 261,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 160,
+              "opacity": 0,
+              "f": 132
+            },
+            {
+              "opacity": 1,
+              "f": 138
+            },
+            {
+              "x": 208,
+              "opacity": 1,
+              "f": 183
+            },
+            {
+              "opacity": 0,
+              "f": 192
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 135,
+          "y": 236,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 123
+            },
+            {
+              "opacity": 1,
+              "f": 132
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 135,
+          "y": 178,
+          "scale": 0,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 219
+            },
+            {
+              "scale": 3,
+              "f": 227
+            },
+            {
+              "scale": 2,
+              "f": 231
+            }
+          ],
+          "loop": "float"
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 411,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 523,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "explain",
+      "from": 540,
+      "dur": 600,
+      "bg": "episodes/snow-quiet/assets/bg_lab.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/magnifier.png",
+          "x": 135,
+          "y": 150,
+          "scale": 2,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 10
+            },
+            {
+              "scale": 2,
+              "f": 28
+            },
+            {
+              "opacity": 1,
+              "f": 140
+            },
+            {
+              "opacity": 0,
+              "f": 149
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 96,
+          "y1": 236,
+          "x2": 118,
+          "y2": 172,
+          "color": "y",
+          "keys": [
+            {
+              "p": 0,
+              "f": 82
+            },
+            {
+              "p": 1,
+              "f": 97
+            },
+            {
+              "opacity": 1,
+              "f": 140
+            },
+            {
+              "opacity": 0,
+              "f": 149
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "공기 틈",
+          "x": 80,
+          "y": 250,
+          "size": 14,
+          "color": "y",
+          "keys": [
+            {
+              "scale": 0.5,
+              "opacity": 0,
+              "f": 88
+            },
+            {
+              "scale": 1.2,
+              "opacity": 1,
+              "f": 96
+            },
+            {
+              "scale": 1,
+              "f": 100
+            },
+            {
+              "opacity": 1,
+              "f": 140
+            },
+            {
+              "opacity": 0,
+              "f": 149
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snow_block.png",
+          "x": 135,
+          "y": 150,
+          "scale": 3,
+          "keys": [
+            {
+              "scale": 0,
+              "opacity": 0,
+              "f": 143
+            },
+            {
+              "opacity": 1,
+              "f": 149
+            },
+            {
+              "scale": 3,
+              "f": 158
+            },
+            {
+              "opacity": 1,
+              "f": 247
+            },
+            {
+              "opacity": 0,
+              "f": 256
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "흰 칸 = 얼음",
+          "x": 80,
+          "y": 262,
+          "size": 10,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 170
+            },
+            {
+              "opacity": 1,
+              "f": 179
+            },
+            {
+              "opacity": 1,
+              "f": 247
+            },
+            {
+              "opacity": 0,
+              "f": 256
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "파란 칸 = 공기",
+          "x": 190,
+          "y": 262,
+          "size": 10,
+          "color": "c",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 188
+            },
+            {
+              "opacity": 1,
+              "f": 197
+            },
+            {
+              "opacity": 1,
+              "f": 247
+            },
+            {
+              "opacity": 0,
+              "f": 256
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "대부분 공기",
+          "x": 135,
+          "y": 66,
+          "size": 14,
+          "color": "y",
+          "keys": [
+            {
+              "scale": 0.5,
+              "opacity": 0,
+              "f": 241
+            },
+            {
+              "opacity": 1,
+              "f": 247
+            },
+            {
+              "scale": 1.2,
+              "opacity": 1,
+              "f": 249
+            },
+            {
+              "scale": 1,
+              "f": 253
+            },
+            {
+              "opacity": 0,
+              "f": 256
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "눈 속 틈",
+          "x": 150,
+          "y": 64,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 247
+            },
+            {
+              "opacity": 1,
+              "f": 256
+            },
+            {
+              "opacity": 1,
+              "f": 377
+            },
+            {
+              "opacity": 0,
+              "f": 386
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snow_zoom.png",
+          "x": 150,
+          "y": 110,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 247
+            },
+            {
+              "opacity": 1,
+              "f": 256
+            },
+            {
+              "opacity": 1,
+              "f": 377
+            },
+            {
+              "opacity": 0,
+              "f": 386
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/wave.png",
+          "x": 50,
+          "y": 110,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 40,
+              "opacity": 0,
+              "f": 256
+            },
+            {
+              "opacity": 1,
+              "f": 262
+            },
+            {
+              "x": 60,
+              "f": 271
+            },
+            {
+              "opacity": 1,
+              "f": 377
+            },
+            {
+              "opacity": 0,
+              "f": 386
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/wave.png",
+          "x": 108,
+          "y": 110,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 271
+            },
+            {
+              "opacity": 1,
+              "f": 277
+            },
+            {
+              "opacity": 1,
+              "f": 377
+            },
+            {
+              "opacity": 0,
+              "f": 386
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/wave_dim.png",
+          "x": 150,
+          "y": 110,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 281
+            },
+            {
+              "opacity": 1,
+              "f": 287
+            },
+            {
+              "opacity": 1,
+              "f": 377
+            },
+            {
+              "opacity": 0,
+              "f": 386
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/wave_faint.png",
+          "x": 192,
+          "y": 110,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 292
+            },
+            {
+              "opacity": 1,
+              "f": 298
+            },
+            {
+              "opacity": 1,
+              "f": 377
+            },
+            {
+              "opacity": 0,
+              "f": 386
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/sponge.png",
+          "x": 150,
+          "y": 222,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 301
+            },
+            {
+              "opacity": 1,
+              "f": 310
+            },
+            {
+              "opacity": 1,
+              "f": 377
+            },
+            {
+              "opacity": 0,
+              "f": 386
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "흡음 스펀지",
+          "x": 150,
+          "y": 276,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 301
+            },
+            {
+              "opacity": 1,
+              "f": 310
+            },
+            {
+              "opacity": 1,
+              "f": 377
+            },
+            {
+              "opacity": 0,
+              "f": 386
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/wave.png",
+          "x": 50,
+          "y": 222,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 40,
+              "opacity": 0,
+              "f": 310
+            },
+            {
+              "opacity": 1,
+              "f": 316
+            },
+            {
+              "x": 60,
+              "f": 325
+            },
+            {
+              "opacity": 1,
+              "f": 377
+            },
+            {
+              "opacity": 0,
+              "f": 386
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/wave_dim.png",
+          "x": 150,
+          "y": 222,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 325
+            },
+            {
+              "opacity": 1,
+              "f": 331
+            },
+            {
+              "opacity": 1,
+              "f": 377
+            },
+            {
+              "opacity": 0,
+              "f": 386
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/wave_faint.png",
+          "x": 205,
+          "y": 222,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 335
+            },
+            {
+              "opacity": 1,
+              "f": 341
+            },
+            {
+              "opacity": 1,
+              "f": 377
+            },
+            {
+              "opacity": 0,
+              "f": 386
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "≈",
+          "x": 150,
+          "y": 166,
+          "size": 20,
+          "color": "y",
+          "keys": [
+            {
+              "scale": 0.5,
+              "opacity": 0,
+              "f": 367
+            },
+            {
+              "scale": 1.2,
+              "opacity": 1,
+              "f": 375
+            },
+            {
+              "opacity": 1,
+              "f": 377
+            },
+            {
+              "scale": 1,
+              "f": 379
+            },
+            {
+              "opacity": 0,
+              "f": 386
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "흡수",
+          "x": 135,
+          "y": 112,
+          "size": 14,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 386
+            },
+            {
+              "opacity": 1,
+              "f": 395
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/gauge_frame.png",
+          "x": 135,
+          "y": 150,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 386
+            },
+            {
+              "opacity": 1,
+              "f": 395
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 135,
+          "y1": 126,
+          "x2": 135,
+          "y2": 176,
+          "color": "W",
+          "keys": [
+            {
+              "p": 0,
+              "f": 401
+            },
+            {
+              "p": 1,
+              "f": 413
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/gauge_cell.png",
+          "x": 36,
+          "y": 150,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 425
+            },
+            {
+              "opacity": 1,
+              "f": 429
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/gauge_cell.png",
+          "x": 58,
+          "y": 150,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 440
+            },
+            {
+              "opacity": 1,
+              "f": 445
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/gauge_cell.png",
+          "x": 80,
+          "y": 150,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 455
+            },
+            {
+              "opacity": 1,
+              "f": 459
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/gauge_cell.png",
+          "x": 102,
+          "y": 150,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 470
+            },
+            {
+              "opacity": 1,
+              "f": 475
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/gauge_cell.png",
+          "x": 124,
+          "y": 150,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 485
+            },
+            {
+              "opacity": 1,
+              "f": 489
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/gauge_cell.png",
+          "x": 146,
+          "y": 150,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 500
+            },
+            {
+              "opacity": 1,
+              "f": 505
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "절반 넘게!",
+          "x": 135,
+          "y": 196,
+          "size": 16,
+          "color": "y",
+          "keys": [
+            {
+              "scale": 0.5,
+              "opacity": 0,
+              "f": 507
+            },
+            {
+              "scale": 1.2,
+              "opacity": 1,
+              "f": 514
+            },
+            {
+              "scale": 1,
+              "f": 519
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "cheer",
+          "x": 135,
+          "y": 246,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 512
+            },
+            {
+              "opacity": 1,
+              "f": 518
+            }
+          ],
+          "loop": "bob"
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 781,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 911,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 1047,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "from": 1140,
+      "dur": 240,
+      "bg": "episodes/snow-quiet/assets/bg_night_village.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake_big.png",
+          "x": 68,
+          "y": 199,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 199,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 112
+            },
+            {
+              "opacity": 0,
+              "f": 121
+            },
+            {
+              "y": 268,
+              "f": 240
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake.png",
+          "x": 147,
+          "y": 81,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 81,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 112
+            },
+            {
+              "opacity": 0,
+              "f": 121
+            },
+            {
+              "y": 268,
+              "f": 240
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake.png",
+          "x": 102,
+          "y": 202,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 202,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 112
+            },
+            {
+              "opacity": 0,
+              "f": 121
+            },
+            {
+              "y": 268,
+              "f": 240
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake_big.png",
+          "x": 129,
+          "y": 208,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 208,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 112
+            },
+            {
+              "opacity": 0,
+              "f": 121
+            },
+            {
+              "y": 268,
+              "f": 240
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake.png",
+          "x": 156,
+          "y": 64,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 64,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 112
+            },
+            {
+              "opacity": 0,
+              "f": 121
+            },
+            {
+              "y": 268,
+              "f": 240
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake.png",
+          "x": 163,
+          "y": 51,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 51,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 112
+            },
+            {
+              "opacity": 0,
+              "f": 121
+            },
+            {
+              "y": 268,
+              "f": 240
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake_big.png",
+          "x": 240,
+          "y": 168,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 168,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 112
+            },
+            {
+              "opacity": 0,
+              "f": 121
+            },
+            {
+              "y": 268,
+              "f": 240
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake.png",
+          "x": 74,
+          "y": 189,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 189,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 112
+            },
+            {
+              "opacity": 0,
+              "f": 121
+            },
+            {
+              "y": 268,
+              "f": 240
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake.png",
+          "x": 67,
+          "y": 97,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 97,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 112
+            },
+            {
+              "opacity": 0,
+              "f": 121
+            },
+            {
+              "y": 268,
+              "f": 240
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake_big.png",
+          "x": 262,
+          "y": 168,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 168,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 112
+            },
+            {
+              "opacity": 0,
+              "f": 121
+            },
+            {
+              "y": 268,
+              "f": 240
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake.png",
+          "x": 146,
+          "y": 188,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 188,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 112
+            },
+            {
+              "opacity": 0,
+              "f": 121
+            },
+            {
+              "y": 268,
+              "f": 240
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake.png",
+          "x": 129,
+          "y": 149,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 149,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 112
+            },
+            {
+              "opacity": 0,
+              "f": 121
+            },
+            {
+              "y": 268,
+              "f": 240
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake_big.png",
+          "x": 171,
+          "y": 86,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 86,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 112
+            },
+            {
+              "opacity": 0,
+              "f": 121
+            },
+            {
+              "y": 268,
+              "f": 240
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/snowflake.png",
+          "x": 67,
+          "y": 86,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 86,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 112
+            },
+            {
+              "opacity": 0,
+              "f": 121
+            },
+            {
+              "y": 268,
+              "f": 240
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 60,
+          "y": 236,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 106
+            },
+            {
+              "opacity": 0,
+              "f": 108
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "cheer",
+          "x": 60,
+          "y": 236,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 106
+            },
+            {
+              "opacity": 1,
+              "f": 108
+            },
+            {
+              "opacity": 1,
+              "f": 112
+            },
+            {
+              "opacity": 0,
+              "f": 121
+            }
+          ],
+          "loop": "bob"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/wave.png",
+          "x": 100,
+          "y": 220,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 22
+            },
+            {
+              "opacity": 1,
+              "f": 28
+            },
+            {
+              "opacity": 1,
+              "f": 40
+            },
+            {
+              "opacity": 0,
+              "f": 46
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/wave_dim.png",
+          "x": 145,
+          "y": 230,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 40
+            },
+            {
+              "opacity": 1,
+              "f": 46
+            },
+            {
+              "opacity": 1,
+              "f": 58
+            },
+            {
+              "opacity": 0,
+              "f": 64
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/wave_faint.png",
+          "x": 175,
+          "y": 238,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 58
+            },
+            {
+              "opacity": 1,
+              "f": 64
+            },
+            {
+              "opacity": 1,
+              "f": 76
+            },
+            {
+              "opacity": 0,
+              "f": 85
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/check.png",
+          "x": 38,
+          "y": 90,
+          "scale": 2,
+          "keys": [
+            {
+              "scale": 1.0,
+              "opacity": 0,
+              "f": 106
+            },
+            {
+              "opacity": 1,
+              "f": 112
+            },
+            {
+              "scale": 2.4,
+              "opacity": 1,
+              "f": 114
+            },
+            {
+              "scale": 2,
+              "f": 118
+            },
+            {
+              "opacity": 0,
+              "f": 121
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "공기 틈이 소리를 흡수",
+          "x": 150,
+          "y": 90,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 106
+            },
+            {
+              "opacity": 1,
+              "f": 112
+            },
+            {
+              "opacity": 1,
+              "f": 115
+            },
+            {
+              "opacity": 0,
+              "f": 121
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/bg_ice_sunny.png",
+          "x": 135,
+          "y": 240,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 112
+            },
+            {
+              "opacity": 1,
+              "f": 124
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 60,
+          "y": 235,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 118
+            },
+            {
+              "opacity": 1,
+              "f": 127
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "단단한 눈 = 반사",
+          "x": 110,
+          "y": 80,
+          "size": 13,
+          "color": "y",
+          "keys": [
+            {
+              "scale": 0.5,
+              "opacity": 0,
+              "f": 160
+            },
+            {
+              "scale": 1.2,
+              "opacity": 1,
+              "f": 168
+            },
+            {
+              "scale": 1,
+              "f": 172
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 84,
+          "y1": 200,
+          "x2": 145,
+          "y2": 266,
+          "color": "W",
+          "keys": [
+            {
+              "p": 0,
+              "f": 184
+            },
+            {
+              "p": 1,
+              "f": 220
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 145,
+          "y1": 266,
+          "x2": 210,
+          "y2": 196,
+          "color": "c",
+          "keys": [
+            {
+              "p": 0,
+              "f": 220
+            },
+            {
+              "p": 1,
+              "f": 238
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/wave_dim.png",
+          "x": 88,
+          "y": 204,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 88,
+              "y": 204,
+              "opacity": 0,
+              "f": 184
+            },
+            {
+              "opacity": 1,
+              "f": 187
+            },
+            {
+              "x": 140,
+              "y": 258,
+              "opacity": 1,
+              "f": 220
+            },
+            {
+              "opacity": 0,
+              "f": 222
+            }
+          ],
+          "rot": 45
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/snow-quiet/assets/wave_dim.png",
+          "x": 145,
+          "y": 258,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 145,
+              "y": 258,
+              "opacity": 0,
+              "f": 220
+            },
+            {
+              "opacity": 1,
+              "f": 222
+            },
+            {
+              "x": 200,
+              "y": 204,
+              "f": 238
+            }
+          ],
+          "rot": -45
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 1246,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 1366,
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "from": 1380,
+      "dur": 120,
+      "bg": "episodes/snow-quiet/assets/bg_night_village.png",
+      "objects": [],
+      "sfx": []
+    }
+  ],
+  "lines": [
+    {
+      "scene": "hook",
+      "from": 3,
+      "dur": 91,
+      "text": "눈 오는 날은\n왜 조용할까요?",
+      "hl": [
+        "조용할까요"
+      ],
+      "audio": "episodes/snow-quiet/audio/hook_0.mp3",
+      "speechDur": 81
+    },
+    {
+      "scene": "basics",
+      "from": 108,
+      "dur": 189,
+      "text": "소리는 벽에 부딪히면\n반사돼요.",
+      "hl": [
+        "반사"
+      ],
+      "audio": "episodes/snow-quiet/audio/basics_0.mp3",
+      "speechDur": 87
+    },
+    {
+      "scene": "twist",
+      "from": 310,
+      "dur": 107,
+      "text": "그런데 눈이 쌓이면\n세상이 조용해지죠.",
+      "hl": [
+        "조용해지죠"
+      ],
+      "audio": "episodes/snow-quiet/audio/twist_0.mp3",
+      "speechDur": 99
+    },
+    {
+      "scene": "twist",
+      "from": 417,
+      "dur": 120,
+      "text": "사람이 밖에 덜 나와서\n그런 것만은 아니에요.",
+      "hl": [
+        "것만은 아니에요"
+      ],
+      "audio": "episodes/snow-quiet/audio/twist_1.mp3",
+      "speechDur": 104
+    },
+    {
+      "scene": "explain",
+      "from": 550,
+      "dur": 130,
+      "text": "갓 내린 눈은 얼음 알갱이\n사이사이가 공기 틈이에요.",
+      "hl": [
+        "공기 틈"
+      ],
+      "audio": "episodes/snow-quiet/audio/explain_0.mp3",
+      "speechDur": 122
+    },
+    {
+      "scene": "explain",
+      "from": 680,
+      "dur": 107,
+      "text": "그래서 쌓인 눈은\n부피 대부분이 공기예요.",
+      "hl": [
+        "대부분이 공기"
+      ],
+      "audio": "episodes/snow-quiet/audio/explain_1.mp3",
+      "speechDur": 99
+    },
+    {
+      "scene": "explain",
+      "from": 787,
+      "dur": 130,
+      "text": "소리가 이 틈에 들어가면\n흡음 스펀지처럼 흡수돼요.",
+      "hl": [
+        "흡음 스펀지",
+        "흡수"
+      ],
+      "audio": "episodes/snow-quiet/audio/explain_2.mp3",
+      "speechDur": 122
+    },
+    {
+      "scene": "explain",
+      "from": 917,
+      "dur": 220,
+      "text": "갓 내린 폭신한 눈은 소리를\n평균 절반 넘게 흡수해요.",
+      "hl": [
+        "절반 넘게"
+      ],
+      "audio": "episodes/snow-quiet/audio/explain_3.mp3",
+      "speechDur": 128
+    },
+    {
+      "scene": "answer",
+      "from": 1150,
+      "dur": 102,
+      "text": "눈 속 공기 틈이\n소리를 빨아들인 거예요.",
+      "hl": [
+        "공기 틈",
+        "빨아들인"
+      ],
+      "audio": "episodes/snow-quiet/audio/answer_0.mp3",
+      "speechDur": 94
+    },
+    {
+      "scene": "answer",
+      "from": 1252,
+      "dur": 125,
+      "text": "단, 녹았다 다시 언 눈은\n소리를 반사해요.",
+      "hl": [
+        "반사"
+      ],
+      "audio": "episodes/snow-quiet/audio/answer_1.mp3",
+      "speechDur": 112
+    },
+    {
+      "scene": "ending",
+      "from": 1410,
+      "dur": 87,
+      "text": "오늘도 교과서 너머로!",
+      "hl": [],
+      "audio": "episodes/snow-quiet/audio/ending_0.mp3",
+      "speechDur": 69
+    }
+  ]
+}

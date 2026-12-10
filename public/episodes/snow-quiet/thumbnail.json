@@ -1,0 +1,14 @@
+{
+  "bg": "assets/bg_night_village.png",
+  "dim": 80,
+  "sprites": [
+    {"src": "assets/snowflake_big.png", "x": 40, "y": 190, "scale": 5},
+    {"src": "assets/snowflake_big.png", "x": 232, "y": 210, "scale": 4},
+    {"src": "assets/mute.png", "x": 80, "y": 300, "scale": 4},
+    {"src": "brand/hero_idle.png", "x": 190, "y": 330, "scale": 5}
+  ],
+  "title": ["눈 오는 날은", "왜 조용할까?"],
+  "highlight": ["조용"],
+  "title_y": 76,
+  "size": 36
+}
