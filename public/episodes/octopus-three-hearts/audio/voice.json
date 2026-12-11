@@ -1,0 +1,79 @@
+{
+  "voice": "ko-KR-SunHiNeural",
+  "rate": "+12%",
+  "engine": "edge-tts",
+  "clips": {
+    "hook_0": {
+      "file": "hook_0.mp3",
+      "say": "심장이 무려 세 개나 있는 동물의 정체는?",
+      "hash": "fbeacea43bc9",
+      "sec": 3.288
+    },
+    "basics_0": {
+      "file": "basics_0.mp3",
+      "say": "우리 심장은 하나, 피를 온몸으로 보내요.",
+      "hash": "4bfb4f525fb9",
+      "sec": 3.576
+    },
+    "twist_0": {
+      "file": "twist_0.mp3",
+      "say": "그런데 문어는 심장이 세 개예요.",
+      "hash": "159c00732321",
+      "sec": 2.736
+    },
+    "twist_1": {
+      "file": "twist_1.mp3",
+      "say": "왜 세 개나 필요할까요?",
+      "hash": "f8806132320e",
+      "sec": 2.28
+    },
+    "explain_0": {
+      "file": "explain_0.mp3",
+      "say": "작은 심장 두 개는 피를 아가미로 보내요.",
+      "hash": "e8960bef2089",
+      "sec": 3.312
+    },
+    "explain_1": {
+      "file": "explain_1.mp3",
+      "say": "산소를 받은 피는 큰 심장이 온몸으로 보내요.",
+      "hash": "e0c3a385063d",
+      "sec": 3.672
+    },
+    "explain_2": {
+      "file": "explain_2.mp3",
+      "say": "사람 피는 철이 든 단백질을 써서 빨개요.",
+      "hash": "074f56554665",
+      "sec": 3.528
+    },
+    "explain_3": {
+      "file": "explain_3.mp3",
+      "say": "문어 피는 구리가 든 단백질을 써서 파래요.",
+      "hash": "27cea8540335",
+      "sec": 3.576
+    },
+    "explain_4": {
+      "file": "explain_4.mp3",
+      "say": "이 구리 단백질은 산소를 덜 잘 날라요.",
+      "hash": "5b40afcca7a3",
+      "sec": 3.528
+    },
+    "answer_0": {
+      "file": "answer_0.mp3",
+      "say": "과학자들은 심장 세 개가 세게 밀어 메운다고 봐요.",
+      "hash": "ebae6326cc0b",
+      "sec": 4.032
+    },
+    "answer_1": {
+      "file": "answer_1.mp3",
+      "say": "물을 뿜으면 큰 심장이 멈춰서 평소엔 주로 기어다녀요.",
+      "hash": "44918f591009",
+      "sec": 4.344
+    },
+    "ending_0": {
+      "file": "ending_0.mp3",
+      "say": "오늘도 교과서 너머로!",
+      "hash": "75f7610d2579",
+      "sec": 2.304
+    }
+  }
+}

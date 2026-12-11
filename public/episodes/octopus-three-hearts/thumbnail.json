@@ -1,0 +1,45 @@
+{
+  "bg": "assets/bg_sea.png",
+  "dim": 90,
+  "sprites": [
+    {
+      "src": "assets/octopus_a.png",
+      "x": 120,
+      "y": 308,
+      "scale": 4
+    },
+    {
+      "src": "assets/heart_small.png",
+      "x": 76,
+      "y": 190,
+      "scale": 3
+    },
+    {
+      "src": "assets/heart_big.png",
+      "x": 120,
+      "y": 188,
+      "scale": 3
+    },
+    {
+      "src": "assets/heart_small.png",
+      "x": 164,
+      "y": 190,
+      "scale": 3
+    },
+    {
+      "src": "brand/hero_cheer.png",
+      "x": 225,
+      "y": 370,
+      "scale": 4
+    }
+  ],
+  "title": [
+    "심장이 3개인",
+    "동물은 누구?"
+  ],
+  "highlight": [
+    "3개"
+  ],
+  "title_y": 76,
+  "size": 36
+}

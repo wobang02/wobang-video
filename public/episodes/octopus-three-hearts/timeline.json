@@ -1,0 +1,4944 @@
+{
+  "episode": "octopus-three-hearts",
+  "fps": 30,
+  "durationInFrames": 1543,
+  "knowledge": "문어는 심장이 3개, 피는 파란색\n(구리가 든 헤모시아닌)",
+  "topic": "심장이 무려 3개나 있는 동물의 정체는?",
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "dur": 115,
+      "bg": "episodes/octopus-three-hearts/assets/bg_sea.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/octopus_shadow.png",
+          "x": 135,
+          "y": 150,
+          "scale": 3,
+          "keys": [],
+          "loop": "float"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/heart_small.png",
+          "x": 103,
+          "y": 125,
+          "scale": 0,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 17
+            },
+            {
+              "scale": 2.6,
+              "f": 21
+            },
+            {
+              "scale": 2,
+              "f": 24
+            }
+          ],
+          "loop": "pulse"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/heart_big.png",
+          "x": 135,
+          "y": 113,
+          "scale": 0,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 26
+            },
+            {
+              "scale": 3.9000000000000004,
+              "f": 30
+            },
+            {
+              "scale": 3,
+              "f": 33
+            }
+          ],
+          "loop": "pulse"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/heart_small.png",
+          "x": 167,
+          "y": 125,
+          "scale": 0,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 35
+            },
+            {
+              "scale": 2.6,
+              "f": 39
+            },
+            {
+              "scale": 2,
+              "f": 42
+            }
+          ],
+          "loop": "pulse"
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 30,
+          "y": 238,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 30,
+          "y": 200,
+          "scale": 0,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 103
+            },
+            {
+              "scale": 3.25,
+              "f": 107
+            },
+            {
+              "scale": 2.5,
+              "f": 110
+            }
+          ],
+          "loop": "float"
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 104,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "basics",
+      "from": 115,
+      "dur": 185,
+      "bg": "episodes/octopus-three-hearts/assets/bg_dark.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/human.png",
+          "x": 135,
+          "y": 160,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 6
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 145,
+          "y1": 124,
+          "x2": 135,
+          "y2": 84,
+          "color": "R",
+          "width": 2,
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 0,
+              "f": 70
+            },
+            {
+              "opacity": 1,
+              "f": 71
+            },
+            {
+              "p": 1,
+              "f": 92
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 145,
+          "y1": 124,
+          "x2": 105,
+          "y2": 180,
+          "color": "R",
+          "width": 2,
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 0,
+              "f": 70
+            },
+            {
+              "opacity": 1,
+              "f": 71
+            },
+            {
+              "p": 1,
+              "f": 92
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 145,
+          "y1": 124,
+          "x2": 165,
+          "y2": 180,
+          "color": "R",
+          "width": 2,
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 0,
+              "f": 70
+            },
+            {
+              "opacity": 1,
+              "f": 71
+            },
+            {
+              "p": 1,
+              "f": 92
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 145,
+          "y1": 124,
+          "x2": 123,
+          "y2": 252,
+          "color": "R",
+          "width": 2,
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 0,
+              "f": 70
+            },
+            {
+              "opacity": 1,
+              "f": 71
+            },
+            {
+              "p": 1,
+              "f": 92
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 145,
+          "y1": 124,
+          "x2": 147,
+          "y2": 252,
+          "color": "R",
+          "width": 2,
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 0,
+              "f": 70
+            },
+            {
+              "opacity": 1,
+              "f": 71
+            },
+            {
+              "p": 1,
+              "f": 92
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/dot_red.png",
+          "x": 145,
+          "y": 124,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "x": 145,
+              "y": 124,
+              "f": 91
+            },
+            {
+              "opacity": 1,
+              "f": 92
+            },
+            {
+              "x": 145,
+              "y": 124,
+              "f": 92
+            },
+            {
+              "x": 135,
+              "y": 84,
+              "f": 121
+            },
+            {
+              "x": 145,
+              "y": 124,
+              "f": 122
+            },
+            {
+              "x": 135,
+              "y": 84,
+              "f": 151
+            },
+            {
+              "x": 145,
+              "y": 124,
+              "f": 152
+            },
+            {
+              "x": 135,
+              "y": 84,
+              "f": 181
+            },
+            {
+              "opacity": 0,
+              "f": 182
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/dot_red.png",
+          "x": 145,
+          "y": 124,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "x": 145,
+              "y": 124,
+              "f": 91
+            },
+            {
+              "opacity": 1,
+              "f": 92
+            },
+            {
+              "x": 145,
+              "y": 124,
+              "f": 92
+            },
+            {
+              "x": 105,
+              "y": 180,
+              "f": 121
+            },
+            {
+              "x": 145,
+              "y": 124,
+              "f": 122
+            },
+            {
+              "x": 105,
+              "y": 180,
+              "f": 151
+            },
+            {
+              "x": 145,
+              "y": 124,
+              "f": 152
+            },
+            {
+              "x": 105,
+              "y": 180,
+              "f": 181
+            },
+            {
+              "opacity": 0,
+              "f": 182
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/dot_red.png",
+          "x": 145,
+          "y": 124,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "x": 145,
+              "y": 124,
+              "f": 91
+            },
+            {
+              "opacity": 1,
+              "f": 92
+            },
+            {
+              "x": 145,
+              "y": 124,
+              "f": 92
+            },
+            {
+              "x": 165,
+              "y": 180,
+              "f": 121
+            },
+            {
+              "x": 145,
+              "y": 124,
+              "f": 122
+            },
+            {
+              "x": 165,
+              "y": 180,
+              "f": 151
+            },
+            {
+              "x": 145,
+              "y": 124,
+              "f": 152
+            },
+            {
+              "x": 165,
+              "y": 180,
+              "f": 181
+            },
+            {
+              "opacity": 0,
+              "f": 182
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/dot_red.png",
+          "x": 145,
+          "y": 124,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "x": 145,
+              "y": 124,
+              "f": 91
+            },
+            {
+              "opacity": 1,
+              "f": 92
+            },
+            {
+              "x": 145,
+              "y": 124,
+              "f": 92
+            },
+            {
+              "x": 123,
+              "y": 252,
+              "f": 121
+            },
+            {
+              "x": 145,
+              "y": 124,
+              "f": 122
+            },
+            {
+              "x": 123,
+              "y": 252,
+              "f": 151
+            },
+            {
+              "x": 145,
+              "y": 124,
+              "f": 152
+            },
+            {
+              "x": 123,
+              "y": 252,
+              "f": 181
+            },
+            {
+              "opacity": 0,
+              "f": 182
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/dot_red.png",
+          "x": 145,
+          "y": 124,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "x": 145,
+              "y": 124,
+              "f": 91
+            },
+            {
+              "opacity": 1,
+              "f": 92
+            },
+            {
+              "x": 145,
+              "y": 124,
+              "f": 92
+            },
+            {
+              "x": 147,
+              "y": 252,
+              "f": 121
+            },
+            {
+              "x": 145,
+              "y": 124,
+              "f": 122
+            },
+            {
+              "x": 147,
+              "y": 252,
+              "f": 151
+            },
+            {
+              "x": 145,
+              "y": 124,
+              "f": 152
+            },
+            {
+              "x": 147,
+              "y": 252,
+              "f": 181
+            },
+            {
+              "opacity": 0,
+              "f": 182
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/heart_big.png",
+          "x": 145,
+          "y": 124,
+          "scale": 0,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 19
+            },
+            {
+              "scale": 2.6,
+              "f": 23
+            },
+            {
+              "scale": 2,
+              "f": 26
+            }
+          ],
+          "loop": "pulse"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/plate_small.png",
+          "x": 135,
+          "y": 276,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 117
+            },
+            {
+              "opacity": 1,
+              "f": 121
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "심장 1개",
+          "x": 135,
+          "y": 276,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 117
+            },
+            {
+              "opacity": 1,
+              "f": 121
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 236,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "from": 300,
+      "dur": 240,
+      "bg": "episodes/octopus-three-hearts/assets/bg_sea.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/octopus_shadow.png",
+          "x": 135,
+          "y": 150,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 10
+            },
+            {
+              "opacity": 0,
+              "f": 22
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/octopus_a.png",
+          "x": 135,
+          "y": 150,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 9
+            },
+            {
+              "opacity": 1,
+              "f": 10
+            },
+            {
+              "opacity": 1,
+              "f": 17
+            },
+            {
+              "opacity": 0,
+              "f": 18
+            },
+            {
+              "opacity": 0,
+              "f": 25
+            },
+            {
+              "opacity": 1,
+              "f": 26
+            },
+            {
+              "opacity": 1,
+              "f": 33
+            },
+            {
+              "opacity": 0,
+              "f": 34
+            },
+            {
+              "opacity": 0,
+              "f": 41
+            },
+            {
+              "opacity": 1,
+              "f": 42
+            },
+            {
+              "opacity": 1,
+              "f": 49
+            },
+            {
+              "opacity": 0,
+              "f": 50
+            },
+            {
+              "opacity": 0,
+              "f": 57
+            },
+            {
+              "opacity": 1,
+              "f": 58
+            },
+            {
+              "opacity": 1,
+              "f": 65
+            },
+            {
+              "opacity": 0,
+              "f": 66
+            },
+            {
+              "opacity": 0,
+              "f": 73
+            },
+            {
+              "opacity": 1,
+              "f": 74
+            },
+            {
+              "opacity": 1,
+              "f": 81
+            },
+            {
+              "opacity": 0,
+              "f": 82
+            },
+            {
+              "opacity": 0,
+              "f": 89
+            },
+            {
+              "opacity": 1,
+              "f": 90
+            },
+            {
+              "opacity": 1,
+              "f": 97
+            },
+            {
+              "opacity": 0,
+              "f": 98
+            },
+            {
+              "opacity": 0,
+              "f": 105
+            },
+            {
+              "opacity": 1,
+              "f": 106
+            },
+            {
+              "opacity": 1,
+              "f": 113
+            },
+            {
+              "opacity": 0,
+              "f": 114
+            },
+            {
+              "opacity": 0,
+              "f": 121
+            },
+            {
+              "opacity": 1,
+              "f": 122
+            },
+            {
+              "opacity": 1,
+              "f": 129
+            },
+            {
+              "opacity": 0,
+              "f": 130
+            },
+            {
+              "opacity": 0,
+              "f": 137
+            },
+            {
+              "opacity": 1,
+              "f": 138
+            },
+            {
+              "opacity": 1,
+              "f": 145
+            },
+            {
+              "opacity": 0,
+              "f": 146
+            },
+            {
+              "opacity": 0,
+              "f": 153
+            },
+            {
+              "opacity": 1,
+              "f": 154
+            },
+            {
+              "opacity": 1,
+              "f": 161
+            },
+            {
+              "opacity": 0,
+              "f": 162
+            },
+            {
+              "opacity": 0,
+              "f": 169
+            },
+            {
+              "opacity": 1,
+              "f": 170
+            },
+            {
+              "opacity": 1,
+              "f": 177
+            },
+            {
+              "opacity": 0,
+              "f": 178
+            },
+            {
+              "opacity": 0,
+              "f": 185
+            },
+            {
+              "opacity": 1,
+              "f": 186
+            },
+            {
+              "opacity": 1,
+              "f": 193
+            },
+            {
+              "opacity": 0,
+              "f": 194
+            },
+            {
+              "opacity": 0,
+              "f": 201
+            },
+            {
+              "opacity": 1,
+              "f": 202
+            },
+            {
+              "opacity": 1,
+              "f": 209
+            },
+            {
+              "opacity": 0,
+              "f": 210
+            },
+            {
+              "opacity": 0,
+              "f": 217
+            },
+            {
+              "opacity": 1,
+              "f": 218
+            },
+            {
+              "opacity": 1,
+              "f": 225
+            },
+            {
+              "opacity": 0,
+              "f": 226
+            },
+            {
+              "opacity": 0,
+              "f": 233
+            },
+            {
+              "opacity": 1,
+              "f": 234
+            },
+            {
+              "opacity": 1,
+              "f": 239
+            },
+            {
+              "opacity": 0,
+              "f": 240
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/octopus_b.png",
+          "x": 135,
+          "y": 150,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 9
+            },
+            {
+              "opacity": 0,
+              "f": 10
+            },
+            {
+              "opacity": 0,
+              "f": 17
+            },
+            {
+              "opacity": 1,
+              "f": 18
+            },
+            {
+              "opacity": 1,
+              "f": 25
+            },
+            {
+              "opacity": 0,
+              "f": 26
+            },
+            {
+              "opacity": 0,
+              "f": 33
+            },
+            {
+              "opacity": 1,
+              "f": 34
+            },
+            {
+              "opacity": 1,
+              "f": 41
+            },
+            {
+              "opacity": 0,
+              "f": 42
+            },
+            {
+              "opacity": 0,
+              "f": 49
+            },
+            {
+              "opacity": 1,
+              "f": 50
+            },
+            {
+              "opacity": 1,
+              "f": 57
+            },
+            {
+              "opacity": 0,
+              "f": 58
+            },
+            {
+              "opacity": 0,
+              "f": 65
+            },
+            {
+              "opacity": 1,
+              "f": 66
+            },
+            {
+              "opacity": 1,
+              "f": 73
+            },
+            {
+              "opacity": 0,
+              "f": 74
+            },
+            {
+              "opacity": 0,
+              "f": 81
+            },
+            {
+              "opacity": 1,
+              "f": 82
+            },
+            {
+              "opacity": 1,
+              "f": 89
+            },
+            {
+              "opacity": 0,
+              "f": 90
+            },
+            {
+              "opacity": 0,
+              "f": 97
+            },
+            {
+              "opacity": 1,
+              "f": 98
+            },
+            {
+              "opacity": 1,
+              "f": 105
+            },
+            {
+              "opacity": 0,
+              "f": 106
+            },
+            {
+              "opacity": 0,
+              "f": 113
+            },
+            {
+              "opacity": 1,
+              "f": 114
+            },
+            {
+              "opacity": 1,
+              "f": 121
+            },
+            {
+              "opacity": 0,
+              "f": 122
+            },
+            {
+              "opacity": 0,
+              "f": 129
+            },
+            {
+              "opacity": 1,
+              "f": 130
+            },
+            {
+              "opacity": 1,
+              "f": 137
+            },
+            {
+              "opacity": 0,
+              "f": 138
+            },
+            {
+              "opacity": 0,
+              "f": 145
+            },
+            {
+              "opacity": 1,
+              "f": 146
+            },
+            {
+              "opacity": 1,
+              "f": 153
+            },
+            {
+              "opacity": 0,
+              "f": 154
+            },
+            {
+              "opacity": 0,
+              "f": 161
+            },
+            {
+              "opacity": 1,
+              "f": 162
+            },
+            {
+              "opacity": 1,
+              "f": 169
+            },
+            {
+              "opacity": 0,
+              "f": 170
+            },
+            {
+              "opacity": 0,
+              "f": 177
+            },
+            {
+              "opacity": 1,
+              "f": 178
+            },
+            {
+              "opacity": 1,
+              "f": 185
+            },
+            {
+              "opacity": 0,
+              "f": 186
+            },
+            {
+              "opacity": 0,
+              "f": 193
+            },
+            {
+              "opacity": 1,
+              "f": 194
+            },
+            {
+              "opacity": 1,
+              "f": 201
+            },
+            {
+              "opacity": 0,
+              "f": 202
+            },
+            {
+              "opacity": 0,
+              "f": 209
+            },
+            {
+              "opacity": 1,
+              "f": 210
+            },
+            {
+              "opacity": 1,
+              "f": 217
+            },
+            {
+              "opacity": 0,
+              "f": 218
+            },
+            {
+              "opacity": 0,
+              "f": 225
+            },
+            {
+              "opacity": 1,
+              "f": 226
+            },
+            {
+              "opacity": 1,
+              "f": 233
+            },
+            {
+              "opacity": 0,
+              "f": 234
+            },
+            {
+              "opacity": 0,
+              "f": 239
+            },
+            {
+              "opacity": 0,
+              "f": 240
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/heart_small.png",
+          "x": 102,
+          "y": 120,
+          "scale": 0,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 49
+            },
+            {
+              "scale": 2.6,
+              "f": 53
+            },
+            {
+              "scale": 2,
+              "f": 56
+            },
+            {
+              "opacity": 1,
+              "f": 119
+            },
+            {
+              "opacity": 0.3,
+              "f": 120
+            },
+            {
+              "opacity": 0.3,
+              "f": 129
+            },
+            {
+              "opacity": 1,
+              "f": 130
+            },
+            {
+              "opacity": 1,
+              "f": 149
+            },
+            {
+              "opacity": 0.3,
+              "f": 150
+            },
+            {
+              "opacity": 0.3,
+              "f": 159
+            },
+            {
+              "opacity": 1,
+              "f": 160
+            },
+            {
+              "opacity": 1,
+              "f": 179
+            },
+            {
+              "opacity": 0.3,
+              "f": 180
+            },
+            {
+              "opacity": 0.3,
+              "f": 189
+            },
+            {
+              "opacity": 1,
+              "f": 190
+            },
+            {
+              "opacity": 1,
+              "f": 209
+            },
+            {
+              "opacity": 0.3,
+              "f": 210
+            },
+            {
+              "opacity": 0.3,
+              "f": 219
+            },
+            {
+              "opacity": 1,
+              "f": 220
+            },
+            {
+              "opacity": 1,
+              "f": 229
+            },
+            {
+              "opacity": 1,
+              "f": 230
+            }
+          ],
+          "loop": "pulse"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/heart_big.png",
+          "x": 135,
+          "y": 111,
+          "scale": 0,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 53
+            },
+            {
+              "scale": 2.6,
+              "f": 57
+            },
+            {
+              "scale": 2,
+              "f": 60
+            },
+            {
+              "opacity": 1,
+              "f": 119
+            },
+            {
+              "opacity": 1,
+              "f": 120
+            },
+            {
+              "opacity": 1,
+              "f": 129
+            },
+            {
+              "opacity": 0.3,
+              "f": 130
+            },
+            {
+              "opacity": 0.3,
+              "f": 139
+            },
+            {
+              "opacity": 1,
+              "f": 140
+            },
+            {
+              "opacity": 1,
+              "f": 159
+            },
+            {
+              "opacity": 0.3,
+              "f": 160
+            },
+            {
+              "opacity": 0.3,
+              "f": 169
+            },
+            {
+              "opacity": 1,
+              "f": 170
+            },
+            {
+              "opacity": 1,
+              "f": 189
+            },
+            {
+              "opacity": 0.3,
+              "f": 190
+            },
+            {
+              "opacity": 0.3,
+              "f": 199
+            },
+            {
+              "opacity": 1,
+              "f": 200
+            },
+            {
+              "opacity": 1,
+              "f": 219
+            },
+            {
+              "opacity": 0.3,
+              "f": 220
+            },
+            {
+              "opacity": 0.3,
+              "f": 229
+            },
+            {
+              "opacity": 1,
+              "f": 230
+            }
+          ],
+          "loop": "pulse"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/heart_small.png",
+          "x": 168,
+          "y": 120,
+          "scale": 0,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 57
+            },
+            {
+              "scale": 2.6,
+              "f": 61
+            },
+            {
+              "scale": 2,
+              "f": 64
+            },
+            {
+              "opacity": 1,
+              "f": 119
+            },
+            {
+              "opacity": 1,
+              "f": 120
+            },
+            {
+              "opacity": 1,
+              "f": 139
+            },
+            {
+              "opacity": 0.3,
+              "f": 140
+            },
+            {
+              "opacity": 0.3,
+              "f": 149
+            },
+            {
+              "opacity": 1,
+              "f": 150
+            },
+            {
+              "opacity": 1,
+              "f": 169
+            },
+            {
+              "opacity": 0.3,
+              "f": 170
+            },
+            {
+              "opacity": 0.3,
+              "f": 179
+            },
+            {
+              "opacity": 1,
+              "f": 180
+            },
+            {
+              "opacity": 1,
+              "f": 199
+            },
+            {
+              "opacity": 0.3,
+              "f": 200
+            },
+            {
+              "opacity": 0.3,
+              "f": 209
+            },
+            {
+              "opacity": 1,
+              "f": 210
+            },
+            {
+              "opacity": 1,
+              "f": 229
+            },
+            {
+              "opacity": 1,
+              "f": 230
+            }
+          ],
+          "loop": "pulse"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/plate_small.png",
+          "x": 135,
+          "y": 62,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 90
+            },
+            {
+              "opacity": 1,
+              "f": 94
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "심장 3개!",
+          "x": 135,
+          "y": 62,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 90
+            },
+            {
+              "opacity": 1,
+              "f": 94
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "walk",
+          "x": -20,
+          "y": 238,
+          "scale": 2,
+          "keys": [
+            {
+              "x": -20,
+              "f": 100
+            },
+            {
+              "x": 40,
+              "f": 130
+            },
+            {
+              "opacity": 1,
+              "f": 130
+            },
+            {
+              "opacity": 0,
+              "f": 131
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 40,
+          "y": 238,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 130
+            },
+            {
+              "opacity": 1,
+              "f": 131
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 40,
+          "y": 200,
+          "scale": 0,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 170
+            },
+            {
+              "scale": 3.25,
+              "f": 174
+            },
+            {
+              "scale": 2.5,
+              "f": 177
+            }
+          ],
+          "loop": "float"
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 394,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 471,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "explain",
+      "from": 540,
+      "dur": 600,
+      "bg": "episodes/octopus-three-hearts/assets/bg_dark.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/section.png",
+          "x": 135,
+          "y": 160,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 4
+            },
+            {
+              "opacity": 1,
+              "f": 233
+            },
+            {
+              "opacity": 0,
+              "f": 237
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/dot_blue.png",
+          "x": 92,
+          "y": 131,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "x": 92,
+              "y": 131,
+              "f": 25
+            },
+            {
+              "opacity": 1,
+              "f": 26
+            },
+            {
+              "x": 92,
+              "y": 131,
+              "f": 26
+            },
+            {
+              "x": 60,
+              "y": 153,
+              "f": 49
+            },
+            {
+              "x": 92,
+              "y": 131,
+              "f": 50
+            },
+            {
+              "x": 60,
+              "y": 153,
+              "f": 73
+            },
+            {
+              "x": 92,
+              "y": 131,
+              "f": 74
+            },
+            {
+              "x": 60,
+              "y": 153,
+              "f": 97
+            },
+            {
+              "x": 92,
+              "y": 131,
+              "f": 98
+            },
+            {
+              "x": 60,
+              "y": 153,
+              "f": 121
+            },
+            {
+              "x": 92,
+              "y": 131,
+              "f": 122
+            },
+            {
+              "x": 60,
+              "y": 153,
+              "f": 145
+            },
+            {
+              "x": 92,
+              "y": 131,
+              "f": 146
+            },
+            {
+              "x": 60,
+              "y": 153,
+              "f": 169
+            },
+            {
+              "x": 92,
+              "y": 131,
+              "f": 170
+            },
+            {
+              "x": 60,
+              "y": 153,
+              "f": 193
+            },
+            {
+              "x": 92,
+              "y": 131,
+              "f": 194
+            },
+            {
+              "x": 60,
+              "y": 153,
+              "f": 217
+            },
+            {
+              "opacity": 0,
+              "f": 218
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/dot_blue.png",
+          "x": 178,
+          "y": 131,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "x": 178,
+              "y": 131,
+              "f": 33
+            },
+            {
+              "opacity": 1,
+              "f": 34
+            },
+            {
+              "x": 178,
+              "y": 131,
+              "f": 34
+            },
+            {
+              "x": 210,
+              "y": 153,
+              "f": 57
+            },
+            {
+              "x": 178,
+              "y": 131,
+              "f": 58
+            },
+            {
+              "x": 210,
+              "y": 153,
+              "f": 81
+            },
+            {
+              "x": 178,
+              "y": 131,
+              "f": 82
+            },
+            {
+              "x": 210,
+              "y": 153,
+              "f": 105
+            },
+            {
+              "x": 178,
+              "y": 131,
+              "f": 106
+            },
+            {
+              "x": 210,
+              "y": 153,
+              "f": 129
+            },
+            {
+              "x": 178,
+              "y": 131,
+              "f": 130
+            },
+            {
+              "x": 210,
+              "y": 153,
+              "f": 153
+            },
+            {
+              "x": 178,
+              "y": 131,
+              "f": 154
+            },
+            {
+              "x": 210,
+              "y": 153,
+              "f": 177
+            },
+            {
+              "x": 178,
+              "y": 131,
+              "f": 178
+            },
+            {
+              "x": 210,
+              "y": 153,
+              "f": 201
+            },
+            {
+              "x": 178,
+              "y": 131,
+              "f": 202
+            },
+            {
+              "x": 210,
+              "y": 153,
+              "f": 225
+            },
+            {
+              "opacity": 0,
+              "f": 226
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/dot_blue.png",
+          "x": 92,
+          "y": 131,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "x": 92,
+              "y": 131,
+              "f": 37
+            },
+            {
+              "opacity": 1,
+              "f": 38
+            },
+            {
+              "x": 92,
+              "y": 131,
+              "f": 38
+            },
+            {
+              "x": 60,
+              "y": 153,
+              "f": 61
+            },
+            {
+              "x": 92,
+              "y": 131,
+              "f": 62
+            },
+            {
+              "x": 60,
+              "y": 153,
+              "f": 85
+            },
+            {
+              "x": 92,
+              "y": 131,
+              "f": 86
+            },
+            {
+              "x": 60,
+              "y": 153,
+              "f": 109
+            },
+            {
+              "x": 92,
+              "y": 131,
+              "f": 110
+            },
+            {
+              "x": 60,
+              "y": 153,
+              "f": 133
+            },
+            {
+              "x": 92,
+              "y": 131,
+              "f": 134
+            },
+            {
+              "x": 60,
+              "y": 153,
+              "f": 157
+            },
+            {
+              "x": 92,
+              "y": 131,
+              "f": 158
+            },
+            {
+              "x": 60,
+              "y": 153,
+              "f": 181
+            },
+            {
+              "x": 92,
+              "y": 131,
+              "f": 182
+            },
+            {
+              "x": 60,
+              "y": 153,
+              "f": 205
+            },
+            {
+              "x": 92,
+              "y": 131,
+              "f": 206
+            },
+            {
+              "x": 60,
+              "y": 153,
+              "f": 229
+            },
+            {
+              "opacity": 0,
+              "f": 230
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/dot_blue.png",
+          "x": 178,
+          "y": 131,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "x": 178,
+              "y": 131,
+              "f": 45
+            },
+            {
+              "opacity": 1,
+              "f": 46
+            },
+            {
+              "x": 178,
+              "y": 131,
+              "f": 46
+            },
+            {
+              "x": 210,
+              "y": 153,
+              "f": 69
+            },
+            {
+              "x": 178,
+              "y": 131,
+              "f": 70
+            },
+            {
+              "x": 210,
+              "y": 153,
+              "f": 93
+            },
+            {
+              "x": 178,
+              "y": 131,
+              "f": 94
+            },
+            {
+              "x": 210,
+              "y": 153,
+              "f": 117
+            },
+            {
+              "x": 178,
+              "y": 131,
+              "f": 118
+            },
+            {
+              "x": 210,
+              "y": 153,
+              "f": 141
+            },
+            {
+              "x": 178,
+              "y": 131,
+              "f": 142
+            },
+            {
+              "x": 210,
+              "y": 153,
+              "f": 165
+            },
+            {
+              "x": 178,
+              "y": 131,
+              "f": 166
+            },
+            {
+              "x": 210,
+              "y": 153,
+              "f": 189
+            },
+            {
+              "x": 178,
+              "y": 131,
+              "f": 190
+            },
+            {
+              "x": 210,
+              "y": 153,
+              "f": 213
+            },
+            {
+              "opacity": 0,
+              "f": 214
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/dot_blue.png",
+          "x": 60,
+          "y": 153,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "x": 60,
+              "y": 153,
+              "f": 124
+            },
+            {
+              "opacity": 1,
+              "f": 125
+            },
+            {
+              "x": 60,
+              "y": 153,
+              "f": 125
+            },
+            {
+              "x": 135,
+              "y": 167,
+              "f": 145
+            },
+            {
+              "x": 92,
+              "y": 239,
+              "f": 164
+            },
+            {
+              "x": 60,
+              "y": 153,
+              "f": 165
+            },
+            {
+              "x": 135,
+              "y": 167,
+              "f": 185
+            },
+            {
+              "x": 92,
+              "y": 239,
+              "f": 204
+            },
+            {
+              "opacity": 0,
+              "f": 205
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/dot_blue.png",
+          "x": 210,
+          "y": 153,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "x": 210,
+              "y": 153,
+              "f": 134
+            },
+            {
+              "opacity": 1,
+              "f": 135
+            },
+            {
+              "x": 210,
+              "y": 153,
+              "f": 135
+            },
+            {
+              "x": 135,
+              "y": 167,
+              "f": 155
+            },
+            {
+              "x": 116,
+              "y": 239,
+              "f": 174
+            },
+            {
+              "x": 210,
+              "y": 153,
+              "f": 175
+            },
+            {
+              "x": 135,
+              "y": 167,
+              "f": 195
+            },
+            {
+              "x": 116,
+              "y": 239,
+              "f": 214
+            },
+            {
+              "opacity": 0,
+              "f": 215
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/dot_blue.png",
+          "x": 60,
+          "y": 153,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "x": 60,
+              "y": 153,
+              "f": 144
+            },
+            {
+              "opacity": 1,
+              "f": 145
+            },
+            {
+              "x": 60,
+              "y": 153,
+              "f": 145
+            },
+            {
+              "x": 135,
+              "y": 167,
+              "f": 165
+            },
+            {
+              "x": 140,
+              "y": 239,
+              "f": 184
+            },
+            {
+              "x": 60,
+              "y": 153,
+              "f": 185
+            },
+            {
+              "x": 135,
+              "y": 167,
+              "f": 205
+            },
+            {
+              "x": 140,
+              "y": 239,
+              "f": 224
+            },
+            {
+              "opacity": 0,
+              "f": 225
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/dot_blue.png",
+          "x": 210,
+          "y": 153,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "x": 210,
+              "y": 153,
+              "f": 154
+            },
+            {
+              "opacity": 1,
+              "f": 155
+            },
+            {
+              "x": 210,
+              "y": 153,
+              "f": 155
+            },
+            {
+              "x": 135,
+              "y": 167,
+              "f": 175
+            },
+            {
+              "x": 164,
+              "y": 239,
+              "f": 194
+            },
+            {
+              "opacity": 0,
+              "f": 195
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/heart_small.png",
+          "x": 92,
+          "y": 131,
+          "scale": 0,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 13
+            },
+            {
+              "scale": 2.6,
+              "f": 17
+            },
+            {
+              "scale": 2,
+              "f": 20
+            },
+            {
+              "scale": 2,
+              "f": 234
+            },
+            {
+              "scale": 0,
+              "f": 237
+            }
+          ],
+          "loop": "pulse"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/heart_small.png",
+          "x": 178,
+          "y": 131,
+          "scale": 0,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 17
+            },
+            {
+              "scale": 2.6,
+              "f": 21
+            },
+            {
+              "scale": 2,
+              "f": 24
+            },
+            {
+              "scale": 2,
+              "f": 234
+            },
+            {
+              "scale": 0,
+              "f": 237
+            }
+          ],
+          "loop": "pulse"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/heart_big.png",
+          "x": 135,
+          "y": 167,
+          "scale": 0,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 124
+            },
+            {
+              "scale": 2.6,
+              "f": 128
+            },
+            {
+              "scale": 2,
+              "f": 131
+            },
+            {
+              "scale": 2,
+              "f": 234
+            },
+            {
+              "scale": 0,
+              "f": 237
+            }
+          ],
+          "loop": "pulse"
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 60,
+          "y": 143,
+          "scale": 0,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 111
+            },
+            {
+              "scale": 2.6,
+              "f": 115
+            },
+            {
+              "scale": 2,
+              "f": 118
+            },
+            {
+              "scale": 2,
+              "f": 234
+            },
+            {
+              "scale": 0,
+              "f": 237
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 210,
+          "y": 143,
+          "scale": 0,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 111
+            },
+            {
+              "scale": 2.6,
+              "f": 115
+            },
+            {
+              "scale": 2,
+              "f": 118
+            },
+            {
+              "scale": 2,
+              "f": 234
+            },
+            {
+              "scale": 0,
+              "f": 237
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/plate_wide.png",
+          "x": 135,
+          "y": 58,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 16
+            },
+            {
+              "opacity": 1,
+              "f": 20
+            },
+            {
+              "opacity": 1,
+              "f": 113
+            },
+            {
+              "opacity": 0,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "아가미 심장 ×2",
+          "x": 135,
+          "y": 58,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 16
+            },
+            {
+              "opacity": 1,
+              "f": 20
+            },
+            {
+              "opacity": 1,
+              "f": 113
+            },
+            {
+              "opacity": 0,
+              "f": 117
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/plate_small.png",
+          "x": 135,
+          "y": 58,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 117
+            },
+            {
+              "opacity": 1,
+              "f": 121
+            },
+            {
+              "opacity": 1,
+              "f": 233
+            },
+            {
+              "opacity": 0,
+              "f": 237
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "몸 심장",
+          "x": 135,
+          "y": 58,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 117
+            },
+            {
+              "opacity": 1,
+              "f": 121
+            },
+            {
+              "opacity": 1,
+              "f": 233
+            },
+            {
+              "opacity": 0,
+              "f": 237
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 135,
+          "y1": 60,
+          "x2": 135,
+          "y2": 284,
+          "color": "g",
+          "width": 1,
+          "keys": [
+            {
+              "p": 0,
+              "f": 240
+            },
+            {
+              "p": 1,
+              "f": 250
+            },
+            {
+              "opacity": 1,
+              "f": 462
+            },
+            {
+              "opacity": 0,
+              "f": 470
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/human_icon.png",
+          "x": 72,
+          "y": 84,
+          "scale": 0,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 244
+            },
+            {
+              "scale": 3.9000000000000004,
+              "f": 248
+            },
+            {
+              "scale": 3,
+              "f": 251
+            },
+            {
+              "scale": 3,
+              "f": 467
+            },
+            {
+              "scale": 0,
+              "f": 470
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/drop_red.png",
+          "x": 72,
+          "y": 148,
+          "scale": 0,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 248
+            },
+            {
+              "scale": 3.9000000000000004,
+              "f": 252
+            },
+            {
+              "scale": 3,
+              "f": 255
+            },
+            {
+              "scale": 3,
+              "f": 467
+            },
+            {
+              "scale": 0,
+              "f": 470
+            }
+          ],
+          "loop": "float"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/elem_fe.png",
+          "x": 72,
+          "y": 212,
+          "scale": 0,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 252
+            },
+            {
+              "scale": 3.9000000000000004,
+              "f": 256
+            },
+            {
+              "scale": 3,
+              "f": 259
+            },
+            {
+              "scale": 3,
+              "f": 467
+            },
+            {
+              "scale": 0,
+              "f": 470
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/plate_small.png",
+          "x": 72,
+          "y": 262,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 251
+            },
+            {
+              "opacity": 1,
+              "f": 255
+            },
+            {
+              "opacity": 1,
+              "f": 466
+            },
+            {
+              "opacity": 0,
+              "f": 470
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "철(Fe)",
+          "x": 72,
+          "y": 262,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 251
+            },
+            {
+              "opacity": 1,
+              "f": 255
+            },
+            {
+              "opacity": 1,
+              "f": 466
+            },
+            {
+              "opacity": 0,
+              "f": 470
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/octo_icon.png",
+          "x": 198,
+          "y": 84,
+          "scale": 0,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 343
+            },
+            {
+              "scale": 3.9000000000000004,
+              "f": 347
+            },
+            {
+              "scale": 3,
+              "f": 350
+            },
+            {
+              "scale": 3,
+              "f": 467
+            },
+            {
+              "scale": 0,
+              "f": 470
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/drop_blue.png",
+          "x": 198,
+          "y": 148,
+          "scale": 0,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 347
+            },
+            {
+              "scale": 3.9000000000000004,
+              "f": 351
+            },
+            {
+              "scale": 3,
+              "f": 354
+            },
+            {
+              "scale": 3,
+              "f": 467
+            },
+            {
+              "scale": 0,
+              "f": 470
+            }
+          ],
+          "loop": "float"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/elem_cu.png",
+          "x": 198,
+          "y": 212,
+          "scale": 0,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 351
+            },
+            {
+              "scale": 3.9000000000000004,
+              "f": 355
+            },
+            {
+              "scale": 3,
+              "f": 358
+            },
+            {
+              "scale": 3,
+              "f": 467
+            },
+            {
+              "scale": 0,
+              "f": 470
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/plate_small.png",
+          "x": 198,
+          "y": 262,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 350
+            },
+            {
+              "opacity": 1,
+              "f": 354
+            },
+            {
+              "opacity": 1,
+              "f": 466
+            },
+            {
+              "opacity": 0,
+              "f": 470
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "구리(Cu)",
+          "x": 198,
+          "y": 262,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 350
+            },
+            {
+              "opacity": 1,
+              "f": 354
+            },
+            {
+              "opacity": 1,
+              "f": 466
+            },
+            {
+              "opacity": 0,
+              "f": 470
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/truck_red_load.png",
+          "x": -70,
+          "y": 125,
+          "scale": 2,
+          "keys": [
+            {
+              "x": -70,
+              "f": 472
+            },
+            {
+              "x": 160,
+              "f": 515
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/human_icon.png",
+          "x": 40,
+          "y": 125,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 514
+            },
+            {
+              "opacity": 1,
+              "f": 518
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/truck_blue_load.png",
+          "x": -70,
+          "y": 215,
+          "scale": 2,
+          "keys": [
+            {
+              "x": -70,
+              "f": 472
+            },
+            {
+              "x": 160,
+              "f": 515
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/octo_icon.png",
+          "x": 40,
+          "y": 215,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 514
+            },
+            {
+              "opacity": 1,
+              "f": 518
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/plate_wide.png",
+          "x": 135,
+          "y": 58,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 468
+            },
+            {
+              "opacity": 1,
+              "f": 472
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "산소 배달",
+          "x": 135,
+          "y": 58,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 468
+            },
+            {
+              "opacity": 1,
+              "f": 472
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/plate_small.png",
+          "x": 160,
+          "y": 262,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 568
+            },
+            {
+              "opacity": 1,
+              "f": 572
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "조금 덜",
+          "x": 160,
+          "y": 262,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 568
+            },
+            {
+              "opacity": 1,
+              "f": 572
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 652,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 884,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 1112,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "from": 1140,
+      "dur": 283,
+      "bg": "episodes/octopus-three-hearts/assets/bg_sea.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/octopus_a.png",
+          "x": 135,
+          "y": 150,
+          "scale": 3,
+          "keys": [
+            {
+              "x": 135,
+              "y": 150,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 7
+            },
+            {
+              "opacity": 0,
+              "f": 8
+            },
+            {
+              "opacity": 0,
+              "f": 15
+            },
+            {
+              "opacity": 1,
+              "f": 16
+            },
+            {
+              "opacity": 1,
+              "f": 23
+            },
+            {
+              "opacity": 0,
+              "f": 24
+            },
+            {
+              "opacity": 0,
+              "f": 31
+            },
+            {
+              "opacity": 1,
+              "f": 32
+            },
+            {
+              "opacity": 1,
+              "f": 39
+            },
+            {
+              "opacity": 0,
+              "f": 40
+            },
+            {
+              "opacity": 0,
+              "f": 47
+            },
+            {
+              "opacity": 1,
+              "f": 48
+            },
+            {
+              "opacity": 1,
+              "f": 55
+            },
+            {
+              "opacity": 0,
+              "f": 56
+            },
+            {
+              "opacity": 0,
+              "f": 63
+            },
+            {
+              "opacity": 1,
+              "f": 64
+            },
+            {
+              "opacity": 1,
+              "f": 71
+            },
+            {
+              "opacity": 0,
+              "f": 72
+            },
+            {
+              "opacity": 0,
+              "f": 79
+            },
+            {
+              "opacity": 1,
+              "f": 80
+            },
+            {
+              "opacity": 1,
+              "f": 87
+            },
+            {
+              "opacity": 0,
+              "f": 88
+            },
+            {
+              "opacity": 0,
+              "f": 95
+            },
+            {
+              "opacity": 1,
+              "f": 96
+            },
+            {
+              "opacity": 1,
+              "f": 103
+            },
+            {
+              "opacity": 0,
+              "f": 104
+            },
+            {
+              "opacity": 0,
+              "f": 111
+            },
+            {
+              "opacity": 1,
+              "f": 112
+            },
+            {
+              "opacity": 1,
+              "f": 119
+            },
+            {
+              "opacity": 0,
+              "f": 120
+            },
+            {
+              "opacity": 0,
+              "f": 127
+            },
+            {
+              "opacity": 1,
+              "f": 128
+            },
+            {
+              "opacity": 1,
+              "f": 132
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "f": 133
+            },
+            {
+              "opacity": 0,
+              "f": 133
+            },
+            {
+              "x": 135,
+              "y": 122,
+              "f": 165
+            },
+            {
+              "x": 135,
+              "y": 122,
+              "f": 213
+            },
+            {
+              "x": 135,
+              "y": 220,
+              "f": 227
+            },
+            {
+              "x": 180,
+              "y": 220,
+              "f": 283
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/octopus_b.png",
+          "x": 135,
+          "y": 150,
+          "scale": 3,
+          "keys": [
+            {
+              "x": 135,
+              "y": 150,
+              "f": 0
+            },
+            {
+              "opacity": 0,
+              "f": 0
+            },
+            {
+              "opacity": 0,
+              "f": 7
+            },
+            {
+              "opacity": 1,
+              "f": 8
+            },
+            {
+              "opacity": 1,
+              "f": 15
+            },
+            {
+              "opacity": 0,
+              "f": 16
+            },
+            {
+              "opacity": 0,
+              "f": 23
+            },
+            {
+              "opacity": 1,
+              "f": 24
+            },
+            {
+              "opacity": 1,
+              "f": 31
+            },
+            {
+              "opacity": 0,
+              "f": 32
+            },
+            {
+              "opacity": 0,
+              "f": 39
+            },
+            {
+              "opacity": 1,
+              "f": 40
+            },
+            {
+              "opacity": 1,
+              "f": 47
+            },
+            {
+              "opacity": 0,
+              "f": 48
+            },
+            {
+              "opacity": 0,
+              "f": 55
+            },
+            {
+              "opacity": 1,
+              "f": 56
+            },
+            {
+              "opacity": 1,
+              "f": 63
+            },
+            {
+              "opacity": 0,
+              "f": 64
+            },
+            {
+              "opacity": 0,
+              "f": 71
+            },
+            {
+              "opacity": 1,
+              "f": 72
+            },
+            {
+              "opacity": 1,
+              "f": 79
+            },
+            {
+              "opacity": 0,
+              "f": 80
+            },
+            {
+              "opacity": 0,
+              "f": 87
+            },
+            {
+              "opacity": 1,
+              "f": 88
+            },
+            {
+              "opacity": 1,
+              "f": 95
+            },
+            {
+              "opacity": 0,
+              "f": 96
+            },
+            {
+              "opacity": 0,
+              "f": 103
+            },
+            {
+              "opacity": 1,
+              "f": 104
+            },
+            {
+              "opacity": 1,
+              "f": 111
+            },
+            {
+              "opacity": 0,
+              "f": 112
+            },
+            {
+              "opacity": 0,
+              "f": 119
+            },
+            {
+              "opacity": 1,
+              "f": 120
+            },
+            {
+              "opacity": 1,
+              "f": 127
+            },
+            {
+              "opacity": 0,
+              "f": 128
+            },
+            {
+              "opacity": 0,
+              "f": 132
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "f": 133
+            },
+            {
+              "opacity": 0,
+              "f": 133
+            },
+            {
+              "x": 135,
+              "y": 122,
+              "f": 165
+            },
+            {
+              "x": 135,
+              "y": 122,
+              "f": 213
+            },
+            {
+              "x": 135,
+              "y": 220,
+              "f": 227
+            },
+            {
+              "x": 180,
+              "y": 220,
+              "f": 283
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/octopus_jet.png",
+          "x": 135,
+          "y": 150,
+          "scale": 3,
+          "keys": [
+            {
+              "x": 135,
+              "y": 150,
+              "f": 0
+            },
+            {
+              "opacity": 0,
+              "f": 132
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "f": 133
+            },
+            {
+              "opacity": 1,
+              "f": 133
+            },
+            {
+              "x": 135,
+              "y": 122,
+              "f": 165
+            },
+            {
+              "x": 135,
+              "y": 122,
+              "f": 213
+            },
+            {
+              "opacity": 1,
+              "f": 226
+            },
+            {
+              "x": 135,
+              "y": 220,
+              "f": 227
+            },
+            {
+              "opacity": 0,
+              "f": 227
+            },
+            {
+              "x": 180,
+              "y": 220,
+              "f": 283
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/octopus_crawl_1.png",
+          "x": 135,
+          "y": 150,
+          "scale": 3,
+          "keys": [
+            {
+              "x": 135,
+              "y": 150,
+              "f": 0
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "f": 133
+            },
+            {
+              "x": 135,
+              "y": 122,
+              "f": 165
+            },
+            {
+              "x": 135,
+              "y": 122,
+              "f": 213
+            },
+            {
+              "opacity": 0,
+              "f": 226
+            },
+            {
+              "x": 135,
+              "y": 220,
+              "f": 227
+            },
+            {
+              "opacity": 1,
+              "f": 227
+            },
+            {
+              "opacity": 1,
+              "f": 232
+            },
+            {
+              "opacity": 0,
+              "f": 233
+            },
+            {
+              "opacity": 0,
+              "f": 250
+            },
+            {
+              "opacity": 1,
+              "f": 251
+            },
+            {
+              "opacity": 1,
+              "f": 256
+            },
+            {
+              "opacity": 0,
+              "f": 257
+            },
+            {
+              "opacity": 0,
+              "f": 274
+            },
+            {
+              "opacity": 1,
+              "f": 275
+            },
+            {
+              "opacity": 1,
+              "f": 280
+            },
+            {
+              "opacity": 0,
+              "f": 281
+            },
+            {
+              "opacity": 0,
+              "f": 282
+            },
+            {
+              "x": 180,
+              "y": 220,
+              "f": 283
+            },
+            {
+              "opacity": 0,
+              "f": 283
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/octopus_crawl_2.png",
+          "x": 135,
+          "y": 150,
+          "scale": 3,
+          "keys": [
+            {
+              "x": 135,
+              "y": 150,
+              "f": 0
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "f": 133
+            },
+            {
+              "x": 135,
+              "y": 122,
+              "f": 165
+            },
+            {
+              "x": 135,
+              "y": 122,
+              "f": 213
+            },
+            {
+              "opacity": 0,
+              "f": 226
+            },
+            {
+              "x": 135,
+              "y": 220,
+              "f": 227
+            },
+            {
+              "opacity": 0,
+              "f": 227
+            },
+            {
+              "opacity": 0,
+              "f": 232
+            },
+            {
+              "opacity": 1,
+              "f": 233
+            },
+            {
+              "opacity": 1,
+              "f": 238
+            },
+            {
+              "opacity": 0,
+              "f": 239
+            },
+            {
+              "opacity": 0,
+              "f": 256
+            },
+            {
+              "opacity": 1,
+              "f": 257
+            },
+            {
+              "opacity": 1,
+              "f": 262
+            },
+            {
+              "opacity": 0,
+              "f": 263
+            },
+            {
+              "opacity": 0,
+              "f": 280
+            },
+            {
+              "opacity": 1,
+              "f": 281
+            },
+            {
+              "opacity": 1,
+              "f": 282
+            },
+            {
+              "x": 180,
+              "y": 220,
+              "f": 283
+            },
+            {
+              "opacity": 0,
+              "f": 283
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/octopus_crawl_3.png",
+          "x": 135,
+          "y": 150,
+          "scale": 3,
+          "keys": [
+            {
+              "x": 135,
+              "y": 150,
+              "f": 0
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "f": 133
+            },
+            {
+              "x": 135,
+              "y": 122,
+              "f": 165
+            },
+            {
+              "x": 135,
+              "y": 122,
+              "f": 213
+            },
+            {
+              "opacity": 0,
+              "f": 226
+            },
+            {
+              "x": 135,
+              "y": 220,
+              "f": 227
+            },
+            {
+              "opacity": 0,
+              "f": 227
+            },
+            {
+              "opacity": 0,
+              "f": 238
+            },
+            {
+              "opacity": 1,
+              "f": 239
+            },
+            {
+              "opacity": 1,
+              "f": 244
+            },
+            {
+              "opacity": 0,
+              "f": 245
+            },
+            {
+              "opacity": 0,
+              "f": 262
+            },
+            {
+              "opacity": 1,
+              "f": 263
+            },
+            {
+              "opacity": 1,
+              "f": 268
+            },
+            {
+              "opacity": 0,
+              "f": 269
+            },
+            {
+              "opacity": 0,
+              "f": 282
+            },
+            {
+              "x": 180,
+              "y": 220,
+              "f": 283
+            },
+            {
+              "opacity": 0,
+              "f": 283
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/octopus_crawl_4.png",
+          "x": 135,
+          "y": 150,
+          "scale": 3,
+          "keys": [
+            {
+              "x": 135,
+              "y": 150,
+              "f": 0
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "f": 133
+            },
+            {
+              "x": 135,
+              "y": 122,
+              "f": 165
+            },
+            {
+              "x": 135,
+              "y": 122,
+              "f": 213
+            },
+            {
+              "opacity": 0,
+              "f": 226
+            },
+            {
+              "x": 135,
+              "y": 220,
+              "f": 227
+            },
+            {
+              "opacity": 0,
+              "f": 227
+            },
+            {
+              "opacity": 0,
+              "f": 244
+            },
+            {
+              "opacity": 1,
+              "f": 245
+            },
+            {
+              "opacity": 1,
+              "f": 250
+            },
+            {
+              "opacity": 0,
+              "f": 251
+            },
+            {
+              "opacity": 0,
+              "f": 268
+            },
+            {
+              "opacity": 1,
+              "f": 269
+            },
+            {
+              "opacity": 1,
+              "f": 274
+            },
+            {
+              "opacity": 0,
+              "f": 275
+            },
+            {
+              "opacity": 0,
+              "f": 282
+            },
+            {
+              "x": 180,
+              "y": 220,
+              "f": 283
+            },
+            {
+              "opacity": 0,
+              "f": 283
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/water_jet.png",
+          "x": 123,
+          "y": 220,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 123,
+              "y": 220,
+              "f": 0
+            },
+            {
+              "x": 123,
+              "y": 220,
+              "f": 133
+            },
+            {
+              "opacity": 0,
+              "f": 133
+            },
+            {
+              "opacity": 1,
+              "f": 136
+            },
+            {
+              "x": 123,
+              "y": 192,
+              "f": 165
+            },
+            {
+              "opacity": 1,
+              "f": 209
+            },
+            {
+              "x": 123,
+              "y": 192,
+              "f": 213
+            },
+            {
+              "opacity": 0,
+              "f": 215
+            },
+            {
+              "x": 123,
+              "y": 290,
+              "f": 227
+            },
+            {
+              "x": 168,
+              "y": 290,
+              "f": 283
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/water_jet.png",
+          "x": 135,
+          "y": 220,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 135,
+              "y": 226,
+              "f": 0
+            },
+            {
+              "x": 135,
+              "y": 226,
+              "f": 133
+            },
+            {
+              "opacity": 0,
+              "f": 133
+            },
+            {
+              "opacity": 1,
+              "f": 136
+            },
+            {
+              "x": 135,
+              "y": 198,
+              "f": 165
+            },
+            {
+              "opacity": 1,
+              "f": 209
+            },
+            {
+              "x": 135,
+              "y": 198,
+              "f": 213
+            },
+            {
+              "opacity": 0,
+              "f": 215
+            },
+            {
+              "x": 135,
+              "y": 296,
+              "f": 227
+            },
+            {
+              "x": 180,
+              "y": 296,
+              "f": 283
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/water_jet.png",
+          "x": 147,
+          "y": 220,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 147,
+              "y": 220,
+              "f": 0
+            },
+            {
+              "x": 147,
+              "y": 220,
+              "f": 133
+            },
+            {
+              "opacity": 0,
+              "f": 133
+            },
+            {
+              "opacity": 1,
+              "f": 136
+            },
+            {
+              "x": 147,
+              "y": 192,
+              "f": 165
+            },
+            {
+              "opacity": 1,
+              "f": 209
+            },
+            {
+              "x": 147,
+              "y": 192,
+              "f": 213
+            },
+            {
+              "opacity": 0,
+              "f": 215
+            },
+            {
+              "x": 147,
+              "y": 290,
+              "f": 227
+            },
+            {
+              "x": 192,
+              "y": 290,
+              "f": 283
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/heart_small.png",
+          "x": 102,
+          "y": 120,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 102,
+              "y": 120,
+              "f": 0
+            },
+            {
+              "scale": 2.6,
+              "f": 10
+            },
+            {
+              "scale": 2,
+              "f": 18
+            },
+            {
+              "scale": 2.6,
+              "f": 26
+            },
+            {
+              "scale": 2,
+              "f": 34
+            },
+            {
+              "scale": 2.6,
+              "f": 42
+            },
+            {
+              "scale": 2,
+              "f": 50
+            },
+            {
+              "scale": 2.6,
+              "f": 58
+            },
+            {
+              "scale": 2,
+              "f": 66
+            },
+            {
+              "scale": 2.6,
+              "f": 74
+            },
+            {
+              "scale": 2,
+              "f": 82
+            },
+            {
+              "scale": 2.6,
+              "f": 90
+            },
+            {
+              "scale": 2,
+              "f": 98
+            },
+            {
+              "scale": 2.6,
+              "f": 106
+            },
+            {
+              "scale": 2,
+              "f": 114
+            },
+            {
+              "scale": 2.6,
+              "f": 122
+            },
+            {
+              "scale": 2,
+              "f": 130
+            },
+            {
+              "x": 102,
+              "y": 120,
+              "f": 133
+            },
+            {
+              "scale": 2,
+              "f": 137
+            },
+            {
+              "x": 102,
+              "y": 92,
+              "f": 165
+            },
+            {
+              "x": 102,
+              "y": 92,
+              "f": 213
+            },
+            {
+              "x": 102,
+              "y": 190,
+              "f": 227
+            },
+            {
+              "x": 147,
+              "y": 190,
+              "f": 283
+            }
+          ],
+          "loop": "pulse"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/heart_small.png",
+          "x": 168,
+          "y": 120,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 168,
+              "y": 120,
+              "f": 0
+            },
+            {
+              "scale": 2.6,
+              "f": 10
+            },
+            {
+              "scale": 2,
+              "f": 18
+            },
+            {
+              "scale": 2.6,
+              "f": 26
+            },
+            {
+              "scale": 2,
+              "f": 34
+            },
+            {
+              "scale": 2.6,
+              "f": 42
+            },
+            {
+              "scale": 2,
+              "f": 50
+            },
+            {
+              "scale": 2.6,
+              "f": 58
+            },
+            {
+              "scale": 2,
+              "f": 66
+            },
+            {
+              "scale": 2.6,
+              "f": 74
+            },
+            {
+              "scale": 2,
+              "f": 82
+            },
+            {
+              "scale": 2.6,
+              "f": 90
+            },
+            {
+              "scale": 2,
+              "f": 98
+            },
+            {
+              "scale": 2.6,
+              "f": 106
+            },
+            {
+              "scale": 2,
+              "f": 114
+            },
+            {
+              "scale": 2.6,
+              "f": 122
+            },
+            {
+              "scale": 2,
+              "f": 130
+            },
+            {
+              "x": 168,
+              "y": 120,
+              "f": 133
+            },
+            {
+              "scale": 2,
+              "f": 137
+            },
+            {
+              "x": 168,
+              "y": 92,
+              "f": 165
+            },
+            {
+              "x": 168,
+              "y": 92,
+              "f": 213
+            },
+            {
+              "x": 168,
+              "y": 190,
+              "f": 227
+            },
+            {
+              "x": 213,
+              "y": 190,
+              "f": 283
+            }
+          ],
+          "loop": "pulse"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/heart_big.png",
+          "x": 135,
+          "y": 111,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 135,
+              "y": 111,
+              "f": 0
+            },
+            {
+              "scale": 2.6,
+              "f": 10
+            },
+            {
+              "scale": 2,
+              "f": 18
+            },
+            {
+              "scale": 2.6,
+              "f": 26
+            },
+            {
+              "scale": 2,
+              "f": 34
+            },
+            {
+              "scale": 2.6,
+              "f": 42
+            },
+            {
+              "scale": 2,
+              "f": 50
+            },
+            {
+              "scale": 2.6,
+              "f": 58
+            },
+            {
+              "scale": 2,
+              "f": 66
+            },
+            {
+              "scale": 2.6,
+              "f": 74
+            },
+            {
+              "scale": 2,
+              "f": 82
+            },
+            {
+              "scale": 2.6,
+              "f": 90
+            },
+            {
+              "scale": 2,
+              "f": 98
+            },
+            {
+              "scale": 2.6,
+              "f": 106
+            },
+            {
+              "scale": 2,
+              "f": 114
+            },
+            {
+              "scale": 2.6,
+              "f": 122
+            },
+            {
+              "scale": 2,
+              "f": 130
+            },
+            {
+              "x": 135,
+              "y": 111,
+              "f": 133
+            },
+            {
+              "scale": 2,
+              "f": 137
+            },
+            {
+              "x": 135,
+              "y": 83,
+              "f": 165
+            },
+            {
+              "opacity": 1,
+              "f": 191
+            },
+            {
+              "opacity": 0,
+              "f": 192
+            },
+            {
+              "x": 135,
+              "y": 83,
+              "f": 213
+            },
+            {
+              "x": 135,
+              "y": 181,
+              "f": 227
+            },
+            {
+              "opacity": 0,
+              "f": 236
+            },
+            {
+              "opacity": 1,
+              "f": 237
+            },
+            {
+              "x": 180,
+              "y": 181,
+              "f": 283
+            }
+          ],
+          "loop": "pulse"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/heart_big_grey.png",
+          "x": 135,
+          "y": 111,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 135,
+              "y": 111,
+              "f": 0
+            },
+            {
+              "x": 135,
+              "y": 111,
+              "f": 133
+            },
+            {
+              "x": 135,
+              "y": 83,
+              "f": 165
+            },
+            {
+              "opacity": 0,
+              "f": 191
+            },
+            {
+              "opacity": 1,
+              "f": 192
+            },
+            {
+              "x": 135,
+              "y": 83,
+              "f": 213
+            },
+            {
+              "x": 135,
+              "y": 181,
+              "f": 227
+            },
+            {
+              "opacity": 1,
+              "f": 236
+            },
+            {
+              "opacity": 0,
+              "f": 237
+            },
+            {
+              "x": 180,
+              "y": 181,
+              "f": 283
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/arrow_blue.png",
+          "x": 88,
+          "y": 214,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 40
+            },
+            {
+              "opacity": 1,
+              "f": 44
+            },
+            {
+              "x": 88,
+              "y": 214,
+              "scale": 2,
+              "f": 44
+            },
+            {
+              "x": 80,
+              "y": 222,
+              "scale": 3,
+              "f": 55
+            },
+            {
+              "x": 88,
+              "y": 214,
+              "scale": 2,
+              "f": 56
+            },
+            {
+              "x": 80,
+              "y": 222,
+              "scale": 3,
+              "f": 67
+            },
+            {
+              "x": 88,
+              "y": 214,
+              "scale": 2,
+              "f": 68
+            },
+            {
+              "x": 80,
+              "y": 222,
+              "scale": 3,
+              "f": 79
+            },
+            {
+              "x": 88,
+              "y": 214,
+              "scale": 2,
+              "f": 80
+            },
+            {
+              "x": 80,
+              "y": 222,
+              "scale": 3,
+              "f": 91
+            },
+            {
+              "x": 88,
+              "y": 214,
+              "scale": 2,
+              "f": 92
+            },
+            {
+              "x": 80,
+              "y": 222,
+              "scale": 3,
+              "f": 103
+            },
+            {
+              "x": 88,
+              "y": 214,
+              "scale": 2,
+              "f": 104
+            },
+            {
+              "x": 80,
+              "y": 222,
+              "scale": 3,
+              "f": 115
+            },
+            {
+              "x": 88,
+              "y": 214,
+              "scale": 2,
+              "f": 116
+            },
+            {
+              "x": 80,
+              "y": 222,
+              "scale": 3,
+              "f": 127
+            },
+            {
+              "x": 88,
+              "y": 214,
+              "scale": 2,
+              "f": 128
+            },
+            {
+              "opacity": 1,
+              "f": 129
+            },
+            {
+              "opacity": 0,
+              "f": 133
+            },
+            {
+              "x": 80,
+              "y": 222,
+              "scale": 3,
+              "f": 139
+            }
+          ],
+          "rot": 135
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/arrow_blue.png",
+          "x": 182,
+          "y": 214,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 40
+            },
+            {
+              "opacity": 1,
+              "f": 44
+            },
+            {
+              "x": 182,
+              "y": 214,
+              "scale": 2,
+              "f": 44
+            },
+            {
+              "x": 190,
+              "y": 222,
+              "scale": 3,
+              "f": 55
+            },
+            {
+              "x": 182,
+              "y": 214,
+              "scale": 2,
+              "f": 56
+            },
+            {
+              "x": 190,
+              "y": 222,
+              "scale": 3,
+              "f": 67
+            },
+            {
+              "x": 182,
+              "y": 214,
+              "scale": 2,
+              "f": 68
+            },
+            {
+              "x": 190,
+              "y": 222,
+              "scale": 3,
+              "f": 79
+            },
+            {
+              "x": 182,
+              "y": 214,
+              "scale": 2,
+              "f": 80
+            },
+            {
+              "x": 190,
+              "y": 222,
+              "scale": 3,
+              "f": 91
+            },
+            {
+              "x": 182,
+              "y": 214,
+              "scale": 2,
+              "f": 92
+            },
+            {
+              "x": 190,
+              "y": 222,
+              "scale": 3,
+              "f": 103
+            },
+            {
+              "x": 182,
+              "y": 214,
+              "scale": 2,
+              "f": 104
+            },
+            {
+              "x": 190,
+              "y": 222,
+              "scale": 3,
+              "f": 115
+            },
+            {
+              "x": 182,
+              "y": 214,
+              "scale": 2,
+              "f": 116
+            },
+            {
+              "x": 190,
+              "y": 222,
+              "scale": 3,
+              "f": 127
+            },
+            {
+              "x": 182,
+              "y": 214,
+              "scale": 2,
+              "f": 128
+            },
+            {
+              "opacity": 1,
+              "f": 129
+            },
+            {
+              "opacity": 0,
+              "f": 133
+            },
+            {
+              "x": 190,
+              "y": 222,
+              "scale": 3,
+              "f": 139
+            }
+          ],
+          "rot": 45
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/arrow_blue.png",
+          "x": 135,
+          "y": 236,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 40
+            },
+            {
+              "opacity": 1,
+              "f": 44
+            },
+            {
+              "x": 135,
+              "y": 236,
+              "scale": 2,
+              "f": 44
+            },
+            {
+              "x": 135,
+              "y": 246,
+              "scale": 3,
+              "f": 55
+            },
+            {
+              "x": 135,
+              "y": 236,
+              "scale": 2,
+              "f": 56
+            },
+            {
+              "x": 135,
+              "y": 246,
+              "scale": 3,
+              "f": 67
+            },
+            {
+              "x": 135,
+              "y": 236,
+              "scale": 2,
+              "f": 68
+            },
+            {
+              "x": 135,
+              "y": 246,
+              "scale": 3,
+              "f": 79
+            },
+            {
+              "x": 135,
+              "y": 236,
+              "scale": 2,
+              "f": 80
+            },
+            {
+              "x": 135,
+              "y": 246,
+              "scale": 3,
+              "f": 91
+            },
+            {
+              "x": 135,
+              "y": 236,
+              "scale": 2,
+              "f": 92
+            },
+            {
+              "x": 135,
+              "y": 246,
+              "scale": 3,
+              "f": 103
+            },
+            {
+              "x": 135,
+              "y": 236,
+              "scale": 2,
+              "f": 104
+            },
+            {
+              "x": 135,
+              "y": 246,
+              "scale": 3,
+              "f": 115
+            },
+            {
+              "x": 135,
+              "y": 236,
+              "scale": 2,
+              "f": 116
+            },
+            {
+              "x": 135,
+              "y": 246,
+              "scale": 3,
+              "f": 127
+            },
+            {
+              "x": 135,
+              "y": 236,
+              "scale": 2,
+              "f": 128
+            },
+            {
+              "opacity": 1,
+              "f": 129
+            },
+            {
+              "opacity": 0,
+              "f": 133
+            },
+            {
+              "x": 135,
+              "y": 246,
+              "scale": 3,
+              "f": 139
+            }
+          ],
+          "rot": 90
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/plate_wide.png",
+          "x": 150,
+          "y": 270,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 10
+            },
+            {
+              "opacity": 1,
+              "f": 14
+            },
+            {
+              "opacity": 1,
+              "f": 129
+            },
+            {
+              "opacity": 0,
+              "f": 133
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "과학자들의 설명",
+          "x": 150,
+          "y": 270,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 10
+            },
+            {
+              "opacity": 1,
+              "f": 14
+            },
+            {
+              "opacity": 1,
+              "f": 129
+            },
+            {
+              "opacity": 0,
+              "f": 133
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/plate_wide.png",
+          "x": 135,
+          "y": 58,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 66
+            },
+            {
+              "opacity": 1,
+              "f": 70
+            },
+            {
+              "opacity": 1,
+              "f": 129
+            },
+            {
+              "opacity": 0,
+              "f": 133
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "세게 밀어 보내기",
+          "x": 135,
+          "y": 58,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 66
+            },
+            {
+              "opacity": 1,
+              "f": 70
+            },
+            {
+              "opacity": 1,
+              "f": 129
+            },
+            {
+              "opacity": 0,
+              "f": 133
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/plate_wide.png",
+          "x": 135,
+          "y": 276,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 188
+            },
+            {
+              "opacity": 1,
+              "f": 192
+            },
+            {
+              "opacity": 1,
+              "f": 212
+            },
+            {
+              "opacity": 0,
+              "f": 216
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "몸 심장 멈춤",
+          "x": 135,
+          "y": 276,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 188
+            },
+            {
+              "opacity": 1,
+              "f": 192
+            },
+            {
+              "opacity": 1,
+              "f": 212
+            },
+            {
+              "opacity": 0,
+              "f": 216
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/octopus-three-hearts/assets/plate_wide.png",
+          "x": 135,
+          "y": 58,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 223
+            },
+            {
+              "opacity": 1,
+              "f": 227
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "주로 기어서 이동",
+          "x": 135,
+          "y": 58,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 223
+            },
+            {
+              "opacity": 1,
+              "f": 227
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 30,
+          "y": 238,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 268
+            },
+            {
+              "opacity": 0,
+              "f": 269
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "cheer",
+          "x": 30,
+          "y": 238,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 268
+            },
+            {
+              "opacity": 1,
+              "f": 269
+            }
+          ],
+          "loop": "bob"
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 1273,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 1409,
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "from": 1423,
+      "dur": 120,
+      "bg": "episodes/octopus-three-hearts/assets/bg_sea.png",
+      "objects": [],
+      "sfx": []
+    }
+  ],
+  "lines": [
+    {
+      "scene": "hook",
+      "from": 3,
+      "dur": 109,
+      "text": "심장이 무려 3개나 있는\n동물의 정체는?",
+      "hl": [
+        "3개"
+      ],
+      "audio": "episodes/octopus-three-hearts/audio/hook_0.mp3",
+      "speechDur": 99
+    },
+    {
+      "scene": "basics",
+      "from": 126,
+      "dur": 171,
+      "text": "우리 심장은 하나,\n피를 온몸으로 보내요.",
+      "hl": [
+        "온몸으로"
+      ],
+      "audio": "episodes/octopus-three-hearts/audio/basics_0.mp3",
+      "speechDur": 107
+    },
+    {
+      "scene": "twist",
+      "from": 310,
+      "dur": 90,
+      "text": "그런데 문어는\n심장이 3개예요.",
+      "hl": [
+        "문어",
+        "3개"
+      ],
+      "audio": "episodes/octopus-three-hearts/audio/twist_0.mp3",
+      "speechDur": 82
+    },
+    {
+      "scene": "twist",
+      "from": 400,
+      "dur": 137,
+      "text": "왜 3개나\n필요할까요?",
+      "hl": [
+        "왜 3개나"
+      ],
+      "audio": "episodes/octopus-three-hearts/audio/twist_1.mp3",
+      "speechDur": 68
+    },
+    {
+      "scene": "explain",
+      "from": 550,
+      "dur": 107,
+      "text": "작은 심장 2개는\n피를 아가미로 보내요.",
+      "hl": [
+        "아가미"
+      ],
+      "audio": "episodes/octopus-three-hearts/audio/explain_0.mp3",
+      "speechDur": 99
+    },
+    {
+      "scene": "explain",
+      "from": 657,
+      "dur": 118,
+      "text": "산소를 받은 피는\n큰 심장이 온몸으로 보내요.",
+      "hl": [
+        "큰 심장"
+      ],
+      "audio": "episodes/octopus-three-hearts/audio/explain_1.mp3",
+      "speechDur": 110
+    },
+    {
+      "scene": "explain",
+      "from": 775,
+      "dur": 113,
+      "text": "사람 피는 철이 든\n단백질을 써서 빨개요.",
+      "hl": [
+        "철"
+      ],
+      "audio": "episodes/octopus-three-hearts/audio/explain_2.mp3",
+      "speechDur": 106
+    },
+    {
+      "scene": "explain",
+      "from": 888,
+      "dur": 115,
+      "text": "문어 피는 구리가 든\n단백질을 써서 파래요.",
+      "hl": [
+        "구리",
+        "파래요"
+      ],
+      "audio": "episodes/octopus-three-hearts/audio/explain_3.mp3",
+      "speechDur": 107
+    },
+    {
+      "scene": "explain",
+      "from": 1003,
+      "dur": 134,
+      "text": "이 구리 단백질은\n산소를 덜 잘 날라요.",
+      "hl": [
+        "덜 잘"
+      ],
+      "audio": "episodes/octopus-three-hearts/audio/explain_4.mp3",
+      "speechDur": 106
+    },
+    {
+      "scene": "answer",
+      "from": 1150,
+      "dur": 129,
+      "text": "과학자들은 심장 3개가\n세게 밀어 메운다고 봐요.",
+      "hl": [
+        "세게 밀어"
+      ],
+      "audio": "episodes/octopus-three-hearts/audio/answer_0.mp3",
+      "speechDur": 121
+    },
+    {
+      "scene": "answer",
+      "from": 1279,
+      "dur": 141,
+      "text": "물을 뿜으면 큰 심장이 멈춰서\n평소엔 주로 기어다녀요.",
+      "hl": [
+        "멈춰서",
+        "기어다녀요"
+      ],
+      "audio": "episodes/octopus-three-hearts/audio/answer_1.mp3",
+      "speechDur": 130
+    },
+    {
+      "scene": "ending",
+      "from": 1453,
+      "dur": 87,
+      "text": "오늘도 교과서 너머로!",
+      "hl": [],
+      "audio": "episodes/octopus-three-hearts/audio/ending_0.mp3",
+      "speechDur": 69
+    }
+  ]
+}
