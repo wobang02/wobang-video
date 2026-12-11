@@ -1,0 +1,3532 @@
+{
+ "hook": {
+  "bg": "assets/bg_room.png",
+  "objects": [
+   {
+    "type": "sprite",
+    "src": "assets/skeleton_adult.png",
+    "x": 70,
+    "y": 161,
+    "scale": 2,
+    "keys": [
+     {
+      "t": 0,
+      "opacity": 0
+     },
+     {
+      "t": 0.12,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/baby.png",
+    "x": 190,
+    "y": 232,
+    "scale": 2,
+    "keys": [
+     {
+      "t": 0.05,
+      "opacity": 0
+     },
+     {
+      "t": 0.17,
+      "opacity": 1
+     }
+    ],
+    "loop": "float"
+   },
+   {
+    "type": "sprite",
+    "src": "assets/bone_icon.png",
+    "x": 190,
+    "y": 205,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.9,
+      "x": 190,
+      "y": 205,
+      "opacity": 0,
+      "scale": 0
+     },
+     {
+      "line": 0,
+      "off": 0.97,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 1.2,
+      "x": 166,
+      "y": 180,
+      "scale": 2
+     }
+    ],
+    "loop": "float"
+   },
+   {
+    "type": "sprite",
+    "src": "assets/bone_icon.png",
+    "x": 190,
+    "y": 205,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 1.1,
+      "x": 190,
+      "y": 205,
+      "opacity": 0,
+      "scale": 0
+     },
+     {
+      "line": 0,
+      "off": 1.17,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 1.4,
+      "x": 214,
+      "y": 176,
+      "scale": 2
+     }
+    ],
+    "loop": "float"
+   },
+   {
+    "type": "sprite",
+    "src": "assets/bone_icon.png",
+    "x": 190,
+    "y": 205,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 1.3,
+      "x": 190,
+      "y": 205,
+      "opacity": 0,
+      "scale": 0
+     },
+     {
+      "line": 0,
+      "off": 1.37,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 1.6,
+      "x": 178,
+      "y": 150,
+      "scale": 2
+     }
+    ],
+    "loop": "float"
+   },
+   {
+    "type": "sprite",
+    "src": "assets/bone_icon.png",
+    "x": 190,
+    "y": 205,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 1.5,
+      "x": 190,
+      "y": 205,
+      "opacity": 0,
+      "scale": 0
+     },
+     {
+      "line": 0,
+      "off": 1.57,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 1.8,
+      "x": 205,
+      "y": 140,
+      "scale": 2
+     }
+    ],
+    "loop": "float"
+   },
+   {
+    "type": "sprite",
+    "src": "assets/bone_icon.png",
+    "x": 190,
+    "y": 205,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 1.7,
+      "x": 190,
+      "y": 205,
+      "opacity": 0,
+      "scale": 0
+     },
+     {
+      "line": 0,
+      "off": 1.77,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 2.0,
+      "x": 190,
+      "y": 118,
+      "scale": 2
+     }
+    ],
+    "loop": "float"
+   },
+   {
+    "type": "hero",
+    "pose": "idle",
+    "x": 128,
+    "y": 238,
+    "scale": 2,
+    "keys": []
+   },
+   {
+    "type": "sprite",
+    "src": "brand/icon_question.png",
+    "x": 128,
+    "y": 198,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 2.767,
+      "scale": 0
+     },
+     {
+      "line": 0,
+      "off": 2.917,
+      "scale": 3.5
+     },
+     {
+      "line": 0,
+      "off": 3.067,
+      "scale": 2
+     }
+    ],
+    "loop": "float"
+   }
+  ],
+  "sfx": [
+   {
+    "src": "brand/audio/blip.wav",
+    "line": 0,
+    "off": 2.767,
+    "volume": 0.25
+   }
+  ]
+ },
+ "basics": {
+  "bg": "assets/bg_room.png",
+  "objects": [
+   {
+    "type": "line",
+    "x1": 66,
+    "y1": 60,
+    "x2": 66,
+    "y2": 262,
+    "color": "c",
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.1,
+      "p": 0,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 1.5,
+      "p": 1
+     },
+     {
+      "line": 0,
+      "off": 1.7,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 2.0,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/skeleton_adult.png",
+    "x": 110,
+    "y": 161,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.1,
+      "opacity": 0,
+      "y": 150
+     },
+     {
+      "line": 0,
+      "off": 1.5,
+      "opacity": 1,
+      "y": 161
+     }
+    ]
+   },
+   {
+    "type": "hero",
+    "pose": "idle",
+    "x": 36,
+    "y": 238,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 2.2,
+      "y": 238
+     },
+     {
+      "line": 0,
+      "off": 2.4,
+      "y": 242
+     },
+     {
+      "line": 0,
+      "off": 2.6,
+      "y": 238
+     },
+     {
+      "line": 0,
+      "off": 2.8,
+      "y": 242
+     },
+     {
+      "line": 0,
+      "off": 3.0,
+      "y": 238
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/plate_small.png",
+    "x": 205,
+    "y": 120,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.8,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 0.87,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/plate_small.png",
+    "x": 205,
+    "y": 98,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.4,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 0.47,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "어른 뼈",
+    "x": 205,
+    "y": 98,
+    "size": 11,
+    "color": "W",
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.4,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 0.47,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "보통 0",
+    "x": 205,
+    "y": 120,
+    "size": 12,
+    "color": "y",
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.9,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 0.94,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 1.25,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 1.29,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "보통 52",
+    "x": 205,
+    "y": 120,
+    "size": 12,
+    "color": "y",
+    "keys": [
+     {
+      "line": 0,
+      "off": 1.25,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 1.29,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 1.55,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 1.59,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "보통 103",
+    "x": 205,
+    "y": 120,
+    "size": 12,
+    "color": "y",
+    "keys": [
+     {
+      "line": 0,
+      "off": 1.55,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 1.59,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 1.85,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 1.89,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "보통 155",
+    "x": 205,
+    "y": 120,
+    "size": 12,
+    "color": "y",
+    "keys": [
+     {
+      "line": 0,
+      "off": 1.85,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 1.89,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 2.15,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 2.19,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "보통 206",
+    "x": 205,
+    "y": 120,
+    "size": 12,
+    "color": "y",
+    "keys": [
+     {
+      "line": 0,
+      "off": 2.15,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 2.19,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 3.1,
+      "scale": 1
+     },
+     {
+      "line": 0,
+      "off": 3.25,
+      "scale": 1.4
+     },
+     {
+      "line": 0,
+      "off": 3.5,
+      "scale": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "brand/icon_spark.png",
+    "x": 240,
+    "y": 108,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 3.2,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 3.27,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 4.2,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 4.27,
+      "opacity": 0
+     }
+    ],
+    "loop": "twinkle"
+   }
+  ],
+  "sfx": [
+   {
+    "src": "brand/audio/ding.wav",
+    "line": 0,
+    "off": 3.2,
+    "volume": 0.3
+   }
+  ]
+ },
+ "twist": {
+  "bg": "assets/bg_room.png",
+  "objects": [
+   {
+    "type": "sprite",
+    "src": "assets/skeleton_adult.png",
+    "x": 110,
+    "y": 161,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.0,
+      "x": 110
+     },
+     {
+      "line": 0,
+      "off": 0.9,
+      "x": 222
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/skeleton_baby.png",
+    "x": -40,
+    "y": 198,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.3,
+      "x": -40
+     },
+     {
+      "line": 0,
+      "off": 1.3,
+      "x": 75
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/plate_wide.png",
+    "x": 100,
+    "y": 64,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 0,
+      "off": 2.0,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 2.07,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/bar_adult.png",
+    "x": 51,
+    "y": 64,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 0,
+      "off": 2.0,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 2.07,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 2.0,
+      "x": 36
+     },
+     {
+      "line": 0,
+      "off": 2.4,
+      "x": 51
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "보통 206",
+    "x": 140,
+    "y": 64,
+    "size": 11,
+    "color": "W",
+    "keys": [
+     {
+      "line": 0,
+      "off": 2.0,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 2.07,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/plate_wide.png",
+    "x": 100,
+    "y": 86,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 0,
+      "off": 2.6,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 2.67,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/bar_baby.png",
+    "x": 65,
+    "y": 86,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 0,
+      "off": 2.6,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 2.67,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 2.6,
+      "x": 50
+     },
+     {
+      "line": 0,
+      "off": 3.0,
+      "x": 65
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "약 270~300",
+    "x": 150,
+    "y": 86,
+    "size": 11,
+    "color": "y",
+    "keys": [
+     {
+      "line": 0,
+      "off": 2.6,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 2.67,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "brand/icon_spark.png",
+    "x": 112,
+    "y": 78,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 4.2,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 4.27,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 1.2,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 1.27,
+      "opacity": 0
+     }
+    ],
+    "loop": "twinkle"
+   },
+   {
+    "type": "hero",
+    "pose": "idle",
+    "x": 148,
+    "y": 238,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 1,
+      "off": 0.0,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 0.07,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 1.4,
+      "rot": 0
+     },
+     {
+      "line": 1,
+      "off": 1.8,
+      "rot": -8
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/arrow.png",
+    "x": 148,
+    "y": 178,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 1,
+      "off": 0.3,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 0.37,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 0.3,
+      "x": 128
+     },
+     {
+      "line": 1,
+      "off": 0.8,
+      "x": 148
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "brand/icon_question.png",
+    "x": 148,
+    "y": 136,
+    "scale": 3,
+    "keys": [
+     {
+      "line": 1,
+      "off": 1.5,
+      "scale": 0
+     },
+     {
+      "line": 1,
+      "off": 1.65,
+      "scale": 4
+     },
+     {
+      "line": 1,
+      "off": 1.8,
+      "scale": 3
+     },
+     {
+      "line": 1,
+      "off": 3.2,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 3.27,
+      "opacity": 0.2
+     },
+     {
+      "line": 1,
+      "off": 3.35,
+      "opacity": 1
+     }
+    ],
+    "loop": "float"
+   }
+  ],
+  "sfx": [
+   {
+    "src": "brand/audio/blip.wav",
+    "line": 0,
+    "off": 4.2,
+    "volume": 0.25
+   },
+   {
+    "src": "brand/audio/blip.wav",
+    "line": 1,
+    "off": 3.2,
+    "volume": 0.25
+   }
+  ]
+ },
+ "explain": {
+  "bg": "assets/bg_lab.png",
+  "objects": [
+   {
+    "type": "hero",
+    "pose": "idle",
+    "x": 32,
+    "y": 238,
+    "scale": 2,
+    "keys": []
+   },
+   {
+    "type": "sprite",
+    "src": "assets/bone_piece_1.png",
+    "x": 90,
+    "y": 160,
+    "scale": 3,
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.0,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 0.07,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 1.2,
+      "x": 90,
+      "y": 160
+     },
+     {
+      "line": 0,
+      "off": 2.3,
+      "x": 130,
+      "y": 160
+     },
+     {
+      "line": 0,
+      "off": 3.3,
+      "x": 130,
+      "y": 160
+     },
+     {
+      "line": 0,
+      "off": 3.5,
+      "x": 135,
+      "y": 160
+     },
+     {
+      "line": 0,
+      "off": 3.533,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 3.6,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/bone_piece_2.png",
+    "x": 135,
+    "y": 124,
+    "scale": 3,
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.0,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 0.07,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 1.2,
+      "x": 135,
+      "y": 124
+     },
+     {
+      "line": 0,
+      "off": 2.3,
+      "x": 135,
+      "y": 156
+     },
+     {
+      "line": 0,
+      "off": 3.3,
+      "x": 135,
+      "y": 156
+     },
+     {
+      "line": 0,
+      "off": 3.5,
+      "x": 135,
+      "y": 160
+     },
+     {
+      "line": 0,
+      "off": 3.533,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 3.6,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/bone_piece_3.png",
+    "x": 180,
+    "y": 160,
+    "scale": 3,
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.0,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 0.07,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 1.2,
+      "x": 180,
+      "y": 160
+     },
+     {
+      "line": 0,
+      "off": 2.3,
+      "x": 140,
+      "y": 160
+     },
+     {
+      "line": 0,
+      "off": 3.3,
+      "x": 140,
+      "y": 160
+     },
+     {
+      "line": 0,
+      "off": 3.5,
+      "x": 135,
+      "y": 160
+     },
+     {
+      "line": 0,
+      "off": 3.533,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 3.6,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/bone_joined.png",
+    "x": 135,
+    "y": 160,
+    "scale": 3,
+    "keys": [
+     {
+      "line": 0,
+      "off": 3.533,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 3.603,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 0.9,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 0.97,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/snap.png",
+    "x": 135,
+    "y": 160,
+    "scale": 3,
+    "keys": [
+     {
+      "line": 0,
+      "off": 3.533,
+      "opacity": 0,
+      "scale": 1
+     },
+     {
+      "line": 0,
+      "off": 3.603,
+      "opacity": 1,
+      "scale": 3
+     },
+     {
+      "line": 0,
+      "off": 3.883,
+      "opacity": 1,
+      "scale": 4
+     },
+     {
+      "line": 0,
+      "off": 4.033,
+      "opacity": 0,
+      "scale": 4
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/plate_small.png",
+    "x": 135,
+    "y": 100,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 0,
+      "off": 3.533,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 3.603,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 0.9,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 0.97,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "3 → 1",
+    "x": 135,
+    "y": 100,
+    "size": 11,
+    "color": "y",
+    "keys": [
+     {
+      "line": 0,
+      "off": 3.533,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 3.603,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 0.9,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 0.97,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/plate_small.png",
+    "x": 135,
+    "y": 100,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.6,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 0.67,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 3.45,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 3.52,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "작은 뼈 조각",
+    "x": 135,
+    "y": 100,
+    "size": 11,
+    "color": "W",
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.6,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 0.67,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 3.45,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 3.52,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/cart_0.png",
+    "x": 135,
+    "y": 165,
+    "scale": 3,
+    "keys": [
+     {
+      "line": 1,
+      "off": 0.9,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 0.97,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 1.14,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 1.21,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/cart_squish.png",
+    "x": 135,
+    "y": 165,
+    "scale": 3,
+    "keys": [
+     {
+      "line": 1,
+      "off": 1.1,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 1.14,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 1.34,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 1.39,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/cart_0.png",
+    "x": 135,
+    "y": 165,
+    "scale": 3,
+    "keys": [
+     {
+      "line": 1,
+      "off": 1.3,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 1.34,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 1.49,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 1.54,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/cart_squish.png",
+    "x": 135,
+    "y": 165,
+    "scale": 3,
+    "keys": [
+     {
+      "line": 1,
+      "off": 1.45,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 1.49,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 1.69,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 1.74,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/cart_0.png",
+    "x": 135,
+    "y": 165,
+    "scale": 3,
+    "keys": [
+     {
+      "line": 1,
+      "off": 1.65,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 1.69,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 2.04,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 2.09,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/cart_1.png",
+    "x": 135,
+    "y": 165,
+    "scale": 3,
+    "keys": [
+     {
+      "line": 1,
+      "off": 2.0,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 2.04,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 2.34,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 2.39,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/cart_2.png",
+    "x": 135,
+    "y": 165,
+    "scale": 3,
+    "keys": [
+     {
+      "line": 1,
+      "off": 2.3,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 2.34,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 2.64,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 2.69,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/cart_3.png",
+    "x": 135,
+    "y": 165,
+    "scale": 3,
+    "keys": [
+     {
+      "line": 1,
+      "off": 2.6,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 2.64,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 2.94,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 2.99,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/cart_4.png",
+    "x": 135,
+    "y": 165,
+    "scale": 3,
+    "keys": [
+     {
+      "line": 1,
+      "off": 2.9,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 2.94,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 3.24,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 3.29,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/cart_5.png",
+    "x": 135,
+    "y": 165,
+    "scale": 3,
+    "keys": [
+     {
+      "line": 1,
+      "off": 3.2,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 3.24,
+      "opacity": 1
+     },
+     {
+      "line": 2,
+      "off": 0.04,
+      "opacity": 1
+     },
+     {
+      "line": 2,
+      "off": 0.09,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/plate_small.png",
+    "x": 135,
+    "y": 86,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 1,
+      "off": 0.97,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 1.04,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 2.0,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 2.07,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "말랑한 연골",
+    "x": 135,
+    "y": 86,
+    "size": 11,
+    "color": "W",
+    "keys": [
+     {
+      "line": 1,
+      "off": 0.97,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 1.04,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 2.0,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 2.07,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/plate_small.png",
+    "x": 135,
+    "y": 86,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 1,
+      "off": 2.07,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 2.14,
+      "opacity": 1
+     },
+     {
+      "line": 2,
+      "off": 0.0,
+      "opacity": 1
+     },
+     {
+      "line": 2,
+      "off": 0.07,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "연골 → 뼈",
+    "x": 135,
+    "y": 86,
+    "size": 11,
+    "color": "y",
+    "keys": [
+     {
+      "line": 1,
+      "off": 2.07,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 2.14,
+      "opacity": 1
+     },
+     {
+      "line": 2,
+      "off": 0.0,
+      "opacity": 1
+     },
+     {
+      "line": 2,
+      "off": 0.07,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/skull_0.png",
+    "x": 135,
+    "y": 140,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 2,
+      "off": 0.0,
+      "opacity": 0
+     },
+     {
+      "line": 2,
+      "off": 0.07,
+      "opacity": 1
+     },
+     {
+      "line": 2,
+      "off": 1.24,
+      "opacity": 1
+     },
+     {
+      "line": 2,
+      "off": 1.29,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/skull_0b.png",
+    "x": 135,
+    "y": 140,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 2,
+      "off": 1.2,
+      "opacity": 0
+     },
+     {
+      "line": 2,
+      "off": 1.24,
+      "opacity": 1
+     },
+     {
+      "line": 2,
+      "off": 1.49,
+      "opacity": 1
+     },
+     {
+      "line": 2,
+      "off": 1.54,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/skull_0.png",
+    "x": 135,
+    "y": 140,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 2,
+      "off": 1.45,
+      "opacity": 0
+     },
+     {
+      "line": 2,
+      "off": 1.49,
+      "opacity": 1
+     },
+     {
+      "line": 2,
+      "off": 1.74,
+      "opacity": 1
+     },
+     {
+      "line": 2,
+      "off": 1.79,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/skull_0b.png",
+    "x": 135,
+    "y": 140,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 2,
+      "off": 1.7,
+      "opacity": 0
+     },
+     {
+      "line": 2,
+      "off": 1.74,
+      "opacity": 1
+     },
+     {
+      "line": 2,
+      "off": 1.99,
+      "opacity": 1
+     },
+     {
+      "line": 2,
+      "off": 2.04,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/skull_0.png",
+    "x": 135,
+    "y": 140,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 2,
+      "off": 1.95,
+      "opacity": 0
+     },
+     {
+      "line": 2,
+      "off": 1.99,
+      "opacity": 1
+     },
+     {
+      "line": 2,
+      "off": 2.24,
+      "opacity": 1
+     },
+     {
+      "line": 2,
+      "off": 2.29,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/skull_0b.png",
+    "x": 135,
+    "y": 140,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 2,
+      "off": 2.2,
+      "opacity": 0
+     },
+     {
+      "line": 2,
+      "off": 2.24,
+      "opacity": 1
+     },
+     {
+      "line": 2,
+      "off": 2.49,
+      "opacity": 1
+     },
+     {
+      "line": 2,
+      "off": 2.54,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/skull_0.png",
+    "x": 135,
+    "y": 140,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 2,
+      "off": 2.45,
+      "opacity": 0
+     },
+     {
+      "line": 2,
+      "off": 2.49,
+      "opacity": 1
+     },
+     {
+      "line": 2,
+      "off": 2.74,
+      "opacity": 1
+     },
+     {
+      "line": 2,
+      "off": 2.79,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/skull_0b.png",
+    "x": 135,
+    "y": 140,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 2,
+      "off": 2.7,
+      "opacity": 0
+     },
+     {
+      "line": 2,
+      "off": 2.74,
+      "opacity": 1
+     },
+     {
+      "line": 2,
+      "off": 2.99,
+      "opacity": 1
+     },
+     {
+      "line": 2,
+      "off": 3.04,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/skull_0.png",
+    "x": 135,
+    "y": 140,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 2,
+      "off": 2.95,
+      "opacity": 0
+     },
+     {
+      "line": 2,
+      "off": 2.99,
+      "opacity": 1
+     },
+     {
+      "line": 2,
+      "off": 3.24,
+      "opacity": 1
+     },
+     {
+      "line": 2,
+      "off": 3.29,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/skull_0b.png",
+    "x": 135,
+    "y": 140,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 2,
+      "off": 3.2,
+      "opacity": 0
+     },
+     {
+      "line": 2,
+      "off": 3.24,
+      "opacity": 1
+     },
+     {
+      "line": 2,
+      "off": 3.49,
+      "opacity": 1
+     },
+     {
+      "line": 2,
+      "off": 3.54,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/skull_0.png",
+    "x": 135,
+    "y": 140,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 2,
+      "off": 3.45,
+      "opacity": 0
+     },
+     {
+      "line": 2,
+      "off": 3.49,
+      "opacity": 1
+     },
+     {
+      "line": 2,
+      "off": 3.74,
+      "opacity": 1
+     },
+     {
+      "line": 2,
+      "off": 3.79,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/skull_0b.png",
+    "x": 135,
+    "y": 140,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 2,
+      "off": 3.7,
+      "opacity": 0
+     },
+     {
+      "line": 2,
+      "off": 3.74,
+      "opacity": 1
+     },
+     {
+      "line": 2,
+      "off": 3.99,
+      "opacity": 1
+     },
+     {
+      "line": 2,
+      "off": 4.04,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/skull_0.png",
+    "x": 135,
+    "y": 140,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 2,
+      "off": 3.95,
+      "opacity": 0
+     },
+     {
+      "line": 2,
+      "off": 3.99,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 0.44,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 0.49,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/skull_0b.png",
+    "x": 135,
+    "y": 140,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 3,
+      "off": 0.4,
+      "opacity": 0
+     },
+     {
+      "line": 3,
+      "off": 0.44,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 0.69,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 0.74,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/skull_0.png",
+    "x": 135,
+    "y": 140,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 3,
+      "off": 0.65,
+      "opacity": 0
+     },
+     {
+      "line": 3,
+      "off": 0.69,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 1.84,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 1.89,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/skull_1.png",
+    "x": 135,
+    "y": 140,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 3,
+      "off": 1.8,
+      "opacity": 0
+     },
+     {
+      "line": 3,
+      "off": 1.84,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 2.84,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 2.89,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/skull_2.png",
+    "x": 135,
+    "y": 140,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 3,
+      "off": 2.8,
+      "opacity": 0
+     },
+     {
+      "line": 3,
+      "off": 2.84,
+      "opacity": 1
+     },
+     {
+      "line": 4,
+      "off": 0.04,
+      "opacity": 1
+     },
+     {
+      "line": 4,
+      "off": 0.09,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/brain_s.png",
+    "x": 135,
+    "y": 146,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 3,
+      "off": 0.3,
+      "opacity": 0
+     },
+     {
+      "line": 3,
+      "off": 0.6,
+      "opacity": 0.65
+     },
+     {
+      "line": 3,
+      "off": 1.0,
+      "opacity": 0.65
+     },
+     {
+      "line": 3,
+      "off": 1.07,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/brain_l.png",
+    "x": 135,
+    "y": 146,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 3,
+      "off": 1.0,
+      "opacity": 0,
+      "scale": 2
+     },
+     {
+      "line": 3,
+      "off": 1.07,
+      "opacity": 0.65
+     },
+     {
+      "line": 3,
+      "off": 1.2,
+      "scale": 2.3
+     },
+     {
+      "line": 3,
+      "off": 1.5,
+      "scale": 2
+     },
+     {
+      "line": 3,
+      "off": 2.4,
+      "opacity": 0.65
+     },
+     {
+      "line": 3,
+      "off": 2.7,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/snap.png",
+    "x": 135,
+    "y": 124,
+    "scale": 3,
+    "keys": [
+     {
+      "line": 3,
+      "off": 2.8,
+      "opacity": 0,
+      "scale": 1
+     },
+     {
+      "line": 3,
+      "off": 2.87,
+      "opacity": 1,
+      "scale": 3
+     },
+     {
+      "line": 3,
+      "off": 3.15,
+      "opacity": 1,
+      "scale": 4
+     },
+     {
+      "line": 3,
+      "off": 3.3,
+      "opacity": 0,
+      "scale": 4
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/plate_wide.png",
+    "x": 135,
+    "y": 220,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 2,
+      "off": 1.9,
+      "opacity": 0
+     },
+     {
+      "line": 2,
+      "off": 1.97,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 1.5,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 1.57,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "숫구멍 = 말랑한 틈",
+    "x": 135,
+    "y": 220,
+    "size": 11,
+    "color": "y",
+    "keys": [
+     {
+      "line": 2,
+      "off": 1.9,
+      "opacity": 0
+     },
+     {
+      "line": 2,
+      "off": 1.97,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 1.5,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 1.57,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/plate_small.png",
+    "x": 135,
+    "y": 66,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 3,
+      "off": 0.3,
+      "opacity": 0
+     },
+     {
+      "line": 3,
+      "off": 0.37,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 1.6,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 1.67,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "뇌가 자랄 공간",
+    "x": 135,
+    "y": 66,
+    "size": 11,
+    "color": "W",
+    "keys": [
+     {
+      "line": 3,
+      "off": 0.3,
+      "opacity": 0
+     },
+     {
+      "line": 3,
+      "off": 0.37,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 1.6,
+      "opacity": 1
+     },
+     {
+      "line": 3,
+      "off": 1.67,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/plate_wide.png",
+    "x": 135,
+    "y": 220,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 3,
+      "off": 1.6,
+      "opacity": 0
+     },
+     {
+      "line": 3,
+      "off": 1.67,
+      "opacity": 1
+     },
+     {
+      "line": 4,
+      "off": 0.0,
+      "opacity": 1
+     },
+     {
+      "line": 4,
+      "off": 0.07,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "1~2년 안에 닫혀요",
+    "x": 135,
+    "y": 220,
+    "size": 11,
+    "color": "y",
+    "keys": [
+     {
+      "line": 3,
+      "off": 1.6,
+      "opacity": 0
+     },
+     {
+      "line": 3,
+      "off": 1.67,
+      "opacity": 1
+     },
+     {
+      "line": 4,
+      "off": 0.0,
+      "opacity": 1
+     },
+     {
+      "line": 4,
+      "off": 0.07,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/hip_piece_1.png",
+    "x": 135,
+    "y": 114,
+    "scale": 3,
+    "keys": [
+     {
+      "line": 4,
+      "off": 0.0,
+      "opacity": 0
+     },
+     {
+      "line": 4,
+      "off": 0.07,
+      "opacity": 1
+     },
+     {
+      "line": 4,
+      "off": 1.2,
+      "x": 135,
+      "y": 114
+     },
+     {
+      "line": 4,
+      "off": 2.4,
+      "x": 135,
+      "y": 146
+     },
+     {
+      "line": 4,
+      "off": 3.5,
+      "x": 135,
+      "y": 146
+     },
+     {
+      "line": 4,
+      "off": 3.73,
+      "x": 135,
+      "y": 150
+     },
+     {
+      "line": 4,
+      "off": 3.767,
+      "opacity": 1
+     },
+     {
+      "line": 4,
+      "off": 3.83,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/hip_piece_2.png",
+    "x": 93,
+    "y": 174,
+    "scale": 3,
+    "keys": [
+     {
+      "line": 4,
+      "off": 0.0,
+      "opacity": 0
+     },
+     {
+      "line": 4,
+      "off": 0.07,
+      "opacity": 1
+     },
+     {
+      "line": 4,
+      "off": 1.2,
+      "x": 93,
+      "y": 174
+     },
+     {
+      "line": 4,
+      "off": 2.4,
+      "x": 130,
+      "y": 152
+     },
+     {
+      "line": 4,
+      "off": 3.5,
+      "x": 130,
+      "y": 152
+     },
+     {
+      "line": 4,
+      "off": 3.73,
+      "x": 135,
+      "y": 150
+     },
+     {
+      "line": 4,
+      "off": 3.767,
+      "opacity": 1
+     },
+     {
+      "line": 4,
+      "off": 3.83,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/hip_piece_3.png",
+    "x": 177,
+    "y": 174,
+    "scale": 3,
+    "keys": [
+     {
+      "line": 4,
+      "off": 0.0,
+      "opacity": 0
+     },
+     {
+      "line": 4,
+      "off": 0.07,
+      "opacity": 1
+     },
+     {
+      "line": 4,
+      "off": 1.2,
+      "x": 177,
+      "y": 174
+     },
+     {
+      "line": 4,
+      "off": 2.4,
+      "x": 139,
+      "y": 152
+     },
+     {
+      "line": 4,
+      "off": 3.5,
+      "x": 139,
+      "y": 152
+     },
+     {
+      "line": 4,
+      "off": 3.73,
+      "x": 135,
+      "y": 150
+     },
+     {
+      "line": 4,
+      "off": 3.767,
+      "opacity": 1
+     },
+     {
+      "line": 4,
+      "off": 3.83,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/hip_joined.png",
+    "x": 135,
+    "y": 150,
+    "scale": 3,
+    "keys": [
+     {
+      "line": 4,
+      "off": 3.767,
+      "opacity": 0
+     },
+     {
+      "line": 4,
+      "off": 3.837,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/snap.png",
+    "x": 135,
+    "y": 150,
+    "scale": 3,
+    "keys": [
+     {
+      "line": 4,
+      "off": 3.767,
+      "opacity": 0,
+      "scale": 1
+     },
+     {
+      "line": 4,
+      "off": 3.837,
+      "opacity": 1,
+      "scale": 3
+     },
+     {
+      "line": 4,
+      "off": 4.117,
+      "opacity": 1,
+      "scale": 4
+     },
+     {
+      "line": 4,
+      "off": 4.267,
+      "opacity": 0,
+      "scale": 4
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/plate_wide.png",
+    "x": 135,
+    "y": 66,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 4,
+      "off": 0.6,
+      "opacity": 0
+     },
+     {
+      "line": 4,
+      "off": 0.67,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "엉덩이뼈 = 뼈 3개",
+    "x": 135,
+    "y": 66,
+    "size": 11,
+    "color": "y",
+    "keys": [
+     {
+      "line": 4,
+      "off": 0.6,
+      "opacity": 0
+     },
+     {
+      "line": 4,
+      "off": 0.67,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/plate_wide.png",
+    "x": 135,
+    "y": 238,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 4,
+      "off": 2.2,
+      "opacity": 0
+     },
+     {
+      "line": 4,
+      "off": 2.27,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "10대 후반에 3 → 1",
+    "x": 135,
+    "y": 238,
+    "size": 11,
+    "color": "W",
+    "keys": [
+     {
+      "line": 4,
+      "off": 2.2,
+      "opacity": 0
+     },
+     {
+      "line": 4,
+      "off": 2.27,
+      "opacity": 1
+     }
+    ]
+   }
+  ],
+  "sfx": [
+   {
+    "src": "brand/audio/blip.wav",
+    "line": 0,
+    "off": 3.533,
+    "volume": 0.25
+   },
+   {
+    "src": "brand/audio/blip.wav",
+    "line": 4,
+    "off": 3.767,
+    "volume": 0.25
+   }
+  ]
+ },
+ "answer": {
+  "bg": "assets/bg_room.png",
+  "objects": [
+   {
+    "type": "sprite",
+    "src": "assets/skeleton_baby.png",
+    "x": 55,
+    "y": 198,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.0,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 0.07,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 0.0,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 0.07,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/skeleton_adult.png",
+    "x": 215,
+    "y": 161,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.0,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 0.07,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 0.0,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 0.07,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/arrow.png",
+    "x": 135,
+    "y": 205,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.2,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 0.27,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 0.0,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 0.07,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/bone_piece_1.png",
+    "x": 113,
+    "y": 168,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.3,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 0.37,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 1.3,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 1.37,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 0.4,
+      "x": 113,
+      "y": 168
+     },
+     {
+      "line": 0,
+      "off": 1.2,
+      "x": 135,
+      "y": 168
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/bone_piece_2.png",
+    "x": 135,
+    "y": 150,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.3,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 0.37,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 1.3,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 1.37,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 0.4,
+      "x": 135,
+      "y": 150
+     },
+     {
+      "line": 0,
+      "off": 1.2,
+      "x": 135,
+      "y": 168
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/bone_piece_3.png",
+    "x": 157,
+    "y": 168,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 0,
+      "off": 0.3,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 0.37,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 1.3,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 1.37,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 0.4,
+      "x": 157,
+      "y": 168
+     },
+     {
+      "line": 0,
+      "off": 1.2,
+      "x": 135,
+      "y": 168
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/bone_joined.png",
+    "x": 135,
+    "y": 168,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 0,
+      "off": 1.3,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 1.37,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 1.9,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 1.97,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/bone_piece_1.png",
+    "x": 113,
+    "y": 168,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 0,
+      "off": 2.0,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 2.07,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 3.0,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 3.07,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 2.1,
+      "x": 113,
+      "y": 168
+     },
+     {
+      "line": 0,
+      "off": 2.9,
+      "x": 135,
+      "y": 168
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/bone_piece_2.png",
+    "x": 135,
+    "y": 150,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 0,
+      "off": 2.0,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 2.07,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 3.0,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 3.07,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 2.1,
+      "x": 135,
+      "y": 150
+     },
+     {
+      "line": 0,
+      "off": 2.9,
+      "x": 135,
+      "y": 168
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/bone_piece_3.png",
+    "x": 157,
+    "y": 168,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 0,
+      "off": 2.0,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 2.07,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 3.0,
+      "opacity": 1
+     },
+     {
+      "line": 0,
+      "off": 3.07,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 2.1,
+      "x": 157,
+      "y": 168
+     },
+     {
+      "line": 0,
+      "off": 2.9,
+      "x": 135,
+      "y": 168
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/bone_joined.png",
+    "x": 135,
+    "y": 168,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 0,
+      "off": 3.0,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 3.07,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 0.0,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 0.07,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/plate_wide.png",
+    "x": 100,
+    "y": 60,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 0,
+      "off": 1.4,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 1.47,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "없어지지 않는다",
+    "x": 104,
+    "y": 60,
+    "size": 11,
+    "color": "W",
+    "keys": [
+     {
+      "line": 0,
+      "off": 1.4,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 1.47,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/check.png",
+    "x": 24,
+    "y": 60,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 0,
+      "off": 1.4,
+      "scale": 0
+     },
+     {
+      "line": 0,
+      "off": 1.55,
+      "scale": 1.8
+     },
+     {
+      "line": 0,
+      "off": 1.7,
+      "scale": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/plate_wide.png",
+    "x": 100,
+    "y": 82,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 0,
+      "off": 4.4,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 4.47,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "붙어서 하나가 된다",
+    "x": 104,
+    "y": 82,
+    "size": 11,
+    "color": "y",
+    "keys": [
+     {
+      "line": 0,
+      "off": 4.4,
+      "opacity": 0
+     },
+     {
+      "line": 0,
+      "off": 4.47,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/check.png",
+    "x": 24,
+    "y": 82,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 0,
+      "off": 4.4,
+      "scale": 0
+     },
+     {
+      "line": 0,
+      "off": 4.55,
+      "scale": 1.8
+     },
+     {
+      "line": 0,
+      "off": 4.7,
+      "scale": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/timeline_bar.png",
+    "x": 135,
+    "y": 190,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 1,
+      "off": 0.1,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 0.17,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "line",
+    "x1": 53,
+    "y1": 190,
+    "x2": 217,
+    "y2": 190,
+    "color": "y",
+    "width": 2,
+    "keys": [
+     {
+      "line": 1,
+      "off": 0.3,
+      "p": 0
+     },
+     {
+      "line": 1,
+      "off": 2.1,
+      "p": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/plate_small.png",
+    "x": 53,
+    "y": 168,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 1,
+      "off": 0.3,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 0.37,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "아기",
+    "x": 53,
+    "y": 168,
+    "size": 11,
+    "color": "W",
+    "keys": [
+     {
+      "line": 1,
+      "off": 0.3,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 0.37,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/plate_small.png",
+    "x": 135,
+    "y": 212,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 1,
+      "off": 1.2,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 1.27,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "10대",
+    "x": 135,
+    "y": 212,
+    "size": 11,
+    "color": "W",
+    "keys": [
+     {
+      "line": 1,
+      "off": 1.2,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 1.27,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "assets/plate_small.png",
+    "x": 217,
+    "y": 168,
+    "scale": 1,
+    "keys": [
+     {
+      "line": 1,
+      "off": 2.1,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 2.17,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "text": "20대",
+    "x": 217,
+    "y": 168,
+    "size": 11,
+    "color": "y",
+    "keys": [
+     {
+      "line": 1,
+      "off": 2.1,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 2.17,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 3.35,
+      "scale": 1
+     },
+     {
+      "line": 1,
+      "off": 3.5,
+      "scale": 1.4
+     },
+     {
+      "line": 1,
+      "off": 3.75,
+      "scale": 1
+     }
+    ]
+   },
+   {
+    "type": "hero",
+    "pose": "idle",
+    "x": 210,
+    "y": 238,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 1,
+      "off": 0.1,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 0.14,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 3.4,
+      "opacity": 1
+     },
+     {
+      "line": 1,
+      "off": 3.44,
+      "opacity": 0
+     }
+    ]
+   },
+   {
+    "type": "hero",
+    "pose": "cheer",
+    "x": 210,
+    "y": 238,
+    "scale": 2,
+    "loop": "bob",
+    "keys": [
+     {
+      "line": 1,
+      "off": 3.4,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 3.44,
+      "opacity": 1
+     }
+    ]
+   },
+   {
+    "type": "sprite",
+    "src": "brand/icon_spark.png",
+    "x": 238,
+    "y": 200,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 1,
+      "off": 3.4,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 3.47,
+      "opacity": 1
+     }
+    ],
+    "loop": "twinkle"
+   },
+   {
+    "type": "sprite",
+    "src": "brand/icon_spark.png",
+    "x": 182,
+    "y": 206,
+    "scale": 2,
+    "keys": [
+     {
+      "line": 1,
+      "off": 3.5,
+      "opacity": 0
+     },
+     {
+      "line": 1,
+      "off": 3.57,
+      "opacity": 1
+     }
+    ],
+    "loop": "twinkle"
+   }
+  ],
+  "sfx": [
+   {
+    "src": "brand/audio/blip.wav",
+    "line": 0,
+    "off": 4.4,
+    "volume": 0.25
+   },
+   {
+    "src": "brand/audio/ding.wav",
+    "line": 1,
+    "off": 3.4,
+    "volume": 0.3
+   }
+  ]
+ },
+ "ending": {
+  "bg": "assets/bg_room.png",
+  "objects": []
+ }
+}

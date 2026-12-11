@@ -1,0 +1,3237 @@
+{
+  "episode": "baby-more-bones",
+  "fps": 30,
+  "durationInFrames": 1539,
+  "knowledge": "아기 뼈는 자라면서 서로 붙어\n어른은 보통 206개가 된다",
+  "topic": "아기는 어른보다 뼈가 많다고?",
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "dur": 98,
+      "bg": "episodes/baby-more-bones/assets/bg_room.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/skeleton_adult.png",
+          "x": 70,
+          "y": 161,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 12
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/baby.png",
+          "x": 190,
+          "y": 232,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 5
+            },
+            {
+              "opacity": 1,
+              "f": 17
+            }
+          ],
+          "loop": "float"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/bone_icon.png",
+          "x": 190,
+          "y": 205,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 190,
+              "y": 205,
+              "opacity": 0,
+              "scale": 0,
+              "f": 30
+            },
+            {
+              "opacity": 1,
+              "f": 32
+            },
+            {
+              "x": 166,
+              "y": 180,
+              "scale": 2,
+              "f": 39
+            }
+          ],
+          "loop": "float"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/bone_icon.png",
+          "x": 190,
+          "y": 205,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 190,
+              "y": 205,
+              "opacity": 0,
+              "scale": 0,
+              "f": 36
+            },
+            {
+              "opacity": 1,
+              "f": 38
+            },
+            {
+              "x": 214,
+              "y": 176,
+              "scale": 2,
+              "f": 45
+            }
+          ],
+          "loop": "float"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/bone_icon.png",
+          "x": 190,
+          "y": 205,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 190,
+              "y": 205,
+              "opacity": 0,
+              "scale": 0,
+              "f": 42
+            },
+            {
+              "opacity": 1,
+              "f": 44
+            },
+            {
+              "x": 178,
+              "y": 150,
+              "scale": 2,
+              "f": 51
+            }
+          ],
+          "loop": "float"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/bone_icon.png",
+          "x": 190,
+          "y": 205,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 190,
+              "y": 205,
+              "opacity": 0,
+              "scale": 0,
+              "f": 48
+            },
+            {
+              "opacity": 1,
+              "f": 50
+            },
+            {
+              "x": 205,
+              "y": 140,
+              "scale": 2,
+              "f": 57
+            }
+          ],
+          "loop": "float"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/bone_icon.png",
+          "x": 190,
+          "y": 205,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 190,
+              "y": 205,
+              "opacity": 0,
+              "scale": 0,
+              "f": 54
+            },
+            {
+              "opacity": 1,
+              "f": 56
+            },
+            {
+              "x": 190,
+              "y": 118,
+              "scale": 2,
+              "f": 63
+            }
+          ],
+          "loop": "float"
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 128,
+          "y": 238,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 128,
+          "y": 198,
+          "scale": 2,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 86
+            },
+            {
+              "scale": 3.5,
+              "f": 91
+            },
+            {
+              "scale": 2,
+              "f": 95
+            }
+          ],
+          "loop": "float"
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 86,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "basics",
+      "from": 98,
+      "dur": 202,
+      "bg": "episodes/baby-more-bones/assets/bg_room.png",
+      "objects": [
+        {
+          "type": "line",
+          "x1": 66,
+          "y1": 60,
+          "x2": 66,
+          "y2": 262,
+          "color": "c",
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 1,
+              "f": 13
+            },
+            {
+              "p": 1,
+              "f": 55
+            },
+            {
+              "opacity": 1,
+              "f": 61
+            },
+            {
+              "opacity": 0,
+              "f": 70
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/skeleton_adult.png",
+          "x": 110,
+          "y": 161,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 150,
+              "f": 13
+            },
+            {
+              "opacity": 1,
+              "y": 161,
+              "f": 55
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 36,
+          "y": 238,
+          "scale": 2,
+          "keys": [
+            {
+              "y": 238,
+              "f": 76
+            },
+            {
+              "y": 242,
+              "f": 82
+            },
+            {
+              "y": 238,
+              "f": 88
+            },
+            {
+              "y": 242,
+              "f": 94
+            },
+            {
+              "y": 238,
+              "f": 100
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/plate_small.png",
+          "x": 205,
+          "y": 120,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 34
+            },
+            {
+              "opacity": 1,
+              "f": 36
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/plate_small.png",
+          "x": 205,
+          "y": 98,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 22
+            },
+            {
+              "opacity": 1,
+              "f": 24
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "어른 뼈",
+          "x": 205,
+          "y": 98,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 22
+            },
+            {
+              "opacity": 1,
+              "f": 24
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "보통 0",
+          "x": 205,
+          "y": 120,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 37
+            },
+            {
+              "opacity": 1,
+              "f": 38
+            },
+            {
+              "opacity": 1,
+              "f": 48
+            },
+            {
+              "opacity": 0,
+              "f": 49
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "보통 52",
+          "x": 205,
+          "y": 120,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 48
+            },
+            {
+              "opacity": 1,
+              "f": 49
+            },
+            {
+              "opacity": 1,
+              "f": 56
+            },
+            {
+              "opacity": 0,
+              "f": 58
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "보통 103",
+          "x": 205,
+          "y": 120,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 56
+            },
+            {
+              "opacity": 1,
+              "f": 58
+            },
+            {
+              "opacity": 1,
+              "f": 66
+            },
+            {
+              "opacity": 0,
+              "f": 67
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "보통 155",
+          "x": 205,
+          "y": 120,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 66
+            },
+            {
+              "opacity": 1,
+              "f": 67
+            },
+            {
+              "opacity": 1,
+              "f": 74
+            },
+            {
+              "opacity": 0,
+              "f": 76
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "보통 206",
+          "x": 205,
+          "y": 120,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 74
+            },
+            {
+              "opacity": 1,
+              "f": 76
+            },
+            {
+              "scale": 1,
+              "f": 103
+            },
+            {
+              "scale": 1.4,
+              "f": 108
+            },
+            {
+              "scale": 1,
+              "f": 115
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 240,
+          "y": 108,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 106
+            },
+            {
+              "opacity": 1,
+              "f": 108
+            },
+            {
+              "opacity": 1,
+              "f": 136
+            },
+            {
+              "opacity": 0,
+              "f": 138
+            }
+          ],
+          "loop": "twinkle"
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 204,
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "from": 300,
+      "dur": 250,
+      "bg": "episodes/baby-more-bones/assets/bg_room.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/skeleton_adult.png",
+          "x": 110,
+          "y": 161,
+          "scale": 2,
+          "keys": [
+            {
+              "x": 110,
+              "f": 10
+            },
+            {
+              "x": 222,
+              "f": 37
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/skeleton_baby.png",
+          "x": -40,
+          "y": 198,
+          "scale": 2,
+          "keys": [
+            {
+              "x": -40,
+              "f": 19
+            },
+            {
+              "x": 75,
+              "f": 49
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/plate_wide.png",
+          "x": 100,
+          "y": 64,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 70
+            },
+            {
+              "opacity": 1,
+              "f": 72
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/bar_adult.png",
+          "x": 51,
+          "y": 64,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 70
+            },
+            {
+              "x": 36,
+              "f": 70
+            },
+            {
+              "opacity": 1,
+              "f": 72
+            },
+            {
+              "x": 51,
+              "f": 82
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "보통 206",
+          "x": 140,
+          "y": 64,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 70
+            },
+            {
+              "opacity": 1,
+              "f": 72
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/plate_wide.png",
+          "x": 100,
+          "y": 86,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 88
+            },
+            {
+              "opacity": 1,
+              "f": 90
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/bar_baby.png",
+          "x": 65,
+          "y": 86,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 88
+            },
+            {
+              "x": 50,
+              "f": 88
+            },
+            {
+              "opacity": 1,
+              "f": 90
+            },
+            {
+              "x": 65,
+              "f": 100
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "약 270~300",
+          "x": 150,
+          "y": 86,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 88
+            },
+            {
+              "opacity": 1,
+              "f": 90
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 112,
+          "y": 78,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 136
+            },
+            {
+              "opacity": 1,
+              "f": 138
+            },
+            {
+              "opacity": 1,
+              "f": 178
+            },
+            {
+              "opacity": 0,
+              "f": 180
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 148,
+          "y": 238,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 142
+            },
+            {
+              "opacity": 1,
+              "f": 144
+            },
+            {
+              "rot": 0,
+              "f": 184
+            },
+            {
+              "rot": -8,
+              "f": 196
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/arrow.png",
+          "x": 148,
+          "y": 178,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 151
+            },
+            {
+              "x": 128,
+              "f": 151
+            },
+            {
+              "opacity": 1,
+              "f": 153
+            },
+            {
+              "x": 148,
+              "f": 166
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 148,
+          "y": 136,
+          "scale": 3,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 187
+            },
+            {
+              "scale": 4,
+              "f": 192
+            },
+            {
+              "scale": 3,
+              "f": 196
+            },
+            {
+              "opacity": 1,
+              "f": 238
+            },
+            {
+              "opacity": 0.2,
+              "f": 240
+            },
+            {
+              "opacity": 1,
+              "f": 242
+            }
+          ],
+          "loop": "float"
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 436,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 538,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "explain",
+      "from": 550,
+      "dur": 607,
+      "bg": "episodes/baby-more-bones/assets/bg_lab.png",
+      "objects": [
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 32,
+          "y": 238,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/bone_piece_1.png",
+          "x": 90,
+          "y": 160,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 10
+            },
+            {
+              "opacity": 1,
+              "f": 12
+            },
+            {
+              "x": 90,
+              "y": 160,
+              "f": 46
+            },
+            {
+              "x": 130,
+              "y": 160,
+              "f": 79
+            },
+            {
+              "x": 130,
+              "y": 160,
+              "f": 109
+            },
+            {
+              "x": 135,
+              "y": 160,
+              "f": 115
+            },
+            {
+              "opacity": 1,
+              "f": 116
+            },
+            {
+              "opacity": 0,
+              "f": 118
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/bone_piece_2.png",
+          "x": 135,
+          "y": 124,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 10
+            },
+            {
+              "opacity": 1,
+              "f": 12
+            },
+            {
+              "x": 135,
+              "y": 124,
+              "f": 46
+            },
+            {
+              "x": 135,
+              "y": 156,
+              "f": 79
+            },
+            {
+              "x": 135,
+              "y": 156,
+              "f": 109
+            },
+            {
+              "x": 135,
+              "y": 160,
+              "f": 115
+            },
+            {
+              "opacity": 1,
+              "f": 116
+            },
+            {
+              "opacity": 0,
+              "f": 118
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/bone_piece_3.png",
+          "x": 180,
+          "y": 160,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 10
+            },
+            {
+              "opacity": 1,
+              "f": 12
+            },
+            {
+              "x": 180,
+              "y": 160,
+              "f": 46
+            },
+            {
+              "x": 140,
+              "y": 160,
+              "f": 79
+            },
+            {
+              "x": 140,
+              "y": 160,
+              "f": 109
+            },
+            {
+              "x": 135,
+              "y": 160,
+              "f": 115
+            },
+            {
+              "opacity": 1,
+              "f": 116
+            },
+            {
+              "opacity": 0,
+              "f": 118
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/bone_joined.png",
+          "x": 135,
+          "y": 160,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 116
+            },
+            {
+              "opacity": 1,
+              "f": 118
+            },
+            {
+              "opacity": 1,
+              "f": 149
+            },
+            {
+              "opacity": 0,
+              "f": 151
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/snap.png",
+          "x": 135,
+          "y": 160,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 1,
+              "f": 116
+            },
+            {
+              "opacity": 1,
+              "scale": 3,
+              "f": 118
+            },
+            {
+              "opacity": 1,
+              "scale": 4,
+              "f": 126
+            },
+            {
+              "opacity": 0,
+              "scale": 4,
+              "f": 131
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/plate_small.png",
+          "x": 135,
+          "y": 100,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 116
+            },
+            {
+              "opacity": 1,
+              "f": 118
+            },
+            {
+              "opacity": 1,
+              "f": 149
+            },
+            {
+              "opacity": 0,
+              "f": 151
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3 → 1",
+          "x": 135,
+          "y": 100,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 116
+            },
+            {
+              "opacity": 1,
+              "f": 118
+            },
+            {
+              "opacity": 1,
+              "f": 149
+            },
+            {
+              "opacity": 0,
+              "f": 151
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/plate_small.png",
+          "x": 135,
+          "y": 100,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 28
+            },
+            {
+              "opacity": 1,
+              "f": 30
+            },
+            {
+              "opacity": 1,
+              "f": 114
+            },
+            {
+              "opacity": 0,
+              "f": 116
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "작은 뼈 조각",
+          "x": 135,
+          "y": 100,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 28
+            },
+            {
+              "opacity": 1,
+              "f": 30
+            },
+            {
+              "opacity": 1,
+              "f": 114
+            },
+            {
+              "opacity": 0,
+              "f": 116
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/cart_0.png",
+          "x": 135,
+          "y": 165,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 149
+            },
+            {
+              "opacity": 1,
+              "f": 151
+            },
+            {
+              "opacity": 1,
+              "f": 156
+            },
+            {
+              "opacity": 0,
+              "f": 158
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/cart_squish.png",
+          "x": 135,
+          "y": 165,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 155
+            },
+            {
+              "opacity": 1,
+              "f": 156
+            },
+            {
+              "opacity": 1,
+              "f": 162
+            },
+            {
+              "opacity": 0,
+              "f": 164
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/cart_0.png",
+          "x": 135,
+          "y": 165,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 161
+            },
+            {
+              "opacity": 1,
+              "f": 162
+            },
+            {
+              "opacity": 1,
+              "f": 167
+            },
+            {
+              "opacity": 0,
+              "f": 168
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/cart_squish.png",
+          "x": 135,
+          "y": 165,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 166
+            },
+            {
+              "opacity": 1,
+              "f": 167
+            },
+            {
+              "opacity": 1,
+              "f": 173
+            },
+            {
+              "opacity": 0,
+              "f": 174
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/cart_0.png",
+          "x": 135,
+          "y": 165,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 172
+            },
+            {
+              "opacity": 1,
+              "f": 173
+            },
+            {
+              "opacity": 1,
+              "f": 183
+            },
+            {
+              "opacity": 0,
+              "f": 185
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/cart_1.png",
+          "x": 135,
+          "y": 165,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 182
+            },
+            {
+              "opacity": 1,
+              "f": 183
+            },
+            {
+              "opacity": 1,
+              "f": 192
+            },
+            {
+              "opacity": 0,
+              "f": 194
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/cart_2.png",
+          "x": 135,
+          "y": 165,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 191
+            },
+            {
+              "opacity": 1,
+              "f": 192
+            },
+            {
+              "opacity": 1,
+              "f": 201
+            },
+            {
+              "opacity": 0,
+              "f": 203
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/cart_3.png",
+          "x": 135,
+          "y": 165,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 200
+            },
+            {
+              "opacity": 1,
+              "f": 201
+            },
+            {
+              "opacity": 1,
+              "f": 210
+            },
+            {
+              "opacity": 0,
+              "f": 212
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/cart_4.png",
+          "x": 135,
+          "y": 165,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 209
+            },
+            {
+              "opacity": 1,
+              "f": 210
+            },
+            {
+              "opacity": 1,
+              "f": 219
+            },
+            {
+              "opacity": 0,
+              "f": 221
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/cart_5.png",
+          "x": 135,
+          "y": 165,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 218
+            },
+            {
+              "opacity": 1,
+              "f": 219
+            },
+            {
+              "opacity": 1,
+              "f": 245
+            },
+            {
+              "opacity": 0,
+              "f": 247
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/plate_small.png",
+          "x": 135,
+          "y": 86,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 151
+            },
+            {
+              "opacity": 1,
+              "f": 153
+            },
+            {
+              "opacity": 1,
+              "f": 182
+            },
+            {
+              "opacity": 0,
+              "f": 184
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "말랑한 연골",
+          "x": 135,
+          "y": 86,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 151
+            },
+            {
+              "opacity": 1,
+              "f": 153
+            },
+            {
+              "opacity": 1,
+              "f": 182
+            },
+            {
+              "opacity": 0,
+              "f": 184
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/plate_small.png",
+          "x": 135,
+          "y": 86,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 184
+            },
+            {
+              "opacity": 1,
+              "f": 186
+            },
+            {
+              "opacity": 1,
+              "f": 244
+            },
+            {
+              "opacity": 0,
+              "f": 246
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "연골 → 뼈",
+          "x": 135,
+          "y": 86,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 184
+            },
+            {
+              "opacity": 1,
+              "f": 186
+            },
+            {
+              "opacity": 1,
+              "f": 244
+            },
+            {
+              "opacity": 0,
+              "f": 246
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/skull_0.png",
+          "x": 135,
+          "y": 140,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 244
+            },
+            {
+              "opacity": 1,
+              "f": 246
+            },
+            {
+              "opacity": 1,
+              "f": 281
+            },
+            {
+              "opacity": 0,
+              "f": 283
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/skull_0b.png",
+          "x": 135,
+          "y": 140,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 280
+            },
+            {
+              "opacity": 1,
+              "f": 281
+            },
+            {
+              "opacity": 1,
+              "f": 289
+            },
+            {
+              "opacity": 0,
+              "f": 290
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/skull_0.png",
+          "x": 135,
+          "y": 140,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 288
+            },
+            {
+              "opacity": 1,
+              "f": 289
+            },
+            {
+              "opacity": 1,
+              "f": 296
+            },
+            {
+              "opacity": 0,
+              "f": 298
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/skull_0b.png",
+          "x": 135,
+          "y": 140,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 295
+            },
+            {
+              "opacity": 1,
+              "f": 296
+            },
+            {
+              "opacity": 1,
+              "f": 304
+            },
+            {
+              "opacity": 0,
+              "f": 305
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/skull_0.png",
+          "x": 135,
+          "y": 140,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 302
+            },
+            {
+              "opacity": 1,
+              "f": 304
+            },
+            {
+              "opacity": 1,
+              "f": 311
+            },
+            {
+              "opacity": 0,
+              "f": 313
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/skull_0b.png",
+          "x": 135,
+          "y": 140,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 310
+            },
+            {
+              "opacity": 1,
+              "f": 311
+            },
+            {
+              "opacity": 1,
+              "f": 319
+            },
+            {
+              "opacity": 0,
+              "f": 320
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/skull_0.png",
+          "x": 135,
+          "y": 140,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 318
+            },
+            {
+              "opacity": 1,
+              "f": 319
+            },
+            {
+              "opacity": 1,
+              "f": 326
+            },
+            {
+              "opacity": 0,
+              "f": 328
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/skull_0b.png",
+          "x": 135,
+          "y": 140,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 325
+            },
+            {
+              "opacity": 1,
+              "f": 326
+            },
+            {
+              "opacity": 1,
+              "f": 334
+            },
+            {
+              "opacity": 0,
+              "f": 335
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/skull_0.png",
+          "x": 135,
+          "y": 140,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 332
+            },
+            {
+              "opacity": 1,
+              "f": 334
+            },
+            {
+              "opacity": 1,
+              "f": 341
+            },
+            {
+              "opacity": 0,
+              "f": 343
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/skull_0b.png",
+          "x": 135,
+          "y": 140,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 340
+            },
+            {
+              "opacity": 1,
+              "f": 341
+            },
+            {
+              "opacity": 1,
+              "f": 349
+            },
+            {
+              "opacity": 0,
+              "f": 350
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/skull_0.png",
+          "x": 135,
+          "y": 140,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 348
+            },
+            {
+              "opacity": 1,
+              "f": 349
+            },
+            {
+              "opacity": 1,
+              "f": 356
+            },
+            {
+              "opacity": 0,
+              "f": 358
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/skull_0b.png",
+          "x": 135,
+          "y": 140,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 355
+            },
+            {
+              "opacity": 1,
+              "f": 356
+            },
+            {
+              "opacity": 1,
+              "f": 364
+            },
+            {
+              "opacity": 0,
+              "f": 365
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/skull_0.png",
+          "x": 135,
+          "y": 140,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 362
+            },
+            {
+              "opacity": 1,
+              "f": 364
+            },
+            {
+              "opacity": 1,
+              "f": 380
+            },
+            {
+              "opacity": 0,
+              "f": 382
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/skull_0b.png",
+          "x": 135,
+          "y": 140,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 379
+            },
+            {
+              "opacity": 1,
+              "f": 380
+            },
+            {
+              "opacity": 1,
+              "f": 388
+            },
+            {
+              "opacity": 0,
+              "f": 389
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/skull_0.png",
+          "x": 135,
+          "y": 140,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 387
+            },
+            {
+              "opacity": 1,
+              "f": 388
+            },
+            {
+              "opacity": 1,
+              "f": 422
+            },
+            {
+              "opacity": 0,
+              "f": 424
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/skull_1.png",
+          "x": 135,
+          "y": 140,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 421
+            },
+            {
+              "opacity": 1,
+              "f": 422
+            },
+            {
+              "opacity": 1,
+              "f": 452
+            },
+            {
+              "opacity": 0,
+              "f": 454
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/skull_2.png",
+          "x": 135,
+          "y": 140,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 451
+            },
+            {
+              "opacity": 1,
+              "f": 452
+            },
+            {
+              "opacity": 1,
+              "f": 483
+            },
+            {
+              "opacity": 0,
+              "f": 485
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/brain_s.png",
+          "x": 135,
+          "y": 146,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 376
+            },
+            {
+              "opacity": 0.65,
+              "f": 385
+            },
+            {
+              "opacity": 0.65,
+              "f": 397
+            },
+            {
+              "opacity": 0,
+              "f": 399
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/brain_l.png",
+          "x": 135,
+          "y": 146,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 2,
+              "f": 397
+            },
+            {
+              "opacity": 0.65,
+              "f": 399
+            },
+            {
+              "scale": 2.3,
+              "f": 403
+            },
+            {
+              "scale": 2,
+              "f": 412
+            },
+            {
+              "opacity": 0.65,
+              "f": 439
+            },
+            {
+              "opacity": 0,
+              "f": 448
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/snap.png",
+          "x": 135,
+          "y": 124,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 1,
+              "f": 451
+            },
+            {
+              "opacity": 1,
+              "scale": 3,
+              "f": 453
+            },
+            {
+              "opacity": 1,
+              "scale": 4,
+              "f": 461
+            },
+            {
+              "opacity": 0,
+              "scale": 4,
+              "f": 466
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/plate_wide.png",
+          "x": 135,
+          "y": 220,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 301
+            },
+            {
+              "opacity": 1,
+              "f": 303
+            },
+            {
+              "opacity": 1,
+              "f": 412
+            },
+            {
+              "opacity": 0,
+              "f": 414
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "숫구멍 = 말랑한 틈",
+          "x": 135,
+          "y": 220,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 301
+            },
+            {
+              "opacity": 1,
+              "f": 303
+            },
+            {
+              "opacity": 1,
+              "f": 412
+            },
+            {
+              "opacity": 0,
+              "f": 414
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/plate_small.png",
+          "x": 135,
+          "y": 66,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 376
+            },
+            {
+              "opacity": 1,
+              "f": 378
+            },
+            {
+              "opacity": 1,
+              "f": 415
+            },
+            {
+              "opacity": 0,
+              "f": 417
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "뇌가 자랄 공간",
+          "x": 135,
+          "y": 66,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 376
+            },
+            {
+              "opacity": 1,
+              "f": 378
+            },
+            {
+              "opacity": 1,
+              "f": 415
+            },
+            {
+              "opacity": 0,
+              "f": 417
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/plate_wide.png",
+          "x": 135,
+          "y": 220,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 415
+            },
+            {
+              "opacity": 1,
+              "f": 417
+            },
+            {
+              "opacity": 1,
+              "f": 482
+            },
+            {
+              "opacity": 0,
+              "f": 484
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1~2년 안에 닫혀요",
+          "x": 135,
+          "y": 220,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 415
+            },
+            {
+              "opacity": 1,
+              "f": 417
+            },
+            {
+              "opacity": 1,
+              "f": 482
+            },
+            {
+              "opacity": 0,
+              "f": 484
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/hip_piece_1.png",
+          "x": 135,
+          "y": 114,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 482
+            },
+            {
+              "opacity": 1,
+              "f": 484
+            },
+            {
+              "x": 135,
+              "y": 114,
+              "f": 518
+            },
+            {
+              "x": 135,
+              "y": 146,
+              "f": 554
+            },
+            {
+              "x": 135,
+              "y": 146,
+              "f": 587
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "f": 594
+            },
+            {
+              "opacity": 1,
+              "f": 595
+            },
+            {
+              "opacity": 0,
+              "f": 597
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/hip_piece_2.png",
+          "x": 93,
+          "y": 174,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 482
+            },
+            {
+              "opacity": 1,
+              "f": 484
+            },
+            {
+              "x": 93,
+              "y": 174,
+              "f": 518
+            },
+            {
+              "x": 130,
+              "y": 152,
+              "f": 554
+            },
+            {
+              "x": 130,
+              "y": 152,
+              "f": 587
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "f": 594
+            },
+            {
+              "opacity": 1,
+              "f": 595
+            },
+            {
+              "opacity": 0,
+              "f": 597
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/hip_piece_3.png",
+          "x": 177,
+          "y": 174,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 482
+            },
+            {
+              "opacity": 1,
+              "f": 484
+            },
+            {
+              "x": 177,
+              "y": 174,
+              "f": 518
+            },
+            {
+              "x": 139,
+              "y": 152,
+              "f": 554
+            },
+            {
+              "x": 139,
+              "y": 152,
+              "f": 587
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "f": 594
+            },
+            {
+              "opacity": 1,
+              "f": 595
+            },
+            {
+              "opacity": 0,
+              "f": 597
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/hip_joined.png",
+          "x": 135,
+          "y": 150,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 595
+            },
+            {
+              "opacity": 1,
+              "f": 597
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/snap.png",
+          "x": 135,
+          "y": 150,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 1,
+              "f": 595
+            },
+            {
+              "opacity": 1,
+              "scale": 3,
+              "f": 597
+            },
+            {
+              "opacity": 1,
+              "scale": 4,
+              "f": 606
+            },
+            {
+              "opacity": 0,
+              "scale": 4,
+              "f": 610
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/plate_wide.png",
+          "x": 135,
+          "y": 66,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 500
+            },
+            {
+              "opacity": 1,
+              "f": 502
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "엉덩이뼈 = 뼈 3개",
+          "x": 135,
+          "y": 66,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 500
+            },
+            {
+              "opacity": 1,
+              "f": 502
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/plate_wide.png",
+          "x": 135,
+          "y": 238,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 548
+            },
+            {
+              "opacity": 1,
+              "f": 550
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "10대 후반에 3 → 1",
+          "x": 135,
+          "y": 238,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 548
+            },
+            {
+              "opacity": 1,
+              "f": 550
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 666,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 1145,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "from": 1157,
+      "dur": 262,
+      "bg": "episodes/baby-more-bones/assets/bg_room.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/skeleton_baby.png",
+          "x": 55,
+          "y": 198,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 10
+            },
+            {
+              "opacity": 1,
+              "f": 12
+            },
+            {
+              "opacity": 1,
+              "f": 147
+            },
+            {
+              "opacity": 0,
+              "f": 149
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/skeleton_adult.png",
+          "x": 215,
+          "y": 161,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 10
+            },
+            {
+              "opacity": 1,
+              "f": 12
+            },
+            {
+              "opacity": 1,
+              "f": 147
+            },
+            {
+              "opacity": 0,
+              "f": 149
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/arrow.png",
+          "x": 135,
+          "y": 205,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 16
+            },
+            {
+              "opacity": 1,
+              "f": 18
+            },
+            {
+              "opacity": 1,
+              "f": 147
+            },
+            {
+              "opacity": 0,
+              "f": 149
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/bone_piece_1.png",
+          "x": 113,
+          "y": 168,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 19
+            },
+            {
+              "opacity": 1,
+              "f": 21
+            },
+            {
+              "x": 113,
+              "y": 168,
+              "f": 22
+            },
+            {
+              "x": 135,
+              "y": 168,
+              "f": 46
+            },
+            {
+              "opacity": 1,
+              "f": 49
+            },
+            {
+              "opacity": 0,
+              "f": 51
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/bone_piece_2.png",
+          "x": 135,
+          "y": 150,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 19
+            },
+            {
+              "opacity": 1,
+              "f": 21
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "f": 22
+            },
+            {
+              "x": 135,
+              "y": 168,
+              "f": 46
+            },
+            {
+              "opacity": 1,
+              "f": 49
+            },
+            {
+              "opacity": 0,
+              "f": 51
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/bone_piece_3.png",
+          "x": 157,
+          "y": 168,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 19
+            },
+            {
+              "opacity": 1,
+              "f": 21
+            },
+            {
+              "x": 157,
+              "y": 168,
+              "f": 22
+            },
+            {
+              "x": 135,
+              "y": 168,
+              "f": 46
+            },
+            {
+              "opacity": 1,
+              "f": 49
+            },
+            {
+              "opacity": 0,
+              "f": 51
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/bone_joined.png",
+          "x": 135,
+          "y": 168,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 49
+            },
+            {
+              "opacity": 1,
+              "f": 51
+            },
+            {
+              "opacity": 1,
+              "f": 67
+            },
+            {
+              "opacity": 0,
+              "f": 69
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/bone_piece_1.png",
+          "x": 113,
+          "y": 168,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 70
+            },
+            {
+              "opacity": 1,
+              "f": 72
+            },
+            {
+              "x": 113,
+              "y": 168,
+              "f": 73
+            },
+            {
+              "x": 135,
+              "y": 168,
+              "f": 97
+            },
+            {
+              "opacity": 1,
+              "f": 100
+            },
+            {
+              "opacity": 0,
+              "f": 102
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/bone_piece_2.png",
+          "x": 135,
+          "y": 150,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 70
+            },
+            {
+              "opacity": 1,
+              "f": 72
+            },
+            {
+              "x": 135,
+              "y": 150,
+              "f": 73
+            },
+            {
+              "x": 135,
+              "y": 168,
+              "f": 97
+            },
+            {
+              "opacity": 1,
+              "f": 100
+            },
+            {
+              "opacity": 0,
+              "f": 102
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/bone_piece_3.png",
+          "x": 157,
+          "y": 168,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 70
+            },
+            {
+              "opacity": 1,
+              "f": 72
+            },
+            {
+              "x": 157,
+              "y": 168,
+              "f": 73
+            },
+            {
+              "x": 135,
+              "y": 168,
+              "f": 97
+            },
+            {
+              "opacity": 1,
+              "f": 100
+            },
+            {
+              "opacity": 0,
+              "f": 102
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/bone_joined.png",
+          "x": 135,
+          "y": 168,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 100
+            },
+            {
+              "opacity": 1,
+              "f": 102
+            },
+            {
+              "opacity": 1,
+              "f": 147
+            },
+            {
+              "opacity": 0,
+              "f": 149
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/plate_wide.png",
+          "x": 100,
+          "y": 60,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 52
+            },
+            {
+              "opacity": 1,
+              "f": 54
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "없어지지 않는다",
+          "x": 104,
+          "y": 60,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 52
+            },
+            {
+              "opacity": 1,
+              "f": 54
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/check.png",
+          "x": 24,
+          "y": 60,
+          "scale": 1,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 52
+            },
+            {
+              "scale": 1.8,
+              "f": 56
+            },
+            {
+              "scale": 1,
+              "f": 61
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/plate_wide.png",
+          "x": 100,
+          "y": 82,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 142
+            },
+            {
+              "opacity": 1,
+              "f": 144
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "붙어서 하나가 된다",
+          "x": 104,
+          "y": 82,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 142
+            },
+            {
+              "opacity": 1,
+              "f": 144
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/check.png",
+          "x": 24,
+          "y": 82,
+          "scale": 1,
+          "keys": [
+            {
+              "scale": 0,
+              "f": 142
+            },
+            {
+              "scale": 1.8,
+              "f": 146
+            },
+            {
+              "scale": 1,
+              "f": 151
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/timeline_bar.png",
+          "x": 135,
+          "y": 190,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 150
+            },
+            {
+              "opacity": 1,
+              "f": 152
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 53,
+          "y1": 190,
+          "x2": 217,
+          "y2": 190,
+          "color": "y",
+          "width": 2,
+          "keys": [
+            {
+              "p": 0,
+              "f": 156
+            },
+            {
+              "p": 1,
+              "f": 210
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/plate_small.png",
+          "x": 53,
+          "y": 168,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 156
+            },
+            {
+              "opacity": 1,
+              "f": 158
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "아기",
+          "x": 53,
+          "y": 168,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 156
+            },
+            {
+              "opacity": 1,
+              "f": 158
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/plate_small.png",
+          "x": 135,
+          "y": 212,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 183
+            },
+            {
+              "opacity": 1,
+              "f": 185
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "10대",
+          "x": 135,
+          "y": 212,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 183
+            },
+            {
+              "opacity": 1,
+              "f": 185
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/baby-more-bones/assets/plate_small.png",
+          "x": 217,
+          "y": 168,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 210
+            },
+            {
+              "opacity": 1,
+              "f": 212
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "20대",
+          "x": 217,
+          "y": 168,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 210
+            },
+            {
+              "opacity": 1,
+              "f": 212
+            },
+            {
+              "scale": 1,
+              "f": 247
+            },
+            {
+              "scale": 1.4,
+              "f": 252
+            },
+            {
+              "scale": 1,
+              "f": 259
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 210,
+          "y": 238,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 150
+            },
+            {
+              "opacity": 1,
+              "f": 151
+            },
+            {
+              "opacity": 1,
+              "f": 249
+            },
+            {
+              "opacity": 0,
+              "f": 250
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "cheer",
+          "x": 210,
+          "y": 238,
+          "scale": 2,
+          "loop": "bob",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 249
+            },
+            {
+              "opacity": 1,
+              "f": 250
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 238,
+          "y": 200,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 249
+            },
+            {
+              "opacity": 1,
+              "f": 251
+            }
+          ],
+          "loop": "twinkle"
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_spark.png",
+          "x": 182,
+          "y": 206,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 252
+            },
+            {
+              "opacity": 1,
+              "f": 254
+            }
+          ],
+          "loop": "twinkle"
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 1299,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 1406,
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "from": 1419,
+      "dur": 120,
+      "bg": "episodes/baby-more-bones/assets/bg_room.png",
+      "objects": [],
+      "sfx": []
+    }
+  ],
+  "lines": [
+    {
+      "scene": "hook",
+      "from": 3,
+      "dur": 92,
+      "text": "아기는 어른보다\n뼈가 많다고?",
+      "hl": [
+        "뼈가 많다고?"
+      ],
+      "audio": "episodes/baby-more-bones/audio/hook_0.mp3",
+      "speechDur": 81
+    },
+    {
+      "scene": "basics",
+      "from": 108,
+      "dur": 189,
+      "text": "어른의 뼈는\n보통 206개로 세요.",
+      "hl": [
+        "206개"
+      ],
+      "audio": "episodes/baby-more-bones/audio/basics_0.mp3",
+      "speechDur": 94
+    },
+    {
+      "scene": "twist",
+      "from": 310,
+      "dur": 132,
+      "text": "그런데 갓 태어난 아기는\n약 270~300개예요.",
+      "hl": [
+        "270~300개"
+      ],
+      "audio": "episodes/baby-more-bones/audio/twist_0.mp3",
+      "speechDur": 124
+    },
+    {
+      "scene": "twist",
+      "from": 442,
+      "dur": 105,
+      "text": "자라면서 그 뼈들은\n어디로 갈까요?",
+      "hl": [
+        "어디로"
+      ],
+      "audio": "episodes/baby-more-bones/audio/twist_1.mp3",
+      "speechDur": 94
+    },
+    {
+      "scene": "explain",
+      "from": 560,
+      "dur": 112,
+      "text": "뼈는 사라지지 않고\n서로 붙어 하나가 돼요.",
+      "hl": [
+        "서로 붙어"
+      ],
+      "audio": "episodes/baby-more-bones/audio/explain_0.mp3",
+      "speechDur": 104
+    },
+    {
+      "scene": "explain",
+      "from": 672,
+      "dur": 122,
+      "text": "아기 뼈엔 말랑한 연골이 많아\n자라며 단단해져요.",
+      "hl": [
+        "연골"
+      ],
+      "audio": "episodes/baby-more-bones/audio/explain_1.mp3",
+      "speechDur": 114
+    },
+    {
+      "scene": "explain",
+      "from": 794,
+      "dur": 123,
+      "text": "머리뼈 사이엔 말랑한 틈,\n숫구멍이 있어요.",
+      "hl": [
+        "숫구멍"
+      ],
+      "audio": "episodes/baby-more-bones/audio/explain_2.mp3",
+      "speechDur": 116
+    },
+    {
+      "scene": "explain",
+      "from": 917,
+      "dur": 115,
+      "text": "뇌가 자랄 공간인데,\n1~2년 안에 닫혀요.",
+      "hl": [
+        "1~2년 안에"
+      ],
+      "audio": "episodes/baby-more-bones/audio/explain_3.mp3",
+      "speechDur": 107
+    },
+    {
+      "scene": "explain",
+      "from": 1032,
+      "dur": 122,
+      "text": "엉덩이뼈도 뼈 3개가\n10대 후반에 붙은 거예요.",
+      "hl": [
+        "뼈 3개"
+      ],
+      "audio": "episodes/baby-more-bones/audio/explain_4.mp3",
+      "speechDur": 111
+    },
+    {
+      "scene": "answer",
+      "from": 1167,
+      "dur": 137,
+      "text": "정리하면, 뼈는 없어지지 않고\n붙어서 개수가 줄어요.",
+      "hl": [
+        "붙어서"
+      ],
+      "audio": "episodes/baby-more-bones/audio/answer_0.mp3",
+      "speechDur": 130
+    },
+    {
+      "scene": "answer",
+      "from": 1304,
+      "dur": 112,
+      "text": "이렇게 붙는 일은\n20대까지도 이어져요.",
+      "hl": [
+        "20대까지도"
+      ],
+      "audio": "episodes/baby-more-bones/audio/answer_1.mp3",
+      "speechDur": 102
+    },
+    {
+      "scene": "ending",
+      "from": 1449,
+      "dur": 87,
+      "text": "오늘도 교과서 너머로!",
+      "hl": [],
+      "audio": "episodes/baby-more-bones/audio/ending_0.mp3",
+      "speechDur": 69
+    }
+  ]
+}

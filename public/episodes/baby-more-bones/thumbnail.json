@@ -1,0 +1,34 @@
+{
+  "bg": "assets/bg_room.png",
+  "dim": 100,
+  "sprites": [
+    {
+      "src": "assets/baby.png",
+      "x": 52,
+      "y": 330,
+      "scale": 3
+    },
+    {
+      "src": "assets/skeleton_baby.png",
+      "x": 136,
+      "y": 318,
+      "scale": 3
+    },
+    {
+      "src": "brand/hero_cheer.png",
+      "x": 224,
+      "y": 366,
+      "scale": 4
+    }
+  ],
+  "title": [
+    "아기는",
+    "어른보다",
+    "뼈가 많다고?"
+  ],
+  "highlight": [
+    "뼈"
+  ],
+  "title_y": 72,
+  "size": 36
+}

@@ -1,0 +1,79 @@
+{
+  "voice": "ko-KR-SunHiNeural",
+  "rate": "+12%",
+  "engine": "edge-tts",
+  "clips": {
+    "hook_0": {
+      "file": "hook_0.mp3",
+      "say": "아기는 어른보다 뼈가 많다고?",
+      "hash": "38cb8cd049cc",
+      "sec": 2.712
+    },
+    "basics_0": {
+      "file": "basics_0.mp3",
+      "say": "어른의 뼈는 보통 이백육 개로 세요.",
+      "hash": "12e133bffa8f",
+      "sec": 3.144
+    },
+    "twist_0": {
+      "file": "twist_0.mp3",
+      "say": "그런데 갓 태어난 아기는 약 이백칠십에서 삼백 개예요.",
+      "hash": "77387409cf41",
+      "sec": 4.128
+    },
+    "twist_1": {
+      "file": "twist_1.mp3",
+      "say": "자라면서 그 뼈들은 어디로 갈까요?",
+      "hash": "890e8e09d3d1",
+      "sec": 3.144
+    },
+    "explain_0": {
+      "file": "explain_0.mp3",
+      "say": "뼈는 사라지지 않고 서로 붙어 하나가 돼요.",
+      "hash": "f62722079bdc",
+      "sec": 3.48
+    },
+    "explain_1": {
+      "file": "explain_1.mp3",
+      "say": "아기 뼈엔 말랑한 연골이 많아 자라며 단단해져요.",
+      "hash": "d8b5012a32d1",
+      "sec": 3.816
+    },
+    "explain_2": {
+      "file": "explain_2.mp3",
+      "say": "머리뼈 사이엔 말랑한 틈, 숫구멍이 있어요.",
+      "hash": "25a0d75136e8",
+      "sec": 3.864
+    },
+    "explain_3": {
+      "file": "explain_3.mp3",
+      "say": "뇌가 자랄 공간인데, 일이 년 안에 닫혀요.",
+      "hash": "b8fbecfe7053",
+      "sec": 3.576
+    },
+    "explain_4": {
+      "file": "explain_4.mp3",
+      "say": "엉덩이뼈도 뼈 세 개가 십 대 후반에 붙은 거예요.",
+      "hash": "48c9046bafb8",
+      "sec": 3.696
+    },
+    "answer_0": {
+      "file": "answer_0.mp3",
+      "say": "정리하면, 뼈는 없어지지 않고 붙어서 개수가 줄어요.",
+      "hash": "5543a8fd251d",
+      "sec": 4.32
+    },
+    "answer_1": {
+      "file": "answer_1.mp3",
+      "say": "이렇게 붙는 일은 이십 대까지도 이어져요.",
+      "hash": "545a1cc7f743",
+      "sec": 3.384
+    },
+    "ending_0": {
+      "file": "ending_0.mp3",
+      "say": "오늘도 교과서 너머로!",
+      "hash": "75f7610d2579",
+      "sec": 2.304
+    }
+  }
+}
