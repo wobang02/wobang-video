@@ -1,0 +1,14 @@
+{
+  "bg": "assets/bg_mars_dusk.png",
+  "dim": 80,
+  "sprites": [
+    {"src": "assets/halo_strong.png", "x": 170, "y": 184, "scale": 3},
+    {"src": "assets/sun.png", "x": 170, "y": 184, "scale": 3},
+    {"src": "assets/fg_ground_dusk.png", "x": 135, "y": 240, "scale": 1},
+    {"src": "brand/hero_cheer.png", "x": 76, "y": 334, "scale": 5}
+  ],
+  "title": ["화성 노을은", "파란색이라고?"],
+  "highlight": ["파란색"],
+  "title_y": 64,
+  "size": 36
+}

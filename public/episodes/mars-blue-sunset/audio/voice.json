@@ -1,0 +1,79 @@
+{
+  "voice": "ko-KR-SunHiNeural",
+  "rate": "+12%",
+  "engine": "edge-tts",
+  "clips": {
+    "hook_0": {
+      "file": "hook_0.mp3",
+      "say": "화성에서는 노을이 파란색이라고?",
+      "hash": "0acfbf44abde",
+      "sec": 2.856
+    },
+    "basics_0": {
+      "file": "basics_0.mp3",
+      "say": "지구 노을은 붉어요. 파란빛이 흩어져 빠지거든요.",
+      "hash": "e673c5ba5f13",
+      "sec": 4.68
+    },
+    "twist_0": {
+      "file": "twist_0.mp3",
+      "say": "그런데 화성은 낮 하늘이 주황빛이에요.",
+      "hash": "e1e283a4e17b",
+      "sec": 3.312
+    },
+    "twist_1": {
+      "file": "twist_1.mp3",
+      "say": "해 질 녘엔 오히려 해 주변이 푸르스름해져요.",
+      "hash": "0995d13b2589",
+      "sec": 3.408
+    },
+    "explain_0": {
+      "file": "explain_0.mp3",
+      "say": "하늘 전체가 아니라 해 가까이만 푸른빛이에요.",
+      "hash": "534a484267b0",
+      "sec": 3.576
+    },
+    "explain_1": {
+      "file": "explain_1.mp3",
+      "say": "열쇠는 화성 공기 속 아주 고운 먼지예요.",
+      "hash": "46ae89730ba6",
+      "sec": 3.456
+    },
+    "explain_2": {
+      "file": "explain_2.mp3",
+      "say": "먼지 크기가 알맞아서 파란빛이 조금 더 잘 뚫고 와요.",
+      "hash": "ae29669129dc",
+      "sec": 4.248
+    },
+    "explain_3": {
+      "file": "explain_3.mp3",
+      "say": "흩어진 파란빛은 해 쪽 가까이에 머물러요.",
+      "hash": "0f4550a0a2bd",
+      "sec": 3.36
+    },
+    "explain_4": {
+      "file": "explain_4.mp3",
+      "say": "노랑, 빨강 빛은 하늘에 더 넓게 퍼지고요.",
+      "hash": "1a7a48e98508",
+      "sec": 3.912
+    },
+    "answer_0": {
+      "file": "answer_0.mp3",
+      "say": "해 질 녘엔 햇빛이 먼지 속을 길게 지나 푸른빛이 뚜렷해져요.",
+      "hash": "da43cd09529c",
+      "sec": 4.512
+    },
+    "answer_1": {
+      "file": "answer_1.mp3",
+      "say": "화성에 서 있다면 맨눈으로도 보일 거래요.",
+      "hash": "d2f57fe08660",
+      "sec": 3.432
+    },
+    "ending_0": {
+      "file": "ending_0.mp3",
+      "say": "오늘도 교과서 너머로!",
+      "hash": "75f7610d2579",
+      "sec": 2.304
+    }
+  }
+}
