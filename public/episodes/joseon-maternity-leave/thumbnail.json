@@ -1,0 +1,13 @@
+{
+  "bg": "assets/bg_yard.png",
+  "dim": 120,
+  "sprites": [
+    {"src": "assets/husband_idle.png", "x": 214, "y": 312, "scale": 4},
+    {"src": "assets/mom_baby.png", "x": 138, "y": 300, "scale": 5},
+    {"src": "brand/hero_cheer.png", "x": 58, "y": 312, "scale": 4}
+  ],
+  "title": ["관청 노비의", "출산휴가가", "100일?"],
+  "highlight": ["100일"],
+  "title_y": 66,
+  "size": 36
+}

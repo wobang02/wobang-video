@@ -1,0 +1,2920 @@
+{
+  "episode": "joseon-maternity-leave",
+  "fps": 30,
+  "durationInFrames": 1635,
+  "knowledge": "세종 때 관청 노비는 산후 100일,\n그 남편은 30일 휴가를 받았다",
+  "topic": "조선 시대에도 출산휴가가 있었다고?",
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "dur": 107,
+      "bg": "episodes/joseon-maternity-leave/assets/bg_yard.png",
+      "objects": [
+        {
+          "type": "text",
+          "text": "관청",
+          "x": 135,
+          "y": 173,
+          "size": 9,
+          "color": "W",
+          "keys": []
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 95,
+          "y": 226,
+          "scale": 3,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "brand/icon_question.png",
+          "x": 95,
+          "y": 176,
+          "scale": 2,
+          "keys": [
+            {
+              "scale": 0,
+              "opacity": 0,
+              "f": 12
+            },
+            {
+              "opacity": 1,
+              "f": 14
+            },
+            {
+              "scale": 3.0,
+              "f": 18
+            },
+            {
+              "scale": 2,
+              "f": 22
+            }
+          ],
+          "loop": "float"
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/cal.png",
+          "x": 195,
+          "y": 247,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "y": 70,
+              "f": 19
+            },
+            {
+              "opacity": 1,
+              "f": 21
+            },
+            {
+              "y": 247,
+              "f": 33
+            },
+            {
+              "y": 235,
+              "f": 37
+            },
+            {
+              "y": 247,
+              "f": 42
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/plate_small.png",
+          "x": 195,
+          "y": 205,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 43
+            },
+            {
+              "opacity": 1,
+              "f": 48
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "휴가?",
+          "x": 195,
+          "y": 205,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 43
+            },
+            {
+              "opacity": 1,
+              "f": 48
+            }
+          ]
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "id": "basics",
+      "from": 107,
+      "dur": 193,
+      "bg": "episodes/joseon-maternity-leave/assets/bg_yard.png",
+      "objects": [
+        {
+          "type": "text",
+          "text": "관청",
+          "x": 135,
+          "y": 173,
+          "size": 9,
+          "color": "W",
+          "keys": []
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 240,
+          "y": 238,
+          "scale": 2,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/mom_baby.png",
+          "x": -25,
+          "y": 226,
+          "scale": 3,
+          "keys": [
+            {
+              "x": -25,
+              "f": 0
+            },
+            {
+              "x": 70,
+              "f": 41
+            },
+            {
+              "opacity": 1,
+              "f": 143
+            },
+            {
+              "opacity": 0,
+              "f": 145
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/baby.png",
+          "x": 52,
+          "y": 254,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 143
+            },
+            {
+              "opacity": 1,
+              "f": 145
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/cal.png",
+          "x": 215,
+          "y": 125,
+          "scale": 4,
+          "keys": [
+            {
+              "scale": 0,
+              "opacity": 0,
+              "f": 59
+            },
+            {
+              "opacity": 1,
+              "f": 61
+            },
+            {
+              "scale": 6.0,
+              "f": 65
+            },
+            {
+              "scale": 4,
+              "f": 69
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/cal_flip.png",
+          "x": 215,
+          "y": 125,
+          "scale": 4,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 11
+            },
+            {
+              "opacity": 0,
+              "f": 85
+            },
+            {
+              "opacity": 1,
+              "f": 86
+            },
+            {
+              "opacity": 1,
+              "f": 90
+            },
+            {
+              "opacity": 0,
+              "f": 91
+            },
+            {
+              "opacity": 0,
+              "f": 94
+            },
+            {
+              "opacity": 1,
+              "f": 95
+            },
+            {
+              "opacity": 1,
+              "f": 99
+            },
+            {
+              "opacity": 0,
+              "f": 100
+            },
+            {
+              "opacity": 0,
+              "f": 103
+            },
+            {
+              "opacity": 1,
+              "f": 104
+            },
+            {
+              "opacity": 1,
+              "f": 108
+            },
+            {
+              "opacity": 0,
+              "f": 109
+            },
+            {
+              "opacity": 0,
+              "f": 112
+            },
+            {
+              "opacity": 1,
+              "f": 113
+            },
+            {
+              "opacity": 1,
+              "f": 117
+            },
+            {
+              "opacity": 0,
+              "f": 118
+            },
+            {
+              "opacity": 0,
+              "f": 121
+            },
+            {
+              "opacity": 1,
+              "f": 122
+            },
+            {
+              "opacity": 1,
+              "f": 126
+            },
+            {
+              "opacity": 0,
+              "f": 127
+            },
+            {
+              "opacity": 0,
+              "f": 130
+            },
+            {
+              "opacity": 1,
+              "f": 131
+            },
+            {
+              "opacity": 1,
+              "f": 135
+            },
+            {
+              "opacity": 0,
+              "f": 136
+            },
+            {
+              "opacity": 0,
+              "f": 139
+            },
+            {
+              "opacity": 1,
+              "f": 140
+            },
+            {
+              "opacity": 1,
+              "f": 144
+            },
+            {
+              "opacity": 0,
+              "f": 145
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/plate_small.png",
+          "x": 215,
+          "y": 163,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 85
+            },
+            {
+              "opacity": 1,
+              "f": 89
+            },
+            {
+              "opacity": 1,
+              "f": 149
+            },
+            {
+              "opacity": 0,
+              "f": 153
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1일",
+          "x": 215,
+          "y": 163,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 88
+            },
+            {
+              "opacity": 1,
+              "f": 89
+            },
+            {
+              "opacity": 1,
+              "f": 97
+            },
+            {
+              "opacity": 0,
+              "f": 98
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2일",
+          "x": 215,
+          "y": 163,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 97
+            },
+            {
+              "opacity": 1,
+              "f": 98
+            },
+            {
+              "opacity": 1,
+              "f": 106
+            },
+            {
+              "opacity": 0,
+              "f": 107
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3일",
+          "x": 215,
+          "y": 163,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 106
+            },
+            {
+              "opacity": 1,
+              "f": 107
+            },
+            {
+              "opacity": 1,
+              "f": 115
+            },
+            {
+              "opacity": 0,
+              "f": 116
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "4일",
+          "x": 215,
+          "y": 163,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 115
+            },
+            {
+              "opacity": 1,
+              "f": 116
+            },
+            {
+              "opacity": 1,
+              "f": 124
+            },
+            {
+              "opacity": 0,
+              "f": 125
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "5일",
+          "x": 215,
+          "y": 163,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 124
+            },
+            {
+              "opacity": 1,
+              "f": 125
+            },
+            {
+              "opacity": 1,
+              "f": 133
+            },
+            {
+              "opacity": 0,
+              "f": 134
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "6일",
+          "x": 215,
+          "y": 163,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 133
+            },
+            {
+              "opacity": 1,
+              "f": 134
+            },
+            {
+              "opacity": 1,
+              "f": 142
+            },
+            {
+              "opacity": 0,
+              "f": 143
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "7일",
+          "x": 215,
+          "y": 163,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 142
+            },
+            {
+              "opacity": 1,
+              "f": 143
+            },
+            {
+              "opacity": 1,
+              "f": 148
+            },
+            {
+              "opacity": 0,
+              "f": 149
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/plate_wide.png",
+          "x": 135,
+          "y": 75,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 136
+            },
+            {
+              "opacity": 1,
+              "f": 140
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "산후 7일",
+          "x": 135,
+          "y": 75,
+          "size": 14,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 136
+            },
+            {
+              "opacity": 1,
+              "f": 140
+            },
+            {
+              "scale": 1,
+              "f": 145
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/mom_jar_walk_1.png",
+          "x": 70,
+          "y": 231,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 143
+            },
+            {
+              "x": 70,
+              "f": 145
+            },
+            {
+              "opacity": 1,
+              "f": 145
+            },
+            {
+              "opacity": 1,
+              "f": 149
+            },
+            {
+              "opacity": 0,
+              "f": 150
+            },
+            {
+              "opacity": 0,
+              "f": 154
+            },
+            {
+              "opacity": 1,
+              "f": 155
+            },
+            {
+              "opacity": 1,
+              "f": 159
+            },
+            {
+              "opacity": 0,
+              "f": 160
+            },
+            {
+              "opacity": 0,
+              "f": 164
+            },
+            {
+              "opacity": 1,
+              "f": 165
+            },
+            {
+              "opacity": 1,
+              "f": 169
+            },
+            {
+              "opacity": 0,
+              "f": 170
+            },
+            {
+              "opacity": 0,
+              "f": 174
+            },
+            {
+              "opacity": 1,
+              "f": 175
+            },
+            {
+              "opacity": 1,
+              "f": 179
+            },
+            {
+              "opacity": 0,
+              "f": 180
+            },
+            {
+              "opacity": 0,
+              "f": 184
+            },
+            {
+              "opacity": 1,
+              "f": 185
+            },
+            {
+              "opacity": 1,
+              "f": 189
+            },
+            {
+              "opacity": 0,
+              "f": 190
+            },
+            {
+              "x": 140,
+              "f": 191
+            },
+            {
+              "opacity": 0,
+              "f": 191
+            },
+            {
+              "opacity": 0,
+              "f": 192
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/mom_jar_walk_2.png",
+          "x": 70,
+          "y": 231,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 143
+            },
+            {
+              "x": 70,
+              "f": 145
+            },
+            {
+              "opacity": 0,
+              "f": 145
+            },
+            {
+              "opacity": 0,
+              "f": 149
+            },
+            {
+              "opacity": 1,
+              "f": 150
+            },
+            {
+              "opacity": 1,
+              "f": 154
+            },
+            {
+              "opacity": 0,
+              "f": 155
+            },
+            {
+              "opacity": 0,
+              "f": 159
+            },
+            {
+              "opacity": 1,
+              "f": 160
+            },
+            {
+              "opacity": 1,
+              "f": 164
+            },
+            {
+              "opacity": 0,
+              "f": 165
+            },
+            {
+              "opacity": 0,
+              "f": 169
+            },
+            {
+              "opacity": 1,
+              "f": 170
+            },
+            {
+              "opacity": 1,
+              "f": 174
+            },
+            {
+              "opacity": 0,
+              "f": 175
+            },
+            {
+              "opacity": 0,
+              "f": 179
+            },
+            {
+              "opacity": 1,
+              "f": 180
+            },
+            {
+              "opacity": 1,
+              "f": 184
+            },
+            {
+              "opacity": 0,
+              "f": 185
+            },
+            {
+              "opacity": 0,
+              "f": 189
+            },
+            {
+              "opacity": 1,
+              "f": 190
+            },
+            {
+              "x": 140,
+              "f": 191
+            },
+            {
+              "opacity": 1,
+              "f": 191
+            },
+            {
+              "opacity": 0,
+              "f": 192
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 107,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 247,
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "from": 300,
+      "dur": 240,
+      "bg": "episodes/joseon-maternity-leave/assets/bg_yard.png",
+      "objects": [
+        {
+          "type": "text",
+          "text": "관청",
+          "x": 135,
+          "y": 173,
+          "size": 9,
+          "color": "W",
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/plate_small.png",
+          "x": 135,
+          "y": 70,
+          "scale": 1,
+          "keys": [
+            {
+              "y": 30,
+              "opacity": 0,
+              "f": -2
+            },
+            {
+              "opacity": 1,
+              "f": 2
+            },
+            {
+              "y": 70,
+              "f": 10
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "세종 때",
+          "x": 135,
+          "y": 70,
+          "size": 12,
+          "color": "W",
+          "keys": [
+            {
+              "y": 30,
+              "opacity": 0,
+              "f": -2
+            },
+            {
+              "opacity": 1,
+              "f": 2
+            },
+            {
+              "y": 70,
+              "f": 10
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/cal_stack_1.png",
+          "x": 60,
+          "y": 247,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 70
+            },
+            {
+              "opacity": 0,
+              "f": 71
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/plate_small.png",
+          "x": 60,
+          "y": 215,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 67
+            },
+            {
+              "opacity": 0,
+              "f": 71
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "7일",
+          "x": 60,
+          "y": 215,
+          "size": 12,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 67
+            },
+            {
+              "opacity": 0,
+              "f": 71
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/cal_stack_2.png",
+          "x": 60,
+          "y": 223,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 68
+            },
+            {
+              "opacity": 1,
+              "f": 70
+            },
+            {
+              "opacity": 1,
+              "f": 82
+            },
+            {
+              "opacity": 0,
+              "f": 84
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/cal_stack_3.png",
+          "x": 60,
+          "y": 181,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 82
+            },
+            {
+              "opacity": 1,
+              "f": 84
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 140,
+          "y": 226,
+          "scale": 3,
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/exclaim.png",
+          "x": 172,
+          "y": 186,
+          "scale": 2,
+          "keys": [
+            {
+              "scale": 0,
+              "opacity": 0,
+              "f": 138
+            },
+            {
+              "opacity": 1,
+              "f": 140
+            },
+            {
+              "scale": 3.0,
+              "f": 144
+            },
+            {
+              "scale": 2,
+              "f": 148
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/husband_walk_1.png",
+          "x": 290,
+          "y": 226,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 86
+            },
+            {
+              "x": 290,
+              "f": 88
+            },
+            {
+              "opacity": 1,
+              "f": 88
+            },
+            {
+              "opacity": 1,
+              "f": 91
+            },
+            {
+              "opacity": 0,
+              "f": 92
+            },
+            {
+              "opacity": 0,
+              "f": 94
+            },
+            {
+              "opacity": 1,
+              "f": 95
+            },
+            {
+              "opacity": 1,
+              "f": 98
+            },
+            {
+              "opacity": 0,
+              "f": 99
+            },
+            {
+              "opacity": 0,
+              "f": 101
+            },
+            {
+              "opacity": 1,
+              "f": 102
+            },
+            {
+              "opacity": 1,
+              "f": 105
+            },
+            {
+              "opacity": 0,
+              "f": 106
+            },
+            {
+              "opacity": 0,
+              "f": 109
+            },
+            {
+              "x": 215,
+              "f": 110
+            },
+            {
+              "opacity": 0,
+              "f": 111
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/husband_walk_2.png",
+          "x": 290,
+          "y": 226,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 86
+            },
+            {
+              "x": 290,
+              "f": 88
+            },
+            {
+              "opacity": 0,
+              "f": 88
+            },
+            {
+              "opacity": 0,
+              "f": 91
+            },
+            {
+              "opacity": 1,
+              "f": 92
+            },
+            {
+              "opacity": 1,
+              "f": 94
+            },
+            {
+              "opacity": 0,
+              "f": 95
+            },
+            {
+              "opacity": 0,
+              "f": 98
+            },
+            {
+              "opacity": 1,
+              "f": 99
+            },
+            {
+              "opacity": 1,
+              "f": 101
+            },
+            {
+              "opacity": 0,
+              "f": 102
+            },
+            {
+              "opacity": 0,
+              "f": 105
+            },
+            {
+              "opacity": 1,
+              "f": 106
+            },
+            {
+              "opacity": 1,
+              "f": 109
+            },
+            {
+              "x": 215,
+              "f": 110
+            },
+            {
+              "opacity": 0,
+              "f": 111
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/husband_idle.png",
+          "x": 215,
+          "y": 226,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 109
+            },
+            {
+              "opacity": 1,
+              "f": 110
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/exclaim.png",
+          "x": 213,
+          "y": 176,
+          "scale": 2,
+          "keys": [
+            {
+              "scale": 0,
+              "opacity": 0,
+              "f": 111
+            },
+            {
+              "opacity": 1,
+              "f": 113
+            },
+            {
+              "scale": 3.0,
+              "f": 117
+            },
+            {
+              "scale": 2,
+              "f": 121
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/cal.png",
+          "x": 245,
+          "y": 150,
+          "scale": 3,
+          "keys": [
+            {
+              "scale": 0,
+              "opacity": 0,
+              "f": 156
+            },
+            {
+              "opacity": 1,
+              "f": 158
+            },
+            {
+              "scale": 4.5,
+              "f": 162
+            },
+            {
+              "scale": 3,
+              "f": 166
+            }
+          ],
+          "loop": "float"
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 295,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 411,
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "id": "explain",
+      "from": 540,
+      "dur": 700,
+      "bg": "episodes/joseon-maternity-leave/assets/bg_dark.png",
+      "objects": [
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/plate_small.png",
+          "x": 135,
+          "y": 60,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": -4
+            },
+            {
+              "opacity": 1,
+              "f": 1
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1426",
+          "x": 135,
+          "y": 60,
+          "size": 14,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": -4
+            },
+            {
+              "opacity": 1,
+              "f": 1
+            },
+            {
+              "opacity": 1,
+              "f": 148
+            },
+            {
+              "opacity": 0,
+              "f": 152
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1430",
+          "x": 135,
+          "y": 60,
+          "size": 14,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 148
+            },
+            {
+              "opacity": 1,
+              "f": 152
+            },
+            {
+              "opacity": 1,
+              "f": 406
+            },
+            {
+              "opacity": 0,
+              "f": 411
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1434",
+          "x": 135,
+          "y": 60,
+          "size": 14,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 406
+            },
+            {
+              "opacity": 1,
+              "f": 411
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/tl_axis.png",
+          "x": 135,
+          "y": 200,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": -4
+            },
+            {
+              "opacity": 1,
+              "f": 1
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/baby.png",
+          "x": 135,
+          "y": 186,
+          "scale": 2,
+          "keys": [
+            {
+              "scale": 0,
+              "opacity": 0,
+              "f": 4
+            },
+            {
+              "opacity": 1,
+              "f": 6
+            },
+            {
+              "scale": 3.0,
+              "f": 10
+            },
+            {
+              "scale": 2,
+              "f": 14
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "출산 전",
+          "x": 45,
+          "y": 186,
+          "size": 10,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 6
+            },
+            {
+              "opacity": 1,
+              "f": 10
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "출산 뒤",
+          "x": 225,
+          "y": 186,
+          "size": 10,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 6
+            },
+            {
+              "opacity": 1,
+              "f": 10
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/hut_rest.png",
+          "x": 135,
+          "y": 122,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 61
+            },
+            {
+              "opacity": 1,
+              "f": 70
+            },
+            {
+              "opacity": 1,
+              "f": 158
+            },
+            {
+              "opacity": 0,
+              "f": 167
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 135,
+          "y1": 213,
+          "x2": 235,
+          "y2": 213,
+          "color": "y",
+          "width": 8,
+          "keys": [
+            {
+              "p": 0,
+              "f": 67
+            },
+            {
+              "p": 1,
+              "f": 106
+            },
+            {
+              "opacity": 1,
+              "f": 109
+            },
+            {
+              "opacity": 0,
+              "f": 115
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/bar_100.png",
+          "x": 185,
+          "y": 213,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 106
+            },
+            {
+              "opacity": 1,
+              "f": 112
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "산후 100일",
+          "x": 185,
+          "y": 229,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 100
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 109
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 135,
+          "y1": 213,
+          "x2": 105,
+          "y2": 213,
+          "color": "c",
+          "width": 8,
+          "keys": [
+            {
+              "p": 0,
+              "f": 218
+            },
+            {
+              "p": 1,
+              "f": 242
+            },
+            {
+              "opacity": 1,
+              "f": 245
+            },
+            {
+              "opacity": 0,
+              "f": 250
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/bar_month_dash.png",
+          "x": 120,
+          "y": 213,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 239
+            },
+            {
+              "opacity": 1,
+              "f": 248
+            },
+            {
+              "opacity": 1,
+              "f": 428
+            },
+            {
+              "opacity": 0,
+              "f": 437
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/bar_month.png",
+          "x": 120,
+          "y": 213,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 428
+            },
+            {
+              "opacity": 1,
+              "f": 437
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "산전 한 달",
+          "x": 105,
+          "y": 229,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 236
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 245
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/plate_wide.png",
+          "x": 135,
+          "y": 122,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 246
+            },
+            {
+              "opacity": 1,
+              "f": 251
+            },
+            {
+              "opacity": 1,
+              "f": 284
+            },
+            {
+              "opacity": 0,
+              "f": 289
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "법을 만들라고 명령",
+          "x": 135,
+          "y": 122,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 246
+            },
+            {
+              "opacity": 1,
+              "f": 251
+            },
+            {
+              "opacity": 1,
+              "f": 284
+            },
+            {
+              "opacity": 0,
+              "f": 289
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/mom_baby.png",
+          "x": 105,
+          "y": 122,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 460
+            },
+            {
+              "opacity": 1,
+              "f": 467
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/husband_idle.png",
+          "x": 165,
+          "y": 122,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 490
+            },
+            {
+              "opacity": 1,
+              "f": 497
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/husband_idle.png",
+          "x": 118,
+          "y": 252,
+          "scale": 1,
+          "keys": [
+            {
+              "scale": 0,
+              "opacity": 0,
+              "f": 494
+            },
+            {
+              "opacity": 1,
+              "f": 496
+            },
+            {
+              "scale": 1.5,
+              "f": 500
+            },
+            {
+              "scale": 1,
+              "f": 504
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 135,
+          "y1": 252,
+          "x2": 165,
+          "y2": 252,
+          "color": "G",
+          "width": 8,
+          "keys": [
+            {
+              "p": 0,
+              "f": 503
+            },
+            {
+              "p": 1,
+              "f": 524
+            },
+            {
+              "opacity": 1,
+              "f": 527
+            },
+            {
+              "opacity": 0,
+              "f": 532
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/bar_30.png",
+          "x": 150,
+          "y": 252,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 524
+            },
+            {
+              "opacity": 1,
+              "f": 530
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "남편 30일",
+          "x": 150,
+          "y": 270,
+          "size": 11,
+          "color": "y",
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.5,
+              "f": 515
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 524
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/bg_yard.png",
+          "x": 135,
+          "y": 240,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 279
+            },
+            {
+              "opacity": 1,
+              "f": 287
+            },
+            {
+              "opacity": 1,
+              "f": 402
+            },
+            {
+              "opacity": 0,
+              "f": 410
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "관청",
+          "x": 135,
+          "y": 173,
+          "size": 9,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 279
+            },
+            {
+              "opacity": 1,
+              "f": 287
+            },
+            {
+              "opacity": 1,
+              "f": 402
+            },
+            {
+              "opacity": 0,
+              "f": 410
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/house_icon.png",
+          "x": 230,
+          "y": 246,
+          "scale": 2,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 279
+            },
+            {
+              "opacity": 1,
+              "f": 287
+            },
+            {
+              "opacity": 1,
+              "f": 402
+            },
+            {
+              "opacity": 0,
+              "f": 410
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/path_dots.png",
+          "x": 140,
+          "y": 259,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 302
+            },
+            {
+              "opacity": 1,
+              "f": 311
+            },
+            {
+              "opacity": 1,
+              "f": 402
+            },
+            {
+              "opacity": 0,
+              "f": 412
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/mom_preg_jar_walk_1.png",
+          "x": 10,
+          "y": 219,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 291
+            },
+            {
+              "x": 10,
+              "f": 293
+            },
+            {
+              "opacity": 1,
+              "f": 293
+            },
+            {
+              "opacity": 1,
+              "f": 297
+            },
+            {
+              "opacity": 0,
+              "f": 298
+            },
+            {
+              "opacity": 0,
+              "f": 302
+            },
+            {
+              "opacity": 1,
+              "f": 303
+            },
+            {
+              "opacity": 1,
+              "f": 307
+            },
+            {
+              "opacity": 0,
+              "f": 308
+            },
+            {
+              "opacity": 0,
+              "f": 312
+            },
+            {
+              "opacity": 1,
+              "f": 313
+            },
+            {
+              "opacity": 1,
+              "f": 317
+            },
+            {
+              "opacity": 0,
+              "f": 319
+            },
+            {
+              "opacity": 0,
+              "f": 323
+            },
+            {
+              "opacity": 1,
+              "f": 324
+            },
+            {
+              "opacity": 1,
+              "f": 328
+            },
+            {
+              "opacity": 0,
+              "f": 329
+            },
+            {
+              "opacity": 0,
+              "f": 333
+            },
+            {
+              "opacity": 1,
+              "f": 334
+            },
+            {
+              "opacity": 1,
+              "f": 338
+            },
+            {
+              "opacity": 0,
+              "f": 339
+            },
+            {
+              "opacity": 0,
+              "f": 343
+            },
+            {
+              "opacity": 1,
+              "f": 344
+            },
+            {
+              "opacity": 1,
+              "f": 348
+            },
+            {
+              "opacity": 0,
+              "f": 349
+            },
+            {
+              "x": 60,
+              "f": 350
+            },
+            {
+              "opacity": 0,
+              "f": 350
+            },
+            {
+              "opacity": 0,
+              "f": 351
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/mom_preg_jar_walk_2.png",
+          "x": 10,
+          "y": 219,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 291
+            },
+            {
+              "x": 10,
+              "f": 293
+            },
+            {
+              "opacity": 0,
+              "f": 293
+            },
+            {
+              "opacity": 0,
+              "f": 297
+            },
+            {
+              "opacity": 1,
+              "f": 298
+            },
+            {
+              "opacity": 1,
+              "f": 302
+            },
+            {
+              "opacity": 0,
+              "f": 303
+            },
+            {
+              "opacity": 0,
+              "f": 307
+            },
+            {
+              "opacity": 1,
+              "f": 308
+            },
+            {
+              "opacity": 1,
+              "f": 312
+            },
+            {
+              "opacity": 0,
+              "f": 313
+            },
+            {
+              "opacity": 0,
+              "f": 317
+            },
+            {
+              "opacity": 1,
+              "f": 319
+            },
+            {
+              "opacity": 1,
+              "f": 323
+            },
+            {
+              "opacity": 0,
+              "f": 324
+            },
+            {
+              "opacity": 0,
+              "f": 328
+            },
+            {
+              "opacity": 1,
+              "f": 329
+            },
+            {
+              "opacity": 1,
+              "f": 333
+            },
+            {
+              "opacity": 0,
+              "f": 334
+            },
+            {
+              "opacity": 0,
+              "f": 338
+            },
+            {
+              "opacity": 1,
+              "f": 339
+            },
+            {
+              "opacity": 1,
+              "f": 343
+            },
+            {
+              "opacity": 0,
+              "f": 344
+            },
+            {
+              "opacity": 0,
+              "f": 348
+            },
+            {
+              "opacity": 1,
+              "f": 349
+            },
+            {
+              "x": 60,
+              "f": 350
+            },
+            {
+              "opacity": 1,
+              "f": 350
+            },
+            {
+              "opacity": 0,
+              "f": 351
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/mom_preg_jar_hold.png",
+          "x": 60,
+          "y": 219,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 350
+            },
+            {
+              "opacity": 1,
+              "f": 351
+            },
+            {
+              "opacity": 1,
+              "f": 402
+            },
+            {
+              "opacity": 0,
+              "f": 404
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/dots_bubble.png",
+          "x": 98,
+          "y": 150,
+          "scale": 2,
+          "keys": [
+            {
+              "scale": 0,
+              "opacity": 0,
+              "f": 365
+            },
+            {
+              "opacity": 1,
+              "f": 367
+            },
+            {
+              "scale": 3.0,
+              "f": 371
+            },
+            {
+              "scale": 2,
+              "f": 375
+            },
+            {
+              "opacity": 1,
+              "f": 402
+            },
+            {
+              "opacity": 0,
+              "f": 410
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/bg_room_gray.png",
+          "x": 135,
+          "y": 240,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 565
+            },
+            {
+              "opacity": 1,
+              "f": 573
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/mom_lying_gray.png",
+          "x": 100,
+          "y": 241,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 565
+            },
+            {
+              "opacity": 1,
+              "f": 573
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/bg_room.png",
+          "x": 135,
+          "y": 240,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 615
+            },
+            {
+              "opacity": 1,
+              "f": 624
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/mom_lying.png",
+          "x": 100,
+          "y": 241,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 615
+            },
+            {
+              "opacity": 1,
+              "f": 624
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/husband_walk_1.png",
+          "x": 300,
+          "y": 226,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 593
+            },
+            {
+              "x": 300,
+              "f": 594
+            },
+            {
+              "opacity": 1,
+              "f": 594
+            },
+            {
+              "opacity": 1,
+              "f": 597
+            },
+            {
+              "opacity": 0,
+              "f": 599
+            },
+            {
+              "opacity": 0,
+              "f": 602
+            },
+            {
+              "opacity": 1,
+              "f": 603
+            },
+            {
+              "opacity": 1,
+              "f": 606
+            },
+            {
+              "opacity": 0,
+              "f": 607
+            },
+            {
+              "opacity": 0,
+              "f": 611
+            },
+            {
+              "opacity": 1,
+              "f": 612
+            },
+            {
+              "opacity": 1,
+              "f": 615
+            },
+            {
+              "opacity": 0,
+              "f": 617
+            },
+            {
+              "opacity": 0,
+              "f": 620
+            },
+            {
+              "opacity": 1,
+              "f": 621
+            },
+            {
+              "x": 178,
+              "f": 623
+            },
+            {
+              "opacity": 1,
+              "f": 623
+            },
+            {
+              "opacity": 0,
+              "f": 624
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/husband_walk_2.png",
+          "x": 300,
+          "y": 226,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 593
+            },
+            {
+              "x": 300,
+              "f": 594
+            },
+            {
+              "opacity": 0,
+              "f": 594
+            },
+            {
+              "opacity": 0,
+              "f": 597
+            },
+            {
+              "opacity": 1,
+              "f": 599
+            },
+            {
+              "opacity": 1,
+              "f": 602
+            },
+            {
+              "opacity": 0,
+              "f": 603
+            },
+            {
+              "opacity": 0,
+              "f": 606
+            },
+            {
+              "opacity": 1,
+              "f": 607
+            },
+            {
+              "opacity": 1,
+              "f": 611
+            },
+            {
+              "opacity": 0,
+              "f": 612
+            },
+            {
+              "opacity": 0,
+              "f": 615
+            },
+            {
+              "opacity": 1,
+              "f": 617
+            },
+            {
+              "opacity": 1,
+              "f": 620
+            },
+            {
+              "opacity": 0,
+              "f": 621
+            },
+            {
+              "x": 178,
+              "f": 623
+            },
+            {
+              "opacity": 0,
+              "f": 623
+            },
+            {
+              "opacity": 0,
+              "f": 624
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/husband_sit_care.png",
+          "x": 178,
+          "y": 236,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 623
+            },
+            {
+              "opacity": 1,
+              "f": 624
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/heart.png",
+          "x": 152,
+          "y": 196,
+          "scale": 2,
+          "keys": [
+            {
+              "scale": 0,
+              "opacity": 0,
+              "f": 630
+            },
+            {
+              "opacity": 1,
+              "f": 632
+            },
+            {
+              "scale": 3.0,
+              "f": 636
+            },
+            {
+              "scale": 2,
+              "f": 640
+            }
+          ],
+          "loop": "twinkle"
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 535,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 692,
+          "volume": 0.3
+        },
+        {
+          "src": "brand/audio/blip.wav",
+          "from": 951,
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "from": 1240,
+      "dur": 275,
+      "bg": "episodes/joseon-maternity-leave/assets/bg_yard.png",
+      "objects": [
+        {
+          "type": "text",
+          "text": "관청",
+          "x": 135,
+          "y": 173,
+          "size": 9,
+          "color": "W",
+          "keys": []
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/panel.png",
+          "x": 135,
+          "y": 110,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "scale": 0.6,
+              "f": -5
+            },
+            {
+              "opacity": 1,
+              "scale": 1,
+              "f": 4
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/plate_small.png",
+          "x": 135,
+          "y": 58,
+          "scale": 1,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 4
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1434년 기준",
+          "x": 135,
+          "y": 58,
+          "size": 10,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 0
+            },
+            {
+              "opacity": 1,
+              "f": 4
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/check.png",
+          "x": 34,
+          "y": 88,
+          "scale": 1,
+          "keys": [
+            {
+              "scale": 0,
+              "opacity": 0,
+              "f": 52
+            },
+            {
+              "opacity": 1,
+              "f": 54
+            },
+            {
+              "scale": 1.5,
+              "f": 58
+            },
+            {
+              "scale": 1,
+              "f": 62
+            },
+            {
+              "scale": 1,
+              "f": 263
+            },
+            {
+              "scale": 1.6,
+              "f": 266
+            },
+            {
+              "scale": 1,
+              "f": 270
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "대상: 관청 노비",
+          "x": 86.5,
+          "y": 88,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "x": 94.5,
+              "f": 34
+            },
+            {
+              "opacity": 1,
+              "x": 86.5,
+              "f": 40
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/check.png",
+          "x": 34,
+          "y": 110,
+          "scale": 1,
+          "keys": [
+            {
+              "scale": 0,
+              "opacity": 0,
+              "f": 192
+            },
+            {
+              "opacity": 1,
+              "f": 194
+            },
+            {
+              "scale": 1.5,
+              "f": 198
+            },
+            {
+              "scale": 1,
+              "f": 202
+            },
+            {
+              "scale": 1,
+              "f": 263
+            },
+            {
+              "scale": 1.6,
+              "f": 266
+            },
+            {
+              "scale": 1,
+              "f": 270
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "엄마: 산전 한 달 + 산후 100일",
+          "x": 126.0,
+          "y": 110,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "x": 134.0,
+              "f": 141
+            },
+            {
+              "opacity": 1,
+              "x": 126.0,
+              "f": 147
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/check.png",
+          "x": 34,
+          "y": 132,
+          "scale": 1,
+          "keys": [
+            {
+              "scale": 0,
+              "opacity": 0,
+              "f": 240
+            },
+            {
+              "opacity": 1,
+              "f": 242
+            },
+            {
+              "scale": 1.5,
+              "f": 246
+            },
+            {
+              "scale": 1,
+              "f": 250
+            },
+            {
+              "scale": 1,
+              "f": 263
+            },
+            {
+              "scale": 1.6,
+              "f": 266
+            },
+            {
+              "scale": 1,
+              "f": 270
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "남편: 30일",
+          "x": 75.0,
+          "y": 132,
+          "size": 11,
+          "color": "W",
+          "keys": [
+            {
+              "opacity": 0,
+              "x": 83.0,
+              "f": 216
+            },
+            {
+              "opacity": 1,
+              "x": 75.0,
+              "f": 222
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/mom_baby.png",
+          "x": 55,
+          "y": 226,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 20
+            },
+            {
+              "opacity": 1,
+              "f": 28
+            }
+          ]
+        },
+        {
+          "type": "sprite",
+          "src": "episodes/joseon-maternity-leave/assets/husband_idle.png",
+          "x": 100,
+          "y": 226,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 26
+            },
+            {
+              "opacity": 1,
+              "f": 34
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "idle",
+          "x": 205,
+          "y": 226,
+          "scale": 3,
+          "keys": [
+            {
+              "opacity": 1,
+              "f": 222
+            },
+            {
+              "opacity": 0,
+              "f": 223
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "pose": "cheer",
+          "x": 205,
+          "y": 226,
+          "scale": 3,
+          "loop": "bob",
+          "keys": [
+            {
+              "opacity": 0,
+              "f": 222
+            },
+            {
+              "opacity": 1,
+              "f": 223
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "brand/audio/whoosh.wav",
+          "from": 1235,
+          "volume": 0.25
+        },
+        {
+          "src": "brand/audio/ding.wav",
+          "from": 1503,
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "from": 1515,
+      "dur": 120,
+      "bg": "episodes/joseon-maternity-leave/assets/bg_yard.png",
+      "objects": [],
+      "sfx": []
+    }
+  ],
+  "lines": [
+    {
+      "scene": "hook",
+      "from": 3,
+      "dur": 101,
+      "text": "조선 시대에도\n출산휴가가 있었다고?",
+      "hl": [
+        "출산휴가"
+      ],
+      "audio": "episodes/joseon-maternity-leave/audio/hook_0.mp3",
+      "speechDur": 91
+    },
+    {
+      "scene": "basics",
+      "from": 118,
+      "dur": 179,
+      "text": "관청 노비 엄마는 원래\n아이를 낳고 7일 뒤 일했어요.",
+      "hl": [
+        "7일"
+      ],
+      "audio": "episodes/joseon-maternity-leave/audio/basics_0.mp3",
+      "speechDur": 126
+    },
+    {
+      "scene": "twist",
+      "from": 310,
+      "dur": 107,
+      "text": "그런데 세종 때\n이 휴가가 확 늘어나요.",
+      "hl": [
+        "확 늘어나요"
+      ],
+      "audio": "episodes/joseon-maternity-leave/audio/twist_0.mp3",
+      "speechDur": 99
+    },
+    {
+      "scene": "twist",
+      "from": 417,
+      "dur": 120,
+      "text": "심지어 남편까지\n휴가를 받았대요.",
+      "hl": [
+        "남편까지"
+      ],
+      "audio": "episodes/joseon-maternity-leave/audio/twist_1.mp3",
+      "speechDur": 91
+    },
+    {
+      "scene": "explain",
+      "from": 550,
+      "dur": 148,
+      "text": "1426년, 세종은 출산 뒤\n100일을 쉬게 했어요.",
+      "hl": [
+        "100일"
+      ],
+      "audio": "episodes/joseon-maternity-leave/audio/explain_0.mp3",
+      "speechDur": 140
+    },
+    {
+      "scene": "explain",
+      "from": 698,
+      "dur": 135,
+      "text": "1430년엔 출산 전에도\n한 달을 쉬게 하자고 했죠.",
+      "hl": [
+        "한 달"
+      ],
+      "audio": "episodes/joseon-maternity-leave/audio/explain_1.mp3",
+      "speechDur": 127
+    },
+    {
+      "scene": "explain",
+      "from": 833,
+      "dur": 123,
+      "text": "일터에서 집에 가기도 전에\n아이를 낳기도 했거든요.",
+      "hl": [
+        "집에 가기도 전에"
+      ],
+      "audio": "episodes/joseon-maternity-leave/audio/explain_2.mp3",
+      "speechDur": 116
+    },
+    {
+      "scene": "explain",
+      "from": 956,
+      "dur": 157,
+      "text": "1434년엔 아내가 출산하면\n남편도 30일을 쉬게 했어요.",
+      "hl": [
+        "30일"
+      ],
+      "audio": "episodes/joseon-maternity-leave/audio/explain_3.mp3",
+      "speechDur": 150
+    },
+    {
+      "scene": "explain",
+      "from": 1113,
+      "dur": 124,
+      "text": "산모를 못 돌봐서\n목숨을 잃는 일도 있었거든요.",
+      "hl": [
+        "산모를 못 돌봐서"
+      ],
+      "audio": "episodes/joseon-maternity-leave/audio/explain_4.mp3",
+      "speechDur": 113
+    },
+    {
+      "scene": "answer",
+      "from": 1250,
+      "dur": 125,
+      "text": "네, 관청 노비에게는\n출산휴가가 있었어요.",
+      "hl": [
+        "관청",
+        "노비"
+      ],
+      "audio": "episodes/joseon-maternity-leave/audio/answer_0.mp3",
+      "speechDur": 117
+    },
+    {
+      "scene": "answer",
+      "from": 1375,
+      "dur": 137,
+      "text": "엄마는 출산 전 한 달과\n뒤 100일, 남편은 30일!",
+      "hl": [
+        "100일",
+        "30일"
+      ],
+      "audio": "episodes/joseon-maternity-leave/audio/answer_1.mp3",
+      "speechDur": 127
+    },
+    {
+      "scene": "ending",
+      "from": 1545,
+      "dur": 87,
+      "text": "오늘도 교과서 너머로!",
+      "hl": [],
+      "audio": "episodes/joseon-maternity-leave/audio/ending_0.mp3",
+      "speechDur": 69
+    }
+  ]
+}

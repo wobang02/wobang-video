@@ -1,0 +1,79 @@
+{
+  "voice": "ko-KR-SunHiNeural",
+  "rate": "+12%",
+  "engine": "edge-tts",
+  "clips": {
+    "hook_0": {
+      "file": "hook_0.mp3",
+      "say": "조선 시대에도 출산휴가가 있었다고?",
+      "hash": "a38f63bb4b63",
+      "sec": 3.024
+    },
+    "basics_0": {
+      "file": "basics_0.mp3",
+      "say": "관청 노비 엄마는 원래 아이를 낳고 칠 일 뒤 일했어요.",
+      "hash": "5896049e26e1",
+      "sec": 4.2
+    },
+    "twist_0": {
+      "file": "twist_0.mp3",
+      "say": "그런데 세종 때 이 휴가가 확 늘어나요.",
+      "hash": "d03ebb61a229",
+      "sec": 3.312
+    },
+    "twist_1": {
+      "file": "twist_1.mp3",
+      "say": "심지어 남편까지 휴가를 받았대요.",
+      "hash": "a707356f2058",
+      "sec": 3.024
+    },
+    "explain_0": {
+      "file": "explain_0.mp3",
+      "say": "천사백이십육 년, 세종은 출산 뒤 백 일을 쉬게 했어요.",
+      "hash": "9974ea5af19c",
+      "sec": 4.656
+    },
+    "explain_1": {
+      "file": "explain_1.mp3",
+      "say": "천사백삼십 년엔 출산 전에도 한 달을 쉬게 하자고 했죠.",
+      "hash": "a4567e09061f",
+      "sec": 4.248
+    },
+    "explain_2": {
+      "file": "explain_2.mp3",
+      "say": "일터에서 집에 가기도 전에 아이를 낳기도 했거든요.",
+      "hash": "36aa1d03f612",
+      "sec": 3.864
+    },
+    "explain_3": {
+      "file": "explain_3.mp3",
+      "say": "천사백삼십사 년엔 아내가 출산하면 남편도 삼십 일을 쉬게 했어요.",
+      "hash": "a391965a849a",
+      "sec": 4.992
+    },
+    "explain_4": {
+      "file": "explain_4.mp3",
+      "say": "산모를 못 돌봐서 목숨을 잃는 일도 있었거든요.",
+      "hash": "75570752894d",
+      "sec": 3.768
+    },
+    "answer_0": {
+      "file": "answer_0.mp3",
+      "say": "네, 관청 노비에게는 출산휴가가 있었어요.",
+      "hash": "103586c5960b",
+      "sec": 3.912
+    },
+    "answer_1": {
+      "file": "answer_1.mp3",
+      "say": "엄마는 출산 전 한 달과 뒤 백 일, 남편은 삼십 일!",
+      "hash": "770bcc0bac77",
+      "sec": 4.224
+    },
+    "ending_0": {
+      "file": "ending_0.mp3",
+      "say": "오늘도 교과서 너머로!",
+      "hash": "75f7610d2579",
+      "sec": 2.304
+    }
+  }
+}
